@@ -1,0 +1,301 @@
+[
+  {
+    "cat": "Geography",
+    "stake": 75000,
+    "prompt": "Name a country in Europe.",
+    "pool": {
+      "rookie": [
+        "France",
+        "Germany",
+        "Italy",
+        "Spain",
+        "United Kingdom",
+        "Russia",
+        "Ukraine"
+      ],
+      "specialist": [
+        "Portugal",
+        "Netherlands",
+        "Greece",
+        "Poland",
+        "Sweden",
+        "Norway",
+        "Ireland",
+        "Switzerland",
+        "Belgium",
+        "Austria",
+        "Denmark",
+        "Finland"
+      ],
+      "elite": [
+        "Slovenia",
+        "Czech Republic",
+        "Hungary",
+        "Romania",
+        "Croatia",
+        "Serbia",
+        "Iceland",
+        "Bulgaria",
+        "Slovakia",
+        "Estonia",
+        "Latvia",
+        "Lithuania",
+        "Belarus",
+        "Bosnia and Herzegovina",
+        "Albania",
+        "Luxembourg",
+        "Malta",
+        "Cyprus",
+        "Montenegro",
+        "North Macedonia"
+      ],
+      "kingpin": [
+        "Liechtenstein",
+        "Moldova",
+        "San Marino",
+        "Andorra",
+        "Monaco",
+        "Vatican City"
+      ]
+    },
+    "wrong": "Canada"
+  },
+  {
+    "cat": "History",
+    "stake": 125000,
+    "prompt": "Name a king or queen of England or Britain.",
+    "pool": {
+      "rookie": [
+        "Henry VIII",
+        "Elizabeth II",
+        "Victoria",
+        "Elizabeth I",
+        "Charles III"
+      ],
+      "specialist": [
+        "Richard III",
+        "George III",
+        "William I",
+        "Henry V",
+        "Charles I",
+        "Mary I",
+        "Edward VIII",
+        "George VI",
+        "Richard I",
+        "John"
+      ],
+      "elite": [
+        "Edward I",
+        "Henry VII",
+        "James I",
+        "Anne",
+        "Edward VI",
+        "Henry II",
+        "George V",
+        "Charles II",
+        "William III",
+        "Mary II",
+        "Edward VII",
+        "George IV",
+        "William IV",
+        "George I",
+        "George II",
+        "James II",
+        "Edward III"
+      ],
+      "kingpin": [
+        "Stephen",
+        "Edward II",
+        "Henry III",
+        "Henry IV",
+        "Henry VI",
+        "Edward IV",
+        "Edward V",
+        "Richard II",
+        "William II",
+        "Henry I",
+        "Lady Jane Grey",
+        "Harold II",
+        "Edward the Confessor",
+        "Athelstan"
+      ]
+    },
+    "wrong": "Napoleon"
+  },
+  {
+    "cat": "Wildcard",
+    "stake": 175000,
+    "prompt": "Name a Pokémon.",
+    "pool": {
+      "rookie": [
+        "Pikachu",
+        "Charizard",
+        "Mewtwo",
+        "Eevee"
+      ],
+      "specialist": [
+        "Bulbasaur",
+        "Squirtle",
+        "Charmander",
+        "Jigglypuff",
+        "Snorlax",
+        "Mew",
+        "Gengar",
+        "Lucario",
+        "Psyduck",
+        "Magikarp",
+        "Gyarados",
+        "Meowth"
+      ],
+      "elite": [
+        "Dragonite",
+        "Blastoise",
+        "Venusaur",
+        "Ditto",
+        "Onix",
+        "Lapras",
+        "Togepi",
+        "Greninja",
+        "Arcanine",
+        "Machamp",
+        "Slowpoke",
+        "Bidoof",
+        "Rayquaza",
+        "Lugia"
+      ],
+      "kingpin": [
+        "Wooper",
+        "Spheal",
+        "Tyrogue",
+        "Luvdisc",
+        "Smoochum",
+        "Kecleon",
+        "Dunsparce",
+        "Stunfisk",
+        "Garbodor",
+        "Klefki",
+        "Wailord",
+        "Sudowoodo",
+        "Magcargo"
+      ]
+    },
+    "wrong": "Agumon"
+  },
+  {
+    "cat": "Sports",
+    "stake": 250000,
+    "prompt": "Name a club that has played in the Premier League.",
+    "pool": {
+      "rookie": [
+        "Manchester United",
+        "Liverpool",
+        "Arsenal",
+        "Chelsea",
+        "Manchester City",
+        "Tottenham Hotspur"
+      ],
+      "specialist": [
+        "Newcastle United",
+        "Everton",
+        "Aston Villa",
+        "West Ham United",
+        "Leeds United",
+        "Leicester City"
+      ],
+      "elite": [
+        "Southampton",
+        "Crystal Palace",
+        "Wolverhampton Wanderers",
+        "Brighton & Hove Albion",
+        "Fulham",
+        "Nottingham Forest",
+        "Sunderland",
+        "Middlesbrough",
+        "Brentford",
+        "Burnley",
+        "Bournemouth",
+        "Norwich City",
+        "Watford",
+        "Stoke City",
+        "Blackburn Rovers",
+        "Bolton Wanderers",
+        "Sheffield United",
+        "West Bromwich Albion",
+        "Ipswich Town",
+        "Derby County",
+        "Coventry City",
+        "Luton Town"
+      ],
+      "kingpin": [
+        "Swindon Town",
+        "Barnsley",
+        "Blackpool",
+        "Oldham Athletic",
+        "Bradford City",
+        "Cardiff City",
+        "Swansea City",
+        "Hull City",
+        "Reading",
+        "Wigan Athletic",
+        "Portsmouth",
+        "Birmingham City",
+        "Charlton Athletic",
+        "Sheffield Wednesday",
+        "Wimbledon",
+        "Queens Park Rangers",
+        "Huddersfield Town"
+      ]
+    },
+    "wrong": "Celtic"
+  },
+  {
+    "cat": "Trending",
+    "stake": 375000,
+    "prompt": "It's Christmas week: name a Christmas film.",
+    "pool": {
+      "rookie": [
+        "Home Alone",
+        "Elf",
+        "Love Actually",
+        "How the Grinch Stole Christmas",
+        "Die Hard"
+      ],
+      "specialist": [
+        "The Polar Express",
+        "The Holiday",
+        "It's a Wonderful Life",
+        "The Nightmare Before Christmas",
+        "Miracle on 34th Street",
+        "The Santa Clause",
+        "The Muppet Christmas Carol",
+        "Home Alone 2"
+      ],
+      "elite": [
+        "Scrooged",
+        "Jingle All the Way",
+        "Gremlins",
+        "Bad Santa",
+        "Four Christmases",
+        "The Snowman",
+        "Nativity!",
+        "A Christmas Story",
+        "Last Christmas",
+        "Klaus",
+        "White Christmas",
+        "Arthur Christmas"
+      ],
+      "kingpin": [
+        "Tokyo Godfathers",
+        "Krampus",
+        "Rare Exports",
+        "Joyeux Noel",
+        "The Man Who Invented Christmas",
+        "Get Santa",
+        "Violent Night",
+        "Better Watch Out",
+        "Happiest Season"
+      ]
+    },
+    "wrong": "Frozen"
+  }
+]

@@ -1,0 +1,13 @@
+# Checklist
+
+## Before launch
+- [ ] **Replace the door video with a watermark-free download from Kling.** The current `assets/rig/door-vault.mp4` / `.webm` still has the Kling watermark. Don't crop or remove watermarks in code.
+- [ ] Real questions from the nightly job (see `docs/QUESTIONS.md`), with complete answer lists.
+- [ ] Test the rain on an older phone (Kingpin draws about 85 notes at once). Lower the counts if it stutters.
+- [ ] GoatCounter set up: plays, completions, shares, Heist Pass taps (once per device).
+- [ ] Check Reduced motion and colour-blind colours on every screen.
+
+## Before Supabase or the Heist Pass
+- [ ] **Remind the owner about the Kling watermark** if it hasn't been replaced yet.
+- [ ] **Supabase target:** about **100 regular daily players**. It brings back Standing ("Top X%") and Friendly Mob (daily and monthly).
+- [ ] **Heist Pass target:** not fixed yet. Agreed: only after the core game is proven, judged by taps on the "Coming soon" card. Suggested: once Supabase is live and at least 1 in 4 regular players has tapped it.

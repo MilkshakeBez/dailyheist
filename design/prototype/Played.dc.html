@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Already played today</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../styles/tokens.css">
+<link rel="stylesheet" href="../styles/bundle.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+<style>
+body{margin:0;background:#06090d}
+a{color:#7fe7f2}a:hover{color:#f5f9fc}
+.up{text-transform:uppercase}
+.sr{position:absolute;left:-9999px}
+</style>
+</helmet>
+<div class="dh-device"><svg width="0" height="0" style="position: absolute" aria-hidden="true"><defs>
+<linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--steel-100)"></stop><stop offset="0.35" style="stop-color:var(--steel-400)"></stop><stop offset="0.6" style="stop-color:var(--steel-200)"></stop><stop offset="1" style="stop-color:var(--steel-500)"></stop></linearGradient>
+<radialGradient id="gFace" cx="0.4" cy="0.35" r="0.75"><stop offset="0" style="stop-color:var(--steel-300)"></stop><stop offset="0.55" style="stop-color:var(--steel-400)"></stop><stop offset="1" style="stop-color:var(--steel-600)"></stop></radialGradient>
+<radialGradient id="gDark" cx="0.5" cy="0.4" r="0.7"><stop offset="0" style="stop-color:var(--vault-700)"></stop><stop offset="1" style="stop-color:var(--vault-950)"></stop></radialGradient>
+<linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--gold-300)"></stop><stop offset="0.4" style="stop-color:var(--tier-kingpin)"></stop><stop offset="0.7" style="stop-color:var(--gold-700)"></stop><stop offset="1" style="stop-color:var(--gold-500)"></stop></linearGradient>
+<radialGradient id="gGoldFace" cx="0.4" cy="0.35" r="0.75"><stop offset="0" style="stop-color:var(--gold-300)"></stop><stop offset="0.6" style="stop-color:var(--gold-500)"></stop><stop offset="1" style="stop-color:var(--gold-700)"></stop></radialGradient>
+<linearGradient id="gCyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--steel-100)"></stop><stop offset="0.5" style="stop-color:var(--tier-specialist)"></stop><stop offset="1" style="stop-color:var(--steel-400)"></stop></linearGradient>
+<linearGradient id="gAct" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--steel-100)"></stop><stop offset="0.5" style="stop-color:var(--active)"></stop><stop offset="1" style="stop-color:var(--steel-500)"></stop></linearGradient>
+<linearGradient id="gElite" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--steel-100)"></stop><stop offset="0.5" style="stop-color:var(--tier-elite)"></stop><stop offset="1" style="stop-color:var(--elite-700)"></stop></linearGradient>
+<linearGradient id="gRook" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--steel-100)"></stop><stop offset="0.5" style="stop-color:var(--tier-rookie)"></stop><stop offset="1" style="stop-color:var(--steel-500)"></stop></linearGradient>
+<radialGradient id="gSack" cx="0.35" cy="0.3" r="0.8"><stop offset="0" style="stop-color:var(--sack-300)"></stop><stop offset="0.6" style="stop-color:var(--sack-500)"></stop><stop offset="1" style="stop-color:var(--sack-700)"></stop></radialGradient>
+<linearGradient id="gCash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--cash-300)"></stop><stop offset="1" style="stop-color:var(--cash-500)"></stop></linearGradient>
+<radialGradient id="gCoin" cx="0.35" cy="0.3" r="0.8"><stop offset="0" style="stop-color:var(--gold-300)"></stop><stop offset="0.6" style="stop-color:var(--tier-kingpin)"></stop><stop offset="1" style="stop-color:var(--gold-700)"></stop></radialGradient>
+<linearGradient id="gRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--steel-300)"></stop><stop offset="0.5" style="stop-color:var(--danger)"></stop><stop offset="1" style="stop-color:var(--steel-500)"></stop></linearGradient>
+</defs></svg><div class="dh-screen "><div class="dh-paint"><div class="dh-paint__hole" style="--hole: var(--active-glow)"></div><img src="../../assets/door-closed.webp" alt="A closed vault door set into a riveted steel wall"></div><div class="dh-paint__shade"></div><div class="dh-hud" style="justify-content: center"><span class="dh-hud__date">Today's vaults are emptied</span></div><div class="dh-body">
+<div class="dh-well dh-glass" style="text-align: center; padding: 14px 12px">
+<div class="label up" style="color: var(--ink-muted)">Next heist unlocks in</div>
+<div class="dh-num" style="font-size: 46px; line-height: 50px; font-weight: 700; letter-spacing: 2px; color: var(--active); text-shadow: 0 0 14px var(--active-glow)">05:41:12</div>
+<div class="body" style="color: var(--ink-muted)">New vaults at midnight, UK time.</div>
+</div>
+<div style="flex: 1"></div>
+<div class="dh-goldbar"><div class="dh-goldbar__k">Today's payout</div><div class="dh-goldbar__v dh-num" style="font-size: 34px; line-height: 38px">£516,250</div></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<a href="Share.dc.html" class="dh-btn dh-btn--gold" style="font-size: 15px; text-decoration: none; padding: 0 8px">Share result</a>
+<a href="Report.dc.html" class="dh-btn dh-btn--secondary" style="text-decoration: none">Full report</a>
+</div>
+</div><div class="dh-footbar">Your total heist balance: <b>£1,766,330</b></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
