@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lobby with the illustrated vault door</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="../styles/tokens.css">
+<link rel="stylesheet" href="/_blob/72e9992ef4224ba0fb656c3ee48dcf75">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+<style>
+body{margin:0;background:#06090d}
+a{color:#7fe7f2}a:hover{color:#f5f9fc}
+.up{text-transform:uppercase}
+</style>
+</helmet>
+<div class="dh-device"><div class="dh-screen dh-scene {{sceneClass}}">
+<div class="dh-env dh-exterior"></div>
+<div class="dh-env" style="background: radial-gradient(ellipse 62% 30% at 50% 50%, rgba(0,0,0,0.75), transparent 70%)"></div>
+<div class="dh-env" style="perspective: 1000px; display: grid; place-items: center">
+<div style="position: relative; width: 372px; margin-left: 8px; transform-style: preserve-3d">
+<div style="position: absolute; left: 50.6%; top: 46%; width: 92%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 10px var(--steel-600), 0 0 0 13px var(--vault-950), inset 0 0 40px var(--vault-950)"><div class="dh-env dh-corridor " style="--env: var(--active); --env-glow: var(--active-glow)"><div class="dh-corridor__ceil"></div><div class="dh-corridor__floor"></div><div class="dh-corridor__wall dh-corridor__wall--l"></div><div class="dh-corridor__wall dh-corridor__wall--r"></div><div class="dh-corridor__end"><span>01</span></div><div class="dh-scrim-top"></div></div></div>
+<img src="/_blob/1c588fcaff2946a473b00e16daabd29e" alt="A heavy steel bank vault door with hinges, locking bars and a wheel handle" class="dh-door" style="position: relative; display: block; width: 100%; height: auto; transform-origin: 6% 50%; filter: brightness(0.82) contrast(1.12) drop-shadow(0 22px 30px rgba(0,0,0,0.85))">
+</div>
+</div>
+<div class="dh-env" style="background: radial-gradient(ellipse 70% 40% at 50% 46%, rgba(255,255,255,0.08), transparent 70%), linear-gradient(180deg, rgba(6,9,13,0.92) 0%, rgba(6,9,13,0.5) 21%, transparent 32%, transparent 68%, rgba(6,9,13,0.7) 77%, var(--vault-950) 92%)"></div>
+<div class="dh-hud"><span class="dh-hud__date">15/12/2026</span><div class="dh-hud__k">Streak<span class="dh-hud__v" style="color: var(--ink)">3 days</span></div></div>
+<div class="dh-body" style="gap: 10px">
+<div style="display: flex; justify-content: center"><span class="dh-pill" style="color: var(--active)">5 vaults to break • 25 seconds each</span></div>
+<h1 class="display-xl up dh-title-steel" style="margin: 0; text-align: center; font-size: 38px; line-height: 38px">Daily Heist</h1>
+<p class="body" style="margin: 0; text-align: center; color: var(--ink); font-size: 14px; text-shadow: 0 1px 6px var(--vault-950)">The rarer your answer, the bigger the payout.</p>
+<div style="flex: 1"></div>
+<div class="dh-well" style="padding: 8px 10px; background: rgba(11,15,20,0.88)">
+<div class="dh-rarity-bar" style="height: 10px" role="img" aria-label="Rarity scale from Rookie to Kingpin"><div class="dh-rarity-bar__fill"></div></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center; margin-top: 6px">
+<div class="dh-t-rookie"><div class="micro up" style="color: var(--ink-muted)">Rookie</div><div class="dh-num" style="font-size: 18px; font-weight: 700; color: var(--tier)">10%</div></div>
+<div class="dh-t-specialist"><div class="micro up" style="color: var(--ink-muted)">Specialist</div><div class="dh-num" style="font-size: 18px; font-weight: 700; color: var(--tier)">35%</div></div>
+<div class="dh-t-elite"><div class="micro up" style="color: var(--ink-muted)">Elite</div><div class="dh-num" style="font-size: 18px; font-weight: 700; color: var(--tier)">70%</div></div>
+<div class="dh-t-kingpin"><div class="micro up" style="color: var(--ink-muted)">Kingpin</div><div class="dh-num" style="font-size: 18px; font-weight: 700; color: var(--tier)">100%</div></div>
+</div></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<button type="button" class="dh-btn dh-btn--primary dh-btn--vents" style="min-height: 56px; font-size: 16px" onClick="{{open}}">Swing open</button>
+<button type="button" class="dh-btn dh-btn--secondary" style="min-height: 56px; font-size: 14px" onClick="{{reset}}">Reset</button>
+</div>
+</div>
+<div class="dh-footbar">Today's vault potential value: <b>£1,000,000</b></div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { open: false }; }
+renderVals() {
+  var self = this;
+  return {
+    sceneClass: this.state.open ? 'is-open' : '',
+    open: function () { self.setState({ open: true }); },
+    reset: function () { self.setState({ open: false }); }
+  };
+}
+}
+</script>
+</body>
+</html>

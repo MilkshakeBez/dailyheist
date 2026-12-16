@@ -1,0 +1,72 @@
+/* Daily Heist — generated from tokens.json */
+:root, [data-theme="vault"] {
+  --vault-950: #06090d;
+  --vault-900: #0b0f14;
+  --vault-800: #121921;
+  --vault-700: #1b242e;
+  --steel-600: #2e3b48;
+  --steel-500: #4a5866;
+  --steel-400: #7a8896;
+  --steel-300: #b7c2cd;
+  --steel-200: #d3dbe3;
+  --steel-100: #f1f4f7;
+  --ink: #f5f9fc;
+  --ink-muted: #aeb9c5;
+  --ink-dim: #7f8c9a;
+  --ink-on-light: #0b1117;
+  --ink-on-light-muted: #33414f;
+  --tier-rookie: #9fb4d4;
+  --tier-rookie-tint: #18202c;
+  --tier-rookie-glow: rgba(159,180,212,0.22);
+  --tier-specialist: #2dd4bf;
+  --tier-specialist-tint: #0d2a2b;
+  --tier-specialist-glow: rgba(45,212,191,0.26);
+  --tier-elite: #b07cff;
+  --tier-elite-tint: #24143f;
+  --tier-elite-glow: rgba(155,92,255,0.40);
+  --elite-700: #6a2fd6;
+  --tier-kingpin: #f5b82e;
+  --tier-kingpin-tint: #2c2210;
+  --tier-kingpin-glow: rgba(245,184,46,0.36);
+  --active: #22d3ee;
+  --active-glow: rgba(34,211,238,0.45);
+  --gold-300: #f7d36b;
+  --gold-500: #e0a93a;
+  --gold-700: #a87a1e;
+  --sack-300: #e2c28f;
+  --sack-500: #b88a52;
+  --sack-700: #6e4f2b;
+  --cash-300: #b9e3b0;
+  --cash-500: #5fa36a;
+  --cash-700: #2c6a40;
+  --danger: #ff6b6b;
+  --danger-tint: #2d1416;
+  --danger-glow: rgba(255,107,107,0.30);
+  --hazard-yellow: #f5c400;
+  --hazard-black: #111111;
+  --focus: #7fe7f2;
+  --shadow-panel: 0 26px 65px rgba(0,0,0,0.82);
+  --shadow-bevel: inset 0 1px 0 rgba(255,255,255,0.22), inset 0 -2px 0 rgba(0,0,0,0.6);
+  --shadow-recess: inset 0 3px 12px rgba(0,0,0,0.85);
+  --shadow-face: inset 0 2px 0 rgba(255,255,255,0.9), inset 0 -3px 0 rgba(0,0,0,0.28), 0 10px 22px rgba(0,0,0,0.7);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --font-display: Rajdhani, "Arial Narrow", system-ui, sans-serif;
+}
+.display-xl { font-family: var(--font-display); font-size: 34px; line-height: 36px; font-weight: 700; letter-spacing: 0.9px; }
+.payout { font-family: var(--font-display); font-size: 40px; line-height: 44px; font-weight: 700; letter-spacing: 0.8px; }
+.heading { font-family: var(--font-display); font-size: 21px; line-height: 24px; font-weight: 700; letter-spacing: 0.6px; }
+.question { font-family: var(--font-display); font-size: 19px; line-height: 26px; font-weight: 600; }
+.body { font-family: var(--font-display); font-size: 15px; line-height: 21px; font-weight: 500; }
+.label { font-family: var(--font-display); font-size: 12px; line-height: 15px; font-weight: 700; letter-spacing: 1.2px; }
+.micro { font-family: var(--font-display); font-size: 10.5px; line-height: 13px; font-weight: 700; letter-spacing: 0.9px; }
