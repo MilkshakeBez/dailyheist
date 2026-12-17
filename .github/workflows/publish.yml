@@ -1,0 +1,80 @@
+name: Publish tomorrow's questions
+
+# Every evening, copies tomorrow's questions from the private question bank into days/ so the game finds them
+# at midnight (UK). It only ever copies today's (if it was missed) and tomorrow's file, never further ahead.
+# Uses the BANK_TOKEN secret: a read-only key for MilkshakeBez/privatequestionbank.
+# 21:07 UTC is 21:07 in winter and 22:07 in summer (UK). A second run later catches a missed or delayed one.
+# You can also run it by hand: Actions tab > "Publish tomorrow's questions" > Run workflow.
+on:
+  schedule:
+    - cron: '7 21 * * *'
+    - cron: '37 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-questions
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch today's and tomorrow's questions from the bank
+        env:
+          BANK_TOKEN: ${{ secrets.BANK_TOKEN }}
+        run: |
+          if [ -z "$BANK_TOKEN" ]; then echo "::error::The BANK_TOKEN secret is missing. Add it in Settings > Secrets and variables > Actions."; exit 1; fi
+          mkdir -p days
+          TODAY=$(TZ=Europe/London date +%F)
+          TOMORROW=$(TZ=Europe/London date -d tomorrow +%F)
+          missing=""
+          for D in "$TODAY" "$TOMORROW"; do
+            if [ -f "days/$D.json" ]; then echo "days/$D.json is already here"; continue; fi
+            code=$(curl -s -o "/tmp/$D.json" -w '%{http_code}' \
+              -H "Authorization: Bearer $BANK_TOKEN" \
+              -H "Accept: application/vnd.github.raw+json" \
+              -H "X-GitHub-Api-Version: 2022-11-28" \
+              "https://api.github.com/repos/MilkshakeBez/privatequestionbank/contents/days/$D.json")
+            if [ "$code" = "401" ] || [ "$code" = "403" ]; then echo "::error::The bank refused the key (HTTP $code). BANK_TOKEN may be wrong or expired: make a new read-only key for privatequestionbank and update the secret."; exit 1; fi
+            if [ "$code" != "200" ]; then echo "::warning::No questions for $D in the bank yet (HTTP $code)"; missing="$missing $D"; continue; fi
+            # Only save it if it's a proper day: five vaults, each with a prompt and all four tiers filled
+            python3 - "/tmp/$D.json" <<'PY'
+          import json, sys
+          day = json.load(open(sys.argv[1]))
+          assert isinstance(day, list) and len(day) == 5, 'expected five vaults'
+          for v in day:
+              assert v.get('prompt') and v.get('stake'), 'vault without a prompt or stake'
+              assert all(v['pool'].get(t) for t in ('rookie', 'specialist', 'elite', 'kingpin')), 'a tier is empty'
+          print('looks good:', ' | '.join(v['prompt'] for v in day))
+          PY
+            cp "/tmp/$D.json" "days/$D.json"
+          done
+          echo "MISSING=$missing" >> "$GITHUB_ENV"
+
+      - name: Save and update the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Daily Heist publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add days
+          if ! git diff --cached --quiet; then
+            git commit -m "Questions for $(TZ=Europe/London date -d tomorrow +%d/%m/%Y)"
+            git push
+            # Changes pushed by a workflow don't rebuild the site on their own, so ask GitHub Pages to rebuild
+            curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
+          else
+            echo "Nothing new to publish"
+          fi
+
+      - name: Flag anything missing
+        run: |
+          if [ -n "$MISSING" ]; then echo "::error::No questions in the bank for:$MISSING. The game will show the sample questions until they arrive."; exit 1; fi
