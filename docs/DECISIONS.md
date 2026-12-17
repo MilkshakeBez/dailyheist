@@ -42,7 +42,7 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 
 ## Data and hosting
 - No backend in v1. Progress saved on the device.
-- GitHub Pages hosting from a **public** repo (free), GoatCounter analytics.
+- GitHub Pages hosting from a **public** repo (free), GoatCounter analytics (site code `milkshakebez`). Counted: visits; `heist-start`, `returning-player`, `heist-resume`, `heist-complete`, `share-copy`, `heist-pass-tap` (once per device); per vault `vault-N-start`, `vault-N-miss` (first wrong guess), `vault-N-opened`, `vault-N-locked`; `tier-rookie/specialist/elite/kingpin`; `left-mid-vault`; `spelling-fix-used`; `menu-history`, `menu-settings`. Never anything the player types.
 - Upcoming questions stay in a separate **private** bank repo; only each next day is copied into the public repo, the evening before (see `docs/QUESTIONS.md`).
 - When the Heist Pass takes payments, move hosting off GitHub Pages (it isn't meant for commercial sites) to a host such as Netlify or Cloudflare Pages.
 - **Supabase** comes later (see `docs/CHECKLIST.md` for the target). It brings back Standing ("Top X%") and Friendly Mob (daily and monthly views).

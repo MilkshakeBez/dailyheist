@@ -35,8 +35,8 @@
   $('menuClose').addEventListener('click', closeAll);
   $('menuBack').addEventListener('click', function () { openMenu('root'); });
   $('goDaily').addEventListener('click', closeAll);
-  $('goHistory').addEventListener('click', function () { openMenu('history'); });
-  $('goSettings').addEventListener('click', function () { openMenu('settings'); });
+  $('goHistory').addEventListener('click', function () { app.countEvent('menu-history', 'Opened My Heist History'); openMenu('history'); });
+  $('goSettings').addEventListener('click', function () { app.countEvent('menu-settings', 'Opened Settings'); openMenu('settings'); });
   $('goMob').hidden = !MOB_ON;
   // The Escape key closes whatever is open
   document.addEventListener('keydown', function (e) {
@@ -136,13 +136,5 @@
   });
   $('passClose').addEventListener('click', closeAll);
 
-  function countOnce(name) {
-    var key = 'dh-counted-' + name;
-    if (app.load(key)) return;
-    // GoatCounter isn't set up yet. Until its script is on the page nothing is sent,
-    // and the device isn't marked as counted, so its next tap still counts later.
-    if (!(window.goatcounter && window.goatcounter.count)) return;
-    window.goatcounter.count({ path: name, title: name, event: true });
-    app.save(key, true);
-  }
+  function countOnce(name) { app.countEvent(name, 'Tapped Heist Pass (once per device)', true); }
 })();

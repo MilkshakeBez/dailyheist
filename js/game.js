@@ -30,6 +30,20 @@
   function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
   function drop(key) { try { localStorage.removeItem(key); } catch (e) {} }
   function buzz(p) { if (settings.buzz) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} } }
+  // GoatCounter: counts a named moment (no personal data, nothing the player types).
+  // The script loads in the background, so if it isn't ready yet we try again for a few seconds.
+  // once = count it only once per device (used for Heist Pass taps).
+  function countEvent(name, title, once) {
+    var key = 'dh-counted-' + name, tries = 0;
+    if (once && load(key)) return;
+    (function send() {
+      if (window.goatcounter && window.goatcounter.count) {
+        try { window.goatcounter.count({ path: name, title: title || name, event: true }); if (once) save(key, true); } catch (e) {}
+        return;
+      }
+      if (++tries < 10) setTimeout(send, 1000);
+    })();
+  }
   function systemReduce() { return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches; }
   function reduced() { return settings.reduce || systemReduce(); }
 
@@ -102,6 +116,7 @@
   function start() {
     if ((state.phase !== 'lobby' && state.phase !== 'door') || !day) return;
     if (state.v > 0) {
+      if (state.phase === 'lobby') countEvent('heist-resume', 'Came back mid-heist');
       set({ phase: 'opening', door: 'closed', wheel: 'locked', quick: true });
       var qv = vidSeg(0, 2.17, 2.2);   // the clip at 2.2x speed opens in about 1s
       at(40, function () { set({ wheel: 'free' }); });
@@ -110,6 +125,11 @@
       at(qv ? 880 : 800, function () { set({ phase: 'zoom' }); });
       at(qv ? 1600 : 1500, function () { ask(Date.now()); });
       return;
+    }
+    if (!state.results.length) {
+      countEvent('heist-start', 'Started a heist');
+      // played on an earlier day too: a returning player (once per day per device)
+      if ((load(HISTORY_KEY) || []).some(function (h) { return h.date !== today; })) countEvent('returning-player', 'Came back for another day');
     }
     set({ phase: 'opening', door: 'closed', wheel: 'locked', rattle: true, quick: false });
     var v1 = useVid(); vidAt(0);
@@ -123,6 +143,7 @@
   // Show the question and start the clock.
   // The start time is saved on the device, so the clock keeps running if the player leaves.
   function ask(qStart) {
+    if (Date.now() - qStart < 1500) countEvent('vault-' + (state.v + 1) + '-start', 'Reached vault ' + (state.v + 1));
     set({ phase: 'question', door: 'open', wheel: 'free', qStart: qStart, time: DH.secondsLeft(qStart, Date.now()),
       miss: '', missKind: '', guesses: [], tried: [], suggest: null, typedAs: '', tier: null, ans: '' });
     saveToday();
@@ -156,6 +177,7 @@
     }
     if (state.guesses.indexOf(n) >= 0) { setInput(''); set({ miss: 'You’ve already tried “' + text + '”. Try another.', missKind: 'miss', missN: state.missN + 1 }); return; }
     buzz(30);
+    if (!state.guesses.length) countEvent('vault-' + (state.v + 1) + '-miss', 'Wrong guess in vault ' + (state.v + 1));
     if (settings.clearWrong) setInput('');
     set({ guesses: state.guesses.concat([n]), tried: (state.tried || []).concat([text]), miss: '“' + text + '” isn’t a match. Keep guessing.', missKind: 'miss', missN: state.missN + 1 });
   }
@@ -164,6 +186,8 @@
   function answer(tier, typedAs, ans) {
     if (state.phase !== 'question') return;
     clearInterval(tick); tick = null;
+    countEvent('vault-' + (state.v + 1) + '-opened', 'Opened vault ' + (state.v + 1));
+    countEvent('tier-' + tier, DH.cap(tier) + ' answer');
     buzz(tier === 'kingpin' ? [40, 40, 120] : 60);
     var q = day[state.v];
     setInput(ans);
@@ -189,6 +213,8 @@
   function fail(instant) {
     if (state.phase !== 'question' && !instant) return;
     if (tick) { clearInterval(tick); tick = null; }
+    countEvent('vault-' + (state.v + 1) + '-locked', instant ? 'Vault ' + (state.v + 1) + ' locked: left the app' : 'Vault ' + (state.v + 1) + ' locked: time ran out');
+    if (instant) countEvent('left-mid-vault', 'Left the app during a question');
     if (!instant) buzz([90, 50, 90]); // no buzz when the page has just opened: phones block it before a tap
     var res = state.results.concat([{ tier: null, ans: 'Clock expired', pay: 0 }]);
     if (instant) { set({ phase: 'fail', door: 'closed', wheel: 'locked', tier: null, results: res }); saveToday(); return; }
@@ -229,6 +255,7 @@
         haul: DH.haulOf(state.results), pot: DH.potOf(day),
         fastest: parseFloat(DH.fastestOf(state.results)) || null });
       save(HISTORY_KEY, hist);
+      countEvent('heist-complete', 'Finished all five vaults');
     }
     // The countdown to the next heist; at midnight the page reloads into the new day
     clock = setInterval(function () {
@@ -240,6 +267,7 @@
   // "Copy daily result"
   function copyResult() {
     var text = DH.shareText(state.results, DH.potOf(day), today, settings.link);
+    countEvent('share-copy', 'Copied the daily result');
     var done = function () { set({ copied: true }); at(2200, function () { set({ copied: false }); }); };
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
@@ -264,7 +292,7 @@
   $('answerForm').addEventListener('submit', function (e) {
     e.preventDefault();
     var g = state.suggest;
-    if (g && DH.norm(input.value) === DH.norm(g.ans)) { answer(g.tier, g.typed, g.ans); return; }
+    if (g && DH.norm(input.value) === DH.norm(g.ans)) { countEvent('spelling-fix-used', 'Accepted a spelling suggestion'); answer(g.tier, g.typed, g.ans); return; }
     if (g) set({ suggest: null });
     tryAnswer(input.value);
   });
@@ -502,7 +530,7 @@
     },
     history: function () { return load(HISTORY_KEY) || []; },
     done: function () { var s = load(TODAY_KEY); return !!(s && s.date === today && day && (s.results || []).length >= day.length); },
-    load: load, save: save
+    load: load, save: save, countEvent: countEvent
   };
 
   // ---------- Start up: load the questions, then resume a running vault if there is one ----------
