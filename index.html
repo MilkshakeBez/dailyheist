@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#06090d">
 <title>Daily Heist</title>
 <meta name="description" content="A once-a-day heist quiz. Five vaults, 25 seconds each. The rarer your answer, the bigger the payout.">
@@ -33,9 +33,7 @@
 
 <!-- The light and cash moment after Lock in -->
 <div class="dh-tease" id="tease" hidden><div class="dh-tease__bloom"></div><div class="dh-tease__beam"></div><div class="dh-tease__tag" id="teaseTag"><span class="dh-tease__eyebrow">Bypass accepted</span><span class="dh-tease__ans" id="teaseAns"></span></div></div>
-<div class="dh-fx" id="fx" role="img" hidden><div class="dh-fx__sheen" id="sheen" hidden></div><div id="fxBits"></div></div>
 <canvas class="dh-raincv" id="rain" aria-hidden="true"></canvas><img class="dh-rainimg" id="rainImg" src="assets/note-rain.webp" alt="" aria-hidden="true">
-<div class="dh-fx dh-fx--behind" id="linger" aria-hidden="true" hidden></div>
 <div class="dh-edgeglow" id="edge"></div>
 
 <!-- Top bar -->
@@ -54,7 +52,7 @@
 
 <!-- Shown while the door opens -->
 <div id="doorHead" hidden>
-<div style="text-align: center; margin-top: 2px"><div class="label up dh-num" style="color: var(--gold-300); text-shadow: 0 1px 4px var(--vault-950)">Vault <span id="doorNum">01</span>/05 • Max <span id="doorStake"></span></div><div style="margin-top: 6px"><span class="dh-cat" id="doorCat"></span></div></div>
+<div style="text-align: center; margin-top: 2px"><div class="label up dh-num" style="color: var(--gold-300); text-shadow: 0 1px 4px var(--vault-950)">Vault <span id="doorNum">01</span>/05 • Max <span id="doorStake"></span></div></div>
 </div>
 
 <div class="dh-spacer" id="spacer"></div>
@@ -67,13 +65,13 @@
 </div>
 </div>
 
-<div id="openingText" class="heading up" style="text-align: center; color: var(--active); text-shadow: 0 0 14px var(--active-glow), 0 2px 0 var(--vault-950)" hidden></div>
+
 
 <!-- The question -->
 <div class="dh-qpanel dh-rise" id="qpanel" hidden>
 <div class="dh-qhead">
 <div class="dh-timer" id="timer" role="timer" aria-live="off"><svg viewBox="0 0 68 68" aria-hidden="true"><circle class="dh-timer__track" cx="34" cy="34" r="30"></circle><circle class="dh-timer__arc dh-timer__arc--run" id="timerArc" cx="34" cy="34" r="30" stroke-dasharray="188.5"></circle></svg><span class="dh-timer__readout" id="timeText">25s</span></div>
-<div class="dh-qhead__money"><span class="dh-cat" id="qCat"></span><span class="dh-qhead__v dh-num" id="qStake"></span><span class="dh-qhead__k">Maximum vault value</span></div>
+<div class="dh-qhead__money"><span class="dh-qhead__v dh-num" id="qStake"></span><span class="dh-qhead__k">Maximum vault value</span></div>
 </div>
 <p class="dh-qtext" id="qText"></p>
 <div class="dh-ladder" role="img" id="ladder">
@@ -87,6 +85,7 @@
 </form>
 <div class="dh-fix" id="fix" role="status" hidden><div class="dh-fix__line"><span class="dh-fix__from" id="fixFrom"></span><span class="dh-fix__arrow" aria-hidden="true">→</span><span class="dh-fix__to" id="fixTo"></span></div><div class="dh-fix__hint">lock in again to confirm · or edit</div></div>
 <div class="dh-input__msg" id="msg" aria-live="polite"></div>
+<div class="dh-tried" id="tried" aria-label="Answers you’ve tried" hidden></div>
 </div>
 
 <!-- Reveal card -->
@@ -119,13 +118,13 @@
 <div class="dh-meter" role="img" id="repMeter"><div class="dh-meter__fill" id="repFill"></div></div>
 <div class="dh-meter__ends"><span>£0</span><span id="repMax2"></span></div>
 </div>
+<button type="button" class="dh-btn dh-btn--gold dh-copy" id="copyBtn">Copy daily result</button>
 <div class="dh-stats">
 <div class="dh-stat"><div class="dh-stat__k">Opened</div><div class="dh-stat__v" id="repOpened"></div></div>
 <div class="dh-stat"><div class="dh-stat__k">Best tier</div><div class="dh-stat__v"><span id="repBest"></span></div></div>
 <div class="dh-stat"><div class="dh-stat__k">Fastest</div><div class="dh-stat__v" id="repFast"></div></div>
 </div>
 <div class="dh-well dh-glass" style="padding: 2px 12px"><div class="dh-log" id="repLog"></div></div>
-<button type="button" class="dh-btn dh-btn--gold dh-copy" id="copyBtn">Copy daily result</button>
 <div class="dh-next">Next heist in<b id="countdown"></b></div>
 </div>
 
