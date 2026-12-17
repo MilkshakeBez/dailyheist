@@ -7,7 +7,8 @@
   'use strict';
 
   var T = DH.TIERS, PCT = DH.PCT;
-  var DAY_URL = 'data/sample-day.json';  // later: today's file, e.g. days/2026-12-17.json
+  // Today's questions: days/YYYY-MM-DD.json for the UK date. If there's no file for today, the sample day is used.
+  var SAMPLE_URL = 'data/sample-day.json';
   // What's saved on this device:
   //   dh-today    today's heist so far: { date, results, qStart } (qStart is set while a question is on screen,
   //               so the clock keeps running if the player leaves)
@@ -16,6 +17,7 @@
   var HISTORY_KEY = 'dh-history';
   var SETTINGS_KEY = 'dh-settings';
   var today = DH.ukDate();               // the heist date (a new heist starts at midnight UK time)
+  var DAY_URL = 'days/' + today.split('/').reverse().join('-') + '.json';
 
   // ---------- Small helpers ----------
   function $(id) { return document.getElementById(id); }
@@ -541,6 +543,7 @@
   // ---------- Start up: load the questions, then resume a running vault if there is one ----------
   render();
   fetch(DAY_URL, { cache: 'no-cache' })
+    .then(function (r) { if (r.ok) return r; return fetch(SAMPLE_URL, { cache: 'no-cache' }); })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (questions) {
       day = questions;

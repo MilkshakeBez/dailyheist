@@ -1,0 +1,621 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a country in Africa.",
+  "pool": {
+   "rookie": [
+    "Egypt",
+    "South Africa",
+    "Nigeria",
+    "Kenya",
+    "Morocco",
+    "Ethiopia"
+   ],
+   "specialist": [
+    "Ghana",
+    "Algeria",
+    "Tunisia",
+    "Uganda",
+    "Tanzania",
+    "Zimbabwe",
+    "Somalia",
+    "Sudan",
+    "Libya",
+    "Senegal",
+    "Cameroon",
+    "Rwanda",
+    "Democratic Republic of the Congo",
+    "Ivory Coast",
+    "Madagascar",
+    "Angola",
+    "Mozambique"
+   ],
+   "elite": [
+    "Zambia",
+    "Namibia",
+    "Botswana",
+    "Mali",
+    "Niger",
+    "Chad",
+    "Malawi",
+    "Burkina Faso",
+    "Sierra Leone",
+    "Liberia",
+    "Guinea",
+    "Eritrea",
+    "Mauritania",
+    "Gabon",
+    "Benin",
+    "Togo",
+    "Burundi",
+    "South Sudan",
+    "Republic of the Congo",
+    "Lesotho",
+    "Mauritius",
+    "Gambia",
+    "Cape Verde"
+   ],
+   "kingpin": [
+    "Eswatini",
+    "Djibouti",
+    "Comoros",
+    "Equatorial Guinea",
+    "Guinea-Bissau",
+    "Central African Republic",
+    "Sao Tome and Principe",
+    "Seychelles"
+   ]
+  },
+  "aliases": {
+   "democratic republic of the congo": [
+    "drc",
+    "dr congo",
+    "congo kinshasa"
+   ],
+   "republic of the congo": [
+    "congo",
+    "congo brazzaville"
+   ],
+   "ivory coast": [
+    "cote d ivoire",
+    "cote divoire"
+   ],
+   "eswatini": [
+    "swaziland"
+   ],
+   "cape verde": [
+    "cabo verde"
+   ],
+   "central african republic": [
+    "car"
+   ],
+   "sao tome and principe": [
+    "sao tome"
+   ],
+   "guinea bissau": [
+    "guinea-bissau"
+   ]
+  },
+  "wrong": "Brazil"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a ruler of ancient Rome.",
+  "pool": {
+   "rookie": [
+    "Julius Caesar",
+    "Augustus",
+    "Nero",
+    "Caligula",
+    "Marcus Aurelius"
+   ],
+   "specialist": [
+    "Constantine the Great",
+    "Hadrian",
+    "Trajan",
+    "Claudius",
+    "Tiberius",
+    "Commodus",
+    "Vespasian"
+   ],
+   "elite": [
+    "Titus",
+    "Domitian",
+    "Diocletian",
+    "Septimius Severus",
+    "Caracalla",
+    "Antoninus Pius",
+    "Nerva",
+    "Galba",
+    "Otho",
+    "Vitellius",
+    "Elagabalus",
+    "Romulus"
+   ],
+   "kingpin": [
+    "Romulus Augustulus",
+    "Pertinax",
+    "Didius Julianus",
+    "Macrinus",
+    "Severus Alexander",
+    "Maximinus Thrax",
+    "Gordian III",
+    "Philip the Arab",
+    "Decius",
+    "Valerian",
+    "Gallienus",
+    "Aurelian",
+    "Probus",
+    "Julian",
+    "Theodosius I",
+    "Valentinian I",
+    "Honorius",
+    "Numa Pompilius",
+    "Tarquinius Superbus",
+    "Lucius Verus",
+    "Geta"
+   ]
+  },
+  "aliases": {
+   "julius caesar": [
+    "caesar"
+   ],
+   "augustus": [
+    "octavian",
+    "caesar augustus"
+   ],
+   "constantine the great": [
+    "constantine",
+    "constantine i"
+   ],
+   "julian": [
+    "julian the apostate"
+   ],
+   "theodosius i": [
+    "theodosius",
+    "theodosius the great"
+   ],
+   "tarquinius superbus": [
+    "tarquin",
+    "tarquin the proud"
+   ],
+   "philip the arab": [
+    "philip i"
+   ],
+   "maximinus thrax": [
+    "maximinus"
+   ]
+  },
+  "wrong": "Alexander the Great"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a Disney or Pixar animated film.",
+  "pool": {
+   "rookie": [
+    "Frozen",
+    "The Lion King",
+    "Toy Story",
+    "Aladdin",
+    "Moana",
+    "Encanto",
+    "Finding Nemo"
+   ],
+   "specialist": [
+    "Beauty and the Beast",
+    "The Little Mermaid",
+    "Tangled",
+    "Cinderella",
+    "Snow White and the Seven Dwarfs",
+    "Zootopia",
+    "Up",
+    "Coco",
+    "Inside Out",
+    "Mulan",
+    "Cars",
+    "Monsters, Inc.",
+    "The Incredibles",
+    "Ratatouille",
+    "WALL-E",
+    "Pinocchio",
+    "Bambi",
+    "Dumbo",
+    "Peter Pan",
+    "The Jungle Book",
+    "Lilo & Stitch",
+    "Frozen II",
+    "Big Hero 6",
+    "Wreck-It Ralph",
+    "Toy Story 2",
+    "Toy Story 3",
+    "Toy Story 4",
+    "Sleeping Beauty",
+    "Hercules",
+    "Pocahontas",
+    "Tarzan",
+    "Brave"
+   ],
+   "elite": [
+    "The Hunchback of Notre Dame",
+    "Lady and the Tramp",
+    "101 Dalmatians",
+    "Alice in Wonderland",
+    "Fantasia",
+    "The Aristocats",
+    "Robin Hood",
+    "The Princess and the Frog",
+    "Bolt",
+    "Raya and the Last Dragon",
+    "Luca",
+    "Turning Red",
+    "Onward",
+    "Soul",
+    "Elemental",
+    "Wish",
+    "Inside Out 2",
+    "Moana 2",
+    "A Bug's Life",
+    "Finding Dory",
+    "Monsters University",
+    "Cars 2",
+    "Cars 3",
+    "Incredibles 2",
+    "The Good Dinosaur",
+    "Strange World",
+    "Ralph Breaks the Internet",
+    "Zootopia 2",
+    "The Emperor's New Groove",
+    "Treasure Planet",
+    "Atlantis: The Lost Empire",
+    "Lightyear"
+   ],
+   "kingpin": [
+    "The Fox and the Hound",
+    "The Rescuers",
+    "The Rescuers Down Under",
+    "The Black Cauldron",
+    "The Great Mouse Detective",
+    "Oliver & Company",
+    "The Sword in the Stone",
+    "Brother Bear",
+    "Home on the Range",
+    "Chicken Little",
+    "Meet the Robinsons",
+    "Dinosaur",
+    "Winnie the Pooh",
+    "Fantasia 2000",
+    "Saludos Amigos",
+    "The Three Caballeros",
+    "Make Mine Music",
+    "Fun and Fancy Free",
+    "Melody Time",
+    "The Many Adventures of Winnie the Pooh",
+    "Elio"
+   ]
+  },
+  "aliases": {
+   "zootopia": [
+    "zootropolis"
+   ],
+   "zootopia 2": [
+    "zootropolis 2"
+   ],
+   "monsters inc": [
+    "monsters inc",
+    "monsters incorporated"
+   ],
+   "wall e": [
+    "walle"
+   ],
+   "lilo stitch": [
+    "lilo and stitch"
+   ],
+   "101 dalmatians": [
+    "one hundred and one dalmatians",
+    "101 dalmations"
+   ],
+   "snow white and the seven dwarfs": [
+    "snow white"
+   ],
+   "incredibles": [
+    "the incredibles 1"
+   ],
+   "frozen ii": [
+    "frozen 2"
+   ],
+   "bugs life": [
+    "a bugs life"
+   ],
+   "emperors new groove": [
+    "the emperors new groove"
+   ],
+   "atlantis the lost empire": [
+    "atlantis"
+   ],
+   "oliver company": [
+    "oliver and company"
+   ],
+   "wreck it ralph": [
+    "wreck-it ralph"
+   ]
+  },
+  "wrong": "Shrek"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a sport that has been in the Olympics.",
+  "pool": {
+   "rookie": [
+    "Athletics",
+    "Swimming",
+    "Football",
+    "Gymnastics",
+    "Basketball",
+    "Tennis",
+    "Cycling",
+    "Boxing"
+   ],
+   "specialist": [
+    "Rowing",
+    "Diving",
+    "Volleyball",
+    "Hockey",
+    "Sailing",
+    "Judo",
+    "Fencing",
+    "Wrestling",
+    "Weightlifting",
+    "Golf",
+    "Rugby sevens",
+    "Table tennis",
+    "Badminton",
+    "Equestrian",
+    "Skateboarding",
+    "Surfing",
+    "Archery",
+    "Triathlon",
+    "Handball",
+    "Taekwondo",
+    "Beach volleyball",
+    "Water polo",
+    "Skiing",
+    "Ice hockey",
+    "Figure skating",
+    "Snowboarding",
+    "Curling"
+   ],
+   "elite": [
+    "Canoeing",
+    "Shooting",
+    "Modern pentathlon",
+    "Sport climbing",
+    "BMX",
+    "Trampoline",
+    "Artistic swimming",
+    "Breaking",
+    "Marathon swimming",
+    "Mountain biking",
+    "Rhythmic gymnastics",
+    "Speed skating",
+    "Bobsleigh",
+    "Biathlon",
+    "Luge",
+    "Skeleton",
+    "Ski jumping",
+    "Freestyle skiing",
+    "Baseball",
+    "Softball",
+    "Karate"
+   ],
+   "kingpin": [
+    "Nordic combined",
+    "Ski mountaineering",
+    "Tug of war",
+    "Cricket",
+    "Lacrosse",
+    "Polo",
+    "Croquet",
+    "Rackets",
+    "Jeu de paume",
+    "Basque pelota",
+    "Motorboating",
+    "Flag football",
+    "Squash",
+    "Short track speed skating"
+   ]
+  },
+  "aliases": {
+   "football": [
+    "soccer"
+   ],
+   "athletics": [
+    "track and field",
+    "running"
+   ],
+   "hockey": [
+    "field hockey"
+   ],
+   "artistic swimming": [
+    "synchronised swimming",
+    "synchronized swimming"
+   ],
+   "breaking": [
+    "breakdancing",
+    "break dancing"
+   ],
+   "sport climbing": [
+    "climbing",
+    "rock climbing"
+   ],
+   "equestrian": [
+    "horse riding",
+    "show jumping",
+    "dressage",
+    "eventing"
+   ],
+   "table tennis": [
+    "ping pong"
+   ],
+   "rugby sevens": [
+    "rugby"
+   ],
+   "canoeing": [
+    "canoe",
+    "kayaking",
+    "kayak"
+   ],
+   "skiing": [
+    "alpine skiing",
+    "ski"
+   ],
+   "bobsleigh": [
+    "bobsled"
+   ],
+   "modern pentathlon": [
+    "pentathlon"
+   ],
+   "weightlifting": [
+    "weight lifting"
+   ],
+   "basque pelota": [
+    "pelota"
+   ],
+   "bmx": [
+    "bmx racing"
+   ]
+  },
+  "wrong": "Darts"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "A week to go: name a Christmas song.",
+  "pool": {
+   "rookie": [
+    "All I Want for Christmas Is You",
+    "Last Christmas",
+    "Jingle Bells",
+    "Fairytale of New York",
+    "White Christmas",
+    "Silent Night"
+   ],
+   "specialist": [
+    "Driving Home for Christmas",
+    "Merry Christmas Everyone",
+    "Do They Know It's Christmas?",
+    "Rockin' Around the Christmas Tree",
+    "Jingle Bell Rock",
+    "Let It Snow",
+    "Santa Claus Is Comin' to Town",
+    "Wonderful Christmastime",
+    "Step into Christmas",
+    "Merry Xmas Everybody",
+    "Feliz Navidad",
+    "It's Beginning to Look a Lot Like Christmas",
+    "Mistletoe and Wine",
+    "Happy Xmas (War Is Over)",
+    "Santa Baby",
+    "Frosty the Snowman",
+    "Rudolph the Red-Nosed Reindeer",
+    "Deck the Halls",
+    "O Holy Night"
+   ],
+   "elite": [
+    "Stay Another Day",
+    "I Wish It Could Be Christmas Everyday",
+    "Underneath the Tree",
+    "Mistletoe",
+    "Santa Tell Me",
+    "Have Yourself a Merry Little Christmas",
+    "The Christmas Song",
+    "Winter Wonderland",
+    "Sleigh Ride",
+    "Little Drummer Boy",
+    "Joy to the World",
+    "O Come, All Ye Faithful",
+    "Hark! The Herald Angels Sing",
+    "Away in a Manger",
+    "We Wish You a Merry Christmas",
+    "Do You Hear What I Hear?",
+    "Blue Christmas",
+    "Christmas Lights",
+    "2000 Miles",
+    "Lonely This Christmas",
+    "Walking in the Air",
+    "Merry Christmas"
+   ],
+   "kingpin": [
+    "Stop the Cavalry",
+    "I Believe in Father Christmas",
+    "Christmas Wrapping",
+    "Thank God It's Christmas",
+    "Mary's Boy Child",
+    "Ding Dong Merrily on High",
+    "In the Bleak Midwinter",
+    "Good King Wenceslas",
+    "The Twelve Days of Christmas",
+    "Coventry Carol",
+    "Once in Royal David's City",
+    "It Came Upon the Midnight Clear",
+    "O Little Town of Bethlehem",
+    "Christmas (Baby Please Come Home)",
+    "Run Rudolph Run",
+    "A Spaceman Came Travelling",
+    "One More Sleep"
+   ]
+  },
+  "aliases": {
+   "all i want for christmas is you": [
+    "all i want for christmas"
+   ],
+   "fairytale of new york": [
+    "fairytale"
+   ],
+   "do they know it s christmas": [
+    "do they know its christmas",
+    "band aid"
+   ],
+   "rockin around the christmas tree": [
+    "rocking around the christmas tree"
+   ],
+   "happy xmas war is over": [
+    "happy xmas",
+    "war is over",
+    "happy christmas war is over"
+   ],
+   "rudolph the red nosed reindeer": [
+    "rudolph"
+   ],
+   "frosty the snowman": [
+    "frosty"
+   ],
+   "o come all ye faithful": [
+    "adeste fideles"
+   ],
+   "hark the herald angels sing": [
+    "hark the herald"
+   ],
+   "the christmas song": [
+    "chestnuts roasting on an open fire"
+   ],
+   "i wish it could be christmas everyday": [
+    "i wish it could be christmas every day"
+   ],
+   "santa claus is comin to town": [
+    "santa claus is coming to town"
+   ],
+   "twelve days of christmas": [
+    "the 12 days of christmas",
+    "12 days of christmas"
+   ],
+   "let it snow": [
+    "let it snow let it snow let it snow"
+   ]
+  },
+  "wrong": "Bohemian Rhapsody"
+ }
+]
