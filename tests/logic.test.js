@@ -58,3 +58,40 @@ test('UK date is DD/MM/YYYY', () => {
 test('the full-payout answer is the first Kingpin answer', () => {
   assert.strictEqual(DH.topAnswer(geo), 'Liechtenstein');
 });
+
+// The heist from the design screenshot: Kingpin, Specialist, locked, Elite, Rookie
+const sample = [
+  { tier: 'kingpin', ans: 'Liechtenstein', pay: 75000, secs: 6.1 },
+  { tier: 'specialist', ans: 'Richard III', pay: 43750, secs: 4.2 },
+  { tier: null, ans: 'Clock expired', pay: 0 },
+  { tier: 'elite', ans: 'Dragonite', pay: 175000, secs: 9.8 },
+  { tier: 'rookie', ans: 'Home Alone', pay: 37500, secs: 3.04 }
+];
+
+test('report sums', () => {
+  const pot = DH.potOf(day);
+  assert.strictEqual(pot, 1000000);
+  assert.strictEqual(DH.haulOf(sample), 331250);
+  assert.strictEqual(DH.pctOf(331250, pot), '33%');
+  assert.strictEqual(DH.pctOf(75000, pot), '7.5%');
+  assert.strictEqual(DH.pctOf(0, pot), '0%');
+  assert.strictEqual(DH.pctOf(999000, pot), '99%');
+  assert.strictEqual(DH.pctOf(pot, pot), '100%');
+  assert.strictEqual(DH.openedOf(sample), 4);
+  assert.strictEqual(DH.bestOf(sample), 'kingpin');
+  assert.strictEqual(DH.bestOf([{ tier: null, pay: 0 }]), null);
+  assert.strictEqual(DH.fastestOf(sample), '3.0s');
+  assert.strictEqual(DH.fastestOf([{ tier: null, pay: 0 }]), '—');
+});
+
+test('share text', () => {
+  assert.strictEqual(DH.shareText(sample, 1000000, '16/12/2026', false),
+    'Daily Heist · 16/12/2026\n🟨🟩🟥🟪🟦\n£331,250 · 33% of the daily pot\n4/5 vaults · Best: Kingpin · Fastest 3.0s');
+  assert.ok(DH.shareText(sample, 1000000, '16/12/2026', true).endsWith('\nmilkshakebez.github.io/dailyheist'));
+  assert.ok(!/crack/i.test(DH.shareText(sample, 1000000, '16/12/2026', true)));
+});
+
+test('countdown to UK midnight', () => {
+  assert.strictEqual(DH.untilMidnight(new Date('2026-12-16T01:26:16Z')), '22:33:44');
+  assert.strictEqual(DH.untilMidnight(new Date('2026-07-01T22:00:00Z')), '01:00:00'); // 23:00 in summer time
+});

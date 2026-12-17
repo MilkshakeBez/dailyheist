@@ -8,8 +8,14 @@
 
   var T = DH.TIERS, PCT = DH.PCT;
   var DAY_URL = 'data/sample-day.json';  // later: today's file, e.g. days/2026-12-17.json
-  var RUN_KEY = 'dh-run';                // the running vault saved on this device (so the timer survives leaving)
+  // What's saved on this device:
+  //   dh-today    today's heist so far: { date, results, qStart } (qStart is set while a question is on screen,
+  //               so the clock keeps running if the player leaves)
+  //   dh-history  one entry per finished day, for My Heist History later
+  var TODAY_KEY = 'dh-today';
+  var HISTORY_KEY = 'dh-history';
   var SETTINGS_KEY = 'dh-settings';
+  var today = DH.ukDate();               // the heist date (a new heist starts at midnight UK time)
 
   // ---------- Small helpers ----------
   function $(id) { return document.getElementById(id); }
@@ -22,32 +28,39 @@
   function reduced() { return settings.reduce || systemReduce(); }
 
   // Settings (the Settings screen comes later; these are the prototype's defaults)
-  var settings = Object.assign({ reduce: false, cb: false, corrections: true, clearWrong: true, buzz: true }, load(SETTINGS_KEY) || {});
+  var settings = Object.assign({ reduce: false, cb: false, corrections: true, clearWrong: true, buzz: true, link: false }, load(SETTINGS_KEY) || {});
 
   // ---------- State ----------
   var day = null;     // the five questions
   var state;
   function fresh() {
     return {
-      phase: 'loading', // loading, lobby, opening, zoom, question, climb, tease, cash, reveal, fail, error
+      // loading, lobby, opening, zoom, question, climb, tease, cash, reveal, fail, exit, door, report, error
+      phase: 'loading',
       v: 0,             // which vault (0 = vault 1)
-      door: 'closed', wheel: 'locked', rattle: false, thunk: false,
+      door: 'closed', wheel: 'locked', rattle: false, thunk: false, quick: false, sliding: false, copied: false,
       qStart: 0, time: DH.VAULT_SECONDS,
       miss: '', missKind: '', guesses: [], suggest: null,
       tier: null, ans: '', typedAs: '', climb: 0,
-      results: [],      // one entry per finished vault: { tier, ans, pay }
+      results: [],      // one entry per finished vault: { tier, ans, pay, secs }
       fx: [], linger: [], vidOk: true
     };
   }
   state = fresh();
 
   // Timers we may need to cancel if the player starts again
-  var timers = [], tick = null, climbT = null, vidRaf = null;
+  var timers = [], tick = null, climbT = null, vidRaf = null, clock = null;
+
+  // Save today's progress straight away, so a reload never gives a second try
+  function saveToday() {
+    save(TODAY_KEY, { date: today, results: state.results, qStart: state.phase === 'question' ? state.qStart : 0 });
+  }
   function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
   function clearAll() {
     timers.forEach(clearTimeout); timers = [];
     if (tick) { clearInterval(tick); tick = null; }
     if (climbT) { clearInterval(climbT); climbT = null; }
+    if (clock) { clearInterval(clock); clock = null; }
   }
   function set(patch) { Object.assign(state, patch); render(); }
 
@@ -114,10 +127,22 @@
   }
 
   // ---------- The flow ----------
-  // Lobby -> Start heist: the door rattles, the wheel spins, the door swings open, the camera moves in
+  // Opening a vault door.
+  // Vault 1 (from the lobby): the door rattles, the wheel spins, the door swings open, the camera moves in.
+  // Vaults 2 to 5: a quick flick of the wheel and a faster swing.
   function start() {
-    if (state.phase !== 'lobby' || !day) return;
-    set({ phase: 'opening', door: 'closed', wheel: 'locked', rattle: true });
+    if ((state.phase !== 'lobby' && state.phase !== 'door') || !day) return;
+    if (state.v > 0) {
+      set({ phase: 'opening', door: 'closed', wheel: 'locked', quick: true });
+      var qv = vidSeg(0, 2.17, 1.7);   // the clip at 1.7x speed opens in about 1.3s
+      at(60, function () { set({ wheel: 'free' }); });
+      at(420, function () { set({ door: 'unseal' }); });
+      at(580, function () { set({ door: 'open' }); });
+      at(qv ? 1150 : 1000, function () { set({ phase: 'zoom' }); });
+      at(qv ? 2000 : 1850, function () { ask(Date.now()); });
+      return;
+    }
+    set({ phase: 'opening', door: 'closed', wheel: 'locked', rattle: true, quick: false });
     var v1 = useVid(); vidAt(0);
     at(360, function () { set({ rattle: false, wheel: 'free' }); vidSeg(0, 2.17, 1); });
     at(1100, function () { set({ door: 'unseal' }); });
@@ -129,9 +154,9 @@
   // Show the question and start the clock.
   // The start time is saved on the device, so the clock keeps running if the player leaves.
   function ask(qStart) {
-    save(RUN_KEY, { date: DH.ukDate(), v: state.v, qStart: qStart });
     set({ phase: 'question', door: 'open', wheel: 'free', qStart: qStart, time: DH.secondsLeft(qStart, Date.now()),
-      miss: '', missKind: '', guesses: [], suggest: null, typedAs: '' });
+      miss: '', missKind: '', guesses: [], suggest: null, typedAs: '', tier: null, ans: '' });
+    saveToday();
     setInput('');
     // the ring drains with a 25s animation; if we're resuming, start it part-way through
     $('timerArc').style.animationDelay = -((Date.now() - qStart) / 1000) + 's';
@@ -170,13 +195,14 @@
   function answer(tier, typedAs, ans) {
     if (state.phase !== 'question') return;
     clearInterval(tick); tick = null;
-    drop(RUN_KEY);
     buzz(tier === 'kingpin' ? [40, 40, 120] : 60);
     var q = day[state.v];
     setInput(ans);
+    var secs = Math.max(0.1, (Date.now() - state.qStart) / 1000);
     set({ phase: 'climb', tier: tier, ans: ans, typedAs: typedAs || '', suggest: null, miss: '', climb: 0,
-      results: state.results.concat([{ tier: tier, ans: ans, pay: DH.payout(q, tier) }]),
+      results: state.results.concat([{ tier: tier, ans: ans, pay: DH.payout(q, tier), secs: Math.round(secs * 10) / 10 }]),
       fx: makeFx(tier, state.v + 1), linger: tier === 'kingpin' ? makeLinger(state.v + 1) : [] });
+    saveToday();
     var dur = DH.CLIMB_MS[tier], goal = PCT[tier] * 100, t0 = Date.now();
     climbT = setInterval(function () {
       var k = Math.min(1, (Date.now() - t0) / dur), e = 1 - Math.pow(1 - k, 2.2);
@@ -193,24 +219,69 @@
   function fail(instant) {
     if (state.phase !== 'question' && !instant) return;
     if (tick) { clearInterval(tick); tick = null; }
-    drop(RUN_KEY);
     if (!instant) buzz([90, 50, 90]); // no buzz when the page has just opened: phones block it before a tap
     var res = state.results.concat([{ tier: null, ans: 'Clock expired', pay: 0 }]);
-    if (instant) { set({ phase: 'fail', door: 'closed', wheel: 'locked', results: res }); return; }
+    if (instant) { set({ phase: 'fail', door: 'closed', wheel: 'locked', tier: null, results: res }); saveToday(); return; }
     set({ phase: 'fail', door: 'open', tier: null, miss: '', suggest: null, results: res });
+    saveToday();
     var fv = useVid(); vidAt(2.17);
     at(420, function () { set({ door: 'slam' }); vidSeg(2.29, 4.29, 2.6); });
     at(fv ? 1220 : 860, function () { thud(); set({ door: 'closed', wheel: 'locked' }); });
   }
 
-  // For now there is one vault: "Next vault" goes back to the lobby. Vaults 2 to 5 come next.
+  // "Next vault": pull back out of the vault, the door swings shut, slide across to the next door,
+  // and it opens on its own (no extra tap). After vault 5 this button shows the report instead.
   function next() {
     if (state.phase !== 'reveal' && state.phase !== 'fail') return;
+    if (state.v >= day.length - 1) { report(); return; }
+    var slideAt = 0;
+    if (state.phase === 'reveal') {
+      var ev = useVid(); vidAt(2.17);
+      set({ phase: 'exit', door: 'open' });
+      at(620, function () { set({ door: 'closing' }); vidSeg(2.29, 4.29, 1.6); });
+      at(ev ? 1880 : 1320, function () { thud(); set({ door: 'closed', wheel: 'locked' }); });
+      slideAt = ev ? 2150 : 1600;
+    } else { set({ phase: 'exit' }); }
+    at(slideAt, function () { set({ sliding: true }); });
+    at(slideAt + 920, function () {
+      set({ sliding: false, v: state.v + 1, phase: 'door', door: 'closed', wheel: 'locked', tier: null, ans: '', miss: '' });
+      setInput(''); vidAt(0); start();
+    });
+  }
+
+  // The heist report. Also saves the finished day to the history on this device.
+  function report() {
     clearAll();
-    var vidOk = state.vidOk;
-    state = fresh(); state.vidOk = vidOk; state.phase = 'lobby';
-    vidAt(0); setInput('');
-    render();
+    set({ phase: 'report', v: day.length - 1, tier: null, now: Date.now() });
+    var hist = load(HISTORY_KEY) || [];
+    if (!hist.some(function (h) { return h.date === today; })) {
+      hist.push({ date: today, tiers: state.results.map(function (r) { return r.tier; }),
+        haul: DH.haulOf(state.results), pot: DH.potOf(day),
+        fastest: parseFloat(DH.fastestOf(state.results)) || null });
+      save(HISTORY_KEY, hist);
+    }
+    // The countdown to the next heist; at midnight the page reloads into the new day
+    clock = setInterval(function () {
+      if (DH.ukDate() !== today) { location.reload(); return; }
+      $('countdown').textContent = DH.untilMidnight();
+    }, 1000);
+  }
+
+  // "Copy daily result"
+  function copyResult() {
+    var text = DH.shareText(state.results, DH.potOf(day), today, settings.link);
+    var done = function () { set({ copied: true }); at(2200, function () { set({ copied: false }); }); };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  }
+  // Older browsers: copy through a hidden text box
+  function fallbackCopy(text) {
+    var t = document.createElement('textarea');
+    t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(t);
   }
 
   // ---------- The answer box ----------
@@ -230,6 +301,7 @@
   $('startBtn').addEventListener('click', start);
   $('rNext').addEventListener('click', next);
   $('fNext').addEventListener('click', next);
+  $('copyBtn').addEventListener('click', copyResult);
 
   // When the player comes back to the app, check the clock straight away
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkClock(); });
@@ -269,15 +341,20 @@
     // the haul only ticks up once the cash lands
     var banked = (ph === 'tease' || ph === 'climb') ? st.results.slice(0, -1) : st.results;
     var haul = banked.reduce(function (a, r) { return a + r.pay; }, 0);
-    var inside = ph === 'zoom' || ph === 'question' || ph === 'climb' || ph === 'tease' || ph === 'cash' || ph === 'reveal';
-    var glowTier = (ph === 'tease' || ph === 'cash' || ph === 'reveal') ? t : null;
+    var inside = ph === 'zoom' || ph === 'question' || ph === 'climb' || ph === 'tease' || ph === 'cash' || ph === 'reveal' || ph === 'report';
+    // the report glows gold in the Kingpin room, as in the prototype
+    var glowTier = (ph === 'tease' || ph === 'cash' || ph === 'reveal') ? t : (ph === 'report' ? 'kingpin' : null);
+    var lobbyish = ph === 'lobby' || ph === 'loading' || ph === 'error';
+    var resuming = ph === 'lobby' && st.results.length > 0;   // came back mid-heist
+    var last = day && st.v >= day.length - 1;
     var final = ph === 'question' && st.time <= 5, beat = st.time % 2 ? 'a' : 'b';
 
     // The scene: door, camera, room
     var cls = ['dh-pane', 'dh-pane--cur', 'dh-scene'];
-    if (ph !== 'lobby' && ph !== 'loading' && ph !== 'error' && ph !== 'fail') cls.push('is-unlocking');
+    if (!lobbyish && ph !== 'fail' && ph !== 'exit' && ph !== 'door') cls.push('is-unlocking');
     if (st.rattle) cls.push('is-rattle');
     if (st.thunk) cls.push('is-thunk');
+    if (st.quick) cls.push('is-quick');
     if (ph === 'question' || ph === 'climb') cls.push('is-asking');
     if (ph === 'climb') cls.push('is-climbing');
     if (useVid()) cls.push('has-video');
@@ -285,7 +362,7 @@
     if (st.door === 'unseal' || st.door === 'open') cls.push('is-lit');
     if (inside) cls.push('is-zoom', 'is-inside');
     $('scene').className = cls.join(' ');
-    $('world').className = 'dh-world' + (useVid() ? ' has-video' : '');
+    $('world').className = 'dh-world' + (st.sliding ? ' is-sliding' : '') + (useVid() ? ' has-video' : '');
     $('rig').dataset.door = st.door; $('rig').dataset.wheel = st.wheel;
     $('seal').className = 'dh-rig__seal' + ((st.door === 'closed' || st.door === 'closing' || st.door === 'slam') ? '' : ' is-off');
     $('room').dataset.tier = glowTier || 'rookie';
@@ -323,29 +400,32 @@
     syncRain();
 
     // Top bar and footer
-    $('date').textContent = DH.ukDate();
-    show($('hudHaul'), ph !== 'lobby' && ph !== 'loading' && ph !== 'error');
+    $('date').textContent = today;
+    show($('hudHaul'), (!lobbyish || resuming) && ph !== 'report');
     $('haul').textContent = DH.money(haul);
-    $('foot').textContent = (ph === 'lobby' || ph === 'loading' || ph === 'error') ? 'Today’s pot: ' + DH.money(day ? day.reduce(function (a, x) { return a + x.stake; }, 0) : 1000000)
-      : 'Vault stake ' + DH.money(q.stake) + ' • Haul ' + DH.money(haul);
+    $('foot').textContent = lobbyish ? 'Today’s pot: ' + DH.money(day ? DH.potOf(day) : 1000000)
+      : (ph === 'report' ? 'Daily heist • ' + today : 'Vault stake ' + DH.money(q.stake) + ' • Haul ' + DH.money(haul));
 
     // Vault pips
-    show(track, ph !== 'lobby' && ph !== 'loading' && ph !== 'error');
+    show(track, !lobbyish || resuming);
     nodes.forEach(function (n, i) {
       var r = banked[i], c = 'dh-wnode', glyph = '', under = '', numCls = 'dh-wnode__num';
       if (r && r.tier) { c += ' dh-wnode--cracked dh-t-' + r.tier; glyph = DH.short(r.pay); numCls += ' dh-wnode__num--val'; under = DH.cap(r.tier); }
       else if (r) { c += ' dh-wnode--locked dh-t-locked'; under = 'Locked'; glyph = '✕'; numCls += ' dh-wnode__num--x'; }
-      else if (i === st.v) { c += ' dh-wnode--active'; under = '(Active)'; }
+      else if (i === st.v && ph !== 'report') { c += ' dh-wnode--active'; under = resuming ? 'Next' : '(Active)'; }
       n.el.className = c; n.num.className = numCls; n.num.textContent = glyph; n.under.textContent = under;
     });
-    $('track').className = 'dh-wtrack';
+    $('track').className = 'dh-wtrack' + (ph === 'report' ? ' dh-wtrack--quiet' : '');
 
     // Lobby and door
     show($('lobbyHead'), ph === 'lobby' || ph === 'loading');
     show($('lobbyActions'), ph === 'lobby' || ph === 'loading');
     $('startBtn').disabled = ph !== 'lobby';
-    show($('doorHead'), ph === 'opening');
+    $('startEyebrow').textContent = resuming ? 'Vault 0' + (st.v + 1) + ' of 05' : 'Enter the vault';
+    $('startLabel').textContent = resuming ? 'Continue heist →' : 'Start heist →';
+    show($('doorHead'), ph === 'door' || ph === 'opening');
     show($('openingText'), ph === 'opening' || ph === 'zoom');
+    $('openingText').textContent = st.quick ? 'Vault 0' + (st.v + 1) + ' • get ready' : 'Disengaging lock… get ready';
     $('spacer').className = 'dh-spacer' + (ph === 'question' || ph === 'climb' ? ' is-off' : '');
     show($('loadError'), ph === 'error');
     if (!q) return;
@@ -397,6 +477,7 @@
       show($('rAlt'), t !== 'kingpin');
       $('rNext').className = 'dh-btn ' + (t === 'kingpin' ? 'dh-btn--gold' : (t === 'elite' ? 'dh-btn--elite' : 'dh-btn--primary dh-btn--vents dh-btn--vents-gold'));
     }
+    $('rNext').textContent = $('fNext').textContent = last ? 'View heist report →' : 'Next vault →';
     $('rAltAns').textContent = $('fAltAns').textContent = DH.topAnswer(q);
     $('rAltAmt').textContent = $('fAltAmt').textContent = DH.money(q.stake);
 
@@ -405,6 +486,34 @@
     var safe = $('fSafe');
     if (haul > 0) { safe.textContent = 'Time’s up, but your '; var b = document.createElement('b'); b.textContent = DH.money(haul); safe.appendChild(b); safe.appendChild(document.createTextNode(' haul is safe.')); }
     else safe.textContent = 'Time’s up.';
+
+    // The heist report
+    show($('report'), ph === 'report');
+    if (ph === 'report') {
+      var all = st.results, total = DH.haulOf(all), pot = DH.potOf(day), opened = DH.openedOf(all), best = DH.bestOf(all);
+      $('repTitle').textContent = opened ? 'Heist complete' : 'Heist busted';
+      $('repTitle').className = 'dh-report__eyebrow' + (opened ? '' : ' dh-report__eyebrow--bust');
+      $('repHaul').textContent = DH.money(total);
+      $('repPct').textContent = DH.pctOf(total, pot);
+      $('repMax').textContent = $('repMax2').textContent = DH.short(pot);
+      $('repMeter').setAttribute('aria-label', DH.pctOf(total, pot) + ' of the ' + DH.short(pot) + ' daily pot');
+      $('repFill').setAttribute('style', total > 0 ? 'width: ' + Math.min(100, total / pot * 100).toFixed(2) + '%' : 'display: none');
+      $('repOpened').textContent = opened + '/5';
+      $('repBest').textContent = best ? DH.cap(best) : '—';
+      $('repBest').className = best ? 'dh-chip dh-t-' + best : '';
+      $('repFast').textContent = DH.fastestOf(all);
+      var log = $('repLog'); log.textContent = '';
+      all.forEach(function (r, i) {
+        var row = document.createElement('div'); row.className = 'dh-log__row dh-t-' + (r.tier || 'locked');
+        [['dh-log__idx', '0' + (i + 1)], ['dh-log__ans', r.ans], ['dh-chip', r.tier ? DH.cap(r.tier) : 'Locked'],
+         ['dh-log__pay dh-num', r.tier ? '+' + DH.money(r.pay) : '£0']].forEach(function (c) {
+          var sp = document.createElement('span'); sp.className = c[0]; sp.textContent = c[1]; row.appendChild(sp);
+        });
+        log.appendChild(row);
+      });
+      $('copyBtn').textContent = st.copied ? 'Copied ✓' : 'Copy daily result';
+      $('countdown').textContent = DH.untilMidnight();
+    }
   }
 
   // ---------- Start up: load the questions, then resume a running vault if there is one ----------
@@ -413,15 +522,23 @@
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (questions) {
       day = questions;
-      var run = load(RUN_KEY);
-      if (run && run.date === DH.ukDate() && run.v === 0 && run.qStart) {
+      drop('dh-run');   // the first version's saved record, no longer used
+      var saved = load(TODAY_KEY);
+      if (!saved || saved.date !== today) { drop(TODAY_KEY); set({ phase: 'lobby' }); return; }
+      var results = saved.results || [];
+      if (results.length >= day.length) {
+        // Already played today: straight to the report and the countdown
+        set({ results: results }); report(); return;
+      }
+      set({ results: results, v: results.length });
+      if (saved.qStart) {
         // The player left mid-question. Back in time: carry on. Too late: the vault is locked.
-        set({ phase: 'question', door: 'open', wheel: 'free', v: run.v });
-        if (DH.secondsLeft(run.qStart, Date.now()) > 0) { ask(run.qStart); }
-        else { state.phase = 'question'; fail(true); }
+        set({ phase: 'question', door: 'open', wheel: 'free' });
+        if (DH.secondsLeft(saved.qStart, Date.now()) > 0) ask(saved.qStart);
+        else fail(true);
         vidAt(2.17);
       } else {
-        drop(RUN_KEY);
+        // Between vaults: back to the lobby with "Continue heist"
         set({ phase: 'lobby' });
       }
     })
