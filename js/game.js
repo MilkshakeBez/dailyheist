@@ -392,12 +392,8 @@
     cls($('device'), device); attr($('device'), 'style', glow);
     cls($('edge'), edge); attr($('edge'), 'style', glow);
 
-    // The light and the cash
-    show($('tease'), ph === 'tease' || ph === 'cash');
-    cls($('tease'), 'dh-tease' + (ph === 'cash' ? ' is-flood' : ''));
-    prop($('tease'), '--tt', (t ? DH.TEASE_MS[t] : 1000) + 'ms');
-    cls($('teaseTag'), 'dh-tease__tag dh-t-' + (t || 'rookie'));
-    txt($('teaseAns'), st.ans);
+    // The cash
+    // (No centre beam or "Bypass accepted" tag: the cash and the reveal card celebrate the answer.)
     syncRain();
 
     // Top bar and footer
