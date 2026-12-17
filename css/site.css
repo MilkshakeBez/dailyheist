@@ -89,3 +89,12 @@ button, input, a { touch-action: manipulation; }
   bottom: auto;
   height: max(100cqh, calc(100cqw * 2336 / 1080));
 }
+
+/* iPhone: the door picture covers the video until the video has really started, so the door never blinks out */
+.dh-paint > img.dh-vidposter--cur { display: none; }
+.dh-scene.has-video:not(.vid-ready) .dh-paint > img.dh-vidposter--cur { display: block; }
+
+/* iPhone: stop the whole page bouncing (rubber-banding) when it's touched or dragged.
+   The report and the menu still scroll inside themselves. */
+html, body { overflow: hidden; overscroll-behavior: none; }
+body { position: fixed; inset: 0; }

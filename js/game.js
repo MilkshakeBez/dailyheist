@@ -88,6 +88,11 @@
   var vid = $('vid');
   vid.muted = true;
   vid.addEventListener('error', function () { set({ vidOk: false }); }, true);
+  // iPhone Safari shows nothing until the video's first frame is decoded. Until then the door picture underneath
+  // stays visible, so the door never vanishes when the heist starts.
+  ['playing', 'seeked'].forEach(function (ev) {
+    vid.addEventListener(ev, function () { if (!state.vidReady && vid.readyState >= 2) set({ vidReady: true }); });
+  });
   function useVid() { return state.vidOk && !reduced(); }
   function vidSeg(from, to, rate) {
     if (!useVid()) return false;
@@ -362,6 +367,7 @@
     if (ph === 'question' || ph === 'climb') sceneCls.push('is-asking');
     if (ph === 'climb') sceneCls.push('is-climbing');
     if (useVid()) sceneCls.push('has-video');
+    if (st.vidReady) sceneCls.push('vid-ready');
     if (st.door !== 'closed') sceneCls.push('is-ajar');
     if (st.door === 'unseal' || st.door === 'open') sceneCls.push('is-lit');
     if (inside) sceneCls.push('is-zoom', 'is-inside');
