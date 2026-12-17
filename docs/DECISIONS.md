@@ -26,7 +26,8 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 - **Vault pips** across the top show each vault's tier colour and amount once opened; failed vaults get alarms in red.
 - **Heist report:** a hero payout plate with the total and **% of daily pot**, a meter bar (not a dial), then **Copy daily result straight underneath, always on screen**, then three stats: **Opened** (x/5), **Best tier**, **Fastest** (quickest lock-in, from this device). Then the five answers with tier chips and amounts, and a countdown to the next heist. The report scrolls on short phones.
 - **Already played today:** shows the report and the countdown.
-- **Share text:** "Daily Heist · DD/MM/YYYY", a row of coloured squares (one per vault), total and % of pot, "x/5 vaults · Best: Kingpin · Fastest 4.2s", and optionally the link.
+- **Share text** (inspired by Wordle, Globle, Flagle, Krillion and friends): "Daily Heist · DD/MM/YYYY", one icon per vault (💵 Rookie, 💰 Specialist, 💎 Elite, 👑 Kingpin, 🚨 locked), "💰 £X (Y% of the pot)", "🔥 Streak: N days", then "The vault’s open. Get in 👇" and the link. No answers, so nothing is spoiled. The link is on by default (it was switched on once for everyone); players can turn it off in Settings, which also drops the invitation line.
+- **Link preview card:** `assets/share-card.jpg` (1200×630, vault door and "Daily Heist: the vault’s open") via Open Graph tags, so the link shows a picture card in WhatsApp, iMessage and others.
 - **Menu:** Daily Heist, My Heist History, Settings. (Friendly Mob is built but hidden until Supabase.)
 - **Settings:** Reduced motion, colour-blind tier colours, answer corrections, clear wrong answers, vibration, include link when sharing.
 - **Heist Pass:** a "Coming soon" card with hazard tape. Taps are counted once per device (that's the demand signal). No email sign-up.

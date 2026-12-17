@@ -48,7 +48,10 @@
   function reduced() { return settings.reduce || systemReduce(); }
 
   // Settings (the Settings screen comes later; these are the prototype's defaults)
-  var settings = Object.assign({ reduce: false, cb: false, corrections: true, clearWrong: true, buzz: true, link: false }, load(SETTINGS_KEY) || {});
+  var settings = Object.assign({ reduce: false, cb: false, corrections: true, clearWrong: true, buzz: true, link: true }, load(SETTINGS_KEY) || {});
+  // The share link used to be off by default. Switch it on once for everyone, as it's how friends find the game;
+  // players can still turn it off in Settings afterwards.
+  if (!settings.linkOn2) { settings.link = true; settings.linkOn2 = true; save(SETTINGS_KEY, settings); }
 
   // ---------- State ----------
   var day = null;     // the five questions
@@ -271,7 +274,7 @@
 
   // "Copy daily result"
   function copyResult() {
-    var text = DH.shareText(state.results, DH.potOf(day), today, settings.link);
+    var text = DH.shareText(state.results, DH.potOf(day), today, settings.link, DH.streaks(load(HISTORY_KEY) || [], today).current);
     countEvent('share-copy', 'Copied the daily result');
     var done = function () { set({ copied: true }); at(2200, function () { set({ copied: false }); }); };
     if (navigator.clipboard && window.isSecureContext) {

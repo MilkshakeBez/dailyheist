@@ -85,10 +85,14 @@ test('report sums', () => {
 });
 
 test('share text', () => {
-  assert.strictEqual(DH.shareText(sample, 1000000, '16/12/2026', false),
-    'Daily Heist · 16/12/2026\n🟨🟩🟥🟪🟦\n£331,250 · 33% of the daily pot\n4/5 vaults · Best: Kingpin · Fastest 3.0s');
-  assert.ok(DH.shareText(sample, 1000000, '16/12/2026', true).endsWith('\nmilkshakebez.github.io/dailyheist'));
-  assert.ok(!/crack/i.test(DH.shareText(sample, 1000000, '16/12/2026', true)));
+  assert.strictEqual(DH.shareText(sample, 1000000, '16/12/2026', true, 3),
+    'Daily Heist · 16/12/2026\n👑💰🚨💎💵\n💰 £331,250 (33% of the pot)\n🔥 Streak: 3 days\nThe vault’s open. Get in 👇\nhttps://milkshakebez.github.io/dailyheist/');
+  assert.ok(DH.shareText(sample, 1000000, '16/12/2026', true, 1).includes('🔥 Streak: 1 day\n'));
+  // link switched off in Settings: no invitation line and no link
+  assert.strictEqual(DH.shareText(sample, 1000000, '16/12/2026', false, 3).split('\n').length, 4);
+  assert.ok(!/crack/i.test(DH.shareText(sample, 1000000, '16/12/2026', true, 3)));
+  // never gives away the answers
+  sample.forEach(function (r) { if (r.ans) assert.ok(!DH.shareText(sample, 1000000, '16/12/2026', true, 3).includes(r.ans)); });
 });
 
 test('countdown to UK midnight', () => {
