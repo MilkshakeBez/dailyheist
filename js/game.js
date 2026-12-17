@@ -30,6 +30,20 @@
   function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
   function drop(key) { try { localStorage.removeItem(key); } catch (e) {} }
   function buzz(p) { if (settings.buzz) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} } }
+  // GoatCounter: counts a named moment (no personal data, nothing the player types).
+  // The script loads in the background, so if it isn't ready yet we try again for a few seconds.
+  // once = count it only once per device (used for Heist Pass taps).
+  function countEvent(name, title, once) {
+    var key = 'dh-counted-' + name, tries = 0;
+    if (once && load(key)) return;
+    (function send() {
+      if (window.goatcounter && window.goatcounter.count) {
+        try { window.goatcounter.count({ path: name, title: title || name, event: true }); if (once) save(key, true); } catch (e) {}
+        return;
+      }
+      if (++tries < 10) setTimeout(send, 1000);
+    })();
+  }
   function systemReduce() { return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches; }
   function reduced() { return settings.reduce || systemReduce(); }
 
@@ -111,6 +125,7 @@
       at(qv ? 1600 : 1500, function () { ask(Date.now()); });
       return;
     }
+    if (!state.results.length) countEvent('heist-start', 'Started a heist');
     set({ phase: 'opening', door: 'closed', wheel: 'locked', rattle: true, quick: false });
     var v1 = useVid(); vidAt(0);
     at(360, function () { set({ rattle: false, wheel: 'free' }); vidSeg(0, 2.17, 1); });
@@ -229,6 +244,7 @@
         haul: DH.haulOf(state.results), pot: DH.potOf(day),
         fastest: parseFloat(DH.fastestOf(state.results)) || null });
       save(HISTORY_KEY, hist);
+      countEvent('heist-complete', 'Finished all five vaults');
     }
     // The countdown to the next heist; at midnight the page reloads into the new day
     clock = setInterval(function () {
@@ -240,6 +256,7 @@
   // "Copy daily result"
   function copyResult() {
     var text = DH.shareText(state.results, DH.potOf(day), today, settings.link);
+    countEvent('share-copy', 'Copied the daily result');
     var done = function () { set({ copied: true }); at(2200, function () { set({ copied: false }); }); };
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
@@ -502,7 +519,7 @@
     },
     history: function () { return load(HISTORY_KEY) || []; },
     done: function () { var s = load(TODAY_KEY); return !!(s && s.date === today && day && (s.results || []).length >= day.length); },
-    load: load, save: save
+    load: load, save: save, countEvent: countEvent
   };
 
   // ---------- Start up: load the questions, then resume a running vault if there is one ----------

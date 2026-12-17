@@ -136,13 +136,5 @@
   });
   $('passClose').addEventListener('click', closeAll);
 
-  function countOnce(name) {
-    var key = 'dh-counted-' + name;
-    if (app.load(key)) return;
-    // GoatCounter isn't set up yet. Until its script is on the page nothing is sent,
-    // and the device isn't marked as counted, so its next tap still counts later.
-    if (!(window.goatcounter && window.goatcounter.count)) return;
-    window.goatcounter.count({ path: name, title: name, event: true });
-    app.save(key, true);
-  }
+  function countOnce(name) { app.countEvent(name, 'Tapped Heist Pass (once per device)', true); }
 })();
