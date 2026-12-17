@@ -1,0 +1,530 @@
+[
+  {
+    "cat": "Geography",
+    "stake": 75000,
+    "prompt": "Name a country in Europe.",
+    "pool": {
+      "rookie": [
+        "France",
+        "Germany",
+        "Italy",
+        "Spain",
+        "United Kingdom",
+        "Russia",
+        "Ukraine"
+      ],
+      "specialist": [
+        "Portugal",
+        "Netherlands",
+        "Greece",
+        "Poland",
+        "Sweden",
+        "Norway",
+        "Ireland",
+        "Switzerland",
+        "Belgium",
+        "Austria",
+        "Denmark",
+        "Finland"
+      ],
+      "elite": [
+        "Slovenia",
+        "Czech Republic",
+        "Hungary",
+        "Romania",
+        "Croatia",
+        "Serbia",
+        "Iceland",
+        "Bulgaria",
+        "Slovakia",
+        "Estonia",
+        "Latvia",
+        "Lithuania",
+        "Belarus",
+        "Bosnia and Herzegovina",
+        "Albania",
+        "Luxembourg",
+        "Malta",
+        "Cyprus",
+        "Montenegro",
+        "North Macedonia"
+      ],
+      "kingpin": [
+        "Liechtenstein",
+        "Moldova",
+        "San Marino",
+        "Andorra",
+        "Monaco",
+        "Vatican City"
+      ]
+    },
+    "aliases": {
+      "united kingdom": [
+        "uk",
+        "britain",
+        "great britain",
+        "england",
+        "scotland",
+        "wales"
+      ],
+      "netherlands": [
+        "holland"
+      ],
+      "ireland": [
+        "republic of ireland",
+        "eire"
+      ],
+      "czech republic": [
+        "czechia"
+      ],
+      "bosnia and herzegovina": [
+        "bosnia"
+      ],
+      "north macedonia": [
+        "macedonia"
+      ],
+      "vatican city": [
+        "vatican",
+        "holy see"
+      ]
+    },
+    "wrong": "Canada"
+  },
+  {
+    "cat": "History",
+    "stake": 125000,
+    "prompt": "Name a king or queen of England or Britain.",
+    "pool": {
+      "rookie": [
+        "Henry VIII",
+        "Elizabeth II",
+        "Victoria",
+        "Elizabeth I",
+        "Charles III"
+      ],
+      "specialist": [
+        "Richard III",
+        "George III",
+        "William I",
+        "Henry V",
+        "Charles I",
+        "Mary I",
+        "Edward VIII",
+        "George VI",
+        "Richard I",
+        "John"
+      ],
+      "elite": [
+        "Edward I",
+        "Henry VII",
+        "James I",
+        "Anne",
+        "Edward VI",
+        "Henry II",
+        "George V",
+        "Charles II",
+        "William III",
+        "Mary II",
+        "Edward VII",
+        "George IV",
+        "William IV",
+        "George I",
+        "George II",
+        "James II",
+        "Edward III"
+      ],
+      "kingpin": [
+        "Stephen",
+        "Edward II",
+        "Henry III",
+        "Henry IV",
+        "Henry VI",
+        "Edward IV",
+        "Edward V",
+        "Richard II",
+        "William II",
+        "Henry I",
+        "Lady Jane Grey",
+        "Harold II",
+        "Edward the Confessor",
+        "Athelstan"
+      ]
+    },
+    "aliases": {
+      "elizabeth ii": [
+        "queen elizabeth",
+        "queen elizabeth ii"
+      ],
+      "victoria": [
+        "queen victoria"
+      ],
+      "charles iii": [
+        "king charles",
+        "king charles iii"
+      ],
+      "william i": [
+        "william the conqueror"
+      ],
+      "richard i": [
+        "richard the lionheart"
+      ],
+      "john": [
+        "king john"
+      ],
+      "anne": [
+        "queen anne"
+      ],
+      "lady jane grey": [
+        "jane grey"
+      ],
+      "harold ii": [
+        "harold godwinson"
+      ],
+      "athelstan": [
+        "aethelstan"
+      ]
+    },
+    "wrong": "Napoleon"
+  },
+  {
+    "cat": "Wildcard",
+    "stake": 175000,
+    "prompt": "Name a Pokémon.",
+    "pool": {
+      "rookie": [
+        "Pikachu",
+        "Charizard",
+        "Mewtwo",
+        "Eevee"
+      ],
+      "specialist": [
+        "Bulbasaur",
+        "Squirtle",
+        "Charmander",
+        "Jigglypuff",
+        "Snorlax",
+        "Mew",
+        "Gengar",
+        "Lucario",
+        "Psyduck",
+        "Magikarp",
+        "Gyarados",
+        "Meowth"
+      ],
+      "elite": [
+        "Dragonite",
+        "Blastoise",
+        "Venusaur",
+        "Ditto",
+        "Onix",
+        "Lapras",
+        "Togepi",
+        "Greninja",
+        "Arcanine",
+        "Machamp",
+        "Slowpoke",
+        "Bidoof",
+        "Rayquaza",
+        "Lugia"
+      ],
+      "kingpin": [
+        "Wooper",
+        "Spheal",
+        "Tyrogue",
+        "Luvdisc",
+        "Smoochum",
+        "Kecleon",
+        "Dunsparce",
+        "Stunfisk",
+        "Garbodor",
+        "Klefki",
+        "Wailord",
+        "Sudowoodo",
+        "Magcargo"
+      ]
+    },
+    "aliases": {},
+    "wrong": "Agumon"
+  },
+  {
+    "cat": "Sports",
+    "stake": 250000,
+    "prompt": "Name a club that has played in the Premier League.",
+    "pool": {
+      "rookie": [
+        "Manchester United",
+        "Liverpool",
+        "Arsenal",
+        "Chelsea",
+        "Manchester City",
+        "Tottenham Hotspur"
+      ],
+      "specialist": [
+        "Newcastle United",
+        "Everton",
+        "Aston Villa",
+        "West Ham United",
+        "Leeds United",
+        "Leicester City"
+      ],
+      "elite": [
+        "Southampton",
+        "Crystal Palace",
+        "Wolverhampton Wanderers",
+        "Brighton & Hove Albion",
+        "Fulham",
+        "Nottingham Forest",
+        "Sunderland",
+        "Middlesbrough",
+        "Brentford",
+        "Burnley",
+        "Bournemouth",
+        "Norwich City",
+        "Watford",
+        "Stoke City",
+        "Blackburn Rovers",
+        "Bolton Wanderers",
+        "Sheffield United",
+        "West Bromwich Albion",
+        "Ipswich Town",
+        "Derby County",
+        "Coventry City",
+        "Luton Town"
+      ],
+      "kingpin": [
+        "Swindon Town",
+        "Barnsley",
+        "Blackpool",
+        "Oldham Athletic",
+        "Bradford City",
+        "Cardiff City",
+        "Swansea City",
+        "Hull City",
+        "Reading",
+        "Wigan Athletic",
+        "Portsmouth",
+        "Birmingham City",
+        "Charlton Athletic",
+        "Sheffield Wednesday",
+        "Wimbledon",
+        "Queens Park Rangers",
+        "Huddersfield Town"
+      ]
+    },
+    "aliases": {
+      "manchester united": [
+        "man utd",
+        "man united",
+        "man u"
+      ],
+      "manchester city": [
+        "man city"
+      ],
+      "tottenham hotspur": [
+        "tottenham",
+        "spurs"
+      ],
+      "newcastle united": [
+        "newcastle"
+      ],
+      "aston villa": [
+        "villa"
+      ],
+      "west ham united": [
+        "west ham"
+      ],
+      "leeds united": [
+        "leeds"
+      ],
+      "leicester city": [
+        "leicester"
+      ],
+      "crystal palace": [
+        "palace"
+      ],
+      "wolverhampton wanderers": [
+        "wolves",
+        "wolverhampton"
+      ],
+      "brighton hove albion": [
+        "brighton"
+      ],
+      "nottingham forest": [
+        "forest",
+        "notts forest"
+      ],
+      "middlesbrough": [
+        "boro"
+      ],
+      "bournemouth": [
+        "bournemouth",
+        "afc bournemouth"
+      ],
+      "norwich city": [
+        "norwich"
+      ],
+      "stoke city": [
+        "stoke"
+      ],
+      "blackburn rovers": [
+        "blackburn"
+      ],
+      "bolton wanderers": [
+        "bolton"
+      ],
+      "sheffield united": [
+        "sheff utd",
+        "sheffield utd"
+      ],
+      "west bromwich albion": [
+        "west brom",
+        "wba"
+      ],
+      "ipswich town": [
+        "ipswich"
+      ],
+      "derby county": [
+        "derby"
+      ],
+      "coventry city": [
+        "coventry"
+      ],
+      "luton town": [
+        "luton"
+      ],
+      "swindon town": [
+        "swindon"
+      ],
+      "oldham athletic": [
+        "oldham"
+      ],
+      "bradford city": [
+        "bradford"
+      ],
+      "cardiff city": [
+        "cardiff"
+      ],
+      "swansea city": [
+        "swansea"
+      ],
+      "hull city": [
+        "hull"
+      ],
+      "wigan athletic": [
+        "wigan"
+      ],
+      "birmingham city": [
+        "birmingham"
+      ],
+      "charlton athletic": [
+        "charlton"
+      ],
+      "sheffield wednesday": [
+        "sheff wednesday",
+        "sheffield weds"
+      ],
+      "wimbledon": [
+        "afc wimbledon"
+      ],
+      "queens park rangers": [
+        "qpr"
+      ],
+      "huddersfield town": [
+        "huddersfield"
+      ]
+    },
+    "wrong": "Celtic"
+  },
+  {
+    "cat": "Trending",
+    "stake": 375000,
+    "prompt": "It's Christmas week: name a Christmas film.",
+    "pool": {
+      "rookie": [
+        "Home Alone",
+        "Elf",
+        "Love Actually",
+        "How the Grinch Stole Christmas",
+        "Die Hard"
+      ],
+      "specialist": [
+        "The Polar Express",
+        "The Holiday",
+        "It's a Wonderful Life",
+        "The Nightmare Before Christmas",
+        "Miracle on 34th Street",
+        "The Santa Clause",
+        "The Muppet Christmas Carol",
+        "Home Alone 2"
+      ],
+      "elite": [
+        "Scrooged",
+        "Jingle All the Way",
+        "Gremlins",
+        "Bad Santa",
+        "Four Christmases",
+        "The Snowman",
+        "Nativity!",
+        "A Christmas Story",
+        "Last Christmas",
+        "Klaus",
+        "White Christmas",
+        "Arthur Christmas"
+      ],
+      "kingpin": [
+        "Tokyo Godfathers",
+        "Krampus",
+        "Rare Exports",
+        "Joyeux Noel",
+        "The Man Who Invented Christmas",
+        "Get Santa",
+        "Violent Night",
+        "Better Watch Out",
+        "Happiest Season"
+      ]
+    },
+    "aliases": {
+      "how the grinch stole christmas": [
+        "grinch",
+        "the grinch"
+      ],
+      "polar express": [
+        "the polar express"
+      ],
+      "holiday": [
+        "the holiday"
+      ],
+      "it s a wonderful life": [
+        "its a wonderful life",
+        "wonderful life"
+      ],
+      "nightmare before christmas": [
+        "the nightmare before christmas"
+      ],
+      "santa clause": [
+        "the santa clause"
+      ],
+      "muppet christmas carol": [
+        "the muppet christmas carol",
+        "muppets christmas carol"
+      ],
+      "home alone 2": [
+        "home alone 2 lost in new york",
+        "home alone lost in new york"
+      ],
+      "snowman": [
+        "the snowman"
+      ],
+      "nativity": [
+        "nativity!"
+      ],
+      "joyeux noel": [
+        "joyeux noël"
+      ],
+      "man who invented christmas": [
+        "the man who invented christmas"
+      ]
+    },
+    "wrong": "Frozen"
+  }
+]
