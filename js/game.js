@@ -116,6 +116,7 @@
   function start() {
     if ((state.phase !== 'lobby' && state.phase !== 'door') || !day) return;
     if (state.v > 0) {
+      if (state.phase === 'lobby') countEvent('heist-resume', 'Came back mid-heist');
       set({ phase: 'opening', door: 'closed', wheel: 'locked', quick: true });
       var qv = vidSeg(0, 2.17, 2.2);   // the clip at 2.2x speed opens in about 1s
       at(40, function () { set({ wheel: 'free' }); });
@@ -125,7 +126,11 @@
       at(qv ? 1600 : 1500, function () { ask(Date.now()); });
       return;
     }
-    if (!state.results.length) countEvent('heist-start', 'Started a heist');
+    if (!state.results.length) {
+      countEvent('heist-start', 'Started a heist');
+      // played on an earlier day too: a returning player (once per day per device)
+      if ((load(HISTORY_KEY) || []).some(function (h) { return h.date !== today; })) countEvent('returning-player', 'Came back for another day');
+    }
     set({ phase: 'opening', door: 'closed', wheel: 'locked', rattle: true, quick: false });
     var v1 = useVid(); vidAt(0);
     at(360, function () { set({ rattle: false, wheel: 'free' }); vidSeg(0, 2.17, 1); });
@@ -138,6 +143,7 @@
   // Show the question and start the clock.
   // The start time is saved on the device, so the clock keeps running if the player leaves.
   function ask(qStart) {
+    if (Date.now() - qStart < 1500) countEvent('vault-' + (state.v + 1) + '-start', 'Reached vault ' + (state.v + 1));
     set({ phase: 'question', door: 'open', wheel: 'free', qStart: qStart, time: DH.secondsLeft(qStart, Date.now()),
       miss: '', missKind: '', guesses: [], tried: [], suggest: null, typedAs: '', tier: null, ans: '' });
     saveToday();
@@ -171,6 +177,7 @@
     }
     if (state.guesses.indexOf(n) >= 0) { setInput(''); set({ miss: 'You’ve already tried “' + text + '”. Try another.', missKind: 'miss', missN: state.missN + 1 }); return; }
     buzz(30);
+    if (!state.guesses.length) countEvent('vault-' + (state.v + 1) + '-miss', 'Wrong guess in vault ' + (state.v + 1));
     if (settings.clearWrong) setInput('');
     set({ guesses: state.guesses.concat([n]), tried: (state.tried || []).concat([text]), miss: '“' + text + '” isn’t a match. Keep guessing.', missKind: 'miss', missN: state.missN + 1 });
   }
@@ -179,6 +186,8 @@
   function answer(tier, typedAs, ans) {
     if (state.phase !== 'question') return;
     clearInterval(tick); tick = null;
+    countEvent('vault-' + (state.v + 1) + '-opened', 'Opened vault ' + (state.v + 1));
+    countEvent('tier-' + tier, DH.cap(tier) + ' answer');
     buzz(tier === 'kingpin' ? [40, 40, 120] : 60);
     var q = day[state.v];
     setInput(ans);
@@ -204,6 +213,8 @@
   function fail(instant) {
     if (state.phase !== 'question' && !instant) return;
     if (tick) { clearInterval(tick); tick = null; }
+    countEvent('vault-' + (state.v + 1) + '-locked', instant ? 'Vault ' + (state.v + 1) + ' locked: left the app' : 'Vault ' + (state.v + 1) + ' locked: time ran out');
+    if (instant) countEvent('left-mid-vault', 'Left the app during a question');
     if (!instant) buzz([90, 50, 90]); // no buzz when the page has just opened: phones block it before a tap
     var res = state.results.concat([{ tier: null, ans: 'Clock expired', pay: 0 }]);
     if (instant) { set({ phase: 'fail', door: 'closed', wheel: 'locked', tier: null, results: res }); saveToday(); return; }
@@ -281,7 +292,7 @@
   $('answerForm').addEventListener('submit', function (e) {
     e.preventDefault();
     var g = state.suggest;
-    if (g && DH.norm(input.value) === DH.norm(g.ans)) { answer(g.tier, g.typed, g.ans); return; }
+    if (g && DH.norm(input.value) === DH.norm(g.ans)) { countEvent('spelling-fix-used', 'Accepted a spelling suggestion'); answer(g.tier, g.typed, g.ans); return; }
     if (g) set({ suggest: null });
     tryAnswer(input.value);
   });

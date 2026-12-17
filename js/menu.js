@@ -35,8 +35,8 @@
   $('menuClose').addEventListener('click', closeAll);
   $('menuBack').addEventListener('click', function () { openMenu('root'); });
   $('goDaily').addEventListener('click', closeAll);
-  $('goHistory').addEventListener('click', function () { openMenu('history'); });
-  $('goSettings').addEventListener('click', function () { openMenu('settings'); });
+  $('goHistory').addEventListener('click', function () { app.countEvent('menu-history', 'Opened My Heist History'); openMenu('history'); });
+  $('goSettings').addEventListener('click', function () { app.countEvent('menu-settings', 'Opened Settings'); openMenu('settings'); });
   $('goMob').hidden = !MOB_ON;
   // The Escape key closes whatever is open
   document.addEventListener('keydown', function (e) {

@@ -5,7 +5,7 @@
 - [ ] Create the private question-bank repo and the evening publishing Action, with a read-only token stored as an Actions secret (see `docs/QUESTIONS.md`).
 - [ ] Real questions from the nightly job (see `docs/QUESTIONS.md`), with complete answer lists.
 - [ ] Test the rain on an older phone (Kingpin draws about 85 notes at once). Lower the counts if it stutters.
-- [x] GoatCounter set up (dashboard: milkshakebez.goatcounter.com): visits, plus events heist-start, heist-complete, share-copy and heist-pass-tap (once per device).
+- [x] GoatCounter set up (dashboard: milkshakebez.goatcounter.com): visits plus the events listed in `docs/DECISIONS.md` (Data and hosting).
 - [ ] Check Reduced motion and colour-blind colours on every screen.
 
 ## Before Supabase or the Heist Pass
