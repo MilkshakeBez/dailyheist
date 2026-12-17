@@ -19,7 +19,13 @@
 
   // ---------- Small helpers ----------
   function $(id) { return document.getElementById(id); }
-  function show(el, on) { el.hidden = !on; }
+  // These only touch the page when a value actually changes. Rewriting unchanged classes and styles
+  // many times a second made the browser recheck the whole screen and was a big cause of lag.
+  function show(el, on) { if (el.hidden === on) el.hidden = !on; }
+  function cls(el, v) { if (el.__cls !== v) { el.className = v; el.__cls = v; } }
+  function txt(el, v) { v = String(v); if (el.__txt !== v) { el.textContent = v; el.__txt = v; } }
+  function attr(el, k, v) { var key = '__a_' + k; if (el[key] !== v) { el.setAttribute(k, v); el[key] = v; } }
+  function prop(el, k, v) { var key = '__p_' + k; if (el[key] !== v) { el.style.setProperty(k, v); el[key] = v; } }
   function load(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
   function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
   function drop(key) { try { localStorage.removeItem(key); } catch (e) {} }
@@ -43,7 +49,7 @@
       miss: '', missKind: '', guesses: [], suggest: null,
       tier: null, ans: '', typedAs: '', climb: 0,
       results: [],      // one entry per finished vault: { tier, ans, pay, secs }
-      fx: [], linger: [], vidOk: true
+      vidOk: true, missN: 0
     };
   }
   state = fresh();
@@ -59,7 +65,7 @@
   function clearAll() {
     timers.forEach(clearTimeout); timers = [];
     if (tick) { clearInterval(tick); tick = null; }
-    if (climbT) { clearInterval(climbT); climbT = null; }
+    if (climbT) { cancelAnimationFrame(climbT); climbT = null; }
     if (clock) { clearInterval(clock); clock = null; }
   }
   function set(patch) { Object.assign(state, patch); render(); }
@@ -89,43 +95,6 @@
   }
   function thud() { set({ thunk: true }); at(340, function () { set({ thunk: false }); }); }
 
-  // ---------- Gold coins for Elite and Kingpin (from the prototype) ----------
-  var FX = {
-    rookie: { coin: 0, bar: 0, rain: 0, spread: 120, rise: 90, stagger: 350, dur: 2300, s: 0.85 },
-    specialist: { coin: 0, bar: 0, rain: 0, spread: 160, rise: 140, stagger: 450, dur: 2200, s: 0.9 },
-    elite: { coin: 6, bar: 0, rain: 6, spread: 190, rise: 190, stagger: 600, dur: 2100, s: 1 },
-    kingpin: { coin: 14, bar: 8, rain: 16, spread: 220, rise: 240, stagger: 900, dur: 2000, s: 1.05 }
-  };
-  function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
-  function particle(kind, tier, R, c, rain, loop) {
-    var x1 = Math.round((R() * 2 - 1) * c.spread), up = -Math.round(c.rise * (0.5 + R() * 0.5));
-    var d = Math.round(R() * (loop ? 4000 : c.stagger)), t = Math.round((loop ? 4800 : c.dur) * (0.8 + R() * 0.4));
-    var r = Math.round((R() * 2 - 1) * (kind === 'bar' ? 220 : 540)), sc = (c.s * (0.8 + R() * 0.35)).toFixed(2);
-    var f = (kind === 'coin' ? 0.45 + R() * 0.4 : 0.35 + R() * 0.35).toFixed(2);
-    var style = '--nc: var(--tier-' + tier + '); --x1: ' + (rain ? Math.round(x1 / 3) : x1) + 'px; --up: ' + up + 'px; --d: ' + d + 'ms; --t: ' + t + 'ms; --r: ' + r + 'deg; --s: ' + sc + '; --f: ' + f + 's';
-    if (rain) style += '; --x0: ' + Math.round(6 + R() * 88) + '%';
-    return { cls: 'dh-fx__p dh-fx__' + kind + (rain ? ' is-rain' : '') + (loop ? ' is-loop' : ''), style: style };
-  }
-  function makeFx(tier, seed) {
-    var c = FX[tier], R = rng(seed * 97 + 13), out = [], k;
-    ['coin', 'bar'].forEach(function (kind) { for (k = 0; k < c[kind]; k++) out.push(particle(kind, tier, R, c, false)); });
-    var mix = tier === 'kingpin' ? ['coin', 'coin', 'bar'] : ['coin'];
-    for (k = 0; k < c.rain; k++) out.push(particle(mix[k % mix.length], tier, R, c, true));
-    return out;
-  }
-  function makeLinger(seed) {
-    var R = rng(seed * 31 + 7), out = [];
-    for (var k = 0; k < 7; k++) out.push(particle(k % 3 ? 'coin' : 'bar', 'kingpin', R, FX.kingpin, true, true));
-    return out;
-  }
-  function fillFx(box, list) {
-    box.textContent = '';
-    list.forEach(function (p) {
-      var d = document.createElement('div'); d.className = p.cls; d.setAttribute('style', p.style);
-      d.appendChild(document.createElement('i')); box.appendChild(d);
-    });
-  }
-
   // ---------- The flow ----------
   // Opening a vault door.
   // Vault 1 (from the lobby): the door rattles, the wheel spins, the door swings open, the camera moves in.
@@ -134,12 +103,12 @@
     if ((state.phase !== 'lobby' && state.phase !== 'door') || !day) return;
     if (state.v > 0) {
       set({ phase: 'opening', door: 'closed', wheel: 'locked', quick: true });
-      var qv = vidSeg(0, 2.17, 1.7);   // the clip at 1.7x speed opens in about 1.3s
-      at(60, function () { set({ wheel: 'free' }); });
-      at(420, function () { set({ door: 'unseal' }); });
-      at(580, function () { set({ door: 'open' }); });
-      at(qv ? 1150 : 1000, function () { set({ phase: 'zoom' }); });
-      at(qv ? 2000 : 1850, function () { ask(Date.now()); });
+      var qv = vidSeg(0, 2.17, 2.2);   // the clip at 2.2x speed opens in about 1s
+      at(40, function () { set({ wheel: 'free' }); });
+      at(320, function () { set({ door: 'unseal' }); });
+      at(440, function () { set({ door: 'open' }); });
+      at(qv ? 880 : 800, function () { set({ phase: 'zoom' }); });
+      at(qv ? 1600 : 1500, function () { ask(Date.now()); });
       return;
     }
     set({ phase: 'opening', door: 'closed', wheel: 'locked', rattle: true, quick: false });
@@ -155,7 +124,7 @@
   // The start time is saved on the device, so the clock keeps running if the player leaves.
   function ask(qStart) {
     set({ phase: 'question', door: 'open', wheel: 'free', qStart: qStart, time: DH.secondsLeft(qStart, Date.now()),
-      miss: '', missKind: '', guesses: [], suggest: null, typedAs: '', tier: null, ans: '' });
+      miss: '', missKind: '', guesses: [], tried: [], suggest: null, typedAs: '', tier: null, ans: '' });
     saveToday();
     setInput('');
     // the ring drains with a 25s animation; if we're resuming, start it part-way through
@@ -185,10 +154,10 @@
       if (settings.corrections) { setInput(near.ans); set({ suggest: { tier: near.tier, ans: near.ans, typed: text }, miss: '', missKind: '' }); return; }
       answer(near.tier, text, near.ans); return;
     }
-    if (state.guesses.indexOf(n) >= 0) { setInput(''); set({ miss: '“' + text + '” was already tried. Try another.', missKind: 'info' }); return; }
+    if (state.guesses.indexOf(n) >= 0) { setInput(''); set({ miss: 'You’ve already tried “' + text + '”. Try another.', missKind: 'miss', missN: state.missN + 1 }); return; }
     buzz(30);
     if (settings.clearWrong) setInput('');
-    set({ guesses: state.guesses.concat([n]), miss: '“' + text + '” didn’t trip the lock. Keep guessing.', missKind: 'miss' });
+    set({ guesses: state.guesses.concat([n]), tried: (state.tried || []).concat([text]), miss: '“' + text + '” isn’t a match. Keep guessing.', missKind: 'miss', missN: state.missN + 1 });
   }
 
   // A right answer: the rarity bar climbs to its tier, then the light, the cash and the reveal card
@@ -199,16 +168,17 @@
     var q = day[state.v];
     setInput(ans);
     var secs = Math.max(0.1, (Date.now() - state.qStart) / 1000);
-    set({ phase: 'climb', tier: tier, ans: ans, typedAs: typedAs || '', suggest: null, miss: '', climb: 0,
-      results: state.results.concat([{ tier: tier, ans: ans, pay: DH.payout(q, tier), secs: Math.round(secs * 10) / 10 }]),
-      fx: makeFx(tier, state.v + 1), linger: tier === 'kingpin' ? makeLinger(state.v + 1) : [] });
+    set({ phase: 'climb', tier: tier, ans: ans, typedAs: typedAs || '', suggest: null, miss: '', missKind: '', climb: 0,
+      results: state.results.concat([{ tier: tier, ans: ans, pay: DH.payout(q, tier), secs: Math.round(secs * 10) / 10 }]) });
     saveToday();
     var dur = DH.CLIMB_MS[tier], goal = PCT[tier] * 100, t0 = Date.now();
-    climbT = setInterval(function () {
+    var climbStep = function () {
+      if (state.phase !== 'climb') { climbT = null; return; }
       var k = Math.min(1, (Date.now() - t0) / dur), e = 1 - Math.pow(1 - k, 2.2);
       set({ climb: goal * e });
-      if (k >= 1) { clearInterval(climbT); climbT = null; }
-    }, 40);
+      climbT = k < 1 ? requestAnimationFrame(climbStep) : null;
+    };
+    climbT = requestAnimationFrame(climbStep);
     var hold = dur + 380;
     at(hold, function () { set({ phase: 'tease', climb: goal }); });
     at(hold + DH.TEASE_MS[tier], function () { set({ phase: 'cash' }); });
@@ -238,12 +208,12 @@
     if (state.phase === 'reveal') {
       var ev = useVid(); vidAt(2.17);
       set({ phase: 'exit', door: 'open' });
-      at(620, function () { set({ door: 'closing' }); vidSeg(2.29, 4.29, 1.6); });
-      at(ev ? 1880 : 1320, function () { thud(); set({ door: 'closed', wheel: 'locked' }); });
-      slideAt = ev ? 2150 : 1600;
+      at(380, function () { set({ door: 'closing' }); vidSeg(2.29, 4.29, 2.4); });
+      at(ev ? 1230 : 980, function () { thud(); set({ door: 'closed', wheel: 'locked' }); });
+      slideAt = ev ? 1400 : 1150;
     } else { set({ phase: 'exit' }); }
     at(slideAt, function () { set({ sliding: true }); });
-    at(slideAt + 920, function () {
+    at(slideAt + 620, function () {
       set({ sliding: false, v: state.v + 1, phase: 'door', door: 'closed', wheel: 'locked', tier: null, ans: '', miss: '' });
       setInput(''); vidAt(0); start();
     });
@@ -288,7 +258,8 @@
   var input = $('answer');
   function setInput(v) { input.value = v; }
   input.addEventListener('input', function () {
-    if (state.miss || state.suggest) set({ miss: '', missKind: '', suggest: null });
+    if (state.suggest || state.missKind === 'info') set({ miss: '', missKind: '', suggest: null });
+    else if (state.missKind === 'miss') set({ missKind: 'soft' });
   });
   $('answerForm').addEventListener('submit', function (e) {
     e.preventDefault();
@@ -336,38 +307,43 @@
   });
 
   // ---------- render(): make the page match `state` ----------
+  var bodyEl = document.querySelector('.dh-body');
   function render() {
     var st = state, ph = st.phase, q = day ? day[st.v] : null, t = st.tier;
     // the haul only ticks up once the cash lands
     var banked = (ph === 'tease' || ph === 'climb') ? st.results.slice(0, -1) : st.results;
     var haul = banked.reduce(function (a, r) { return a + r.pay; }, 0);
     var inside = ph === 'zoom' || ph === 'question' || ph === 'climb' || ph === 'tease' || ph === 'cash' || ph === 'reveal' || ph === 'report';
-    // the report glows gold in the Kingpin room, as in the prototype
-    var glowTier = (ph === 'tease' || ph === 'cash' || ph === 'reveal') ? t : (ph === 'report' ? 'kingpin' : null);
+    // The colour of the moment. While the bar climbs, the room warms to the tier it has reached; the reveal
+    // lights it fully; and as the door swings shut it keeps the colour you earned (red for a locked vault).
+    var lastTier = (ph === 'exit' && st.results[st.v]) ? st.results[st.v].tier : null;
+    var reached = 'rookie';
+    if (ph === 'climb') T.forEach(function (k) { if (st.climb >= PCT[k] * 100 - 0.01) reached = k; });
+    var glowTier = (ph === 'tease' || ph === 'cash' || ph === 'reveal') ? t : (ph === 'report' ? 'kingpin' : lastTier);
     var lobbyish = ph === 'lobby' || ph === 'loading' || ph === 'error';
     var resuming = ph === 'lobby' && st.results.length > 0;   // came back mid-heist
     var last = day && st.v >= day.length - 1;
     var final = ph === 'question' && st.time <= 5, beat = st.time % 2 ? 'a' : 'b';
 
     // The scene: door, camera, room
-    var cls = ['dh-pane', 'dh-pane--cur', 'dh-scene'];
-    if (!lobbyish && ph !== 'fail' && ph !== 'exit' && ph !== 'door') cls.push('is-unlocking');
-    if (st.rattle) cls.push('is-rattle');
-    if (st.thunk) cls.push('is-thunk');
-    if (st.quick) cls.push('is-quick');
-    if (ph === 'question' || ph === 'climb') cls.push('is-asking');
-    if (ph === 'climb') cls.push('is-climbing');
-    if (useVid()) cls.push('has-video');
-    if (st.door !== 'closed') cls.push('is-ajar');
-    if (st.door === 'unseal' || st.door === 'open') cls.push('is-lit');
-    if (inside) cls.push('is-zoom', 'is-inside');
-    $('scene').className = cls.join(' ');
-    $('world').className = 'dh-world' + (st.sliding ? ' is-sliding' : '') + (useVid() ? ' has-video' : '');
-    $('rig').dataset.door = st.door; $('rig').dataset.wheel = st.wheel;
-    $('seal').className = 'dh-rig__seal' + ((st.door === 'closed' || st.door === 'closing' || st.door === 'slam') ? '' : ' is-off');
-    $('room').dataset.tier = glowTier || 'rookie';
-    $('room').dataset.mood = (ph === 'cash' || ph === 'reveal') ? 'bright' : 'dim';
-    $('paint').style.setProperty('--spill', ph === 'fail' ? 'var(--danger-glow)' : 'var(--vault-light)');
+    var sceneCls = ['dh-pane', 'dh-pane--cur', 'dh-scene'];
+    if (!lobbyish && ph !== 'fail' && ph !== 'exit' && ph !== 'door') sceneCls.push('is-unlocking');
+    if (st.rattle) sceneCls.push('is-rattle');
+    if (st.thunk) sceneCls.push('is-thunk');
+    if (st.quick) sceneCls.push('is-quick');
+    if (ph === 'question' || ph === 'climb') sceneCls.push('is-asking');
+    if (ph === 'climb') sceneCls.push('is-climbing');
+    if (useVid()) sceneCls.push('has-video');
+    if (st.door !== 'closed') sceneCls.push('is-ajar');
+    if (st.door === 'unseal' || st.door === 'open') sceneCls.push('is-lit');
+    if (inside) sceneCls.push('is-zoom', 'is-inside');
+    cls($('scene'), sceneCls.join(' '));
+    cls($('world'), 'dh-world' + (st.sliding ? ' is-sliding' : '') + (useVid() ? ' has-video' : ''));
+    attr($('rig'), 'data-door', st.door); attr($('rig'), 'data-wheel', st.wheel);
+    cls($('seal'), 'dh-rig__seal' + ((st.door === 'closed' || st.door === 'closing' || st.door === 'slam') ? '' : ' is-off'));
+    attr($('room'), 'data-tier', ph === 'climb' ? reached : (glowTier || 'rookie'));
+    attr($('room'), 'data-mood', (ph === 'cash' || ph === 'reveal' || lastTier) ? 'bright' : (ph === 'climb' || ph === 'tease' ? 'warm' : 'dim'));
+    prop($('paint'), '--spill', ph === 'fail' ? 'var(--danger-glow)' : (lastTier ? 'var(--tier-' + lastTier + '-glow)' : 'var(--vault-light)'));
     show($('alarm'), ph === 'fail');
 
     // The frame glow in the tier colour (or red for the alarm)
@@ -379,33 +355,24 @@
     }
     if (ph === 'fail') { device += ' dh-device--glow dh-device--alarm'; glow = '--gc: var(--danger); --gg: var(--danger-glow)'; edge += ' is-alarm'; }
     if (final) edge += ' is-warn-' + beat;
-    $('device').className = device; $('device').setAttribute('style', glow);
-    $('edge').className = edge; $('edge').setAttribute('style', glow);
+    cls($('device'), device); attr($('device'), 'style', glow);
+    cls($('edge'), edge); attr($('edge'), 'style', glow);
 
     // The light and the cash
     show($('tease'), ph === 'tease' || ph === 'cash');
-    $('tease').className = 'dh-tease' + (ph === 'cash' ? ' is-flood' : '');
-    $('tease').style.setProperty('--tt', (t ? DH.TEASE_MS[t] : 1000) + 'ms');
-    $('teaseTag').className = 'dh-tease__tag dh-t-' + (t || 'rookie');
-    $('teaseAns').textContent = st.ans;
-    var showFx = (ph === 'cash' || ph === 'reveal') && !reduced();
-    if (showFx && $('fx').hidden) fillFx($('fxBits'), st.fx);
-    show($('fx'), showFx);
-    $('fx').className = 'dh-fx' + (ph === 'reveal' ? ' is-out' : '');
-    $('fx').setAttribute('aria-label', t === 'kingpin' ? 'A flood of gold pours out of the vault' : (t === 'elite' ? 'Cash and coins burst out of the vault' : 'Notes flutter out of the vault'));
-    show($('sheen'), t === 'kingpin' && ph === 'cash');
-    var showLinger = t === 'kingpin' && ph === 'reveal' && !reduced();
-    if (showLinger && $('linger').hidden) fillFx($('linger'), st.linger);
-    show($('linger'), showLinger);
+    cls($('tease'), 'dh-tease' + (ph === 'cash' ? ' is-flood' : ''));
+    prop($('tease'), '--tt', (t ? DH.TEASE_MS[t] : 1000) + 'ms');
+    cls($('teaseTag'), 'dh-tease__tag dh-t-' + (t || 'rookie'));
+    txt($('teaseAns'), st.ans);
     syncRain();
 
     // Top bar and footer
-    $('date').textContent = today;
+    txt($('date'), today);
     show($('hudHaul'), (!lobbyish || resuming) && ph !== 'report');
     show($('hudMenu'), ph === 'report');   // the menu stays reachable after today's heist
-    $('haul').textContent = DH.money(haul);
-    $('foot').textContent = lobbyish ? 'Today’s pot: ' + DH.money(day ? DH.potOf(day) : 1000000)
-      : (ph === 'report' ? 'Daily heist • ' + today : 'Vault stake ' + DH.money(q.stake) + ' • Haul ' + DH.money(haul));
+    txt($('haul'), DH.money(haul));
+    txt($('foot'), lobbyish ? 'Today’s pot: ' + DH.money(day ? DH.potOf(day) : 1000000)
+      : (ph === 'report' ? 'Daily heist • ' + today : 'Vault stake ' + DH.money(q.stake) + ' • Haul ' + DH.money(haul)));
 
     // Vault pips
     show(track, !lobbyish || resuming);
@@ -414,96 +381,102 @@
       if (r && r.tier) { c += ' dh-wnode--cracked dh-t-' + r.tier; glyph = DH.short(r.pay); numCls += ' dh-wnode__num--val'; under = DH.cap(r.tier); }
       else if (r) { c += ' dh-wnode--locked dh-t-locked'; under = 'Locked'; glyph = '✕'; numCls += ' dh-wnode__num--x'; }
       else if (i === st.v && ph !== 'report') { c += ' dh-wnode--active'; under = resuming ? 'Next' : '(Active)'; }
-      n.el.className = c; n.num.className = numCls; n.num.textContent = glyph; n.under.textContent = under;
+      cls(n.el, c); cls(n.num, numCls); txt(n.num, glyph); txt(n.under, under);
     });
-    $('track').className = 'dh-wtrack' + (ph === 'report' ? ' dh-wtrack--quiet' : '');
+    cls($('track'), 'dh-wtrack' + (ph === 'report' ? ' dh-wtrack--quiet' : ''));
 
     // Lobby and door
     show($('lobbyHead'), ph === 'lobby' || ph === 'loading');
     show($('lobbyActions'), ph === 'lobby' || ph === 'loading');
     $('startBtn').disabled = ph !== 'lobby';
-    $('startEyebrow').textContent = resuming ? 'Vault 0' + (st.v + 1) + ' of 05' : 'Enter the vault';
-    $('startLabel').textContent = resuming ? 'Continue heist →' : 'Start heist →';
+    txt($('startEyebrow'), resuming ? 'Vault 0' + (st.v + 1) + ' of 05' : 'Enter the vault');
+    txt($('startLabel'), resuming ? 'Continue heist →' : 'Start heist →');
     show($('doorHead'), ph === 'door' || ph === 'opening');
     show($('openingText'), ph === 'opening' || ph === 'zoom');
-    $('openingText').textContent = st.quick ? 'Vault 0' + (st.v + 1) + ' • get ready' : 'Disengaging lock… get ready';
-    $('spacer').className = 'dh-spacer' + (ph === 'question' || ph === 'climb' ? ' is-off' : '');
+    txt($('openingText'), st.quick ? 'Vault 0' + (st.v + 1) + ' • get ready' : 'Disengaging lock… get ready');
+    cls($('spacer'), 'dh-spacer' + (ph === 'question' || ph === 'climb' || ph === 'report' ? ' is-off' : ''));
+    cls(bodyEl, 'dh-body' + (ph === 'report' ? ' is-report' : ''));
     show($('loadError'), ph === 'error');
     if (!q) return;
-    $('doorNum').textContent = '0' + (st.v + 1);
-    $('doorStake').textContent = DH.money(q.stake);
-    $('doorCat').textContent = q.cat;
+    txt($('doorNum'), '0' + (st.v + 1));
+    txt($('doorStake'), DH.money(q.stake));
 
     // The question panel
     var asking = ph === 'question' || ph === 'climb';
     show($('qpanel'), asking);
-    $('qpanel').className = 'dh-qpanel dh-rise' + (ph === 'climb' ? ' is-climb' : '');
-    $('timer').className = 'dh-timer' + (final ? ' dh-timer--final dh-timer--tick-' + beat : (st.time <= 10 && ph === 'question' ? ' dh-timer--urgent' : ''));
-    $('timeText').textContent = st.time + 's';
-    $('timer').setAttribute('aria-label', st.time + ' seconds left');
-    $('qCat').textContent = q.cat;
-    $('qStake').textContent = DH.money(q.stake);
-    $('qText').textContent = q.prompt;
-    $('ladder').setAttribute('aria-label', 'Payouts: ' + T.map(function (k) { return DH.cap(k) + ' ' + DH.money(DH.payout(q, k)); }).join(', '));
-    $('ladderHint').textContent = ph === 'climb' ? 'Checking rarity…' : 'Rarer answers pay more';
-    $('climbAmt').textContent = ph === 'climb' ? DH.money(Math.round(q.stake * st.climb / 100 / 50) * 50) : '';
-    $('climbAmt').className = 'dh-ladder__amt dh-num' + (ph === 'climb' ? ' is-on' : '');
-    $('ladderFill').style.clipPath = 'inset(0 ' + (100 - (ph === 'climb' ? st.climb : 0)).toFixed(2) + '% 0 0)';
+    cls($('qpanel'), 'dh-qpanel dh-rise' + (ph === 'climb' ? ' is-climb' : ''));
+    cls($('timer'), 'dh-timer' + (final ? ' dh-timer--final dh-timer--tick-' + beat : (st.time <= 10 && ph === 'question' ? ' dh-timer--urgent' : '')));
+    txt($('timeText'), st.time + 's');
+    attr($('timer'), 'aria-label', st.time + ' seconds left');
+    txt($('qStake'), DH.money(q.stake));
+    txt($('qText'), q.prompt);
+    attr($('ladder'), 'aria-label', 'Payouts: ' + T.map(function (k) { return DH.cap(k) + ' ' + DH.money(DH.payout(q, k)); }).join(', '));
+    txt($('ladderHint'), ph === 'climb' ? 'Checking rarity…' : 'Rarer answers pay more');
+    txt($('climbAmt'), ph === 'climb' ? DH.money(Math.round(q.stake * st.climb / 100 / 50) * 50) : '');
+    cls($('climbAmt'), 'dh-ladder__amt dh-num' + (ph === 'climb' ? ' is-on' : ''));
+    prop($('ladderFill'), 'clip-path', 'inset(0 ' + (100 - (ph === 'climb' ? st.climb : 0)).toFixed(1) + '% 0 0)');
     T.forEach(function (k, i) {
       var hit = ph === 'climb' && st.climb >= PCT[k] * 100 - 0.01, fin = hit && t === k;
-      ticks[i].className = 'dh-ladder__tick dh-t-' + k + (hit ? ' is-hit' : '');
-      labels[i].className = 'dh-ladder__lab dh-t-' + k + (hit ? ' is-hit' : '') + (fin ? ' is-final' : '');
-      labels[i].firstChild.textContent = DH.cap(k);
-      labels[i].lastChild.textContent = DH.short(DH.payout(q, k));
+      cls(ticks[i], 'dh-ladder__tick dh-t-' + k + (hit ? ' is-hit' : ''));
+      cls(labels[i], 'dh-ladder__lab dh-t-' + k + (hit ? ' is-hit' : '') + (fin ? ' is-final' : ''));
+      txt(labels[i].firstChild, DH.cap(k));
+      txt(labels[i].lastChild, DH.short(DH.payout(q, k)));
     });
     input.readOnly = ph === 'climb';
     $('lockBtn').disabled = ph === 'climb';
-    $('lockBtn').textContent = ph === 'climb' ? 'Locked in' : 'Lock in';
-    $('inputWrap').className = 'dh-input' + (st.missKind === 'miss' ? ' dh-input--miss' : '') + (st.suggest && ph === 'question' ? ' dh-input--fix' : '');
+    txt($('lockBtn'), ph === 'climb' ? 'Locked in' : 'Lock in');
+    cls($('inputWrap'), 'dh-input' + (st.missKind === 'miss' ? ' dh-input--miss' + (st.missN % 2 ? ' is-b' : '') : '') + (st.suggest && ph === 'question' ? ' dh-input--fix' : ''));
+    var tried = ph === 'question' ? (st.tried || []) : [], triedBox = $('tried'), triedKey = tried.join('\u0001');
+    show(triedBox, tried.length > 0);
+    if (triedBox.__key !== triedKey) {
+      triedBox.__key = triedKey; triedBox.textContent = '';
+      tried.forEach(function (g) { var c = document.createElement('span'); c.className = 'dh-tried__g'; c.textContent = g; triedBox.appendChild(c); });
+    }
     show($('fix'), !!st.suggest && ph === 'question');
-    if (st.suggest) { $('fixFrom').textContent = '“' + st.suggest.typed + '”'; $('fixTo').textContent = '“' + st.suggest.ans + '”'; }
-    $('msg').textContent = st.miss;
-    $('msg').className = 'dh-input__msg' + (st.missKind === 'miss' ? ' dh-input__msg--miss' : '');
+    if (st.suggest) { txt($('fixFrom'), '“' + st.suggest.typed + '”'); txt($('fixTo'), '“' + st.suggest.ans + '”'); }
+    txt($('msg'), st.miss);
+    cls($('msg'), 'dh-input__msg' + (st.missKind === 'miss' ? ' dh-input__msg--miss' : (st.missKind === 'soft' ? ' dh-input__msg--soft' : '')));
 
     // The reveal card
     show($('reward'), ph === 'reveal');
     if (t) {
-      $('reward').className = 'dh-reward dh-rise dh-t-' + t;
-      $('rBadge').textContent = DH.cap(t) + ' tier • ' + DH.PCT_TXT[t] + ' payout';
-      $('rAns').textContent = st.ans;
+      cls($('reward'), 'dh-reward dh-rise dh-t-' + t);
+      txt($('rBadge'), DH.cap(t) + ' tier • ' + DH.PCT_TXT[t] + ' payout');
+      txt($('rAns'), st.ans);
       show($('rCorrected'), !!st.typedAs);
-      $('rCorrected').textContent = 'Spelling corrected from “' + st.typedAs + '”';
-      $('rAmt').textContent = '+' + DH.money(DH.payout(q, t));
+      txt($('rCorrected'), 'Spelling corrected from “' + st.typedAs + '”');
+      txt($('rAmt'), '+' + DH.money(DH.payout(q, t)));
       show($('rTop'), t === 'kingpin');
       show($('rAlt'), t !== 'kingpin');
-      $('rNext').className = 'dh-btn ' + (t === 'kingpin' ? 'dh-btn--gold' : (t === 'elite' ? 'dh-btn--elite' : 'dh-btn--primary dh-btn--vents dh-btn--vents-gold'));
+      cls($('rNext'), 'dh-btn ' + (t === 'kingpin' ? 'dh-btn--gold' : (t === 'elite' ? 'dh-btn--elite' : 'dh-btn--primary dh-btn--vents dh-btn--vents-gold')));
     }
-    $('rNext').textContent = $('fNext').textContent = last ? 'View heist report →' : 'Next vault →';
-    $('rAltAns').textContent = $('fAltAns').textContent = DH.topAnswer(q);
-    $('rAltAmt').textContent = $('fAltAmt').textContent = DH.money(q.stake);
+    var nextLbl = last ? 'View heist report →' : 'Next vault →'; txt($('rNext'), nextLbl); txt($('fNext'), nextLbl);
+    txt($('rAltAns'), DH.topAnswer(q)); txt($('fAltAns'), DH.topAnswer(q));
+    txt($('rAltAmt'), DH.money(q.stake)); txt($('fAltAmt'), DH.money(q.stake));
 
     // The locked card
     show($('failCard'), ph === 'fail');
     var safe = $('fSafe');
-    if (haul > 0) { safe.textContent = 'Time’s up, but your '; var b = document.createElement('b'); b.textContent = DH.money(haul); safe.appendChild(b); safe.appendChild(document.createTextNode(' haul is safe.')); }
+    if (safe.__haul === haul) {} else if ((safe.__haul = haul) > 0) { safe.textContent = 'Time’s up, but your '; var b = document.createElement('b'); b.textContent = DH.money(haul); safe.appendChild(b); safe.appendChild(document.createTextNode(' haul is safe.')); }
     else safe.textContent = 'Time’s up.';
 
     // The heist report
     show($('report'), ph === 'report');
     if (ph === 'report') {
       var all = st.results, total = DH.haulOf(all), pot = DH.potOf(day), opened = DH.openedOf(all), best = DH.bestOf(all);
-      $('repTitle').textContent = opened ? 'Heist complete' : 'Heist busted';
-      $('repTitle').className = 'dh-report__eyebrow' + (opened ? '' : ' dh-report__eyebrow--bust');
-      $('repHaul').textContent = DH.money(total);
-      $('repPct').textContent = DH.pctOf(total, pot);
-      $('repMax').textContent = $('repMax2').textContent = DH.short(pot);
-      $('repMeter').setAttribute('aria-label', DH.pctOf(total, pot) + ' of the ' + DH.short(pot) + ' daily pot');
-      $('repFill').setAttribute('style', total > 0 ? 'width: ' + Math.min(100, total / pot * 100).toFixed(2) + '%' : 'display: none');
-      $('repOpened').textContent = opened + '/5';
-      $('repBest').textContent = best ? DH.cap(best) : '—';
-      $('repBest').className = best ? 'dh-chip dh-t-' + best : '';
-      $('repFast').textContent = DH.fastestOf(all);
-      var log = $('repLog'); log.textContent = '';
+      txt($('repTitle'), opened ? 'Heist complete' : 'Heist busted');
+      cls($('repTitle'), 'dh-report__eyebrow' + (opened ? '' : ' dh-report__eyebrow--bust'));
+      txt($('repHaul'), DH.money(total));
+      txt($('repPct'), DH.pctOf(total, pot));
+      txt($('repMax'), DH.short(pot)); txt($('repMax2'), DH.short(pot));
+      attr($('repMeter'), 'aria-label', DH.pctOf(total, pot) + ' of the ' + DH.short(pot) + ' daily pot');
+      attr($('repFill'), 'style', total > 0 ? 'width: ' + Math.min(100, total / pot * 100).toFixed(2) + '%' : 'display: none');
+      txt($('repOpened'), opened + '/5');
+      txt($('repBest'), best ? DH.cap(best) : '—');
+      cls($('repBest'), best ? 'dh-chip dh-t-' + best : '');
+      txt($('repFast'), DH.fastestOf(all));
+      var log = $('repLog'), logKey = JSON.stringify(all);
+      if (log.__key !== logKey) { log.__key = logKey; log.textContent = '';
       all.forEach(function (r, i) {
         var row = document.createElement('div'); row.className = 'dh-log__row dh-t-' + (r.tier || 'locked');
         [['dh-log__idx', '0' + (i + 1)], ['dh-log__ans', r.ans], ['dh-chip', r.tier ? DH.cap(r.tier) : 'Locked'],
@@ -511,9 +484,9 @@
           var sp = document.createElement('span'); sp.className = c[0]; sp.textContent = c[1]; row.appendChild(sp);
         });
         log.appendChild(row);
-      });
-      $('copyBtn').textContent = st.copied ? 'Copied ✓' : 'Copy daily result';
-      $('countdown').textContent = DH.untilMidnight();
+      }); }
+      txt($('copyBtn'), st.copied ? 'Copied ✓' : 'Copy daily result');
+      txt($('countdown'), DH.untilMidnight());
     }
   }
 
@@ -526,6 +499,7 @@
       settings[key] = !settings[key];
       save(SETTINGS_KEY, settings);
       if (key === 'buzz' && settings.buzz) buzz(20);   // a little buzz so you feel it's on
+      if (key === 'cb' && typeof rainColoursChanged === 'function') rainColoursChanged();   // re-tint the falling notes
       render();
     },
     history: function () { return load(HISTORY_KEY) || []; },
