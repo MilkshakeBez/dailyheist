@@ -75,3 +75,17 @@ button, input, a { touch-action: manipulation; }
 /* Menus and cards appear quickly: shorter entrances feel snappier */
 .dh-sheet, .dh-passsheet { animation-duration: 0.16s !important; }
 .dh-rise { animation-duration: 0.3s; }
+
+/* The timer ring: the design's two rules disagreed (one moved the ring 4px in, the next made it full size),
+   so the ring sat 4px down and to the right of the dial. Full size, no offset: centred. */
+.dh-qhead .dh-timer svg { inset: 0; }
+
+/* The vault wall: sized from the screen's height, it came out narrower than wide-ish screens
+   (e.g. iPhone Safari with its address bar), leaving a strip at each side. Now it's at least as wide as
+   the screen and grows taller to keep its shape. It stays pinned to the top, so the extra height goes into the
+   plain wall below the door and the door keeps its gap under the "Vault 02/05" label. */
+.dh-pane { container-type: size; }
+.dh-pane .dh-paint {
+  bottom: auto;
+  height: max(100cqh, calc(100cqw * 2336 / 1080));
+}
