@@ -1,0 +1,29 @@
+/* Additions for the real site. The design system itself lives in design/styles. */
+
+/* Anything marked hidden stays hidden, even if a design class sets display */
+[hidden] { display: none !important; }
+
+/* A wrapper that doesn't change the layout: its children sit in the column as if it wasn't there */
+.dh-group { display: contents; }
+
+html, body { margin: 0; height: 100%; background: #06090d; }
+a { color: #7fe7f2; }
+.up { text-transform: uppercase; }
+
+/* The prototype draws a 390 x 844 phone. On a real phone the frame fills the screen;
+   on a computer it stays phone-shaped in the middle of the window. */
+body { display: flex; justify-content: center; align-items: center; }
+.dh-device {
+  width: 100%; max-width: 440px;
+  height: 100vh; height: 100dvh; max-height: 932px;
+  padding: 10px;
+  padding-top: max(10px, env(safe-area-inset-top));
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  border-radius: 0;
+}
+@media (min-width: 441px) and (min-height: 760px) {
+  .dh-device { border-radius: 22px; padding: 14px; }
+}
+
+/* The menu and Heist Pass open in a later update */
+#passBtn, #menuBtn { cursor: default; }

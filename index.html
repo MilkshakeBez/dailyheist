@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#06090d">
+<title>Daily Heist</title>
+<meta name="description" content="A once-a-day heist quiz. Five vaults, 25 seconds each. The rarer your answer, the bigger the payout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+<!-- The design system, used straight from design/styles so there is only one copy -->
+<link rel="stylesheet" href="design/styles/tokens.css">
+<link rel="stylesheet" href="design/styles/bundle.css">
+<!-- Small additions for the real site (filling a phone screen) -->
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="dh-device" id="device">
+<div class="dh-preload" aria-hidden="true"><img src="assets/room-rookie.webp" alt=""><img src="assets/room-specialist.webp" alt=""><img src="assets/room-elite.webp" alt=""><img src="assets/room-kingpin.webp" alt=""></div>
+<div class="dh-screen">
+
+<!-- The scene behind everything: the vault room, the wall with the door, and the door video -->
+<div class="dh-world" id="world">
+<div class="dh-pane dh-pane--cur dh-scene" id="scene">
+<div class="dh-room" id="room" data-tier="rookie" data-mood="dim"><img class="dh-room--rookie" src="assets/room-rookie.webp" alt=""><img class="dh-room--specialist" src="assets/room-specialist.webp" alt=""><img class="dh-room--elite" src="assets/room-elite.webp" alt=""><img class="dh-room--kingpin" src="assets/room-kingpin.webp" alt=""><div class="dh-room__tint"></div></div>
+<div class="dh-paint" id="paint" style="--spill: var(--vault-light)"><div class="dh-paint__hole dh-paint__hole--room"></div><img src="assets/rig/door-wall.webp" alt=""><video class="dh-vid" id="vid" poster="assets/rig/door-poster.webp" preload="auto" muted playsinline disablepictureinpicture aria-hidden="true"><source src="assets/rig/door-vault.webm" type="video/webm"><source src="assets/rig/door-vault.mp4" type="video/mp4"></video><div class="dh-paint__spill"></div><div class="dh-rig__leak"></div><div class="dh-rig__seal" id="seal"></div><div class="dh-rig" id="rig" data-door="closed" data-wheel="locked"><div class="dh-rig__shake"><div class="dh-rig__slab"><img class="dh-rig__back" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 14px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 11px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 8px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 5px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 2px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__face" src="assets/rig/door-slab.webp" alt="Vault door"><div class="dh-rig__wheel"><img src="assets/rig/door-wheel.webp" alt=""></div></div></div></div></div>
+<div class="dh-paint__shade"></div>
+<div class="dh-alarm" id="alarm" hidden></div>
+</div>
+</div>
+
+<!-- The light and cash moment after Lock in -->
+<div class="dh-tease" id="tease" hidden><div class="dh-tease__bloom"></div><div class="dh-tease__beam"></div><div class="dh-tease__tag" id="teaseTag"><span class="dh-tease__eyebrow">Bypass accepted</span><span class="dh-tease__ans" id="teaseAns"></span></div></div>
+<div class="dh-fx" id="fx" role="img" hidden><div class="dh-fx__sheen" id="sheen" hidden></div><div id="fxBits"></div></div>
+<canvas class="dh-raincv" id="rain" aria-hidden="true"></canvas><img class="dh-rainimg" id="rainImg" src="assets/note-rain.webp" alt="" aria-hidden="true">
+<div class="dh-fx dh-fx--behind" id="linger" aria-hidden="true" hidden></div>
+<div class="dh-edgeglow" id="edge"></div>
+
+<!-- Top bar -->
+<div class="dh-hud"><span class="dh-hud__date" id="date"></span><div class="dh-hud__k" id="hudHaul" hidden>Session haul<span class="dh-hud__v dh-num" id="haul">£0</span></div></div>
+
+<div class="dh-body">
+<!-- Vault pips across the top (hidden in the lobby) -->
+<div class="dh-wtrack" id="track" hidden></div>
+
+<!-- Lobby -->
+<div id="lobbyHead" class="dh-group">
+<div style="display: flex; justify-content: center"><span class="dh-pill" style="color: var(--active)">5 vaults to break • 25 seconds each</span></div>
+<h1 class="display-xl up dh-title-steel" style="margin: 0; text-align: center; font-size: 50px; line-height: 50px">Daily Heist</h1>
+<p class="body" style="margin: 0; text-align: center; color: var(--ink); font-size: 14px; text-shadow: 0 1px 6px var(--vault-950)">The rarer your answer, the bigger the payout.</p>
+</div>
+
+<!-- Shown while the door opens -->
+<div id="doorHead" hidden>
+<div style="text-align: center; margin-top: 2px"><div class="label up dh-num" style="color: var(--gold-300); text-shadow: 0 1px 4px var(--vault-950)">Vault <span id="doorNum">01</span>/05 • Max <span id="doorStake"></span></div><div style="margin-top: 6px"><span class="dh-cat" id="doorCat"></span></div></div>
+</div>
+
+<div class="dh-spacer" id="spacer"></div>
+
+<div id="lobbyActions" class="dh-group">
+<button type="button" class="dh-btn dh-btn--primary dh-btn--vents" style="width: 100%; min-height: 58px" id="startBtn" disabled><span class="dh-btn__eyebrow">Enter the vault</span>Start heist →</button>
+<div class="dh-lobbyrow">
+<button type="button" class="dh-passbtn" id="passBtn" title="Coming in a later update">Heist Pass <span class="dh-passbtn__soon">Soon</span></button>
+<button type="button" class="dh-btn dh-btn--secondary" id="menuBtn" title="Coming in a later update"><span class="dh-burger" aria-hidden="true"></span>Menu</button>
+</div>
+</div>
+
+<div id="openingText" class="heading up" style="text-align: center; color: var(--active); text-shadow: 0 0 14px var(--active-glow), 0 2px 0 var(--vault-950)" hidden>Disengaging lock… get ready</div>
+
+<!-- The question -->
+<div class="dh-qpanel dh-rise" id="qpanel" hidden>
+<div class="dh-qhead">
+<div class="dh-timer" id="timer" role="timer" aria-live="off"><svg viewBox="0 0 68 68" aria-hidden="true"><circle class="dh-timer__track" cx="34" cy="34" r="30"></circle><circle class="dh-timer__arc dh-timer__arc--run" id="timerArc" cx="34" cy="34" r="30" stroke-dasharray="188.5"></circle></svg><span class="dh-timer__readout" id="timeText">25s</span></div>
+<div class="dh-qhead__money"><span class="dh-cat" id="qCat"></span><span class="dh-qhead__v dh-num" id="qStake"></span><span class="dh-qhead__k">Maximum vault value</span></div>
+</div>
+<p class="dh-qtext" id="qText"></p>
+<div class="dh-ladder" role="img" id="ladder">
+<div class="dh-ladder__top"><span class="dh-ladder__hint" id="ladderHint">Rarer answers pay more</span><span class="dh-ladder__amt dh-num" id="climbAmt"></span></div>
+<div class="dh-ladder__bar" id="ladderBar"><div class="dh-ladder__zones"></div><div class="dh-ladder__fill" id="ladderFill" style="clip-path: inset(0 100% 0 0)"></div></div>
+<div class="dh-ladder__labels" id="ladderLabels"></div>
+</div>
+<form class="dh-answer" id="answerForm" autocomplete="off">
+<label class="dh-sr" for="answer">Your answer</label>
+<div class="dh-input" id="inputWrap"><input id="answer" type="text" placeholder="Type your answer…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="submit" class="dh-btn dh-btn--primary" id="lockBtn">Lock in</button></div>
+</form>
+<div class="dh-fix" id="fix" role="status" hidden><div class="dh-fix__line"><span class="dh-fix__from" id="fixFrom"></span><span class="dh-fix__arrow" aria-hidden="true">→</span><span class="dh-fix__to" id="fixTo"></span></div><div class="dh-fix__hint">lock in again to confirm · or edit</div></div>
+<div class="dh-input__msg" id="msg" aria-live="polite"></div>
+</div>
+
+<!-- Reveal card -->
+<div class="dh-reward dh-rise" id="reward" style="padding: 12px 14px 14px" hidden>
+<span class="dh-reward__badge" id="rBadge"></span>
+<div class="dh-reward__ans" id="rAns"></div>
+<div class="dh-corrected" id="rCorrected" hidden></div>
+<div class="dh-reward__amt dh-num" id="rAmt" style="font-size: 48px; line-height: 52px; white-space: nowrap"></div>
+<div class="body" id="rTop" style="margin-top: 6px; color: var(--ink)" hidden>Mastermind pick. Nobody tops that.</div>
+<button type="button" class="dh-btn" id="rNext" style="width: 100%; margin-top: 12px">Next vault →</button>
+<div class="dh-alt" id="rAlt"><div><div class="dh-alt__k">Full payout answer</div><div class="dh-alt__v" id="rAltAns"></div></div><div class="dh-alt__amt" id="rAltAmt"></div></div>
+</div>
+
+<!-- Locked card (the clock ran out) -->
+<div class="dh-card dh-glass dh-rise" id="failCard" style="text-align: center; border-color: var(--danger); box-shadow: 0 0 0 3px var(--vault-950), 0 0 30px var(--danger-glow)" hidden>
+<div class="display-xl up dh-title-danger">Vault locked</div>
+<div class="dh-num" style="font-size: 30px; line-height: 34px; font-weight: 700; color: var(--ink-muted)">£0</div>
+<div class="dh-safe" id="fSafe">Time’s up.</div>
+<button type="button" class="dh-btn dh-btn--primary dh-btn--vents dh-btn--vents-gold" id="fNext" style="width: 100%; margin-top: 12px">Next vault →</button>
+<div class="dh-alt"><div><div class="dh-alt__k">Full payout answer</div><div class="dh-alt__v" id="fAltAns"></div></div><div class="dh-alt__amt" id="fAltAmt"></div></div>
+</div>
+
+<!-- Shown if the questions can't be loaded -->
+<div class="dh-card dh-glass" id="loadError" style="text-align: center" hidden>
+<div class="heading up">Today’s heist is being prepared</div>
+<p class="body" style="color: var(--ink-muted)">Check back in a moment.</p>
+</div>
+</div>
+
+<div class="dh-footbar" id="foot"></div>
+</div>
+</div>
+
+<script src="js/logic.js"></script>
+<script src="js/rain.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
