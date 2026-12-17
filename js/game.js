@@ -392,8 +392,6 @@
     txt($('startEyebrow'), resuming ? 'Vault 0' + (st.v + 1) + ' of 05' : 'Enter the vault');
     txt($('startLabel'), resuming ? 'Continue heist →' : 'Start heist →');
     show($('doorHead'), ph === 'door' || ph === 'opening');
-    show($('openingText'), ph === 'opening' || ph === 'zoom');
-    txt($('openingText'), st.quick ? 'Vault 0' + (st.v + 1) + ' • get ready' : 'Disengaging lock… get ready');
     cls($('spacer'), 'dh-spacer' + (ph === 'question' || ph === 'climb' || ph === 'report' ? ' is-off' : ''));
     cls(bodyEl, 'dh-body' + (ph === 'report' ? ' is-report' : ''));
     show($('loadError'), ph === 'error');

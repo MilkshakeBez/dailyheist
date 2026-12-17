@@ -14,6 +14,7 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 
 ## Screens
 - **Lobby:** title, "5 vaults to break · 25 seconds each", the vault door, Start Heist, then a row with **Heist Pass** (left) and **Menu** (right). Footer: today's pot.
+- **Door opening:** no text over the door while it opens ("Disengaging lock… get ready" was removed); just the vault number and its maximum value above it.
 - **Question screen:** focused on the question, the timer and the value: the stake, labelled **"Maximum vault value"**. **No category tag** (it was removed: it appeared before the door finished opening and added nothing). No "vaults left" counter. The panel is solid tinted glass, not a live blur (a live blur over the falling notes was too slow on phones).
 - **Wrong guesses:** the box shakes every time, a clear message says the answer isn't a match (or was already tried), and the answers tried so far are listed under the box, crossed out. The message stays while the player types.
 - **After Lock in:** a rarity bar climbs through Rookie → Specialist → Elite → Kingpin and stops at the answer's tier. The counter climbs to the payout. Then the vault opens, the light flickers in the tier colour and the cash moment plays.
