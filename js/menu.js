@@ -31,6 +31,7 @@
   }
 
   $('menuBtn').addEventListener('click', function () { openMenu('root'); });
+  $('hudMenu').addEventListener('click', function () { openMenu('root'); });
   $('menuClose').addEventListener('click', closeAll);
   $('menuBack').addEventListener('click', function () { openMenu('root'); });
   $('goDaily').addEventListener('click', closeAll);

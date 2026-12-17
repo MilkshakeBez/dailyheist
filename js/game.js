@@ -402,6 +402,7 @@
     // Top bar and footer
     $('date').textContent = today;
     show($('hudHaul'), (!lobbyish || resuming) && ph !== 'report');
+    show($('hudMenu'), ph === 'report');   // the menu stays reachable after today's heist
     $('haul').textContent = DH.money(haul);
     $('foot').textContent = lobbyish ? 'Today’s pot: ' + DH.money(day ? DH.potOf(day) : 1000000)
       : (ph === 'report' ? 'Daily heist • ' + today : 'Vault stake ' + DH.money(q.stake) + ' • Haul ' + DH.money(haul));
