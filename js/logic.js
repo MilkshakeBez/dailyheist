@@ -10,7 +10,8 @@ var DH = (function () {
   var PCT_TXT = { rookie: '10%', specialist: '35%', elite: '70%', kingpin: '100%' };
   // How long each part of the reveal takes, in milliseconds (rarer answers get a longer show)
   var CLIMB_MS = { rookie: 800, specialist: 1300, elite: 1800, kingpin: 2400 };
-  var TEASE_MS = { rookie: 600, specialist: 650, elite: 750, kingpin: 900 };
+  // The short beat between the bar stopping and the cash pouring (the room lights in the tier colour)
+  var TEASE_MS = { rookie: 300, specialist: 300, elite: 350, kingpin: 400 };
   var CASH_MS = { rookie: 1300, specialist: 1600, elite: 1900, kingpin: 2300 };
   var GLOW_I = { rookie: 0.55, specialist: 0.75, elite: 0.95, kingpin: 1 };
   var VAULT_SECONDS = 25;

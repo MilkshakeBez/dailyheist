@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#06090d">
 <title>Daily Heist</title>
 <meta name="description" content="A once-a-day heist quiz. Five vaults, 25 seconds each. The rarer your answer, the bigger the payout.">
+<link rel="preload" as="image" href="assets/rig/door-poster.webp">
+<link rel="preload" as="image" href="assets/rig/door-wall.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
@@ -24,15 +26,13 @@
 <div class="dh-world" id="world">
 <div class="dh-pane dh-pane--cur dh-scene" id="scene">
 <div class="dh-room" id="room" data-tier="rookie" data-mood="dim"><img class="dh-room--rookie" src="assets/room-rookie.webp" alt=""><img class="dh-room--specialist" src="assets/room-specialist.webp" alt=""><img class="dh-room--elite" src="assets/room-elite.webp" alt=""><img class="dh-room--kingpin" src="assets/room-kingpin.webp" alt=""><div class="dh-room__tint"></div></div>
-<div class="dh-paint" id="paint" style="--spill: var(--vault-light)"><div class="dh-paint__hole dh-paint__hole--room"></div><img src="assets/rig/door-wall.webp" alt=""><video class="dh-vid" id="vid" poster="assets/rig/door-poster.webp" preload="auto" muted playsinline disablepictureinpicture aria-hidden="true"><source src="assets/rig/door-vault.webm" type="video/webm"><source src="assets/rig/door-vault.mp4" type="video/mp4"></video><div class="dh-paint__spill"></div><div class="dh-rig__leak"></div><div class="dh-rig__seal" id="seal"></div><div class="dh-rig" id="rig" data-door="closed" data-wheel="locked"><div class="dh-rig__shake"><div class="dh-rig__slab"><img class="dh-rig__back" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 14px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 11px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 8px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 5px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 2px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__face" src="assets/rig/door-slab.webp" alt="Vault door"><div class="dh-rig__wheel"><img src="assets/rig/door-wheel.webp" alt=""></div></div></div></div></div>
+<div class="dh-paint" id="paint" style="--spill: var(--vault-light)"><div class="dh-paint__hole dh-paint__hole--room"></div><img src="assets/rig/door-wall.webp" alt=""><img class="dh-vidposter dh-vidposter--cur" src="assets/rig/door-poster.webp" alt=""><video class="dh-vid" id="vid" poster="assets/rig/door-poster.webp" preload="auto" muted playsinline disablepictureinpicture aria-hidden="true"><source src="assets/rig/door-vault.webm" type="video/webm"><source src="assets/rig/door-vault.mp4" type="video/mp4"></video><div class="dh-paint__spill"></div><div class="dh-rig__leak"></div><div class="dh-rig__seal" id="seal"></div><div class="dh-rig" id="rig" data-door="closed" data-wheel="locked"><div class="dh-rig__shake"><div class="dh-rig__slab"><img class="dh-rig__back" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 14px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 11px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 8px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 5px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__edge" style="--z: 2px" src="assets/rig/door-slab.webp" alt=""><img class="dh-rig__face" src="assets/rig/door-slab.webp" alt="Vault door"><div class="dh-rig__wheel"><img src="assets/rig/door-wheel.webp" alt=""></div></div></div></div></div>
 <div class="dh-paint__shade"></div>
 <div class="dh-alarm" id="alarm" hidden></div>
 </div>
 <div class="dh-pane dh-pane--next"><div class="dh-paint"><img src="assets/door-closed.webp" alt=""><img class="dh-vidposter" src="assets/rig/door-poster.webp" alt=""></div><div class="dh-paint__shade"></div></div>
 </div>
 
-<!-- The light and cash moment after Lock in -->
-<div class="dh-tease" id="tease" hidden><div class="dh-tease__bloom"></div><div class="dh-tease__beam"></div><div class="dh-tease__tag" id="teaseTag"><span class="dh-tease__eyebrow">Bypass accepted</span><span class="dh-tease__ans" id="teaseAns"></span></div></div>
 <canvas class="dh-raincv" id="rain" aria-hidden="true"></canvas><img class="dh-rainimg" id="rainImg" src="assets/note-rain.webp" alt="" aria-hidden="true">
 <div class="dh-edgeglow" id="edge"></div>
 
