@@ -115,12 +115,67 @@ var DH = (function () {
     return Math.max(0, VAULT_SECONDS - Math.floor((now - qStart) / 1000));
   }
 
+  // ---------- The heist report ----------
+  // `results` has one entry per finished vault: { tier (null if locked), ans, pay, secs }
+
+  // The day's pot: every vault's stake added up (£1M)
+  function potOf(day) { return day.reduce(function (a, q) { return a + q.stake; }, 0); }
+  function haulOf(results) { return results.reduce(function (a, r) { return a + r.pay; }, 0); }
+
+  // % of the daily pot: one decimal under 10%, whole numbers above; 100% only if every vault was Kingpin
+  function pctOf(haul, pot) {
+    var p = haul / pot * 100;
+    if (p <= 0) return '0%';
+    if (p < 10) return (Math.round(p * 10) / 10).toString() + '%';
+    if (p < 100) return Math.min(99, Math.round(p)) + '%';
+    return '100%';
+  }
+
+  // The quickest lock-in, e.g. "4.2s" (a dash if nothing was opened)
+  function fastestOf(results) {
+    var t = results.filter(function (r) { return r.tier && r.secs; }).map(function (r) { return r.secs; });
+    return t.length ? Math.min.apply(null, t).toFixed(1) + 's' : '—';
+  }
+
+  // The rarest tier reached, e.g. "elite" (null if nothing was opened)
+  function bestOf(results) {
+    var top = -1;
+    results.forEach(function (r) { if (r.tier) top = Math.max(top, TIERS.indexOf(r.tier)); });
+    return top < 0 ? null : TIERS[top];
+  }
+
+  function openedOf(results) { return results.filter(function (r) { return r.tier; }).length; }
+
+  // The text copied by "Copy daily result"
+  var EMOJI = { rookie: '🟦', specialist: '🟩', elite: '🟪', kingpin: '🟨' };
+  var SHARE_URL = 'milkshakebez.github.io/dailyheist';
+  function shareText(results, pot, date, withLink) {
+    var haul = haulOf(results), best = bestOf(results), fast = fastestOf(results);
+    return 'Daily Heist · ' + date + '\n' +
+      results.map(function (r) { return r.tier ? EMOJI[r.tier] : '🟥'; }).join('') + '\n' +
+      money(haul) + ' · ' + pctOf(haul, pot) + ' of the daily pot\n' +
+      openedOf(results) + '/5 vaults · Best: ' + (best ? cap(best) : 'None') + (fast !== '—' ? ' · Fastest ' + fast : '') +
+      (withLink ? '\n' + SHARE_URL : '');
+  }
+
+  // Time left until midnight in the UK, as HH:MM:SS
+  function untilMidnight(now) {
+    var p = {};
+    new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' })
+      .formatToParts(now || new Date()).forEach(function (x) { p[x.type] = +x.value; });
+    var left = 86400 - (p.hour * 3600 + p.minute * 60 + p.second);
+    function two(v) { return (v < 10 ? '0' : '') + v; }
+    return two(Math.floor(left / 3600)) + ':' + two(Math.floor(left % 3600 / 60)) + ':' + two(left % 60);
+  }
+
   return {
     TIERS: TIERS, PCT: PCT, PCT_TXT: PCT_TXT, CLIMB_MS: CLIMB_MS, TEASE_MS: TEASE_MS, CASH_MS: CASH_MS,
     GLOW_I: GLOW_I, VAULT_SECONDS: VAULT_SECONDS,
     cap: cap, money: money, short: short, ukDate: ukDate, norm: norm, formsOf: formsOf,
     matchAns: matchAns, nearAns: nearAns, editDist: editDist, allowed: allowed,
-    topAnswer: topAnswer, payout: payout, secondsLeft: secondsLeft
+    topAnswer: topAnswer, payout: payout, secondsLeft: secondsLeft,
+    potOf: potOf, haulOf: haulOf, pctOf: pctOf, fastestOf: fastestOf, bestOf: bestOf, openedOf: openedOf,
+    shareText: shareText, untilMidnight: untilMidnight
   };
 })();
 
