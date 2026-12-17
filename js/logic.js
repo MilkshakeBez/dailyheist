@@ -147,16 +147,17 @@ var DH = (function () {
 
   function openedOf(results) { return results.filter(function (r) { return r.tier; }).length; }
 
-  // The text copied by "Copy daily result"
-  var EMOJI = { rookie: '🟦', specialist: '🟩', elite: '🟪', kingpin: '🟨' };
-  var SHARE_URL = 'milkshakebez.github.io/dailyheist';
-  function shareText(results, pot, date, withLink) {
-    var haul = haulOf(results), best = bestOf(results), fast = fastestOf(results);
+  // The text copied by "Copy daily result". One icon per vault, readable without a legend:
+  // 💵 Rookie, 💰 Specialist, 💎 Elite, 👑 Kingpin, 🚨 locked. No answers, so nothing is spoiled.
+  var EMOJI = { rookie: '💵', specialist: '💰', elite: '💎', kingpin: '👑' };
+  var SHARE_URL = 'https://milkshakebez.github.io/dailyheist/';
+  function shareText(results, pot, date, withLink, streak) {
+    var haul = haulOf(results), days = streak || 0;
     return 'Daily Heist · ' + date + '\n' +
-      results.map(function (r) { return r.tier ? EMOJI[r.tier] : '🟥'; }).join('') + '\n' +
-      money(haul) + ' · ' + pctOf(haul, pot) + ' of the daily pot\n' +
-      openedOf(results) + '/5 vaults · Best: ' + (best ? cap(best) : 'None') + (fast !== '—' ? ' · Fastest ' + fast : '') +
-      (withLink ? '\n' + SHARE_URL : '');
+      results.map(function (r) { return r.tier ? EMOJI[r.tier] : '🚨'; }).join('') + '\n' +
+      '💰 ' + money(haul) + ' (' + pctOf(haul, pot) + ' of the pot)\n' +
+      '🔥 Streak: ' + days + (days === 1 ? ' day' : ' days') +
+      (withLink ? '\nThe vault’s open. Get in 👇\n' + SHARE_URL : '');
   }
 
   // Time left until midnight in the UK, as HH:MM:SS
