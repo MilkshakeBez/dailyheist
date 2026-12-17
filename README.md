@@ -17,6 +17,7 @@ Will be hosted at `milkshakebez.github.io/dailyheist`.
 - `css/site.css`: small additions to the design system (which is used straight from `design/styles`)
 - `js/logic.js`: the rules (tiers, payouts, answer matching, spelling help)
 - `js/game.js`: the screens, the timer and today’s saved progress
+- `js/menu.js`: the menu, My Heist History, Settings and the Heist Pass card
 - `js/rain.js`: the falling notes (from `design/reference/rain-engine.js`)
 - `data/sample-day.json`: the sample questions the game loads for now
 - `tests/`: automatic checks for the rules. Run them with `node --test`.

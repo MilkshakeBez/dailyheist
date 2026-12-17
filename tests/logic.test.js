@@ -95,3 +95,16 @@ test('countdown to UK midnight', () => {
   assert.strictEqual(DH.untilMidnight(new Date('2026-12-16T01:26:16Z')), '22:33:44');
   assert.strictEqual(DH.untilMidnight(new Date('2026-07-01T22:00:00Z')), '01:00:00'); // 23:00 in summer time
 });
+
+test('streaks count heists on consecutive days', () => {
+  const h = d => d.map(date => ({ date }));
+  // 9 days in a row earlier, then a gap, then 4 days up to yesterday
+  const long = ['01/12/2026','02/12/2026','03/12/2026','04/12/2026','05/12/2026','06/12/2026','07/12/2026','08/12/2026','09/12/2026'];
+  const recent = ['13/12/2026','14/12/2026','15/12/2026','16/12/2026'];
+  assert.deepStrictEqual(DH.streaks(h(long.concat(recent)), '17/12/2026'), { current: 4, best: 9 }); // today not played yet: still alive
+  assert.deepStrictEqual(DH.streaks(h(long.concat(recent, ['17/12/2026'])), '17/12/2026'), { current: 5, best: 9 });
+  assert.deepStrictEqual(DH.streaks(h(recent), '19/12/2026'), { current: 0, best: 4 }); // missed a day: broken
+  assert.deepStrictEqual(DH.streaks([], '17/12/2026'), { current: 0, best: 0 });
+  // across a month and a year end
+  assert.deepStrictEqual(DH.streaks(h(['30/12/2026', '31/12/2026', '01/01/2027']), '01/01/2027'), { current: 3, best: 3 });
+});

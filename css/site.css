@@ -24,6 +24,3 @@ body { display: flex; justify-content: center; align-items: center; }
 @media (min-width: 441px) and (min-height: 760px) {
   .dh-device { border-radius: 22px; padding: 14px; }
 }
-
-/* The menu and Heist Pass open in a later update */
-#passBtn, #menuBtn { cursor: default; }

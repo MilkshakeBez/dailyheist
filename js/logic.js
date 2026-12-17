@@ -168,7 +168,32 @@ var DH = (function () {
     return two(Math.floor(left / 3600)) + ':' + two(Math.floor(left % 3600 / 60)) + ':' + two(left % 60);
   }
 
+  // ---------- My Heist History ----------
+  // A date written DD/MM/YYYY as a day number, so days can be counted (01/01/1970 = 0)
+  function dayNum(ddmmyyyy) {
+    var p = String(ddmmyyyy).split('/');
+    return Math.round(Date.UTC(+p[2], +p[1] - 1, +p[0]) / 86400000);
+  }
+
+  // Streaks count heists on consecutive days.
+  // The current streak is still alive if the last heist was today or yesterday (today's may not be played yet).
+  function streaks(history, today) {
+    var days = history.map(function (h) { return dayNum(h.date); })
+      .filter(function (d, i, a) { return a.indexOf(d) === i; })
+      .sort(function (a, b) { return a - b; });
+    var best = 0, run = 0;
+    days.forEach(function (d, i) { run = i && d === days[i - 1] + 1 ? run + 1 : 1; best = Math.max(best, run); });
+    var last = days[days.length - 1], current = 0;
+    if (days.length && dayNum(today) - last <= 1) current = run;
+    return { current: current, best: best };
+  }
+
+  // Crew badges, earned by reaching a streak of that many days
+  var BADGES = [[1, 'Lookout', 'rookie'], [3, 'Getaway Driver', 'rookie'], [7, 'Safebreaker', 'specialist'], [14, 'Inside Man', 'specialist'],
+    [30, 'Mastermind', 'elite'], [60, 'Ghost', 'elite'], [100, 'Kingpin of Kingpins', 'kingpin'], [365, 'Legend', 'kingpin']];
+
   return {
+    dayNum: dayNum, streaks: streaks, BADGES: BADGES,
     TIERS: TIERS, PCT: PCT, PCT_TXT: PCT_TXT, CLIMB_MS: CLIMB_MS, TEASE_MS: TEASE_MS, CASH_MS: CASH_MS,
     GLOW_I: GLOW_I, VAULT_SECONDS: VAULT_SECONDS,
     cap: cap, money: money, short: short, ukDate: ukDate, norm: norm, formsOf: formsOf,

@@ -516,6 +516,22 @@
     }
   }
 
+  // ---------- What the menu (js/menu.js) is allowed to use ----------
+  window.DHApp = {
+    today: today,
+    settings: function () { return settings; },
+    // Flip a setting on or off, save it, and redraw the game with it
+    toggle: function (key) {
+      settings[key] = !settings[key];
+      save(SETTINGS_KEY, settings);
+      if (key === 'buzz' && settings.buzz) buzz(20);   // a little buzz so you feel it's on
+      render();
+    },
+    history: function () { return load(HISTORY_KEY) || []; },
+    done: function () { var s = load(TODAY_KEY); return !!(s && s.date === today && day && (s.results || []).length >= day.length); },
+    load: load, save: save
+  };
+
   // ---------- Start up: load the questions, then resume a running vault if there is one ----------
   render();
   fetch(DAY_URL, { cache: 'no-cache' })
