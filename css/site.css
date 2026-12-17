@@ -25,5 +25,6 @@ body { display: flex; justify-content: center; align-items: center; }
   .dh-device { border-radius: 22px; padding: 14px; }
 }
 
-/* The menu and Heist Pass open in a later update */
-#passBtn, #menuBtn { cursor: default; }
+/* The small Menu button in the top bar of the heist report */
+.dh-hudmenu { min-height: 34px; padding: 4px 12px; font-size: 13px; }
+.dh-hudmenu .dh-burger { width: 14px; margin-right: 6px; }

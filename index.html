@@ -39,7 +39,7 @@
 <div class="dh-edgeglow" id="edge"></div>
 
 <!-- Top bar -->
-<div class="dh-hud"><span class="dh-hud__date" id="date"></span><div class="dh-hud__k" id="hudHaul" hidden>Session haul<span class="dh-hud__v dh-num" id="haul">£0</span></div></div>
+<div class="dh-hud"><span class="dh-hud__date" id="date"></span><div class="dh-hud__k" id="hudHaul" hidden>Session haul<span class="dh-hud__v dh-num" id="haul">£0</span></div><button type="button" class="dh-btn dh-btn--secondary dh-hudmenu" id="hudMenu" aria-haspopup="dialog" hidden><span class="dh-burger" aria-hidden="true"></span>Menu</button></div>
 
 <div class="dh-body">
 <!-- Vault pips across the top (hidden in the lobby) -->
@@ -62,8 +62,8 @@
 <div id="lobbyActions" class="dh-group">
 <button type="button" class="dh-btn dh-btn--primary dh-btn--vents" style="width: 100%; min-height: 58px" id="startBtn" disabled><span class="dh-btn__eyebrow" id="startEyebrow">Enter the vault</span><span id="startLabel">Start heist →</span></button>
 <div class="dh-lobbyrow">
-<button type="button" class="dh-passbtn" id="passBtn" title="Coming in a later update">Heist Pass <span class="dh-passbtn__soon">Soon</span></button>
-<button type="button" class="dh-btn dh-btn--secondary" id="menuBtn" title="Coming in a later update"><span class="dh-burger" aria-hidden="true"></span>Menu</button>
+<button type="button" class="dh-passbtn" id="passBtn" aria-haspopup="dialog">Heist Pass <span class="dh-passbtn__soon">Soon</span></button>
+<button type="button" class="dh-btn dh-btn--secondary" id="menuBtn" aria-haspopup="dialog"><span class="dh-burger" aria-hidden="true"></span>Menu</button>
 </div>
 </div>
 
@@ -136,6 +136,53 @@
 </div>
 </div>
 
+<!-- The menu: a sheet that covers the screen -->
+<div class="dh-sheet" id="menu" role="dialog" aria-modal="true" aria-labelledby="menuTitle" hidden>
+<div class="dh-sheet__head"><div><div class="dh-sheet__eyebrow">Daily Heist</div><h2 class="dh-sheet__title" id="menuTitle">Menu</h2></div><button type="button" class="dh-sheet__x" id="menuClose" aria-label="Close menu">✕</button></div>
+<button type="button" class="dh-sheet__back" id="menuBack" hidden>← Back to menu</button>
+<div class="dh-sheet__body">
+
+<div id="pgRoot">
+<button type="button" class="dh-menuitem dh-menuitem--daily" id="goDaily"><span class="dh-menuitem__ico"><div class="dh-mv" aria-hidden="true"><div class="dh-mv__inside"></div><div class="dh-mv__alarm"></div><img class="dh-mv__ring" src="assets/rig/mini-ring.webp" alt=""><div class="dh-mv__door"><img src="assets/rig/mini-door.webp" alt=""><img class="dh-mv__wheel" src="assets/rig/mini-wheel.webp" alt=""></div></div></span><span><span class="dh-menuitem__t">Daily Heist</span><span class="dh-menuitem__s" id="dailySub"></span></span><span class="dh-menuitem__go">→</span></button>
+<button type="button" class="dh-menuitem" id="goHistory"><span class="dh-menuitem__ico dh-menuitem__ico--glyph" aria-hidden="true">≡</span><span><span class="dh-menuitem__t">My Heist History</span><span class="dh-menuitem__s">Streaks, past heists and crew badges</span></span><span class="dh-menuitem__go">→</span></button>
+<button type="button" class="dh-menuitem" id="goMob" hidden><span class="dh-menuitem__ico dh-menuitem__ico--glyph" aria-hidden="true">☺</span><span><span class="dh-menuitem__t">Friendly Mob</span><span class="dh-menuitem__s">Add friends and compare today’s hauls</span></span><span class="dh-menuitem__go">→</span></button>
+<button type="button" class="dh-menuitem" id="goSettings"><span class="dh-menuitem__ico dh-menuitem__ico--glyph" aria-hidden="true">⚙</span><span><span class="dh-menuitem__t">Settings</span><span class="dh-menuitem__s">Motion, colours, answers and sharing</span></span><span class="dh-menuitem__go">→</span></button>
+</div>
+
+<div id="pgHistory" hidden>
+<div class="dh-sec">On this device</div>
+<div class="dh-statgrid">
+<div class="dh-stat"><div class="dh-stat__k">Current streak</div><div class="dh-stat__v"><span id="hCur"></span><small>days</small></div></div>
+<div class="dh-stat"><div class="dh-stat__k">Best streak</div><div class="dh-stat__v"><span id="hBest"></span><small>days</small></div></div>
+<div class="dh-stat"><div class="dh-stat__k">Heists played</div><div class="dh-stat__v" id="hPlayed"></div></div>
+<div class="dh-stat"><div class="dh-stat__k">Best haul</div><div class="dh-stat__v"><span id="hBestHaul"></span><small id="hBestPct"></small></div></div>
+</div>
+<p class="dh-note">Streaks count heists on consecutive days. Each new heist starts at midnight UK time.</p>
+<div class="dh-sec">Recent heists</div>
+<div id="hRows"></div>
+<div class="dh-sec">Crew badges</div>
+<div class="dh-badges" id="badges"></div>
+</div>
+
+<div id="pgSettings" hidden>
+<div id="settingsList"></div>
+<p class="dh-note">Settings are saved on this device.</p>
+</div>
+
+</div>
+</div>
+
+<!-- Heist Pass: coming soon -->
+<div class="dh-passsheet" id="pass" role="dialog" aria-modal="true" aria-label="Heist Pass" hidden>
+<div class="dh-locked"><div class="dh-tape dh-tape--top"></div><div class="dh-tape dh-tape--bottom"></div>
+<span class="dh-locked__badge">Coming soon</span>
+<div class="dh-locked__title">Heist Pass</div>
+<div class="dh-locked__body">Bonus vaults, themed heists and crew perks are being planned. The daily heist stays free.</div>
+<div class="dh-passsheet__ok">Thanks, your interest is noted.</div>
+<button type="button" class="dh-btn dh-btn--secondary" id="passClose">Back to the vault</button>
+</div>
+</div>
+
 <div class="dh-footbar" id="foot"></div>
 </div>
 </div>
@@ -143,5 +190,6 @@
 <script src="js/logic.js"></script>
 <script src="js/rain.js"></script>
 <script src="js/game.js"></script>
+<script src="js/menu.js"></script>
 </body>
 </html>
