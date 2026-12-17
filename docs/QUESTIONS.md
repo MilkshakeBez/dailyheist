@@ -30,9 +30,18 @@ One file per day, e.g. `days/2026-12-17.json`, in the same shape as `design/refe
 
 The first answer in each tier is the example used in testing. The full-payout answer shown on the reveal card is a well-known Kingpin answer.
 
-## The nightly job (GitHub Action)
-- Runs every night and writes the next day's file.
+## Keeping upcoming questions secret
+The game repo (`MilkshakeBez/dailyheist`) is **public**, so anything in it can be read by anyone. Today's answers have to reach the player's phone anyway, so they can't be fully hidden; that's normal for daily games. What must stay hidden is **the days ahead**.
+
+- **Question bank:** a separate **private** repo (for example `MilkshakeBez/dailyheist-bank`) holds the upcoming days and the pipeline that builds them.
+- **Publishing:** a scheduled GitHub Action copies the next day's file into this repo's `days/` folder **in the evening before** (around 22:00 UK). Scheduled GitHub Actions can start late, so leave plenty of margin before midnight; the cost is that tomorrow's file is readable for an hour or two by anyone who goes digging, which is acceptable.
+- **Access:** the publishing job needs a read-only token for the private bank repo, stored as a GitHub Actions secret. Never put the token in a file.
+- **Safety net:** if publishing fails, the game shows a friendly "Today's heist is being prepared" screen rather than an old day, and the owner gets a notification (a failed Action emails the repo owner by default).
+- Only sample or past questions may ever appear in this public repo, including in tests.
+
+## The nightly job (in the private bank repo)
+- Runs every night and builds the next day's file.
 - **Geography, History, Wildcard, Sports:** picked from a bank of question templates with answer lists from Wikidata. Keep **about 7 days ready** as a safety net (if Wikipedia or the job fails, or the owner wants to review first). There's no need to bank 30 days.
 - **Trending:** can't be banked. Built the night before from Google Trends (the Trends API alpha needs an application; until then, a manual pick or another source). If nothing suitable is trending, use an evergreen backup question.
-- If the job fails, the game uses the next banked day so there's always a heist.
+- If building fails, the publishing job uses the next banked day so there's always a heist.
 - Avoid divisive or upsetting topics for Trending (politics, tragedies, crime).

@@ -38,5 +38,7 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 
 ## Data and hosting
 - No backend in v1. Progress saved on the device.
-- GitHub Pages hosting, GoatCounter analytics.
+- GitHub Pages hosting from a **public** repo (free), GoatCounter analytics.
+- Upcoming questions stay in a separate **private** bank repo; only each next day is copied into the public repo, the evening before (see `docs/QUESTIONS.md`).
+- When the Heist Pass takes payments, move hosting off GitHub Pages (it isn't meant for commercial sites) to a host such as Netlify or Cloudflare Pages.
 - **Supabase** comes later (see `docs/CHECKLIST.md` for the target). It brings back Standing ("Top X%") and Friendly Mob (daily and monthly views).
