@@ -13,7 +13,7 @@
   var SB_KEY = 'sb_publishable_kYUFCZDvDZVNxMvZP-3AMg_rXSC7vcI';
   var DEVICE_KEY = 'dh-device';   // a random id for this device, so each device counts once a day
   var SENT_KEY = 'dh-sent';       // the last day this device's score was sent
-  var MIN_PLAYERS = 5;            // below this, the average isn't shown ("Not enough criminals yet")
+  var MIN_PLAYERS = 5;            // below this, the comparison isn't shown at all
 
   function load(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } }
   function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
