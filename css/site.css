@@ -107,11 +107,11 @@ body { position: fixed; inset: 0; }
 .dh-avgcap { margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--ink, #e9ecef); opacity: .85; }
 .dh-avgcap b { color: var(--gold-300, #f5c542); }
 
-/* "Next job" card for Daily Pin at the bottom of the report, and the menu link */
+/* "Next job" card for Daily Lock Pin at the bottom of the report, and the menu link */
 a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-menuitem__ico svg { display: block; margin: auto; }
 /* Next job card: a split, 75 degree seam. Left (about 20%): Daily Heist gold on black with NEXT / JOB.
-   Right: Daily Pin's own branding (Coffee Blue blueprint grid, Oat Cream type, Tangerine arrow), with its name.
+   Right: Daily Lock Pin's own branding (Coffee Blue blueprint grid, Oat Cream type, Tangerine arrow), with its name.
    The seam sits at a fixed 76px along the bottom and leans 28px right, so NEXT / JOB fits on any phone. */
 .dh-nextjob { position: relative; display: block; height: 104px; margin-top: 6px; overflow: hidden; border-radius: 16px; text-decoration: none;
   box-shadow: 0 0 0 2px #E9C268; touch-action: manipulation; }
