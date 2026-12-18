@@ -51,3 +51,8 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 - **The Line-Up** (an illustrated police line-up, the player's outline placed by the % of players they beat) will go at the bottom of the report, below the per-vault list, in a later build. Never in the shared text.
 - **Share button:** "Share your heist report" opens the phone's share sheet; where there isn't one, it copies the text. Events: `share-sheet`, `share-copy`.
 - Standing ("Top X%") and Friendly Mob stay hidden (`MOB_ON = false`) until there are enough players (see `docs/CHECKLIST.md`).
+
+
+## Daily Pin (our other game)
+- The heist report ends with a "Next job: Daily Pin" card, and the menu has a "More games" link. Both open milkshakebez.github.io/dailypin/?from=dailyheist in a new tab. Events: `dailypin-report`, `dailypin-menu`.
+- Daily Pin's crew report links back to Daily Heist (?from=dailypin).
