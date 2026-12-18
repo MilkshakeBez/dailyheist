@@ -54,5 +54,5 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 
 
 ## Daily Lock Pin (our other game)
-- The heist report ends with a "Next job: Daily Lock Pin" card (a split card: Daily Heist gold and black with NEXT / JOB on the left, Daily Lock Pin's own blueprint branding with its name and arrow on the right; the line under the name avoids the word "crack"), and the menu has a "More games" link. Both open milkshakebez.github.io/dailypin/?from=dailyheist in a new tab. Events: `dailypin-report`, `dailypin-menu`.
+- The heist report ends with a "Next job: Daily Lock Pin" card (a split card: Daily Heist gold and black with NEXT / JOB on the left, Daily Lock Pin's own blueprint branding with its name and arrow on the right; the line under the name, "Play as a crew", avoids the word "crack"; text shrinks to fit any phone), and the menu has a "More games" link. Both open milkshakebez.github.io/dailypin/?from=dailyheist in a new tab. Events: `dailypin-report`, `dailypin-menu`.
 - Daily Lock Pin's crew report links back to Daily Heist (?from=dailypin).
