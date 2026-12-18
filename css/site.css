@@ -98,3 +98,11 @@ button, input, a { touch-action: manipulation; }
    The report and the menu still scroll inside themselves. */
 html, body { overflow: hidden; overscroll-behavior: none; }
 body { position: fixed; inset: 0; }
+
+/* Criminal Average: a burglar's mask pinned above the payout meter, and a line under it */
+.dh-avgtrack { position: relative; height: 24px; margin: 6px 0 -8px; }
+.dh-avgpin { position: absolute; bottom: 0; width: 22px; margin-left: -11px; }
+.dh-avgpin svg { display: block; width: 22px; height: auto; filter: drop-shadow(0 2px 2px rgba(0,0,0,.6)); }
+.dh-avgpin::after { content: ''; display: block; width: 2px; height: 7px; margin: 0 auto; background: var(--ink, #e9ecef); }
+.dh-avgcap { margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--ink, #e9ecef); opacity: .85; }
+.dh-avgcap b { color: var(--gold-300, #f5c542); }

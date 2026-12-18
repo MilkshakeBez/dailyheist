@@ -9,7 +9,9 @@
 - [x] GoatCounter set up (dashboard: milkshakebez.goatcounter.com): visits plus the events listed in `docs/DECISIONS.md` (Data and hosting).
 - [ ] Check Reduced motion and colour-blind colours on every screen.
 
-## Before Supabase or the Heist Pass
+## Supabase and the Heist Pass
+- [x] Supabase project (free, London) with the `results` table and `day_stats`, for the Criminal Average (18/12/2026).
+- [ ] Build The Line-Up at the bottom of the report once its design is ready.
 - [ ] **Remind the owner about the Kling watermark** if it hasn't been replaced yet.
 - [ ] **Supabase target:** about **100 regular daily players**. It brings back Standing ("Top X%") and Friendly Mob (daily and monthly).
 - [ ] **Move hosting** off GitHub Pages before the Heist Pass takes payments (Netlify or Cloudflare Pages), and consider making the game repo private again then.
