@@ -30,13 +30,29 @@ One file per day, e.g. `days/2026-12-17.json`, in the same shape as `design/refe
 
 The first answer in each tier is the example used in testing. The full-payout answer shown on the reveal card is a well-known Kingpin answer.
 
+## How it runs (built 18/12/2026)
+
+**Private question bank: `MilkshakeBez/privatequestionbank`.** Its README explains it in full.
+- `build.py` runs every morning (01:17 UTC, with a retry at 03:17) via `.github/workflows/build.yml` and writes **tomorrow's** file to `days/YYYY-MM-DD.json`.
+- Vaults 1-4 use the least recently used template per category from `templates.json`. Answers come from Wikidata and are ranked by Wikipedia page views (top 15% Rookie, next 25% Specialist, next 30% Elite, rest Kingpin). A template with fewer than 20 answers is skipped.
+- **Trending** uses Wikipedia's most-read articles from the day before (no key or application needed), turned into an open question: songs by a trending musician, films and shows starring a trending actor, actors in a trending film or TV series, players for a trending club. Deaths, crime, conflict and politics are skipped; if nothing fits, an evergreen question is used. Google Trends can be added later.
+- Only one day ahead is built, because Trending has to be fresh. The morning build plus its retry, the evening publish plus its retry, and the sample-day fallback in the game are the safety net.
+- To review or redo a day: open `days/` in the bank; rebuild with Actions > "Build tomorrow's questions" > Run workflow (date + Rebuild).
+
+**This repo: `.github/workflows/publish.yml`.** Runs at 21:07 UTC (21:07 in winter, 22:07 in summer, UK) with a retry at 22:37 UTC.
+- Copies today's (if missed) and tomorrow's file from the bank into `days/`, never further ahead, using the `BANK_TOKEN` secret (a read-only key for the bank).
+- Checks each file is a proper day (five vaults, every tier filled) before saving it, then asks GitHub Pages to rebuild.
+- Fails, and so emails the owner, if the key is missing, refused or expired, or if tomorrow isn't in the bank.
+
+**The game** loads `days/YYYY-MM-DD.json` for today's UK date and falls back to `data/sample-day.json` if there isn't one.
+
 ## Keeping upcoming questions secret
 The game repo (`MilkshakeBez/dailyheist`) is **public**, so anything in it can be read by anyone. Today's answers have to reach the player's phone anyway, so they can't be fully hidden; that's normal for daily games. What must stay hidden is **the days ahead**.
 
-- **Question bank:** a separate **private** repo (for example `MilkshakeBez/dailyheist-bank`) holds the upcoming days and the pipeline that builds them.
+- **Question bank:** the **private** repo `MilkshakeBez/privatequestionbank` holds the upcoming days and the builder.
 - **Publishing:** a scheduled GitHub Action copies the next day's file into this repo's `days/` folder **in the evening before** (around 22:00 UK). Scheduled GitHub Actions can start late, so leave plenty of margin before midnight; the cost is that tomorrow's file is readable for an hour or two by anyone who goes digging, which is acceptable.
 - **Access:** the publishing job needs a read-only token for the private bank repo, stored as a GitHub Actions secret. Never put the token in a file.
-- **Safety net:** if publishing fails, the game shows a friendly "Today's heist is being prepared" screen rather than an old day, and the owner gets a notification (a failed Action emails the repo owner by default).
+- **Safety net:** if publishing fails, the game falls back to the sample questions, and the owner gets an email (a failed Action emails the repo owner by default).
 - Only sample or past questions may ever appear in this public repo, including in tests.
 
 ## The nightly job (in the private bank repo)

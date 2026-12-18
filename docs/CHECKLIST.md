@@ -2,7 +2,8 @@
 
 ## Before launch
 - [ ] **Replace the door video with a watermark-free download from Kling.** The current `assets/rig/door-vault.mp4` / `.webm` still has the Kling watermark. Don't crop or remove watermarks in code.
-- [ ] Create the private question-bank repo and the evening publishing Action, with a read-only token stored as an Actions secret (see `docs/QUESTIONS.md`).
+- [x] Private question bank (`privatequestionbank`), nightly builder, evening publisher and the `BANK_TOKEN` secret (17-18/12/2026).
+- [ ] **Renew `BANK_TOKEN` before it expires** (fine-grained keys last up to a year: around December 2027). Make a new read-only key for privatequestionbank and update the secret. The publisher emails you with "refused the key" if it lapses.
 - [ ] Real questions from the nightly job (see `docs/QUESTIONS.md`), with complete answer lists.
 - [ ] Test the rain on an older phone (Kingpin draws about 85 notes at once). Lower the counts if it stutters.
 - [x] GoatCounter set up (dashboard: milkshakebez.goatcounter.com): visits plus the events listed in `docs/DECISIONS.md` (Data and hosting).
