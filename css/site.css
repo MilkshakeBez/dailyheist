@@ -110,11 +110,25 @@ body { position: fixed; inset: 0; }
 /* "Next job" card for Daily Pin at the bottom of the report, and the menu link */
 a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-menuitem__ico svg { display: block; margin: auto; }
-.dh-xpromo { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: 12px; margin-top: 4px; padding: 12px 14px;
-  border-radius: 14px; border: 1px dashed var(--gold-500); background: rgba(6, 9, 13, .72); color: var(--ink); text-decoration: none; }
-.dh-xpromo:active { transform: translateY(1px); }
-.dh-xpromo__ico { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: rgba(247, 211, 107, .12); color: var(--gold-300); }
-.dh-xpromo__k { display: block; font-size: 10px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-300); }
-.dh-xpromo__t { display: block; font-size: 17px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
-.dh-xpromo__s { display: block; font-size: 12px; color: var(--ink-muted); }
-.dh-xpromo__go { font-size: 20px; font-weight: 800; color: var(--gold-300); }
+/* Next job card: a split, 75 degree seam. Left (about 20%): Daily Heist gold on black with NEXT / JOB.
+   Right: Daily Pin's own branding (Coffee Blue blueprint grid, Oat Cream type, Tangerine arrow), with its name.
+   The seam sits at a fixed 76px along the bottom and leans 28px right, so NEXT / JOB fits on any phone. */
+.dh-nextjob { position: relative; display: block; height: 104px; margin-top: 6px; overflow: hidden; border-radius: 16px; text-decoration: none;
+  box-shadow: 0 0 0 2px #E9C268; touch-action: manipulation; }
+.dh-nextjob:active { transform: translateY(1px); }
+.dh-nextjob:focus-visible { outline: 2px solid var(--gold-300); outline-offset: 3px; }
+.dh-nextjob__home, .dh-nextjob__away, .dh-nextjob__seam { position: absolute; inset: 0; }
+.dh-nextjob__home { background: linear-gradient(180deg, #26221b, #12110e); }
+.dh-nextjob__away { clip-path: polygon(104px 0, 100% 0, 100% 100%, 76px 100%); background-color: #2589D8;
+  background-image: linear-gradient(rgba(233,229,214,.26) 1px, transparent 1px), linear-gradient(90deg, rgba(233,229,214,.26) 1px, transparent 1px);
+  background-size: 13px 13px; background-position: -1px -1px; }
+.dh-nextjob__seam { background: #E9C268; clip-path: polygon(101px 0, 107px 0, 79px 100%, 73px 100%); }
+.dh-nextjob__left { position: absolute; top: 0; bottom: 0; left: 0; width: 100px; padding-left: 14px; display: flex; align-items: center; }
+.dh-nextjob__right { position: absolute; top: 0; bottom: 0; right: 0; left: 100px; padding: 0 12px 0 18px; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap; }
+.dh-nextjob__right > span:first-child { min-width: 0; }
+.dh-nextjob__big { display: block; font: 700 30px/28px var(--font-display); letter-spacing: .04em; text-transform: uppercase; color: #E9C268; white-space: nowrap; }
+.dh-nextjob__name { overflow: hidden; text-overflow: ellipsis; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; letter-spacing: .02em; color: #E9E5D6; }
+.dh-nextjob__sub { display: block; margin-top: 6px; overflow: hidden; text-overflow: ellipsis; font: 600 16px/20px Barlow, system-ui, sans-serif; color: #E9E5D6; }
+.dh-nextjob__go { flex: 0 0 auto; width: 38px; height: 38px; display: grid; place-items: center; background: #FF783D; color: #0F3A61; box-shadow: 0 0 0 1.5px #E9E5D6; }
+/* narrow phones (e.g. iPhone SE): every big word steps down together, so they stay the same size */
+@media (max-width: 380px) { .dh-nextjob__big { font-size: 26px; line-height: 25px; } .dh-nextjob__sub { font-size: 14px; } }

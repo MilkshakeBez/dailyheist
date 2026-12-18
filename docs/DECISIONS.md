@@ -54,5 +54,5 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 
 
 ## Daily Pin (our other game)
-- The heist report ends with a "Next job: Daily Pin" card, and the menu has a "More games" link. Both open milkshakebez.github.io/dailypin/?from=dailyheist in a new tab. Events: `dailypin-report`, `dailypin-menu`.
+- The heist report ends with a "Next job: Daily Pin" card (a split card: Daily Heist gold and black with NEXT / JOB on the left, Daily Pin's own blueprint branding with its name and arrow on the right; the line under the name avoids the word "crack"), and the menu has a "More games" link. Both open milkshakebez.github.io/dailypin/?from=dailyheist in a new tab. Events: `dailypin-report`, `dailypin-menu`.
 - Daily Pin's crew report links back to Daily Heist (?from=dailypin).

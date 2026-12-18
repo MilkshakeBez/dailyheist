@@ -21,7 +21,7 @@
 <link rel="preload" as="image" href="assets/rig/door-wall.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Barlow+Condensed:wght@800&family=Barlow:wght@600&display=swap">
 <!-- The design system, used straight from design/styles so there is only one copy -->
 <link rel="stylesheet" href="design/styles/tokens.css">
 <link rel="stylesheet" href="design/styles/bundle.css">
@@ -139,7 +139,13 @@
 </div>
 <div class="dh-well dh-glass" style="padding: 2px 12px"><div class="dh-log" id="repLog"></div></div>
 <div class="dh-next">Next heist in<b id="countdown"></b></div>
-<a class="dh-xpromo" id="pinCard" href="https://milkshakebez.github.io/dailypin/?from=dailyheist" target="_blank" rel="noopener"><span class="dh-xpromo__ico"><svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="4" y="10" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="14.5" r="1.6" fill="currentColor"/><path d="M12 16v2.5" stroke="currentColor" stroke-width="2"/></svg></span><span><span class="dh-xpromo__k">Next job</span><span class="dh-xpromo__t">Daily Pin</span><span class="dh-xpromo__s">Pick today’s five-pin lock with your crew</span></span><span class="dh-xpromo__go">→</span></a>
+<!-- Next job: Daily Heist on the left, Daily Pin's own blueprint branding on the right -->
+<a class="dh-nextjob" id="pinCard" href="https://milkshakebez.github.io/dailypin/?from=dailyheist" target="_blank" rel="noopener" aria-label="Next job: Daily Pin. Pick a lock as a crew. Opens in a new tab.">
+  <span class="dh-nextjob__home" aria-hidden="true"></span><span class="dh-nextjob__away" aria-hidden="true"></span><span class="dh-nextjob__seam" aria-hidden="true"></span>
+  <span class="dh-nextjob__left" aria-hidden="true"><span class="dh-nextjob__big">Next<br>job</span></span>
+  <span class="dh-nextjob__right" aria-hidden="true"><span><span class="dh-nextjob__big dh-nextjob__name">Daily Pin</span><span class="dh-nextjob__sub">Pick a lock as a crew</span></span>
+    <span class="dh-nextjob__go"><svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"><path d="M2 8h15M11 2l6 6-6 6"/></svg></span></span>
+</a>
 </div>
 
 <!-- Shown if the questions can't be loaded -->
