@@ -1,0 +1,5523 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a country in Africa.",
+  "pool": {
+   "rookie": [
+    "South Africa",
+    "Egypt",
+    "Mauritius",
+    "Burkina Faso",
+    "Ethiopia",
+    "Nigeria",
+    "Morocco",
+    "Democratic Republic of the Congo",
+    "Eritrea"
+   ],
+   "specialist": [
+    "Eswatini",
+    "Algeria",
+    "Somalia",
+    "Rwanda",
+    "Tanzania",
+    "Cape Verde",
+    "Madagascar",
+    "Seychelles",
+    "Zimbabwe",
+    "Ghana",
+    "Liberia",
+    "Libya",
+    "Sudan"
+   ],
+   "elite": [
+    "Kenya",
+    "Namibia",
+    "Mauritania",
+    "Uganda",
+    "Tunisia",
+    "Benin",
+    "Equatorial Guinea",
+    "Angola",
+    "Mozambique",
+    "South Sudan",
+    "Djibouti",
+    "Senegal",
+    "Sierra Leone",
+    "Botswana",
+    "Cameroon",
+    "Ivory Coast"
+   ],
+   "kingpin": [
+    "Mali",
+    "The Gambia",
+    "Central African Republic",
+    "Niger",
+    "Lesotho",
+    "Chad",
+    "Burundi",
+    "Zambia",
+    "Guinea",
+    "Malawi",
+    "Comoros",
+    "Gabon",
+    "Republic of the Congo",
+    "São Tomé and Príncipe",
+    "Togo",
+    "Guinea-Bissau"
+   ]
+  },
+  "aliases": {
+   "south africa": [
+    "zaf",
+    "republic of south africa",
+    "r s a",
+    "rsa",
+    "sa"
+   ],
+   "egypt": [
+    "rep egypt",
+    "arab republic of egypt",
+    "arab rep egypt",
+    "republic of egypt",
+    "misr"
+   ],
+   "mauritius": [
+    "republic of mauritius",
+    "moris",
+    "mu",
+    "mri",
+    "maurice"
+   ],
+   "burkina faso": [
+    "republic of upper volta 1984",
+    "republic of burkina faso",
+    "bf"
+   ],
+   "ethiopia": [
+    "federal democratic republic of ethiopia",
+    "et"
+   ],
+   "nigeria": [
+    "naija",
+    "federal republic of nigeria"
+   ],
+   "morocco": [
+    "marocco",
+    "maroc",
+    "lmagrib",
+    "kingdom of morocco",
+    "al magrib"
+   ],
+   "democratic republic of the congo": [
+    "dr congo",
+    "democratic republic of congo",
+    "dem republic of the congo",
+    "dem republic of congo",
+    "dem rep congo",
+    "congo kinshasa"
+   ],
+   "eritrea": [
+    "state of eritrea",
+    "iritriya",
+    "ertra",
+    "er"
+   ],
+   "eswatini": [
+    "umbuso weswatini",
+    "sz",
+    "kingdom of swaziland"
+   ],
+   "algeria": [
+    "people s democratic republic of algeria",
+    "dzayer",
+    "djazair"
+   ],
+   "somalia": [
+    "federal republic of somalia"
+   ],
+   "rwanda": [
+    "land of a thousand hills",
+    "republic of rwanda"
+   ],
+   "tanzania": [
+    "tza",
+    "tz",
+    "tanzania united republic of",
+    "united republic of tanzania"
+   ],
+   "cape verde": [
+    "republic of cape verde",
+    "republic of cabo verde",
+    "cape verde islands"
+   ],
+   "madagascar": [
+    "republic of madagascar",
+    "mg",
+    "malagaskar",
+    "malagascar"
+   ],
+   "seychelles": [
+    "sey",
+    "sc",
+    "republic of seychelles"
+   ],
+   "zimbabwe": [
+    "republic of zimbabwe",
+    "zimbabwe rhodesia",
+    "southern rhodesia",
+    "rhodesia"
+   ],
+   "liberia": [
+    "republic of liberia",
+    "lr",
+    "liber"
+   ],
+   "libya": [
+    "state of libya",
+    "lba",
+    "ly"
+   ],
+   "sudan": [
+    "sud",
+    "soudan",
+    "sd",
+    "republic of the sudan",
+    "republic of sudan",
+    "north sudan"
+   ],
+   "kenya": [
+    "republic of kenya",
+    "ke"
+   ],
+   "namibia": [
+    "republic of namibia",
+    "na"
+   ],
+   "mauritania": [
+    "murutaane",
+    "muritanya",
+    "mr",
+    "moritani",
+    "mauretania",
+    "islamic republic of mauritania"
+   ],
+   "uganda": [
+    "ugandah",
+    "ug",
+    "republic of uganda",
+    "pearl of africa",
+    "ouganda",
+    "256"
+   ],
+   "tunisia": [
+    "tunisian republic",
+    "republic of tunisia",
+    "tn"
+   ],
+   "benin": [
+    "republic of benin"
+   ],
+   "equatorial guinea": [
+    "republic of equatorial guinea",
+    "gq",
+    "geq"
+   ],
+   "angola": [
+    "republic of angola",
+    "ao",
+    "ngola"
+   ],
+   "mozambique": [
+    "republica de mocambique",
+    "republic of mozambique",
+    "mz",
+    "mocambique"
+   ],
+   "south sudan": [
+    "republic of south sudan",
+    "southern sudan",
+    "ss"
+   ],
+   "djibouti": [
+    "republic of djibouti",
+    "jibuti",
+    "gabuuti",
+    "jabuuti",
+    "dj"
+   ],
+   "senegal": [
+    "republic of senegal"
+   ],
+   "sierra leone": [
+    "sle",
+    "sl",
+    "republic of sierra leone"
+   ],
+   "botswana": [
+    "republic of botswana",
+    "lefatshe la botswana",
+    "bw"
+   ],
+   "cameroon": [
+    "republic of cameroon"
+   ],
+   "ivory coast": [
+    "republic of the ivory coast",
+    "republic of ivory coast",
+    "republic of cote d ivoire",
+    "cote d ivoire",
+    "cote ivoire",
+    "cote d lvoire"
+   ],
+   "mali": [
+    "republic of mali",
+    "ml"
+   ],
+   "gambia": [
+    "republic of the gambia",
+    "islamic republic of the gambia"
+   ],
+   "central african republic": [
+    "cf",
+    "central africa"
+   ],
+   "niger": [
+    "republic of the niger",
+    "republic of niger",
+    "republic niger",
+    "ne"
+   ],
+   "lesotho": [
+    "mountain kingdom",
+    "kingdom of lesotho",
+    "ls"
+   ],
+   "chad": [
+    "republic of chad",
+    "td",
+    "cha",
+    "gum"
+   ],
+   "burundi": [
+    "republika y uburundi",
+    "republic of burundi",
+    "gouvernement du burundi",
+    "bi"
+   ],
+   "zambia": [
+    "republic of zambia",
+    "zed"
+   ],
+   "guinea": [
+    "republic of guinea",
+    "guinea conakry",
+    "gui",
+    "gn"
+   ],
+   "malawi": [
+    "republic of malawi",
+    "mw"
+   ],
+   "comoros": [
+    "union of the comoros",
+    "union des comores",
+    "udzima wa komori",
+    "ouvoimoja wakomori",
+    "massiwa ya komori",
+    "juzur al qumur"
+   ],
+   "gabon": [
+    "republique gabonaise",
+    "gabonese republic",
+    "gab",
+    "ga"
+   ],
+   "republic of the congo": [
+    "republique du congo",
+    "republic of congo",
+    "rep congo",
+    "congo republic",
+    "congo brazzaville",
+    "cg"
+   ],
+   "sao tome and principe": [
+    "st",
+    "sao tome og principe",
+    "sao tome principe"
+   ],
+   "togo": [
+    "togolese republic",
+    "tg"
+   ],
+   "guinea bissau": [
+    "republic of guinea bissau",
+    "gw",
+    "gbs"
+   ]
+  },
+  "wrong": "Brazil"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a US president.",
+  "pool": {
+   "rookie": [
+    "Donald Trump",
+    "Barack Obama",
+    "John F. Kennedy",
+    "George W. Bush",
+    "Joe Biden",
+    "Franklin Delano Roosevelt",
+    "Abraham Lincoln"
+   ],
+   "specialist": [
+    "Ronald Reagan",
+    "George Washington",
+    "Bill Clinton",
+    "Dwight D. Eisenhower",
+    "George H. W. Bush",
+    "Theodore Roosevelt",
+    "Richard Nixon",
+    "Lyndon B. Johnson",
+    "Jimmy Carter",
+    "Harry S. Truman",
+    "Grover Cleveland"
+   ],
+   "elite": [
+    "John Adams",
+    "Thomas Jefferson",
+    "Gerald Ford",
+    "Ulysses S. Grant",
+    "James A. Garfield",
+    "Andrew Jackson",
+    "Woodrow Wilson",
+    "Herbert Hoover",
+    "William McKinley",
+    "Calvin Coolidge",
+    "John Quincy Adams",
+    "Warren G. Harding",
+    "William Howard Taft",
+    "James Buchanan"
+   ],
+   "kingpin": [
+    "Chester A. Arthur",
+    "Andrew Johnson",
+    "James Madison",
+    "Martin Van Buren",
+    "William Henry Harrison",
+    "John Tyler",
+    "James K. Polk",
+    "Zachary Taylor",
+    "Benjamin Harrison",
+    "Franklin Pierce",
+    "Millard Fillmore",
+    "Rutherford B. Hayes",
+    "James Monroe"
+   ]
+  },
+  "aliases": {
+   "john f kennedy": [
+    "john fitzgerald jack kennedy",
+    "jf kennedy",
+    "president kennedy",
+    "kennedy"
+   ],
+   "george w bush": [
+    "potus 43",
+    "bush 43"
+   ],
+   "joe biden": [
+    "joseph robinette biden jr"
+   ],
+   "franklin delano roosevelt": [
+    "f d r",
+    "president roosevelt"
+   ],
+   "abraham lincoln": [
+    "uncle abe",
+    "president lincoln"
+   ],
+   "george washington": [
+    "father of the united states",
+    "american fabius",
+    "american cincinnatus"
+   ],
+   "bill clinton": [
+    "wjc",
+    "william jefferson blythe",
+    "william jefferson bill clinton",
+    "william j clinton",
+    "william clinton"
+   ],
+   "dwight d eisenhower": [
+    "ike eisenhower",
+    "dwight david ike eisenhower",
+    "d eisenhower",
+    "president eisenhower",
+    "eisenhower",
+    "ike"
+   ],
+   "george h w bush": [
+    "vice president bush",
+    "president george h w bush",
+    "herbert walker bush",
+    "h w bush",
+    "ghwb",
+    "ghw bush"
+   ],
+   "theodore roosevelt": [
+    "t roosevelt jr",
+    "t roosevelt"
+   ],
+   "richard nixon": [
+    "richard milhous nixon",
+    "r nixon",
+    "r m nixon",
+    "president richard nixon",
+    "president nixon",
+    "tricky dick"
+   ],
+   "lyndon b johnson": [
+    "president lyndon johnson",
+    "l b johnson",
+    "president johnson",
+    "lyndon johnson",
+    "lyndon baines johnson",
+    "lbj"
+   ],
+   "jimmy carter": [
+    "james e carter jr",
+    "39th president of the united states"
+   ],
+   "harry s truman": [
+    "president truman",
+    "harry truman",
+    "h truman",
+    "h s truman",
+    "truman"
+   ],
+   "grover cleveland": [
+    "stephen grover cleveland jr",
+    "stephen grover cleveland",
+    "stephen g cleveland",
+    "s grover cleveland",
+    "president cleveland",
+    "grover cleveland jr"
+   ],
+   "john adams": [
+    "j adams"
+   ],
+   "thomas jefferson": [
+    "t jefferson",
+    "president jefferson"
+   ],
+   "gerald ford": [
+    "leslie lynch king jr",
+    "gerald rudolph ford jr",
+    "gerald rudolph jerry ford jr",
+    "gerald r ford jr",
+    "gerald ford jr",
+    "g r ford"
+   ],
+   "ulysses s grant": [
+    "ulysses hiram grant",
+    "u s grant",
+    "hiram ulysses grant",
+    "president grant",
+    "ulysses grant",
+    "general grant"
+   ],
+   "james a garfield": [
+    "president garfield",
+    "j garfield",
+    "j a garfield"
+   ],
+   "andrew jackson": [
+    "old hickory",
+    "a jackson"
+   ],
+   "woodrow wilson": [
+    "thomas woodrow wilson",
+    "president wilson",
+    "t wilson",
+    "thomas w wilson",
+    "t woodrow wilson",
+    "t w wilson"
+   ],
+   "herbert hoover": [
+    "president hoover",
+    "herbert c hoover",
+    "h hoover",
+    "h c hoover",
+    "herbert clark hoover"
+   ],
+   "william mckinley": [
+    "william mckinley jr",
+    "william m kinley",
+    "w mckinley jr",
+    "w mckinley",
+    "president william mckinley",
+    "president mckinley"
+   ],
+   "calvin coolidge": [
+    "silent cal coolidge",
+    "silent cal",
+    "president coolidge",
+    "john calvin coolidge jr",
+    "j c coolidge",
+    "c coolidge"
+   ],
+   "john quincy adams": [
+    "j q adams",
+    "john q adams",
+    "j adams"
+   ],
+   "warren g harding": [
+    "warren gamaliel harding",
+    "w g harding",
+    "president warren harding",
+    "president harding",
+    "warren harding",
+    "w harding"
+   ],
+   "william howard taft": [
+    "w taft",
+    "w h taft",
+    "president taft",
+    "william h taft",
+    "william taft"
+   ],
+   "james buchanan": [
+    "president buchanan",
+    "james buchanan jr",
+    "j buchanan jr",
+    "j buchanan"
+   ],
+   "chester a arthur": [
+    "president arthur",
+    "c arthur",
+    "c a arthur",
+    "chester arthur"
+   ],
+   "andrew johnson": [
+    "president andrew johnson",
+    "president johnson"
+   ],
+   "james madison": [
+    "president madison",
+    "president james madison",
+    "james madison jr"
+   ],
+   "martin van buren": [
+    "red fox of kinderhook",
+    "mistletoe politician",
+    "martin van ruin",
+    "president van buren",
+    "president martin van buren",
+    "old kinderhook"
+   ],
+   "william henry harrison": [
+    "william h harrison",
+    "w h harrison",
+    "old tippecanoe",
+    "president harrison"
+   ],
+   "john tyler": [
+    "president tyler",
+    "john tyler jr",
+    "j tyler"
+   ],
+   "james k polk": [
+    "president polk",
+    "james polk",
+    "james knox polk",
+    "j k polk",
+    "j polk"
+   ],
+   "zachary taylor": [
+    "z taylor",
+    "president zachary taylor",
+    "potus 12",
+    "old rough and ready",
+    "president taylor"
+   ],
+   "benjamin harrison": [
+    "b harrison",
+    "president harrison"
+   ],
+   "franklin pierce": [
+    "president pierce",
+    "f pierce"
+   ],
+   "millard fillmore": [
+    "president fillmore",
+    "m fillmore"
+   ],
+   "rutherford b hayes": [
+    "rutherford hayes",
+    "r b hayes",
+    "president hayes",
+    "rutherford birchard hayes"
+   ],
+   "james monroe": [
+    "president monroe",
+    "j monroe"
+   ]
+  },
+  "wrong": "Winston Churchill"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a breed of dog.",
+  "pool": {
+   "rookie": [
+    "Cane Corso",
+    "dachshund",
+    "German Shepherd",
+    "Golden Retriever",
+    "Chihuahua",
+    "dingo",
+    "Labrador Retriever",
+    "Belgian Shepherd",
+    "Kangal Shepherd Dog",
+    "Shih Tzu",
+    "Rottweiler",
+    "Shiba Inu",
+    "Bernese Mountain Dog",
+    "border collie",
+    "Australian Cattle Dog",
+    "Samoyed",
+    "Borzoi",
+    "beagle",
+    "Great Dane",
+    "Rhodesian Ridgeback",
+    "Xoloitzcuintle",
+    "Dobermann",
+    "American Bully",
+    "poodle",
+    "Cavalier King Charles Spaniel",
+    "Jack Russell Terrier",
+    "Staffordshire Bull Terrier",
+    "American Pit Bull Terrier",
+    "cocker spaniel",
+    "Irish wolfhound",
+    "Chow Chow",
+    "pug",
+    "Bull Terrier",
+    "French Bulldog",
+    "Australian Shepherd",
+    "Akita",
+    "Boerboel",
+    "Newfoundland dog",
+    "Bulldog",
+    "Siberian Husky",
+    "Welsh Corgi",
+    "basset hound",
+    "Alaskan Malamute",
+    "Pyrenean Mountain Dog",
+    "St. Bernard",
+    "greyhound",
+    "Saluki",
+    "Basenji",
+    "Bichon Frisé",
+    "Dogo Argentino",
+    "Pekingese",
+    "Dalmatian",
+    "Caucasian Shepherd Dog",
+    "Yorkshire Terrier",
+    "bloodhound",
+    "Black Mouth Cur",
+    "Lagotto Romagnolo",
+    "Weimaraner",
+    "Catahoula Leopard Dog",
+    "Tibetan Mastiff",
+    "Whippet",
+    "Afghan Hound",
+    "English Mastiff",
+    "American Staffordshire Terrier",
+    "Lhasa Apso",
+    "Maltese",
+    "Presa Canario",
+    "Boston Terrier",
+    "Australian Kelpie",
+    "Miniature Schnauzer",
+    "Shar Pei",
+    "German Shorthaired Pointer",
+    "Airedale Terrier",
+    "English Springer Spaniel",
+    "Cairn Terrier",
+    "mongrel",
+    "West Highland White Terrier",
+    "Irish Setter",
+    "Alaskan Klee Kai",
+    "Bullmastiff",
+    "Scottish Terrier",
+    "English Cocker Spaniel",
+    "Carolina Dog",
+    "Rough Collie",
+    "Dutch Shepherd",
+    "Bedlington Terrier",
+    "Coton de Tulear",
+    "Beauceron",
+    "New Guinea singing dog",
+    "Schipperke",
+    "Miniature Pinscher",
+    "King Charles Spaniel",
+    "Portuguese water dog",
+    "Shetland Sheepdog",
+    "Giant Schnauzer",
+    "American Bulldog",
+    "Pembroke Welsh Corgi",
+    "Keeshond",
+    "Abruzzo-Maremma Sheepdog",
+    "Central Asian Shepherd Dog",
+    "Patterdale Terrier",
+    "Coonhound",
+    "German Spitz",
+    "Dogue de Bordeaux",
+    "Border Terrier",
+    "Neapolitan Mastiff",
+    "collie",
+    "Old English sheepdog",
+    "Czechoslovakian Wolfdog",
+    "Boykin Spaniel",
+    "Plott Hound",
+    "Scottish Deerhound",
+    "Miniature American Shepherd",
+    "U.S. state dogs",
+    "Flat-Coated Retriever",
+    "Chinese Crested Dog",
+    "Bluetick Coonhound",
+    "English Pointer",
+    "Soft-coated Wheaten Terrier",
+    "Parson Russell Terrier",
+    "German Pinscher",
+    "American Eskimo Dog",
+    "Bracco Italiano",
+    "Fox Terrier",
+    "Tibetan Terrier",
+    "Puli",
+    "Bully Kutta",
+    "Affenpinscher",
+    "Biewer Terrier",
+    "Komondor",
+    "English Setter",
+    "Korean Jindo Dog",
+    "Silken Windhound",
+    "Black and Tan Coonhound",
+    "Japanese Spitz",
+    "Wire Fox Terrier",
+    "Brittany",
+    "Norwegian Elkhound",
+    "American Cocker Spaniel",
+    "Chesapeake Bay Retriever",
+    "Clumber Spaniel"
+   ],
+   "specialist": [
+    "Bull and Terrier",
+    "Bouvier des Flandres",
+    "Dandie Dinmont Terrier",
+    "Kooikerhondje",
+    "Mountain Cur",
+    "Tosa",
+    "Norfolk Terrier",
+    "Papillon",
+    "Akbash",
+    "Finnish Lapphund",
+    "Russkaya tsvetnaya bolonka",
+    "Treeing Walker Coonhound",
+    "Black Russian Terrier",
+    "Blue Lacy",
+    "Canadian Eskimo Dog",
+    "Karelian Bear Dog",
+    "White Swiss Shepherd",
+    "German Wirehaired Pointer",
+    "Standard Schnauzer",
+    "Pharaoh Hound",
+    "Greenland Dog",
+    "Yugoslavian Shepherd Dog",
+    "Peruvian Hairless Dog",
+    "American foxhound",
+    "Canaan Dog",
+    "nureongi",
+    "Swedish Vallhund",
+    "Techichi",
+    "Fila Brasileiro",
+    "Koolie",
+    "Greater Swiss Mountain Dog",
+    "Molossian hound",
+    "White Shepherd Dog",
+    "Cardigan Welsh Corgi",
+    "Africanis",
+    "Teddy Roosevelt Terrier",
+    "Irish Terrier",
+    "Eurasier",
+    "Olde English Bulldogge",
+    "Skye Terrier",
+    "Wirehaired Pointing Griffon",
+    "Fuegian dog",
+    "Norwich Terrier",
+    "Smooth Collie",
+    "Briard",
+    "Miniature Bull Terrier",
+    "Bull Arab",
+    "Manchester Terrier",
+    "Podenco Ibicenco",
+    "Kokoni (dog)",
+    "Lakeland Terrier",
+    "Cordoba Fighting Dog",
+    "Spinone Italiano",
+    "Jagdterrier",
+    "Gordon Setter",
+    "Norwegian Lundehund",
+    "Rajapalayam",
+    "Otterhound",
+    "Indian Spitz",
+    "Spanish Mastiff",
+    "Buryat-Mongolian Wolfhound",
+    "Smooth Fox Terrier",
+    "Galgo Español",
+    "Bearded Collie",
+    "Hovawart",
+    "Pyrenean Mastiff",
+    "Sealyham Terrier",
+    "Fawn Brittany Basset",
+    "Pariah dog",
+    "Himalayan Sheepdog",
+    "Huntaway",
+    "Japanese Chin",
+    "Welsh Springer Spaniel",
+    "Welsh Terrier",
+    "Mudhol Hound",
+    "Saarloos wolfdog",
+    "Spanish Water Dog",
+    "Portuguese Podengo",
+    "Field Spaniel",
+    "Irish Water Spaniel",
+    "Pudelpointer",
+    "Australian Silky Terrier",
+    "Azawakh",
+    "Glen of Imaal Terrier",
+    "Finnish Spitz",
+    "Rafeiro do Alentejo",
+    "English Shepherd",
+    "English Foxhound",
+    "Sloughi",
+    "Picardy Shepherd",
+    "Bavarian Mountain Hound",
+    "Hokkaido inu",
+    "Alapaha Blue Blood Bulldog",
+    "Greek Shepherd",
+    "Russkiy Toy",
+    "Small Münsterländer",
+    "Kerry Blue Terrier",
+    "Kai Ken",
+    "Formosan Mountain Dog",
+    "Combai",
+    "Taigan",
+    "Laizhou Red Dog",
+    "Tibetan Spaniel",
+    "Australian Stumpy Tail Cattle Dog",
+    "Barbet",
+    "Alano Español",
+    "Thai Ridgeback",
+    "Shikoku Ken",
+    "Philippine Forest Dog",
+    "Appenzeller Sennenhund",
+    "Aksaray Malaklisi",
+    "Entlebucher Mountain Dog",
+    "Large Münsterländer",
+    "Chinese Chongqing Dog",
+    "Cirneco dell'Etna",
+    "Icelandic Sheepdog",
+    "Chippiparai",
+    "Wirehaired Vizsla",
+    "Stabijhoun",
+    "Welsh Sheepdog",
+    "Lancashire Heeler",
+    "Volpino Italiano",
+    "Armenian Gampr dog",
+    "Bolognese",
+    "Aidi",
+    "Petit Basset Griffon Vendéen",
+    "griffon",
+    "American English Coonhound",
+    "American Water Spaniel",
+    "American Leopard Hound",
+    "Carpathian Shepherd Dog",
+    "Harrier",
+    "Yakutian Laika",
+    "hairless dog",
+    "Mudi",
+    "Toy Fox Terrier",
+    "Curly Coated Retriever",
+    "Pražský Krysařík",
+    "Australian Terrier",
+    "Pungsan",
+    "Löwchen",
+    "Pumi",
+    "Tornjak",
+    "English Water Spaniel",
+    "American Hairless Terrier",
+    "Podenco Canario",
+    "Mexican lapdog",
+    "Black and Tan Terrier",
+    "Talbot",
+    "Abyssinian Sand Terrier",
+    "Chinook",
+    "Laconian",
+    "Xigou",
+    "Bucovina Shepherd Dog",
+    "Danish Swedish Farmdog",
+    "Nenets Herding Laika",
+    "Perro de Presa Mallorquin",
+    "Sarabi Mastiff",
+    "Kishu",
+    "Kunming wolfdog",
+    "Pyrenean Shepherd",
+    "Gull Terr",
+    "German Longhaired Pointer",
+    "Bohemian Shepherd",
+    "Miniature Fox Terrier",
+    "Sussex Spaniel",
+    "Large Vendeen Griffon Basset",
+    "Irish Red and White Setter",
+    "Andalusian Hound",
+    "Tong gau",
+    "Ratonero Bodeguero Andaluz COOPER",
+    "Ukrainian Vivcharka",
+    "Bergamasco Shepherd",
+    "English Toy Terrier",
+    "Jämthund",
+    "Alpine Dachsbracke",
+    "Georgian Shepherd",
+    "Mioritic",
+    "Double-nosed Andean tiger hound",
+    "African village dog",
+    "Basque Shepherd Dog",
+    "German Spaniel",
+    "Broholmer",
+    "West Siberian Laika",
+    "Argentine Polar Dog",
+    "Bakharwal Dog",
+    "Kromfohrländer",
+    "Transylvanian hound",
+    "Croatian Sheepdog",
+    "Tatra Shepherd Dog",
+    "Smithfield (dog)",
+    "Landseer",
+    "Belgian Mastiff",
+    "Kanni",
+    "Toy Manchester Terrier",
+    "Estrela Mountain Dog",
+    "Catalan Sheepdog",
+    "Lapponian Herder",
+    "Cretan Hound",
+    "Moscow Watchdog",
+    "Alopekis",
+    "Phu Quoc ridgeback dog",
+    "Greek Harehound",
+    "Dutch Tulip Dog",
+    "Russian Spaniel",
+    "Dogue Brasileiro",
+    "Braque Français",
+    "Polish Hunting Dog",
+    "Cão de gado transmontano",
+    "Tenterfield Terrier",
+    "Beagle-Harrier",
+    "Argentine Pila Dog",
+    "Kazakh tazy",
+    "Cimarrón Uruguayo",
+    "Moscow Water Dog",
+    "Austrian Pinscher",
+    "continental bulldog",
+    "New Zealand Heading Dog",
+    "Bouvier des Ardennes",
+    "Japanese Terrier",
+    "Hanover Hound",
+    "Romanian Raven Shepherd Dog",
+    "Azores Cattle Dog",
+    "Sapsali",
+    "Halls Heeler",
+    "Xiasi Dog",
+    "Billy",
+    "Paisley Terrier",
+    "Rampur Greyhound",
+    "Jonangi",
+    "Basset Artésien Normand",
+    "French Spaniel",
+    "Gull Dong",
+    "Cesky Terrier"
+   ],
+   "elite": [
+    "Deutsche Bracke",
+    "Great Gascony Blue",
+    "basset",
+    "Dumfriesshire Hound",
+    "Chortai",
+    "Bulgae",
+    "Scotch collie",
+    "Welsh Hound",
+    "Barak hound",
+    "Greyster",
+    "Brazilian Terrier",
+    "Drentse Patrijshond",
+    "American Staghound",
+    "Basset Bleu de Gascogne",
+    "Dutch Smoushond",
+    "Segugio Maremmano",
+    "Magyar agár",
+    "Polish Hound",
+    "Campeiro Bulldog",
+    "Austrian Black and Tan Hound",
+    "Bắc Hà dog",
+    "Lupo Italiano",
+    "Black Norwegian Elkhound",
+    "Swedish Lapphund",
+    "Polish Greyhound",
+    "Zerdava",
+    "Blue Picardy Spaniel",
+    "Braque du Bourbonnais",
+    "Thai Bangkaew Dog",
+    "Bruno Jura Hound",
+    "Wetterhoun",
+    "Cesky Fousek",
+    "Hmong bobtail dog",
+    "Artois Hound",
+    "Grand Griffon Vendéen",
+    "Telomian",
+    "Norrbottenspets",
+    "Karst Shepherd",
+    "Treeing Feist",
+    "Briquet Griffon Vendéen",
+    "Drever",
+    "Limer",
+    "Westphalian Dachsbracke",
+    "Rastreador-brasileiro",
+    "East Siberian Laika",
+    "Posavac Hound",
+    "Dong-gyeong",
+    "Russo-European Laika",
+    "Patagonian Sheepdog",
+    "Anatolian Shepherd",
+    "Ryukyu Inu",
+    "Picardy Spaniel",
+    "Lucas Terrier",
+    "Macedonian Karaman",
+    "Northern Inuit Dog",
+    "Sabueso Español",
+    "Karelo-Finnish Laika",
+    "Tibetan kyi apso",
+    "Serbian Hound",
+    "Slovak Cuvac",
+    "Kintamani",
+    "Serrano Bulldog",
+    "Medium-sized Anglo-French Hound",
+    "Fu Quan",
+    "Langqing Quan",
+    "Fawn Brittany Griffon",
+    "Finnish Hound",
+    "Danish Spitz",
+    "Tyrolean Hound",
+    "Pachón Navarro",
+    "Tarsus Çatalburun",
+    "Ariege Pointer",
+    "Estonian Hound",
+    "Kerry Beagle",
+    "Cursinu",
+    "Perro majorero",
+    "Sarail hound",
+    "Perro fino Colombiano",
+    "Slovenský kopov",
+    "Slovakian Rough-haired Pointer",
+    "Schapendoes",
+    "Burgos Retriever",
+    "Lài dog",
+    "Segugio Italiano a Pelo Raso",
+    "Pastore Fonnese",
+    "Braque d'Auvergne",
+    "Hamiltonstövare",
+    "Segugio dell'Appennino",
+    "Griffon Nivernais",
+    "Porcelaine",
+    "Welsh Hillman",
+    "Portuguese Pointer",
+    "Braque du Puy",
+    "Gaucho sheepdog",
+    "Assyrian Mastiff",
+    "Dunker",
+    "Barbado da Terceira",
+    "Jeju dog",
+    "Ramanadhapuram Mandai",
+    "Cantabrian Water Dog",
+    "Perro de pastor garafiano",
+    "Kamchatka Sled Dog",
+    "Italian Rough-haired Segugio",
+    "Valdueza",
+    "Ariégeois",
+    "Can de Palleiro",
+    "Hälleforshund",
+    "Seppala Siberian Sleddog",
+    "Portuguese Cattle Dog",
+    "Terceira Mastiff",
+    "Cane Toccatore",
+    "Lithuanian Hound",
+    "Mallorcan ratter",
+    "Bulgarian Scenthound",
+    "Istrian Shorthaired Hound",
+    "Kunma Dog",
+    "Liangshan Dog",
+    "Chilean Fox Terrier",
+    "Gascon Saintongeois",
+    "Blue Gascony Griffon",
+    "Xarnego Valenciano",
+    "Treeing Cur",
+    "Old Danish Pointer",
+    "Bohemian Spotted Dog",
+    "Old Croatian Sighthound",
+    "Sporting Lucas Terrier",
+    "Braque Saint-Germain",
+    "Erbi Txakur",
+    "Tonya Finosu",
+    "Molossus of Epirus",
+    "Majorca Shepherd Dog",
+    "Ca Mè Mallorquí",
+    "Small Međimurje Dog",
+    "Bulgarian Hound",
+    "Maneto",
+    "Montenegrin Mountain Hound",
+    "Schweizerischer Niederlaufhund",
+    "Haofa Tangkhul Hui",
+    "Dikkulak",
+    "Mojee",
+    "Lobito Herreño",
+    "Villano de las Encartaciones",
+    "Styrian Coarse-haired Hound",
+    "Pampas Deerhound",
+    "Stichelhaar",
+    "Lapponian Shepherd",
+    "Serbian Tricolour Hound",
+    "Stephens Cur",
+    "Red Decoy Dog",
+    "Schweizer Laufhund",
+    "Istrian Coarse-haired Hound",
+    "West Country Harrier",
+    "Pont-Audemer Spaniel",
+    "Old Welsh Grey Sheepdog",
+    "Schillerstövare",
+    "Portuguese Sheepdog",
+    "Azerbaijan wolfhound",
+    "Kawakami Ken",
+    "Can de Chira",
+    "Smaland Hound",
+    "Gos Rater Valencià",
+    "Ca de Conills",
+    "Briquet de Provence",
+    "Great Anglo-French Tricolour Hound",
+    "Great Anglo-French White and Black Hound",
+    "Petit Bleu de Gascogne",
+    "Ratonero Basco",
+    "St. Hubert Jura Hound",
+    "Halden Hound",
+    "Armant dog",
+    "Hygen Hound",
+    "Perdigueiro Galego",
+    "Saint-Usuge Spaniel",
+    "Great Anglo-French White and Orange Hound",
+    "Segugio Italiano",
+    "Phalène",
+    "Mantiqueira Shepherd",
+    "Sulimov dog",
+    "Český horský pes",
+    "Ecuadorian Hairless Dog",
+    "Rize Koyun",
+    "King Shepherd",
+    "Groenendael",
+    "Poitevin hound",
+    "Majestic Tree Hound",
+    "American Akita",
+    "Murcian Ratter",
+    "Barrocal Algarvio",
+    "Guicho",
+    "Sertanejo Dog",
+    "Königsberger Paukenhund",
+    "Tervuren",
+    "Laekenois",
+    "Morkie",
+    "Tatranský durič",
+    "Podengo Galego",
+    "Beskydský bundáš",
+    "Shiloh Shepherd",
+    "Meitei Hui",
+    "Miniature Australian Shepherd",
+    "Celtic Hounds",
+    "German Spitz Mittel",
+    "Bakhmull",
+    "Illyrian Shepherd",
+    "Kleinspitz",
+    "Leavitt Bulldog",
+    "Poochon",
+    "Beaglier",
+    "Zuchon",
+    "Carea Castellano Manchego",
+    "Segugio Cravin",
+    "Continental Toy Spaniel",
+    "Rare breed",
+    "Irish Staffordshire Bull Terrier",
+    "Berner Laufhund",
+    "Piccolo Segugio dell'Appennino",
+    "Adirondack Pointing Dog",
+    "Afghan Spaniel",
+    "Afghan mastiff",
+    "Agassaei",
+    "Agassin",
+    "Alano",
+    "Albanian Mountain Dog",
+    "Albanian Wolfdog",
+    "Alicant Dog",
+    "Ameri-Indian Alaskan Husky",
+    "American Alsatian",
+    "American Blue Gascon Hound",
+    "American Mastiff",
+    "American Squirrel Dog",
+    "American Wolfdog",
+    "American Working Red",
+    "Anatolian Greyhound",
+    "Anglo-Russian Hound",
+    "Anglo-Spanish Greyhound",
+    "Antebellum Bulldog",
+    "Appalachian Sighthound",
+    "Aurora Husky",
+    "Aussiedoodle",
+    "Australasian Bosdog",
+    "Australian Barb",
+    "Australian Cobberdog",
+    "Australian Staghound",
+    "Australian stock dog",
+    "Auvergne Shepherd",
+    "Awa Ken",
+    "Baganda Dog",
+    "Bajan Toy Terrier",
+    "Balla Terrier",
+    "Bangara Mastiff",
+    "Basati alaunt",
+    "Batak Dog",
+    "Belgian Griffons",
+    "Belgian Malinois",
+    "Belgian Pointer",
+    "Berger de Crau",
+    "Bernese hound",
+    "Bichon Yorkie",
+    "Bisben",
+    "Bisharin Greyhound",
+    "Black Norrlandshund",
+    "Black Pointer",
+    "Black Slovakian Shepherd",
+    "Black Spitz",
+    "Black and Tan Virginia Foxhound",
+    "Boerenfox terrier",
+    "Bolonka Franzuska",
+    "Bone-mouth",
+    "Borador",
+    "Borneo dog",
+    "Boxador",
+    "Boxer",
+    "Boz Shepherd",
+    "Branchiero siciliano",
+    "Braque Charles X",
+    "Brazilian Bull-mastiff",
+    "Brittany Spaniel",
+    "Buckhound",
+    "Bulgarian Shepherd Dog",
+    "Bull Boxer",
+    "Bullbras"
+   ],
+   "kingpin": [
+    "Bullnese",
+    "Burmese Spitz Dog",
+    "Calupoh",
+    "Camas Cur",
+    "Camus cur",
+    "Canadian cur",
+    "Cane Pecoraio Varbutu",
+    "Canis Panther",
+    "Capheaton Terrier",
+    "Carolina cur",
+    "Cesky Wire-haired Pointing Griffon",
+    "Chamuco",
+    "Chien Blanc du Roi",
+    "Chien Français Blanc et Noir",
+    "Chilean Dogo",
+    "Chinese Happa Dog",
+    "Chinese Hound",
+    "Chinese Imperial Dog",
+    "Chorkie",
+    "Chuandong Hound",
+    "Chukotka sled dog",
+    "Circassian Orloff Wolfhound",
+    "Clallam-Indian Dog",
+    "Cojack",
+    "Colima Dog",
+    "Comforter",
+    "Common Indian Dog",
+    "Creeper Terrier",
+    "Cur dog",
+    "Cyprus Poodle",
+    "Daitō Inu",
+    "Damchi",
+    "Decker Terrier",
+    "Deltari ilir",
+    "DenMark Feist",
+    "Dinka Greyhound",
+    "Dogo Sardesco",
+    "Dogo español",
+    "East-European Shepherd",
+    "Egyptian Hairless Dog",
+    "English bull terrier",
+    "Farm collie",
+    "Faroese Sheepdog",
+    "Fell Hound",
+    "Field labrador",
+    "Français Blanc et Orange",
+    "French Charnaigre Dog",
+    "French Hound",
+    "French Pointing Dog - Pyrenean type",
+    "French Pointing Dog Gascogne Type",
+    "French Tricolour Hound",
+    "Frenchton",
+    "Friesian Windhund",
+    "Gegar",
+    "Gerberian Shepsky",
+    "German Silky Pinscher",
+    "Glenwherry Collie",
+    "Gollie",
+    "Gorskaja",
+    "Gos d'atura aranès",
+    "Gotland Hound",
+    "Gran Mastín de Borínquen",
+    "Grand Fauve de Bretagne",
+    "Grand Gascon Saintongeois",
+    "Grecian Greyhound",
+    "Gredin Spaniel",
+    "Griffon Belge",
+    "Griffon Bruxellois",
+    "Griffon à poil laineux",
+    "Großspitz",
+    "Guatemalan Dogo",
+    "Hairless Khala",
+    "Han Dog",
+    "Harlequin Pinscher",
+    "Havanese",
+    "Hedehund",
+    "Hertha pointer",
+    "Hungarian sheepdog",
+    "Huslia Husky",
+    "Inca Dog",
+    "Indian Husky",
+    "Indian Tailles Dog",
+    "Inn kwe",
+    "Italian Greyhound",
+    "Iwate Inu",
+    "Izcuintli, itzcuintli",
+    "Juan Fernández Sheepdog",
+    "Jōmon Dog",
+    "Kanawar Dog",
+    "Karadeniz Shepherd Dog",
+    "Karakachan Dog",
+    "Kars dog",
+    "Kattai dog",
+    "Kemmer stock cur",
+    "Kentucky Shell Heap Dog",
+    "Kitler",
+    "Klamath-Indian Dog",
+    "Korean Mastiff",
+    "Koshi",
+    "Koshikiyama Inu",
+    "Kumiş",
+    "Kurdish Mastiff",
+    "Kurdistan Greyhound",
+    "Kuvasz",
+    "L162427-S2",
+    "Labrit",
+    "Laconian Hound",
+    "Lakeland Foxhound",
+    "Laobé",
+    "Latvian Hound",
+    "Leonberger",
+    "Leopard Tree Dog",
+    "Lessinia and Lagorai Shepherd",
+    "Levesque",
+    "Levriero meridionale",
+    "Llewellin Setter",
+    "Long haired dachshund",
+    "Long-haired Inca Dog",
+    "Longhaired Whippet",
+    "Lottatore Brindisino",
+    "Lucernese Hound",
+    "Lyme Mastiff",
+    "Maltese Fox Terrier",
+    "Maltese Little Lion-dog",
+    "Maltese Pocket Dog",
+    "Marquesan Dog",
+    "Marxdorfer Wolfshund",
+    "Medelyan",
+    "Mekverne",
+    "Mi-Ki",
+    "Miniature Shar Pei",
+    "Miniature Siberian Husky",
+    "Molossian",
+    "Mountain Feist",
+    "Mountain View Cur",
+    "Mucuchies",
+    "Mullins' feist",
+    "Multi-Colored Poodle",
+    "Murray River Curly Coated Retriever",
+    "Mâtin",
+    "Naga Dog",
+    "National Deerhound",
+    "Native Irish Pedigree Dog Breeds",
+    "Nootka Dog",
+    "Norman Hound",
+    "Normand-Poitevin",
+    "North-Easthrly Haaling Laika",
+    "Northern terrier",
+    "Northwest farm terrier",
+    "Norwegian Buhund",
+    "Nova Scotia Duck Tolling Retriever",
+    "Old Time Farm Shepherd",
+    "Oriental Shar Pei",
+    "Original Cajun Squirrel Dog",
+    "Original Fila Brasileiro",
+    "Pandikona",
+    "Pardog",
+    "Pashmi hound",
+    "Pastor Americano",
+    "Patagonian Bearded Greyhound",
+    "Patti",
+    "Perro pampa argentino",
+    "Peruvian Inca Orchid",
+    "Petit Gascon Saintongeois",
+    "Petit brabançon",
+    "Philippines Islands Dog",
+    "Pit Bullmastiff",
+    "Pit Monster",
+    "Plains-Indian Dog",
+    "Poligar Hound",
+    "Polish Hunting Spaniel",
+    "Polish Lowland Sheepdog",
+    "Poltalloch Terrier",
+    "Polynesian Dog",
+    "Pomeranian Wolf-dog",
+    "Pomsky",
+    "Powinder Dog",
+    "Prapsos",
+    "Pueblo Dog",
+    "Pulin",
+    "Pyrenean Sheepdog Long-haired",
+    "Pyrenean Sheepdog Smooth-faced",
+    "Ramanathapuram mandai dog",
+    "Rat Terrier",
+    "Ratonero Palmero",
+    "Redbone Coonhound",
+    "Renascence Bulldogge",
+    "Rothbury Terrier",
+    "Ruby Spaniel",
+    "Running Walker Coonhound",
+    "Russian Hound",
+    "Russian Setter",
+    "San'in Shiba Inu",
+    "Sanshu",
+    "Satsuma Dog",
+    "Savoy Sheepdog",
+    "Schafpudel",
+    "Schwarzer",
+    "Schwyz Hound",
+    "Serbian Yellow Hound",
+    "Serbian sheep dog",
+    "Seskar Seal Dog",
+    "Shakhi",
+    "Shelburne Terrier",
+    "Shepweiler",
+    "Shilluk Greyhound",
+    "Shorty Bull",
+    "Shropshre Terrier",
+    "Siberian Sheepdog",
+    "Sicilian Sheepdog",
+    "Sila Shepherd",
+    "Silken Windsprite",
+    "Silky Spitz",
+    "Sioux Dog",
+    "South African Mastiff",
+    "Sparta Sheepdog",
+    "Spino siciliano",
+    "St. Domingo Dog",
+    "St. Hubert",
+    "Staghound",
+    "Steinbracke",
+    "Strathdoon dingo killer",
+    "Strobel",
+    "Svensk vit älghund",
+    "Tahitian Dog",
+    "Taimyr",
+    "Takayasu Inu",
+    "Targhee Hound)",
+    "Terry",
+    "Tibetan Hound",
+    "Timber-wolf Dog",
+    "Timon's Biter",
+    "Toy Bull Terrier",
+    "Toy Mi-Ki",
+    "Toy Munchkin",
+    "Toy Poodle",
+    "Trailhound",
+    "Transcaucasian Mountain Dog",
+    "Treeing Tennessee Brindle",
+    "Tripuri Dog",
+    "Turkish Greyhound",
+    "Turkmen Alabai",
+    "Tuvinskaya ovcharka",
+    "Ukrainian Sheepdog",
+    "Vaghari Dog",
+    "Valley Bulldog",
+    "Victorian Bulldog",
+    "Vizsla",
+    "Waeller",
+    "Walker Foxhound",
+    "Water drawer",
+    "Welsh Black-and-Tan Sheepdog",
+    "Welsh Blue-Grey",
+    "Welsh Harrier",
+    "West Greenland Dog",
+    "Westfal Terrier",
+    "White Collie",
+    "White English Bulldog",
+    "White Greek sheepdog",
+    "Wire-haired Beagle",
+    "Working Pit Bulldog",
+    "Wurttemberg Pointer",
+    "Yakki Dog",
+    "Yakushima Inu",
+    "Zagar",
+    "Zande Dog",
+    "Zanzibar Greyhound",
+    "Zlatiborski ovčar",
+    "artésien-normand",
+    "badger dog",
+    "basset d'Artois",
+    "dropper",
+    "gråhund",
+    "miniature dachshund",
+    "odis",
+    "pocket beagle",
+    "podenco palmero",
+    "tumbler",
+    "westiepoo",
+    "wire-haired dachshund"
+   ]
+  },
+  "aliases": {
+   "cane corso": [
+    "italian mastiff",
+    "italian corso dog",
+    "italian corso",
+    "italian cane corso",
+    "cane corso italiano",
+    "corso"
+   ],
+   "dachshund": [
+    "wiener dog",
+    "teckel",
+    "sausage dog",
+    "dackel"
+   ],
+   "german shepherd": [
+    "schaferhund",
+    "deutscher schaferhund",
+    "berger allemand",
+    "german shepherd dog",
+    "alsatian wolf dog",
+    "alsatian dog"
+   ],
+   "golden retriever": [
+    "golden",
+    "goldie"
+   ],
+   "chihuahua": [
+    "chihuahueno"
+   ],
+   "dingo": [
+    "canis familiaris dingo",
+    "canis dingo",
+    "canis lupus dingo"
+   ],
+   "labrador retriever": [
+    "lab",
+    "labrador"
+   ],
+   "belgian shepherd": [
+    "belgian tervuren",
+    "belgian shepherd dog"
+   ],
+   "kangal shepherd dog": [
+    "sivas kangal dog",
+    "kangal dog",
+    "kangal"
+   ],
+   "shih tzu": [
+    "xishi",
+    "xi shi"
+   ],
+   "rottweiler": [
+    "rottie"
+   ],
+   "bernese mountain dog": [
+    "berner sennenhund"
+   ],
+   "australian cattle dog": [
+    "red heeler",
+    "queensland heeler",
+    "cattle dog",
+    "blue heeler",
+    "australian heeler",
+    "heeler"
+   ],
+   "samoyed": [
+    "bjelkier",
+    "sammy"
+   ],
+   "borzoi": [
+    "borzaya",
+    "russian wolfhound",
+    "barzoi"
+   ],
+   "great dane": [
+    "german mastiff",
+    "deutsche dogge"
+   ],
+   "rhodesian ridgeback": [
+    "van rooyen s lion dog",
+    "african lion dog"
+   ],
+   "xoloitzcuintle": [
+    "xoloitzquintle",
+    "mexican hairless dog",
+    "xolo"
+   ],
+   "dobermann": [
+    "dobermann pinscher",
+    "doberman pinscher",
+    "doberman"
+   ],
+   "american bully": [
+    "bully dog",
+    "bully"
+   ],
+   "cavalier king charles spaniel": [
+    "ckcs",
+    "cavi",
+    "cavalier"
+   ],
+   "staffordshire bull terrier": [
+    "staffy",
+    "staffie",
+    "staffbull"
+   ],
+   "american pit bull terrier": [
+    "apbt",
+    "pit bull"
+   ],
+   "chow chow": [
+    "chow"
+   ],
+   "pug": [
+    "carlin",
+    "mops"
+   ],
+   "bull terrier": [
+    "hinks bull terrier"
+   ],
+   "french bulldog": [
+    "frenchie"
+   ],
+   "australian shepherd": [
+    "aussie"
+   ],
+   "akita": [
+    "japanese akitainu",
+    "japanese akita",
+    "akita inu"
+   ],
+   "boerboel": [
+    "south african boerboel",
+    "boerbull",
+    "boerbol",
+    "african mastiff",
+    "african boerboel"
+   ],
+   "bulldog": [
+    "english bulldog",
+    "british bulldog"
+   ],
+   "siberian husky": [
+    "husky dog",
+    "huskie",
+    "husky"
+   ],
+   "welsh corgi": [
+    "corgi"
+   ],
+   "alaskan malamute": [
+    "malamute"
+   ],
+   "pyrenean mountain dog": [
+    "great pyrenees"
+   ],
+   "st bernard": [
+    "st bernard dog",
+    "bernhardiner"
+   ],
+   "dogo argentino": [
+    "argentinian mastiff",
+    "argentine mastiff",
+    "argentine dogo",
+    "dogo"
+   ],
+   "pekingese": [
+    "pekinese"
+   ],
+   "caucasian shepherd dog": [
+    "caucasian mountain dog"
+   ],
+   "yorkshire terrier": [
+    "yorkie terrier",
+    "yorkie"
+   ],
+   "bloodhound": [
+    "saint hubert s dog"
+   ],
+   "black mouth cur": [
+    "blackmouth cur"
+   ],
+   "lagotto romagnolo": [
+    "romagna water dog",
+    "italian truffle dog"
+   ],
+   "weimaraner": [
+    "braque de weimar",
+    "braco de weimar",
+    "grey ghost"
+   ],
+   "catahoula leopard dog": [
+    "louisiana catahoula leopard dog",
+    "catahoula cur"
+   ],
+   "tibetan mastiff": [
+    "do khyi"
+   ],
+   "whippet": [
+    "snap dog",
+    "english whippet"
+   ],
+   "english mastiff": [
+    "old english mastiff",
+    "british mastiff",
+    "mastiff"
+   ],
+   "american staffordshire terrier": [
+    "amstaff",
+    "ast"
+   ],
+   "maltese": [
+    "maltese terrier",
+    "maltese dog"
+   ],
+   "presa canario": [
+    "dogo canario",
+    "canary mastiff",
+    "canary dog",
+    "presa",
+    "perro de presa canario"
+   ],
+   "shar pei": [
+    "shar pei dog"
+   ],
+   "german shorthaired pointer": [
+    "german shorthair pointer"
+   ],
+   "mongrel": [
+    "mongrel dogs",
+    "mongrel dog",
+    "muts",
+    "mongrels",
+    "mutts",
+    "mutt"
+   ],
+   "west highland white terrier": [
+    "westie",
+    "poltallock terrier"
+   ],
+   "irish setter": [
+    "red setter",
+    "setter"
+   ],
+   "bullmastiff": [
+    "english bullmastiff"
+   ],
+   "scottish terrier": [
+    "scotty dog",
+    "aberdeen terrier",
+    "scottie"
+   ],
+   "carolina dog": [
+    "north american native dog",
+    "dixie dingo",
+    "american dingo"
+   ],
+   "dutch shepherd": [
+    "hollandse herdershond",
+    "dutch shepherd dog"
+   ],
+   "beauceron": [
+    "pastor de beauce",
+    "cane da pastore di beauce",
+    "boseronas",
+    "boseron",
+    "berger de beauce",
+    "beaucenpaimenkoira"
+   ],
+   "miniature pinscher": [
+    "minpin"
+   ],
+   "king charles spaniel": [
+    "english toy spaniel"
+   ],
+   "shetland sheepdog": [
+    "sheltie"
+   ],
+   "giant schnauzer": [
+    "munich schnauzer"
+   ],
+   "keeshond": [
+    "wolfspitz"
+   ],
+   "central asian shepherd dog": [
+    "central asian shepherd",
+    "central asia ovcharka",
+    "alabai",
+    "cao"
+   ],
+   "dogue de bordeaux": [
+    "french mastiff",
+    "bordeaux dog"
+   ],
+   "neapolitan mastiff": [
+    "italian mastiff"
+   ],
+   "old english sheepdog": [
+    "shepherd s dog"
+   ],
+   "miniature american shepherd": [
+    "north american shepherd",
+    "mini aussie",
+    "mini american",
+    "american shepherd"
+   ],
+   "english pointer": [
+    "pointer"
+   ],
+   "german pinscher": [
+    "deutscher pinscher"
+   ],
+   "bracco italiano": [
+    "italian pointing dog",
+    "italian pointer",
+    "braque italien"
+   ],
+   "bully kutta": [
+    "sindh mastiff",
+    "pakistani mastiff",
+    "indian mastiff",
+    "alangu mastiff"
+   ],
+   "affenpinscher": [
+    "monkey dog"
+   ],
+   "korean jindo dog": [
+    "korean jindo",
+    "jindo"
+   ],
+   "brittany": [
+    "spaniel breton",
+    "spaniel bretao",
+    "french brittany",
+    "epagneul breton",
+    "bretoni",
+    "bretagnenspanieli"
+   ],
+   "bull and terrier": [
+    "half and half"
+   ],
+   "tosa": [
+    "tosa token",
+    "tosa inu",
+    "tosa fighting dog",
+    "japanese tosa",
+    "japanese mastiff",
+    "japanese fighting dog"
+   ],
+   "norfolk terrier": [
+    "norfork terrier"
+   ],
+   "akbash": [
+    "akbash dog",
+    "akbas"
+   ],
+   "finnish lapphund": [
+    "lapphund",
+    "finnish lapponian dog"
+   ],
+   "russkaya tsvetnaya bolonka": [
+    "russian tsvetnaya bolonka",
+    "bolonka"
+   ],
+   "treeing walker coonhound": [
+    "walker hound",
+    "twc"
+   ],
+   "black russian terrier": [
+    "tchiorny terrier",
+    "chornyi terrier"
+   ],
+   "canadian eskimo dog": [
+    "canis familiaris borealis",
+    "qinmmik",
+    "kingmik",
+    "canadian inuit dog"
+   ],
+   "karelian bear dog": [
+    "karelian bear laika"
+   ],
+   "white swiss shepherd": [
+    "berger blanc suisse"
+   ],
+   "standard schnauzer": [
+    "schnauzer"
+   ],
+   "yugoslavian shepherd dog": [
+    "sharplanina"
+   ],
+   "swedish vallhund": [
+    "vastgotaspets",
+    "vallhund suedois",
+    "vallhund sueco",
+    "spitz dos visigodos",
+    "lansigootanmaanpystykorva"
+   ],
+   "fila brasileiro": [
+    "brazilian mastiff"
+   ],
+   "greater swiss mountain dog": [
+    "swissy",
+    "isosveitsinpaimenkoira",
+    "grosser schweizer sennenhund",
+    "great swiss mountain dog",
+    "grande bovaro svizzero",
+    "grand bouvier suisse"
+   ],
+   "molossian hound": [
+    "epirus mastiff",
+    "molossus",
+    "molosser"
+   ],
+   "white shepherd dog": [
+    "white german shepherd",
+    "white canadian shepherd",
+    "american white shepherd"
+   ],
+   "eurasier": [
+    "eurasian"
+   ],
+   "olde english bulldogge": [
+    "oeb"
+   ],
+   "briard": [
+    "berger de brie"
+   ],
+   "podenco ibicenco": [
+    "ibizan warren hound",
+    "chien de baleares",
+    "charnegui",
+    "charnegue",
+    "ca eivissenc",
+    "ibizan podenco"
+   ],
+   "kokoni dog": [
+    "small greek domestic dog"
+   ],
+   "jagdterrier": [
+    "german hunting terrier"
+   ],
+   "rajapalayam": [
+    "rajapalayam hound",
+    "rajapalayam dog"
+   ],
+   "otterhound": [
+    "otter hound"
+   ],
+   "spanish mastiff": [
+    "mastin espanol"
+   ],
+   "buryat mongolian wolfhound": [
+    "bankhar dog"
+   ],
+   "galgo espanol": [
+    "spanish greyhound"
+   ],
+   "fawn brittany basset": [
+    "basset fauve de bretagne"
+   ],
+   "himalayan sheepdog": [
+    "kinnaur sheepdog"
+   ],
+   "japanese chin": [
+    "japanese spaniel",
+    "chin"
+   ],
+   "saarloos wolfdog": [
+    "perro enojon"
+   ],
+   "spanish water dog": [
+    "perro de agua espanol"
+   ],
+   "portuguese podengo": [
+    "portuguese warren hound",
+    "podengo portugues"
+   ],
+   "australian silky terrier": [
+    "sydney silky terrier"
+   ],
+   "finnish spitz": [
+    "finnish pom",
+    "finnish hunting dog"
+   ],
+   "rafeiro do alentejo": [
+    "portuguese mastiff",
+    "alentejo mastiff",
+    "alentejo herder",
+    "portuguese watch dog"
+   ],
+   "english foxhound": [
+    "foxhound"
+   ],
+   "picardy shepherd": [
+    "berger picard"
+   ],
+   "hokkaido inu": [
+    "ainu ken",
+    "ainu dog",
+    "seta"
+   ],
+   "greek shepherd": [
+    "greek sheepdodg"
+   ],
+   "russkiy toy": [
+    "russian toy terrier",
+    "russian toy",
+    "russian terrier",
+    "moscow toy terrier",
+    "moscovian miniature terrier"
+   ],
+   "kai ken": [
+    "tora inu"
+   ],
+   "formosan mountain dog": [
+    "takasago dog",
+    "taiwanese native dog",
+    "taiwanese dog",
+    "taiwanese canis",
+    "taiwan canis",
+    "national dog"
+   ],
+   "taigan": [
+    "kyrgyzskaya borzaya taigan"
+   ],
+   "alano espanol": [
+    "spanish bulldog",
+    "spanish alano"
+   ],
+   "thai ridgeback": [
+    "thai lang an",
+    "mah thai lang ahn"
+   ],
+   "shikoku ken": [
+    "kochi ken"
+   ],
+   "appenzeller sennenhund": [
+    "blackberry pink justice"
+   ],
+   "aksaray malaklisi": [
+    "turkish mastiff",
+    "aksaray malakl s",
+    "malakl karabas",
+    "anatolian mastiff",
+    "anatolian lion"
+   ],
+   "entlebucher mountain dog": [
+    "entlebucher cattle dogs",
+    "entlebuch mountain dogs",
+    "entlebucher sennenhund"
+   ],
+   "cirneco dell etna": [
+    "sicilian greyhound",
+    "etnahund"
+   ],
+   "icelandic sheepdog": [
+    "islenskur fjarhundur"
+   ],
+   "wirehaired vizsla": [
+    "drotzoru magyar vizsla"
+   ],
+   "stabijhoun": [
+    "staby",
+    "stabyhoun",
+    "stabij",
+    "perdiguero frison",
+    "frisian pointing dog",
+    "frisian pointer"
+   ],
+   "lancashire heeler": [
+    "ormskirk heeler"
+   ],
+   "aidi": [
+    "atlas mountain dog"
+   ],
+   "petit basset griffon vendeen": [
+    "pbgv"
+   ],
+   "american english coonhound": [
+    "english coonhound"
+   ],
+   "american water spaniel": [
+    "aws"
+   ],
+   "toy fox terrier": [
+    "american toy terrier"
+   ],
+   "prazsky krysarik": [
+    "ratier de prague",
+    "prague ratter",
+    "prager rattler"
+   ],
+   "pungsan": [
+    "poongsan"
+   ],
+   "pumi": [
+    "hungarian herding terrier"
+   ],
+   "mexican lapdog": [
+    "mexican lap dog"
+   ],
+   "black and tan terrier": [
+    "old english terrier",
+    "old english black and tan terrier"
+   ],
+   "bucovina shepherd dog": [
+    "romanian bucovina shepherd dog"
+   ],
+   "sarabi mastiff": [
+    "sarabi dog",
+    "persian mastiff",
+    "iranian mastiff"
+   ],
+   "kishu": [
+    "taichi ken",
+    "kumano ken",
+    "kishu inu"
+   ],
+   "bohemian shepherd": [
+    "czech sheepdog",
+    "chodsky pes",
+    "chodenhund"
+   ],
+   "large vendeen griffon basset": [
+    "grand basset griffon vendeen",
+    "gbgv"
+   ],
+   "irish red and white setter": [
+    "rossmore setter",
+    "setter"
+   ],
+   "andalusian hound": [
+    "podenco andaluz",
+    "andalusian warren hound",
+    "andalusian podenco"
+   ],
+   "tong gau": [
+    "village dog",
+    "tang gou",
+    "tang dog",
+    "chinese dog"
+   ],
+   "ratonero bodeguero andaluz cooper": [
+    "andalusian mouse hunting terrier"
+   ],
+   "jamthund": [
+    "swedish elkhound"
+   ],
+   "alpine dachsbracke": [
+    "alpenlandische dachsbracke"
+   ],
+   "georgian shepherd": [
+    "nagazi dog",
+    "georgian mountain dog"
+   ],
+   "mioritic": [
+    "romanian mioritic shepherd dog"
+   ],
+   "basque shepherd dog": [
+    "euskal artzain txakurra",
+    "euskal ardi txakur"
+   ],
+   "broholmer": [
+    "danish mastiff"
+   ],
+   "croatian sheepdog": [
+    "hrvatski ovcar"
+   ],
+   "tatra shepherd dog": [
+    "polish tatra sheepdog"
+   ],
+   "belgian mastiff": [
+    "belgian drafting dog"
+   ],
+   "estrela mountain dog": [
+    "portuguese mountain dog"
+   ],
+   "catalan sheepdog": [
+    "pastor catala"
+   ],
+   "lapponian herder": [
+    "lapland reindeer dog",
+    "lapinporokoira"
+   ],
+   "cretan hound": [
+    "kritikos lagonikos",
+    "kritikos ichnilatis",
+    "cretan tracker",
+    "cretan harehound"
+   ],
+   "phu quoc ridgeback dog": [
+    "phu quoc ridgeback"
+   ],
+   "greek harehound": [
+    "hellenic hound"
+   ],
+   "dutch tulip dog": [
+    "markiesje"
+   ],
+   "dogue brasileiro": [
+    "brazilian dogo",
+    "brazilian dogge"
+   ],
+   "polish hunting dog": [
+    "polish scenthound",
+    "gonczy polski"
+   ],
+   "cao de gado transmontano": [
+    "transmontano mastiff",
+    "transmontano cattle dog"
+   ],
+   "kazakh tazy": [
+    "middleasian greyhound",
+    "central asian tazi",
+    "tazi"
+   ],
+   "cimarron uruguayo": [
+    "uruguayan cimarron"
+   ],
+   "japanese terrier": [
+    "oyuki terrier",
+    "nippon terrier",
+    "mikado terrier",
+    "kobe terrier"
+   ],
+   "hanover hound": [
+    "hanoverian scenthound",
+    "hanoverian hound"
+   ],
+   "azores cattle dog": [
+    "sao miguel cattle dog",
+    "sao miguel catch dog",
+    "saint miguel cattle dog",
+    "cao fila de sao miguel",
+    "azores cow dog"
+   ],
+   "sapsali": [
+    "sabsal gae"
+   ],
+   "paisley terrier": [
+    "clydesdale terrier"
+   ],
+   "rampur greyhound": [
+    "rampur hound"
+   ],
+   "great gascony blue": [
+    "great gascony hound"
+   ],
+   "chortai": [
+    "chortaj"
+   ],
+   "bulgae": [
+    "korean flame dog",
+    "korean fire dog"
+   ],
+   "scotch collie": [
+    "scottish collie"
+   ],
+   "barak hound": [
+    "bosnian rough haired hound",
+    "bosnian rough coated hound",
+    "bosnian coarse haired hound",
+    "bosnian broken haired hound"
+   ],
+   "drentse patrijshond": [
+    "spaniel perdigueiro de drente",
+    "perdiguero de drenthe",
+    "hollanninpeltopyykoira",
+    "dutch partridge dog",
+    "drentsche patrijshond"
+   ],
+   "campeiro bulldog": [
+    "pampas bulldog",
+    "buldogue campeiro"
+   ],
+   "bac ha dog": [
+    "vietspitz",
+    "cho bac ha"
+   ],
+   "zerdava": [
+    "zerdeva",
+    "kapi kopegi"
+   ],
+   "thai bangkaew dog": [
+    "bangkaew dog"
+   ],
+   "bruno jura hound": [
+    "bruno saint hubert francais"
+   ],
+   "wetterhoun": [
+    "otterhoun",
+    "frisian water dog",
+    "dutch water dog",
+    "dutch spaniel"
+   ],
+   "norrbottenspets": [
+    "spitz de norboten",
+    "pohjanpystykorva",
+    "nordic spitz",
+    "norbottenspitz"
+   ],
+   "drever": [
+    "swedish dachsbracke",
+    "swedish beagle"
+   ],
+   "limer": [
+    "lyam",
+    "lime hound",
+    "lymer",
+    "limier"
+   ],
+   "dong gyeong": [
+    "daeng gyeong"
+   ],
+   "anatolian shepherd": [
+    "anatolian shepherd dog"
+   ],
+   "ryukyu inu": [
+    "ryukyu dog",
+    "okinawa native dog"
+   ],
+   "macedonian karaman": [
+    "makedonsko ovcharko kuche",
+    "macedonian shepherd dog",
+    "karaman"
+   ],
+   "northern inuit dog": [
+    "northern inuit"
+   ],
+   "karelo finnish laika": [
+    "suomenpystykorva",
+    "laika karelo finskaya",
+    "karjalais suomalainen laika",
+    "karero finnish laika",
+    "karelo finskaya laika"
+   ],
+   "kintamani": [
+    "bali berghund"
+   ],
+   "serrano bulldog": [
+    "buldogue serrano"
+   ],
+   "pachon navarro": [
+    "perdiguero navarro",
+    "perdiguero comun",
+    "pachon espanol",
+    "pachon de vitoria",
+    "pachon",
+    "nafarroako eper txakur"
+   ],
+   "tarsus catalburun": [
+    "turkish fork nose",
+    "tarsus fork nose",
+    "turkish split nosed pointer",
+    "turkish pointer",
+    "tarsus pointer",
+    "catalburun pointer"
+   ],
+   "ariege pointer": [
+    "braque de l ariege"
+   ],
+   "slovakian rough haired pointer": [
+    "slovakian wirehaired pointer"
+   ],
+   "burgos retriever": [
+    "perdiguero de burgos"
+   ],
+   "segugio italiano a pelo raso": [
+    "italian short haired segugio"
+   ],
+   "pastore fonnese": [
+    "sardinian shepherd dog"
+   ],
+   "hamiltonstovare": [
+    "swedish foxhound",
+    "hamilton hound"
+   ],
+   "braque du puy": [
+    "braque dupuy"
+   ],
+   "gaucho sheepdog": [
+    "ovelheiro gaucho",
+    "brazilian gaucho sheepdog",
+    "brazilian collie"
+   ],
+   "dunker": [
+    "norwegian hound"
+   ],
+   "barbado da terceira": [
+    "terceira cattle dog"
+   ],
+   "italian rough haired segugio": [
+    "segugio italiano a pelo forte"
+   ],
+   "can de palleiro": [
+    "palleiro shepherd dog",
+    "palleiro",
+    "galician palleiro dog",
+    "galician cattledog"
+   ],
+   "portuguese cattle dog": [
+    "portuguese watch dog",
+    "castro laboreiro dog",
+    "cao de castro laboreiro"
+   ],
+   "mallorcan ratter": [
+    "majorca ratter"
+   ],
+   "gascon saintongeois": [
+    "virelade hound"
+   ],
+   "old danish pointer": [
+    "gammel dansk h nsehund"
+   ],
+   "bohemian spotted dog": [
+    "strakac",
+    "horakuv laboratorni pes",
+    "czech spotted dog",
+    "cesky strakaty pes"
+   ],
+   "tonya finosu": [
+    "fino of tonya",
+    "kobi"
+   ],
+   "molossus of epirus": [
+    "epirus molosser"
+   ],
+   "majorca shepherd dog": [
+    "ca de bestiar perro de pastor mallorquin"
+   ],
+   "schweizerischer niederlaufhund": [
+    "small swiss hound"
+   ],
+   "dikkulak": [
+    "turkish dikkulak",
+    "civikulak"
+   ],
+   "lobito herreno": [
+    "hierran wolfdog"
+   ],
+   "villano de las encartaciones": [
+    "villano de carranza"
+   ],
+   "pampas deerhound": [
+    "veadeiro pampeano",
+    "pampeano deer hound",
+    "gaucho deer hound"
+   ],
+   "lapponian shepherd": [
+    "cockhill s finnish lapphound"
+   ],
+   "west country harrier": [
+    "somerset harrier"
+   ],
+   "portuguese sheepdog": [
+    "cao da serra de aires"
+   ],
+   "can de chira": [
+    "pastor altoaragones"
+   ],
+   "smaland hound": [
+    "smalandsstovare"
+   ],
+   "ca de conills": [
+    "can de conejos de menorca",
+    "ca de conills de menorca"
+   ],
+   "great anglo french tricolour hound": [
+    "grand anglo francais tricolore"
+   ],
+   "great anglo french white and black hound": [
+    "grand anglo francais blanc et noir"
+   ],
+   "ratonero basco": [
+    "villanuco de las encartaciones",
+    "enkarterriko billanuko",
+    "basque ratter"
+   ],
+   "hygen hound": [
+    "hygenhund"
+   ],
+   "saint usuge spaniel": [
+    "st usuge spaniel"
+   ],
+   "great anglo french white and orange hound": [
+    "grand anglo francais blanc et orange"
+   ],
+   "mantiqueira shepherd": [
+    "pastor da mantiqueira"
+   ],
+   "cesky horsky pes": [
+    "tschechischer berghund",
+    "czech mountain dog",
+    "bohemian mountain dog"
+   ],
+   "rize koyun": [
+    "rize koyan"
+   ],
+   "king shepherd": [
+    "king shepherd dog"
+   ],
+   "groenendael": [
+    "belgian shepherd dog groenendael"
+   ],
+   "poitevin hound": [
+    "poitevin"
+   ],
+   "american akita": [
+    "great japanese dog"
+   ],
+   "barrocal algarvio": [
+    "cao do barrocal algarvio",
+    "algarvian barrocal dog"
+   ],
+   "sertanejo dog": [
+    "brazilian cowboy dog",
+    "brazilian black mouth dog"
+   ],
+   "laekenois": [
+    "belgian shepherd laekenois"
+   ],
+   "podengo galego": [
+    "podenco gallego",
+    "galicianpodenco",
+    "galician warren hound"
+   ],
+   "shiloh shepherd": [
+    "shiloh shepherd dog"
+   ],
+   "celtic hounds": [
+    "cu"
+   ],
+   "kleinspitz": [
+    "small spitz",
+    "miniature spitz"
+   ],
+   "irish staffordshire bull terrier": [
+    "irish bull terrier"
+   ],
+   "adirondack pointing dog": [
+    "canadian pointer"
+   ],
+   "alicant dog": [
+    "andalusian dog"
+   ],
+   "american wolfdog": [
+    "american tundra shepherd"
+   ],
+   "anatolian greyhound": [
+    "anadolu sultan taz s"
+   ],
+   "australasian bosdog": [
+    "australian bulldog"
+   ],
+   "australian barb": [
+    "black kelpie"
+   ],
+   "australian stock dog": [
+    "working kelpie"
+   ],
+   "basati alaunt": [
+    "presa navarro"
+   ],
+   "belgian malinois": [
+    "belgian shepherd malinois",
+    "malinois"
+   ],
+   "black slovakian shepherd": [
+    "cierny sery"
+   ],
+   "bone mouth": [
+    "traditional shar pei",
+    "guzui",
+    "chinese shar pei",
+    "chinese fighting dog"
+   ],
+   "boxer": [
+    "deutscher boxer",
+    "german boxer"
+   ],
+   "boz shepherd": [
+    "guregh",
+    "boz shepherd dog"
+   ],
+   "braque charles x": [
+    "charlesinseisoja",
+    "charles pointer"
+   ],
+   "brazilian bull mastiff": [
+    "redcapo bandog",
+    "brazilian bullmastiff",
+    "brazilian bandog"
+   ],
+   "bulgarian shepherd dog": [
+    "balgarsko ovcharsko kuche"
+   ],
+   "bullbras": [
+    "new age bulldogge",
+    "brazilian bulldogge"
+   ],
+   "calupoh": [
+    "perro lobo mexicano",
+    "mexican wolfdog"
+   ],
+   "chamuco": [
+    "mexican pitbull"
+   ],
+   "chien blanc du roi": [
+    "king s white hound"
+   ],
+   "chilean dogo": [
+    "dogo chileno"
+   ],
+   "chinese happa dog": [
+    "happa dog",
+    "happa"
+   ],
+   "cyprus poodle": [
+    "cyprus poodle cyprus poodle terrier"
+   ],
+   "dogo sardesco": [
+    "sardinian mastiff",
+    "sardinian dogo",
+    "dogo sardo"
+   ],
+   "dogo espanol": [
+    "spanish dogo",
+    "spanish bulldog"
+   ],
+   "french charnaigre dog": [
+    "charnique",
+    "charnegre",
+    "charnaigre"
+   ],
+   "french pointing dog pyrenean type": [
+    "braque francais type pyrenees"
+   ],
+   "french pointing dog gascogne type": [
+    "braco frances tipo gascuna"
+   ],
+   "french tricolour hound": [
+    "chien francais tricolore"
+   ],
+   "frenchton": [
+    "frenchy",
+    "frenchbo",
+    "faux french bulldog",
+    "boston frenchie"
+   ],
+   "german silky pinscher": [
+    "silky pinscher"
+   ],
+   "gos d atura aranes": [
+    "aranese sheepdog"
+   ],
+   "gotland hound": [
+    "gotlandsstovare"
+   ],
+   "guatemalan dogo": [
+    "guatemalan mastiff",
+    "guatemalan bull terrier"
+   ],
+   "havanese": [
+    "havanese dog",
+    "havanese bichon"
+   ],
+   "karadeniz shepherd dog": [
+    "karadeniz shepherd",
+    "karadeniz dog",
+    "black sea shepherd"
+   ],
+   "kars dog": [
+    "kars shepherd dog",
+    "kars shepherd",
+    "kars sheepdog"
+   ],
+   "kurdish mastiff": [
+    "pshdar dog",
+    "mesopotamian mastiff",
+    "kurdish dog",
+    "kurd mastiff",
+    "assyrian shepherd"
+   ],
+   "levriero meridionale": [
+    "levriero italiano meridionale",
+    "levriero italiano centromeridionale"
+   ],
+   "lucernese hound": [
+    "lucern hound"
+   ],
+   "mekverne": [
+    "marten hunter"
+   ],
+   "mi ki": [
+    "miki"
+   ],
+   "mucuchies": [
+    "venezuelan sheepdog",
+    "perro paramero",
+    "perro gocho",
+    "perro de los paramos",
+    "nevado"
+   ],
+   "murray river curly coated retriever": [
+    "murray river retriever"
+   ],
+   "original fila brasileiro": [
+    "old fila dog",
+    "old fila brasileiro",
+    "old brazilian mastiff",
+    "old brazilian fila",
+    "ofb"
+   ],
+   "patagonian bearded greyhound": [
+    "patagonian greyhound"
+   ],
+   "philippines islands dog": [
+    "philippines native dog",
+    "philippines edible dog"
+   ],
+   "pit monster": [
+    "brazilian pit monster",
+    "brazilian monster pit",
+    "brazilian monster dog"
+   ],
+   "plains indian dog": [
+    "american indian dog"
+   ],
+   "polish hunting spaniel": [
+    "polski spaniel mysliwski"
+   ],
+   "pulin": [
+    "vojvodina shepherd dog",
+    "vojvodina shepherd",
+    "serbian shepherd dog",
+    "serbian shepherd"
+   ],
+   "pyrenean sheepdog long haired": [
+    "chien de berger des pyrenees a poil long"
+   ],
+   "pyrenean sheepdog smooth faced": [
+    "chien de berger des pyrenees a face rase"
+   ],
+   "ramanathapuram mandai dog": [
+    "manthai dog"
+   ],
+   "russian setter": [
+    "russian pointer",
+    "russian braque"
+   ],
+   "sanshu": [
+    "sanshu inu"
+   ],
+   "satsuma dog": [
+    "satsuma inu",
+    "satsuma"
+   ],
+   "schafpudel": [
+    "german sheeppoodle"
+   ],
+   "serbian yellow hound": [
+    "yellow balkanite"
+   ],
+   "seskar seal dog": [
+    "seskar dog"
+   ],
+   "sila shepherd": [
+    "sila sheepdog"
+   ],
+   "st hubert": [
+    "st hubert s hound",
+    "st hubert s bloodhound",
+    "st hubert hound"
+   ],
+   "staghound": [
+    "english staghound"
+   ],
+   "tibetan hound": [
+    "tibetan hunting dog"
+   ],
+   "turkish greyhound": [
+    "turkish dog",
+    "chien turc"
+   ],
+   "turkmen alabai": [
+    "alabai",
+    "alabay"
+   ],
+   "vizsla": [
+    "hungarian vizsla"
+   ],
+   "water drawer": [
+    "aquarius"
+   ],
+   "wurttemberg pointer": [
+    "wurttemberginseisoja",
+    "wurttemberger vorstehhund",
+    "wurttemberger"
+   ],
+   "yakushima inu": [
+    "yaku inu"
+   ],
+   "zagar": [
+    "turkish chaser dog of zagar"
+   ],
+   "zande dog": [
+    "nyam nyam",
+    "haute agooue terrier"
+   ],
+   "miniature dachshund": [
+    "mini dachshund"
+   ],
+   "tumbler": [
+    "canis saltator"
+   ],
+   "westiepoo": [
+    "westipoo"
+   ]
+  },
+  "wrong": "Persian"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a Formula One driver.",
+  "pool": {
+   "rookie": [
+    "Andrea Kimi Antonelli",
+    "Michael Schumacher",
+    "Ayrton Senna",
+    "George Russell",
+    "Lando Norris",
+    "Fernando Alonso",
+    "Rafael Câmara",
+    "Sebastian Vettel",
+    "Esteban Ocon",
+    "Arvid Lindblad",
+    "Jules Bianchi",
+    "Valtteri Bottas",
+    "Kimi Räikkönen",
+    "Oscar Piastri",
+    "Lance Stroll",
+    "Isack Hadjar",
+    "Liam Lawson",
+    "Daniel Ricciardo",
+    "Nico Rosberg",
+    "Carlos Sainz Jr.",
+    "Alan Jones",
+    "Ken Miles",
+    "Sergio Pérez",
+    "Jos Verstappen",
+    "Jenson Button",
+    "Alexander Albon",
+    "Mick Schumacher",
+    "Daniil Kvyat",
+    "Nelson Piquet",
+    "Oliver Bearman",
+    "Bernie Ecclestone",
+    "Jacques Villeneuve",
+    "Nico Hülkenberg",
+    "Mario Andretti",
+    "Susie Wolff",
+    "Carroll Shelby",
+    "Damon Hill",
+    "Nigel Mansell",
+    "Alain Prost",
+    "Yuki Tsunoda",
+    "Franco Colapinto",
+    "Mika Häkkinen",
+    "Pierre Gasly",
+    "Gilles Villeneuve",
+    "David Coulthard",
+    "Gabriel Bortoleto",
+    "Jackie Stewart",
+    "Rubens Barrichello",
+    "Juan Manuel Fangio",
+    "Mark Webber",
+    "Bruce McLaren",
+    "Emerson Fittipaldi",
+    "Keke Rosberg",
+    "Juan Pablo Montoya",
+    "Felipe Massa",
+    "Jack Doohan",
+    "Romain Grosjean",
+    "Graham Hill",
+    "Jim Clark",
+    "Stirling Moss",
+    "Jody Scheckter",
+    "Alberto Ascari",
+    "Heinz-Harald Frentzen",
+    "Nikita Mazepin",
+    "Zhou Guanyu",
+    "Nelson Piquet Jr.",
+    "Jochen Rindt",
+    "Lance Reventlow",
+    "Bruno Senna",
+    "John Surtees",
+    "Logan Sargeant",
+    "Jack Brabham",
+    "Álex Palou",
+    "Alex Yoong",
+    "Karun Chandhok",
+    "Eddie Irvine",
+    "Roger Penske",
+    "Narain Karthikeyan",
+    "Mike Hawthorn",
+    "Jolyon Palmer",
+    "Giuseppe Farina",
+    "Théo Pourchaire",
+    "Denny Hulme",
+    "Clay Regazzoni",
+    "Kamui Kobayashi",
+    "Ronnie Peterson",
+    "Riccardo Patrese",
+    "Tiff Needell",
+    "Jean Alesi",
+    "Michael Andretti",
+    "Brendon Hartley",
+    "Jacky Ickx",
+    "Paul Belmondo",
+    "Pastor Maldonado",
+    "Tom Pryce",
+    "François Cevert",
+    "Phil Hill",
+    "Didier Pironi",
+    "A. J. Foyt",
+    "Pascal Wehrlein",
+    "Sébastien Buemi",
+    "Timo Glock",
+    "Jack Aitken",
+    "Stoffel Vandoorne",
+    "Mike Hailwood",
+    "Alfonso de Portago",
+    "Jarno Trulli",
+    "Heikki Kovalainen",
+    "Colin Chapman",
+    "Rio Haryanto",
+    "Anthony Davidson",
+    "Felipe Drugovich",
+    "Carlos Reutemann",
+    "Allan McNish",
+    "Perry McCarthy",
+    "Giovanna Amati",
+    "Nick Heidfeld",
+    "Lella Lombardi",
+    "Adrian Sutil",
+    "Maria Teresa de Filippis",
+    "Elio de Angelis",
+    "Robert Shwartzman",
+    "Johnny Herbert",
+    "Andrea de Cesaris",
+    "Sébastien Bourdais",
+    "Takuma Sato",
+    "Michele Alboreto",
+    "Paul di Resta",
+    "Scott Speed",
+    "Jérôme d'Ambrosio",
+    "Dan Gurney",
+    "Jüri Vips",
+    "Jonathan Palmer",
+    "Riccardo Paletti",
+    "Pato O'Ward",
+    "Max Chilton",
+    "John Marshall Watson",
+    "Peter Revson",
+    "Desiré Wilson",
+    "Olivier Panis",
+    "Alexander Rossi",
+    "Pedro de la Rosa",
+    "Jean-Éric Vergne",
+    "André Lotterer",
+    "Martin Donnelly",
+    "Chris Amon",
+    "Peter Collins",
+    "Felipe Nasr",
+    "Lorenzo Bandini",
+    "Roberto Merhi",
+    "Pedro Rodríguez",
+    "Derek Warwick",
+    "Jacques Laffite"
+   ],
+   "specialist": [
+    "Justin Wilson",
+    "JJ Lehto",
+    "Enrico Bertaggia",
+    "Esteban Gutiérrez",
+    "Wolfgang von Trips",
+    "Christian Fittipaldi",
+    "René Arnoux",
+    "Érik Comas",
+    "Mika Salo",
+    "Ricardo Rodríguez de la Vega",
+    "Vitaly Petrov",
+    "Louis Chiron",
+    "Carlos Pace",
+    "Bobby Rahal",
+    "Pierre Levegh",
+    "Vitantonio Liuzzi",
+    "John Crichton-Stuart, 7th Marquess of Bute",
+    "David Brabham",
+    "Patrick Friesacher",
+    "Jaime Alguersuari",
+    "Eddie Cheever",
+    "Jan Magnussen",
+    "Patrick Depailler",
+    "Luca Badoer",
+    "Lucas Di Grassi",
+    "Stefan Johansson",
+    "Mark Donohue",
+    "Stefan Bellof",
+    "Bertrand Gachot",
+    "Mark Blundell",
+    "Thierry Boutsen",
+    "Kazuki Nakajima",
+    "Yuji Ide",
+    "Larry Perkins",
+    "Ryan Briscoe",
+    "Alessandro Nannini",
+    "Callum Ilott",
+    "Christian Klien",
+    "Hans-Joachim Stuck",
+    "Joseph Siffert",
+    "Tiago Monteiro",
+    "Roberto Moreno",
+    "Markus Winkelhock",
+    "Roger Williamson",
+    "Max Papis",
+    "Gunnar Nilsson",
+    "Joie Chitwood",
+    "Daniel Juncadella",
+    "Vic Elford",
+    "Patrick Tambay",
+    "Aguri Suzuki",
+    "Danny Sullivan",
+    "Derek Bell",
+    "Charles Pic",
+    "Will Stevens",
+    "Pedro Lamy",
+    "Sergey Sirotkin",
+    "Piers Courage",
+    "Piero Taruffi",
+    "Marc Gené",
+    "Michael Bartels",
+    "Gary Brabham",
+    "Derek Daly",
+    "Bobby Unser",
+    "Pedro Diniz",
+    "Birabongse Bhanudej",
+    "Innes Ireland",
+    "Arturo Merzario",
+    "Karl Wendlinger",
+    "Johnny Cecotto",
+    "Satoru Nakajima",
+    "Jean-Pierre Beltoise",
+    "Robert Doornbos",
+    "Nicola Larini",
+    "David Purley",
+    "Luigi Fagioli",
+    "Raffaele Marciello",
+    "Jimmy Stewart",
+    "Christijan Albers",
+    "Teo Fabi",
+    "Jean-Pierre Jabouille",
+    "Ricardo Zonta",
+    "Sakon Yamamoto",
+    "Bill Vukovich",
+    "Geoff Duke",
+    "Ukyo Katayama",
+    "Giedo van der Garde",
+    "Giorgio Pantano",
+    "Luigi Musso",
+    "Robert Wickens",
+    "Joakim Bonnier",
+    "Vittorio Brambilla",
+    "Jean-Pierre Jarier",
+    "Rolf Stommelen",
+    "Alejandro de Tomaso",
+    "Manfred Winkelhock",
+    "Sam Bird",
+    "Ivan Capelli",
+    "Tony Brooks",
+    "Maurice Trintignant",
+    "Artem Markelov",
+    "Henri Pescarolo",
+    "Wilson Fittipaldi Júnior",
+    "Gabriele Tarquini",
+    "Gianni Morbidelli",
+    "John Cordts",
+    "Divina Galica",
+    "José Froilán González",
+    "Eliseo Salazar",
+    "Neel Jani",
+    "Jan Lammers",
+    "Zsolt Baumgartner",
+    "Enrique Bernoldi",
+    "Ludovico Scarfiotti",
+    "Roy Salvadori",
+    "Ralph Firman",
+    "Jim Hall",
+    "Richie Ginther",
+    "John Love",
+    "Lance Macklin",
+    "Marc Surer",
+    "Rikky von Opel",
+    "Antônio Pizzonia",
+    "Pierluigi Martini",
+    "Cristiano da Matta",
+    "Vern Schuppan",
+    "Ricardo Rosset",
+    "Bernd Schneider",
+    "Jean Behra",
+    "Richard Attwood",
+    "Robin Frijns",
+    "Mike Thackwell",
+    "Tomáš Enge",
+    "Taki Inoue",
+    "Maurício Gugelmin",
+    "Bruno Giacomelli",
+    "Hans Herrmann",
+    "Walt Hansgen",
+    "Roberto Guerrero",
+    "Hans Stuck",
+    "Jo Schlesser",
+    "Brett Lunger",
+    "Bob Bondurant",
+    "Luciano Burti",
+    "Emanuele Pirro",
+    "Hideki Noda",
+    "Paolo Barilla",
+    "Jackie Oliver",
+    "Toranosuke Takagi",
+    "John Miles",
+    "Guy Edwards",
+    "Ian Scheckter",
+    "Jordan King",
+    "Chanoch Nissany",
+    "Davide Valsecchi",
+    "Adrián Campos",
+    "Franck Montagny",
+    "Tarso Marques",
+    "Stéphane Sarrazin",
+    "Kunimitsu Takahashi",
+    "Nakano Shinji",
+    "Brian Redman",
+    "Chris Bristow",
+    "Bruce Kessler",
+    "Masten Gregory",
+    "Giancarlo Baghetti",
+    "Slim Borgudd",
+    "Philippe Alliot",
+    "Peter Gethin",
+    "Danny Ongais",
+    "Gastón Mazzacane",
+    "Tony Brise",
+    "Julian Bailey",
+    "Stefano Modena",
+    "Joachim Winkelhock",
+    "Alexandre Prémat",
+    "Hermann Lang",
+    "Harry Schell",
+    "Duncan Hamilton",
+    "Emilio de Villota",
+    "Yannick Dalmas",
+    "Marshall Teague",
+    "Fairuz Fauzy",
+    "Guy Ligier",
+    "Alan Stacey",
+    "Andrea Montermini",
+    "Mike Spence",
+    "Kazuyoshi Hoshino",
+    "Christian Danner",
+    "Gianmaria Bruni",
+    "Héctor Rebaque",
+    "Philippe Streiff",
+    "Tony Bettenhausen",
+    "Luigi Villoresi",
+    "Mike Beuttler",
+    "Olivier Beretta",
+    "Ma Qinghua",
+    "Rodger Ward",
+    "Hans Heyer",
+    "Kevin Cogan",
+    "Raul Boesel",
+    "Eddie Sachs",
+    "Andrea de Adamich",
+    "David Piper",
+    "Alex Caffi",
+    "Olivier Gendebien",
+    "Mike Parkes",
+    "Reg Parnell",
+    "Vincenzo Sospiri",
+    "Bob Anderson",
+    "Troy Ruttman",
+    "Éric Bernard",
+    "Geoff Lees",
+    "Sam Posey",
+    "Skip Barber",
+    "Brian McGuire",
+    "Al Pease",
+    "Eric van de Poele",
+    "Ronnie Bucknum",
+    "Jorge de Bagration",
+    "Alfonso Celis",
+    "Gerhard Mitter",
+    "Björn Wirdheim",
+    "Onofre Marimón",
+    "Fabio Leimer",
+    "Tommy Byrne",
+    "Oliver Gavin",
+    "Louis Rosier",
+    "Brian Gubby",
+    "Adderly Fong",
+    "Piercarlo Ghinzani",
+    "Jean-Marc Gounon",
+    "Lloyd Ruby",
+    "Giovanni Lavaggi",
+    "Jean-Denis Délétraz",
+    "Willy Mairesse",
+    "Mauro Baldi",
+    "Rupert Keegan",
+    "Tim Schenken",
+    "Chico Serra",
+    "Johnnie Parsons",
+    "George Follmer",
+    "Philippe Étancelin",
+    "Naoki Hattori",
+    "Brian Henton",
+    "Ben Pon",
+    "Jean-Louis Lafosse",
+    "Masahiro Hasemi",
+    "John Fitch",
+    "Ignazio Giunti",
+    "Renzo Zorzi",
+    "Norberto Fontana",
+    "George Eaton",
+    "Esteban Tuero",
+    "Pat O'Connor"
+   ],
+   "elite": [
+    "Oliver Turvey",
+    "Michael Ammermüller",
+    "Howden Ganley",
+    "Ernst Loof",
+    "Fabrizio Barbazza",
+    "Gijs van Lennep",
+    "Paul Goldsmith",
+    "John Taylor",
+    "Timmy Mayer",
+    "Olivier Grouillard",
+    "Trevor Taylor",
+    "Jo Gartner",
+    "Marco Apicella",
+    "Gérard Larrousse",
+    "Tony Rolt",
+    "Jean-Christophe Boullion",
+    "Alan Rees",
+    "Raymond Sommer",
+    "Peter Whitehead",
+    "Jimmy Bryan",
+    "Mário de Araújo Cabral",
+    "Karl Kling",
+    "Reine Wisell",
+    "Domenico Schiattarella",
+    "Jim Crawford",
+    "Johnny Servoz-Gavin",
+    "Jim Hurtubise",
+    "Jerry Unser",
+    "Satoshi Motoyama",
+    "Clemente Biondetti",
+    "David Walker",
+    "Ivor Bueb",
+    "Keith Andrews",
+    "Kenny Acheson",
+    "Charles de Tornaco",
+    "Ingo Hoffmann",
+    "Tom Pistone",
+    "Leo Kinnunen",
+    "Huub Rothengatter",
+    "Luiz Razia",
+    "Colin Kolles",
+    "Dave Charlton",
+    "Paul Frère",
+    "Luis Pérez-Sala",
+    "Raymond Mays",
+    "Nino Vaccarella",
+    "Ricardo Londoño",
+    "Allen Berg",
+    "Ron Flockhart",
+    "Sam Hanks",
+    "Tony Maggs",
+    "Archie Scott Brown",
+    "Toshio Suzuki",
+    "Emanuele Naspetti",
+    "Philippe Adams",
+    "Kenneth McAlpine",
+    "George Abecassis",
+    "Manny Ayulo",
+    "Oscar Larrauri",
+    "Hermano da Silva Ramos",
+    "Dave Kennedy",
+    "Christophe Bouchut",
+    "Gregor Foitek",
+    "Paul Hawkins",
+    "Tony Trimmer",
+    "Giulio Cabianca",
+    "Alex Ribeiro",
+    "Peter Arundell",
+    "Dani Clos",
+    "Volker Weidler",
+    "Corrado Fabi",
+    "Brian Hart",
+    "Cliff Allison",
+    "Michael Bleekemolen",
+    "Mauri Rose",
+    "Mike Wilds",
+    "Rodolfo González",
+    "Siegfried Stohr",
+    "Nello Pagani",
+    "Ricardo Zunino",
+    "Toulo de Graffenried",
+    "E. J. Viso",
+    "Alex Soler-Roig",
+    "Chico Landi",
+    "Patrick Nève",
+    "Lee Wallard",
+    "François Hesnault",
+    "Herbert Müller",
+    "Dorino Serafini",
+    "Gimax",
+    "Pedro Chaves",
+    "Jesús Iglesias",
+    "Nanni Galli",
+    "Chris Irwin",
+    "Peter Monteverdi",
+    "Ernesto Brambilla",
+    "Hans Binder",
+    "Bob Sweikert",
+    "Pierre-Henri Raphanel",
+    "Tony Gaze",
+    "Bob Gerard",
+    "Bas Leinders",
+    "Jack Fairman",
+    "José Dolhem",
+    "Pat Flaherty",
+    "Andrea Chiesa",
+    "Moisés Solana",
+    "Peter de Klerk",
+    "Pete Lovely",
+    "Loris Kessel",
+    "Robert Manzon",
+    "Yves Giraud-Cabantous",
+    "Duane Carter",
+    "Tony Crook",
+    "Umberto Maglioli",
+    "Dick Rathmann",
+    "Herbert MacKay-Fraser",
+    "Silvio Moser",
+    "Edgar Barth",
+    "Ken Wharton",
+    "Jonathan Williams",
+    "Paul Pietsch",
+    "Hiroshi Fushida",
+    "Ken Downing",
+    "André Pilette",
+    "Jan Charouz",
+    "Sam Tingle",
+    "Franck Lagorce",
+    "Paddy Driver",
+    "Carlos Menditeguy",
+    "André Simon",
+    "Kurt Ahrens",
+    "Bill Holland",
+    "Claudio Langes",
+    "Jacques Swaters",
+    "Jack McGrath",
+    "Jackie Lewis",
+    "Roelof Wunderink",
+    "Jim Rathmann",
+    "Joe Fry",
+    "Oscar Alfredo Gálvez",
+    "George Amick",
+    "Gianfranco Brancatelli",
+    "Beppe Gabbiani",
+    "Enrico Toccacelo",
+    "François Migault",
+    "Roberto Mieres",
+    "Teddy Pilette",
+    "Ed Elisian",
+    "Chris Craft",
+    "Don Branson",
+    "Ken Kavanagh",
+    "Piero Dusio",
+    "Stephen South",
+    "Hubert Hahne",
+    "Shane Summers",
+    "Tom Belsø",
+    "Akihiko Nakaya",
+    "Johnny Thomson",
+    "Wolfgang Seidel",
+    "Juan Manuel Bordeu",
+    "Ian Burgess",
+    "Paul Russo",
+    "Chuck Stevenson",
+    "Al Keller",
+    "Peter Ryan",
+    "Alan Brown",
+    "Consalvo Sanesi",
+    "Dave Morgan",
+    "Adolf Brudes",
+    "Masami Kuwashima",
+    "Boy Hayje",
+    "Mikko Kozarowitzky",
+    "Joe Kelly",
+    "Eppie Wietzes",
+    "Bob Said",
+    "Bill Brack",
+    "Horace Gould",
+    "Carlo Facetti",
+    "Giorgio Scarlatti",
+    "Jackie Pretorius",
+    "Dennis Poore",
+    "Noritake Takahara",
+    "Cesare Perdisa",
+    "Johnny Mantz",
+    "Leslie Johnson",
+    "Arthur Legat",
+    "Peter Ashdown",
+    "Bob Evans",
+    "David Murray",
+    "Giorgio Mondini",
+    "Chuck Daigh",
+    "Pascal Fabre",
+    "Tim Parnell",
+    "Les Leston",
+    "Henry Taylor",
+    "Damien Magee",
+    "Ian Stewart",
+    "Bernard de Dryver",
+    "Basil van Rooyen",
+    "Conny Andersson",
+    "Franco Bordoni",
+    "Cuth Harrison",
+    "Carlo Maria Abate",
+    "Fred Wacker",
+    "Walt Faulkner",
+    "Fritz d'Orey",
+    "Luiz Bueno",
+    "Duke Nalon",
+    "Henry Banks",
+    "David Hampshire",
+    "Günther Bechem",
+    "Eddie Keizan",
+    "Giorgio Francia",
+    "Miguel Ángel Guerra",
+    "Johnny Boyd",
+    "Brian Shawe-Taylor",
+    "Tony Marsh",
+    "Geki",
+    "Ray Mallock",
+    "Otto Stuppacher",
+    "Bob Cortner",
+    "Bruce Halford",
+    "Luigi Piotti",
+    "Élie Bayol",
+    "Toni Branca",
+    "John Campbell-Jones",
+    "Rudolf Krause",
+    "Eric Thompson",
+    "Travis Webb",
+    "Tony Lanfranchi",
+    "John Nicholson",
+    "Nasif Estéfano",
+    "Jimmy Davies",
+    "Chuck Rodee",
+    "André Testut",
+    "Ernst Klodwig",
+    "Eric Brandon",
+    "Mike Nazaruk",
+    "Carl Scarborough",
+    "Casimiro De Oliveira",
+    "Gino Bianco",
+    "Piero Drogo",
+    "Karl Oppitzhauser",
+    "Ray Crawford",
+    "Ettore Chimeri",
+    "Keith Greene",
+    "Bill Schindler",
+    "Geoffrey Crossley",
+    "Robin Widdows",
+    "Neville Lederle",
+    "Richard Robarts",
+    "Clive Puzey",
+    "Peter Westbury",
+    "Bill Aston",
+    "Jo Vonlanthen",
+    "Graham Whitehead",
+    "Alfredo Pián",
+    "Jac Nellemann",
+    "Dennis Taylor",
+    "André Milhoux",
+    "Leslie Marr",
+    "Bobby Ball",
+    "Ian Raby",
+    "Marvin Burke",
+    "Giovanni Bracco",
+    "Georges Berger",
+    "Rob Slotemaker",
+    "Jimmy Reece",
+    "Colin Davis",
+    "Jud Larson",
+    "Roberto Lippi",
+    "Art Cross",
+    "Harry Blanchard",
+    "Franco Rol",
+    "Eitel Cantoni",
+    "Erwin Bauer",
+    "Tony Settember",
+    "Alberto Colombo",
+    "Fritz Riess",
+    "Walt Ader",
+    "Bud Tingelstad",
+    "Gene Hartley",
+    "Mike Harris",
+    "Ottorino Volonterio",
+    "Sergio Mantovani",
+    "Franco Forini",
+    "Jay Chamberlain",
+    "Kurt Adolff",
+    "Ninian Sanderson",
+    "Hans Klenk",
+    "Torsten Palm",
+    "Don Beauman",
+    "Bruce Johnstone",
+    "Gaetano Starrabba",
+    "Brian Naylor",
+    "Shorty Templeman",
+    "Bob Veith",
+    "Desmond Titterington",
+    "Emil Andres",
+    "Bernard Collomb",
+    "Luki Botha",
+    "Tommy Hinnershitz",
+    "Helm Glöckler",
+    "Marcel Balsa",
+    "Tony Shelly"
+   ],
+   "kingpin": [
+    "Vittorio Marzotto",
+    "George Connor",
+    "Dries van der Lof",
+    "Emilio Zapico",
+    "Ernesto Prinoth",
+    "Juan Jover",
+    "Patrick Gaillard",
+    "Doug Serrurier",
+    "Toni Ulmen",
+    "Giannino Marzotto",
+    "Henri Louveau",
+    "Rob Schroeder",
+    "Cal Niday",
+    "Roger Laurent",
+    "Walt Brown",
+    "Bobby Grim",
+    "Gus Hutchison",
+    "Jan Flinterman",
+    "Joe James",
+    "Kurt Kuhnke",
+    "Art Bisch",
+    "Lloyd Casner",
+    "Don Edmunds",
+    "Len Sutton",
+    "Chris Lawrence",
+    "Alex Blignaut",
+    "Rudolf Schoeller",
+    "Peter Hirt",
+    "Piero Carini",
+    "Clemar Bucci",
+    "Gerry Ashmore",
+    "Ernie Pieterse",
+    "Andy Sutcliffe",
+    "Adolfo Schwelm Cruz",
+    "Guy Tunmer",
+    "Alfonso Thiele",
+    "Duke Dinsmore",
+    "Johnny McDowell",
+    "Alan Rollinson",
+    "Mike Taylor",
+    "Peter Broeker",
+    "Van Johnson",
+    "Pablo Birger",
+    "Ralph Liguori",
+    "Alberto Uria",
+    "François Mazet",
+    "John Barber",
+    "Philip Fotheringham-Parker",
+    "John Riseley-Prichard",
+    "Jean-Claude Rudaz",
+    "Asdrúbal Fontes Bayardo",
+    "Robin Montgomerie-Charrington",
+    "François Picard",
+    "Larry Crockett",
+    "Jean Lucas",
+    "Ockelbo-Lundgren",
+    "Jorge Daponte",
+    "Tom Jones",
+    "Antonio Creus",
+    "José Behra",
+    "Óscar González",
+    "Georges Grignard",
+    "Roberto Bussinello",
+    "Helmut Niedermayr",
+    "André Guelfi",
+    "George Constantine",
+    "Max Jean",
+    "Max de Terra",
+    "Dempsey Wilson",
+    "Eddie Johnson",
+    "Wally Campbell",
+    "Mike MacDowel",
+    "Mike Sparken",
+    "Piero Scotti",
+    "Aldo Gordini",
+    "Bill Whitehouse",
+    "Danny Kladis",
+    "Mike Fisher",
+    "Myron Fohr",
+    "Alberto Crespo",
+    "Cliff Griffith",
+    "Gino Munaron",
+    "Andy Linden",
+    "Jimmy Daywalt",
+    "Ludwig Fischer",
+    "Jack Turner",
+    "Theo Fitzau",
+    "Alberto Rodriguez Larreta",
+    "Bob Christie",
+    "Charles Van Acker",
+    "Stephen Watson",
+    "Eddie Russo",
+    "Roberto Bonomi",
+    "Alain de Changy",
+    "Bob Scott",
+    "Dick Gibson",
+    "Heinz Schiller",
+    "Bill Homeier",
+    "Bill Moss",
+    "Fred Gamble",
+    "Red Amick",
+    "Giovanni de Riu",
+    "Ken Richardson",
+    "Ted Whiteaway",
+    "Al Herman",
+    "Willi Krakau",
+    "Robert O'Brien",
+    "Rodney Nuckey",
+    "Frank Dochnal",
+    "Giorgio Bassi",
+    "Leslie Thorne",
+    "William Ferguson",
+    "Billy Devore",
+    "Jean Lucienbonnet",
+    "Jimmy Jackson",
+    "Katsumi Yamamoto",
+    "Billy Garrett",
+    "Jean Achard",
+    "Gene Force",
+    "Joel Thorne",
+    "Menato Boffa",
+    "George Fonder",
+    "Mack Hellings",
+    "Tom Bridger",
+    "Massimo Natili",
+    "Syd van der Vyver",
+    "Chuck Arnold",
+    "Mike Magill",
+    "Johnny Mauro",
+    "Chuck Weyant",
+    "Len Duncan",
+    "Phil Cade",
+    "Jim Packard",
+    "Ernie de Vos",
+    "Johnnie Tolan",
+    "Renato Pirocchi",
+    "Vic Wilson",
+    "Christian Goethals",
+    "Bayliss Levrett",
+    "Oswald Karch",
+    "Chuck Hulse",
+    "Jackie Holmes",
+    "Willi Heeks",
+    "Jim Rigsby",
+    "Luigi Taramazzo",
+    "Bill Mackey",
+    "Heini Walter",
+    "Néstor García Veiga",
+    "Bob Drake",
+    "Roger Loyer",
+    "Danny Oakes",
+    "Wayne Weiler",
+    "Albert Scherrer",
+    "Ernie McCoy",
+    "Günther Seiffert",
+    "Carl Forberg",
+    "Brian Raubenheimer",
+    "Cecil Green",
+    "Josef Peters",
+    "Norm Hall",
+    "Sergio Sighinolfi",
+    "John James",
+    "David Clapham",
+    "Willard Cantrell",
+    "Dutch Schaefer",
+    "Bob Wente",
+    "Gerino Gerini",
+    "Jim McWithey",
+    "Cy Marshall",
+    "Ebb Rose",
+    "Al Miller",
+    "Milt Fankhouser",
+    "Norm Houser",
+    "Joe Sostilio",
+    "Perry Grimm",
+    "Leroy Warriner",
+    "Harry Stockman",
+    "Mike Salay",
+    "Adolf Lang",
+    "Alessandro Pesenti-Rossi",
+    "Alexander Wurz",
+    "Alfred Dattner",
+    "Allen Heath",
+    "Antonio Bernardo",
+    "Antonio Giovinazzi",
+    "Archie Butterworth",
+    "Arthur Owen",
+    "Arthur Rosenhammer",
+    "Bernd Terbeck",
+    "Bertil Roos",
+    "Bill Boyd",
+    "Bill Bradley",
+    "Bill Cheesbourg",
+    "Bill Jennings",
+    "Bill Taylor",
+    "Bobbie Baird",
+    "Brausch Niemann",
+    "Brian Whitehouse",
+    "Buzz Barton",
+    "Carel Godin de Beaufort",
+    "Carlo Dusio",
+    "Charles Headland",
+    "Charles Pozzi",
+    "David Clarke",
+    "David Hobbs",
+    "David Prophet",
+    "Dick Frazier",
+    "Dick Reese",
+    "Dieter Quester",
+    "Don Freeland",
+    "Don Philp",
+    "Elmer George",
+    "Eugenio Castellotti",
+    "Eugène Chaboud",
+    "Eugène Martin",
+    "Felice Bonetto",
+    "Fernando Cabral",
+    "Francis Rochat",
+    "Franco Comotti",
+    "Frank Armi",
+    "Frank Gardner",
+    "Frank Mundy",
+    "Fred Agabashian",
+    "Fred Goddard",
+    "Geoff Richardson",
+    "George Lynch",
+    "Gerhard Berger",
+    "Gianbattista Guidotti",
+    "Giancarlo Gagliardi",
+    "Gilles Pieter Cornelis de Neve",
+    "Gordon Henderson",
+    "Graham McRae",
+    "Guerino Bertocchi",
+    "Guy Mairesse",
+    "Hal Cole",
+    "Hal Robson",
+    "Hans Blees",
+    "Hap Sharp",
+    "Harald Ertl",
+    "Helmut Marko",
+    "Helmuth Koinigg",
+    "Hervé Regout",
+    "Ian Ashley",
+    "James Calado",
+    "Jay Abney",
+    "Jerry Hoyt",
+    "Joaquín Palacio",
+    "Joe Barzda",
+    "John Cannon",
+    "John Fedricks",
+    "John McNicol",
+    "John Rhodes",
+    "Johnny Baldwin",
+    "Johnny Claes",
+    "Keith St. John",
+    "Klaas Twisk",
+    "Lamberto Leoni",
+    "Lucien Bianchi",
+    "Lucien Vincent",
+    "Luigi De Filippis",
+    "Luigi Platé",
+    "Manfred Mohr",
+    "Matteo Bobbi",
+    "Mauritz von Strachwitz",
+    "Michael May",
+    "Michel Leclère",
+    "Mike Oliver",
+    "Naoki Yamamoto",
+    "Nicholas Latifi",
+    "Niki pls",
+    "Noel Hillis",
+    "Oscar Cabalén",
+    "Oscar Moore",
+    "Paco Godia",
+    "Paul Emery",
+    "Paul Goacher",
+    "Paul Smith",
+    "Peter Staechelin",
+    "Peter Walker",
+    "Piero Valenzano",
+    "Pietro Fittipaldi",
+    "Ray Allen",
+    "Ray Reed",
+    "Richard Jones",
+    "Richard Utley",
+    "Robert Chawakij Boughey",
+    "Robin Smith",
+    "Roland Ratzenberger",
+    "Romain Leroux",
+    "Roy Newman",
+    "Roy Nissany",
+    "Rudi Fischer",
+    "Russ Congdon",
+    "Ryō Hirakawa",
+    "Sean Gelael",
+    "Stuart Lewis-Evans",
+    "Ted Duncan",
+    "Tony Jefferies (racing driver)",
+    "Trevor Blokdyk",
+    "Vic Proctor",
+    "Viktors Tjagunenko",
+    "Vladimir Grekov",
+    "Warwick Brown",
+    "Werner Bickel",
+    "William Cantrell"
+   ]
+  },
+  "aliases": {
+   "michael schumacher": [
+    "schuey",
+    "schumi"
+   ],
+   "ayrton senna": [
+    "ayrton senna da silva",
+    "senna"
+   ],
+   "george russell": [
+    "george williams russell"
+   ],
+   "fernando alonso": [
+    "fernando alonso diaz",
+    "el nano"
+   ],
+   "rafael camara": [
+    "rafael chaves camara"
+   ],
+   "sebastian vettel": [
+    "baby schumi",
+    "vettel"
+   ],
+   "arvid lindblad": [
+    "arvid anand olof lindblad"
+   ],
+   "jules bianchi": [
+    "jules lucien andre bianchi"
+   ],
+   "valtteri bottas": [
+    "valtteri",
+    "bottas"
+   ],
+   "kimi raikkonen": [
+    "raikkonen",
+    "kimi matias raikkonen",
+    "kimi",
+    "iceman"
+   ],
+   "lance stroll": [
+    "lance strulovitch"
+   ],
+   "isack hadjar": [
+    "isack alexandre hadjar"
+   ],
+   "daniel ricciardo": [
+    "danny ric",
+    "daniel joseph ricciardo",
+    "honey badger"
+   ],
+   "nico rosberg": [
+    "nico erik rosberg",
+    "rosberg"
+   ],
+   "carlos sainz jr": [
+    "el matador",
+    "calos",
+    "smooth operator",
+    "chili"
+   ],
+   "ken miles": [
+    "kenneth henry miles",
+    "kenneth henry jarvis miles"
+   ],
+   "sergio perez": [
+    "sergio checo perez",
+    "checo perez"
+   ],
+   "jos verstappen": [
+    "johannes franciscus jos verstappen"
+   ],
+   "jenson button": [
+    "jenson alexander lyons button"
+   ],
+   "alexander albon": [
+    "alexander albon ansusinha",
+    "alex albon"
+   ],
+   "mick schumacher": [
+    "mick betsch"
+   ],
+   "daniil kvyat": [
+    "torpedo",
+    "daniil vyacheslavovich kvyat"
+   ],
+   "nelson piquet": [
+    "nelson piquet sr"
+   ],
+   "oliver bearman": [
+    "ollie bearman",
+    "oliver james bearman"
+   ],
+   "bernie ecclestone": [
+    "bernard charles ecclestone",
+    "bernard charles bernie ecclestone"
+   ],
+   "jacques villeneuve": [
+    "villeneuve"
+   ],
+   "mario andretti": [
+    "mario gabriele andretti"
+   ],
+   "carroll shelby": [
+    "carroll hall shelby"
+   ],
+   "damon hill": [
+    "damon graham devereux hill"
+   ],
+   "nigel mansell": [
+    "nigel ernest james mansell"
+   ],
+   "alain prost": [
+    "alain marie pascal prost"
+   ],
+   "franco colapinto": [
+    "fran colapinto"
+   ],
+   "mika hakkinen": [
+    "hakkinen",
+    "mika"
+   ],
+   "gilles villeneuve": [
+    "joseph gilles henri villeneuve"
+   ],
+   "david coulthard": [
+    "dc"
+   ],
+   "gabriel bortoleto": [
+    "gabriel lourenzo bortoleto oliveira"
+   ],
+   "jackie stewart": [
+    "sir john young stewart",
+    "sir jackie stewart",
+    "sir john stewart"
+   ],
+   "rubens barrichello": [
+    "rubinho barrichello",
+    "rubens"
+   ],
+   "mark webber": [
+    "aussie grit",
+    "mark alan webber"
+   ],
+   "bruce mclaren": [
+    "mclaren bruce leslie",
+    "bruce leslie mclaren"
+   ],
+   "emerson fittipaldi": [
+    "emerson wojciechowska fittipaldi"
+   ],
+   "keke rosberg": [
+    "keijo rosberg",
+    "keijo erik rosberg",
+    "keijo erik keke rosberg"
+   ],
+   "juan pablo montoya": [
+    "juan pablo montoya roldan",
+    "juan p montoya"
+   ],
+   "felipe massa": [
+    "massa"
+   ],
+   "jack doohan": [
+    "jack michael doohan"
+   ],
+   "romain grosjean": [
+    "romain david jeremie grosjean"
+   ],
+   "stirling moss": [
+    "stirling craufurd moss",
+    "sir stirling moss",
+    "sir stirling craufurd moss"
+   ],
+   "jody scheckter": [
+    "jody david scheckter"
+   ],
+   "nikita mazepin": [
+    "nikita dmitriyevich mazepin"
+   ],
+   "jochen rindt": [
+    "karl jochen rindt"
+   ],
+   "bruno senna": [
+    "bruno senna lalli"
+   ],
+   "alex yoong": [
+    "alexander charles yoong loong",
+    "alexander charles loong alex yoong"
+   ],
+   "eddie irvine": [
+    "irv the swerve",
+    "edmund irvine jr",
+    "edmund eddie irvine",
+    "fast eddie"
+   ],
+   "roger penske": [
+    "roger searle penske",
+    "roger s penske"
+   ],
+   "narain karthikeyan": [
+    "kumar ram narain karthikeyan"
+   ],
+   "mike hawthorn": [
+    "john michael hawthorn"
+   ],
+   "giuseppe farina": [
+    "nino farina",
+    "emilio giuseppe farina"
+   ],
+   "theo pourchaire": [
+    "theo jerome julien pourchaire"
+   ],
+   "denny hulme": [
+    "denis hulme",
+    "denis clive hulme"
+   ],
+   "clay regazzoni": [
+    "gianclaudio regazzoni",
+    "gianclaudio giuseppe regazzoni"
+   ],
+   "ronnie peterson": [
+    "bengt ronnie peterson"
+   ],
+   "tiff needell": [
+    "timothy richard needell",
+    "timothy tiff needell"
+   ],
+   "michael andretti": [
+    "michael mario andretti"
+   ],
+   "jacky ickx": [
+    "jacques ickx"
+   ],
+   "paul belmondo": [
+    "paul alexandre belmondo"
+   ],
+   "pastor maldonado": [
+    "pastor rafael maldonado motta",
+    "maldonado"
+   ],
+   "tom pryce": [
+    "thomas maldwyn pryce"
+   ],
+   "francois cevert": [
+    "albert francois cevert goldenberg",
+    "albert francois cevert"
+   ],
+   "didier pironi": [
+    "didier joseph louis pironi"
+   ],
+   "a j foyt": [
+    "anthony joseph foyt jr"
+   ],
+   "sebastien buemi": [
+    "sebastien olivier buemi",
+    "buemi sebastien"
+   ],
+   "mike hailwood": [
+    "stanley michael bailey hailwood"
+   ],
+   "heikki kovalainen": [
+    "heikki johannes kovalainen"
+   ],
+   "colin chapman": [
+    "anthony colin bruce chapman"
+   ],
+   "anthony davidson": [
+    "davidson anthony denis"
+   ],
+   "felipe drugovich": [
+    "felipe drugovich roncato"
+   ],
+   "carlos reutemann": [
+    "carlos alberto reutemann",
+    "lole"
+   ],
+   "nick heidfeld": [
+    "heidfeld"
+   ],
+   "robert shwartzman": [
+    "robert mikhailovich shwartzman"
+   ],
+   "johnny herbert": [
+    "john paul johnny herbert"
+   ],
+   "dan gurney": [
+    "daniel sexton gurney"
+   ],
+   "jonathan palmer": [
+    "jonathan charles palmer"
+   ],
+   "pato o ward": [
+    "patricio o ward"
+   ],
+   "max chilton": [
+    "maximilian alexander chilton",
+    "max alexander chilton"
+   ],
+   "john marshall watson": [
+    "john watson"
+   ],
+   "peter revson": [
+    "peter jeffrey revson"
+   ],
+   "desire wilson": [
+    "desire randall wilson"
+   ],
+   "olivier panis": [
+    "olivier denis panis"
+   ],
+   "alexander rossi": [
+    "alexander michael rossi"
+   ],
+   "pedro de la rosa": [
+    "pedro martinez de la rosa"
+   ],
+   "martin donnelly": [
+    "hugh peter martin donnelly"
+   ],
+   "chris amon": [
+    "christopher arthur amon",
+    "christopher amon"
+   ],
+   "peter collins": [
+    "peter john collins"
+   ],
+   "felipe nasr": [
+    "luiz felipe de oliveira nasr"
+   ],
+   "roberto merhi": [
+    "roberto merhi muntan"
+   ],
+   "pedro rodriguez": [
+    "pedro rodriguez de la vega"
+   ],
+   "derek warwick": [
+    "derek stanley arthur warwick"
+   ],
+   "jacques laffite": [
+    "jacques henri laffite"
+   ],
+   "justin wilson": [
+    "justin boyd wilson"
+   ],
+   "jj lehto": [
+    "jyrki juhani jarvilehto",
+    "jyrki jarvilehto"
+   ],
+   "esteban gutierrez": [
+    "esteban manuel gutierrez gutierrez"
+   ],
+   "ricardo rodriguez de la vega": [
+    "ricardo valentin rodriguez de la vega",
+    "ricardo valentin rodriguez"
+   ],
+   "vitaly petrov": [
+    "vitaly aleksandrovich petrov"
+   ],
+   "louis chiron": [
+    "louis alexandre chiron"
+   ],
+   "bobby rahal": [
+    "robert woodward rahal",
+    "robert bobby woodward rahal"
+   ],
+   "vitantonio liuzzi": [
+    "vitantonio tonio liuzzi",
+    "tonio liuzzi",
+    "liuzzi vitantonio"
+   ],
+   "john crichton stuart 7th marquess of bute": [
+    "john colum crichton stuart",
+    "john crichton stuart",
+    "johnny dumfries",
+    "john dumfries",
+    "john bute"
+   ],
+   "david brabham": [
+    "david philip brabham"
+   ],
+   "lucas di grassi": [
+    "lucas tucci di grassi"
+   ],
+   "stefan johansson": [
+    "stefan nils edwin johansson"
+   ],
+   "thierry boutsen": [
+    "thierry marc boutsen"
+   ],
+   "kazuki nakajima": [
+    "nakajima kazuki"
+   ],
+   "larry perkins": [
+    "larry clifton perkins"
+   ],
+   "ryan briscoe": [
+    "ryan john briscoe"
+   ],
+   "callum ilott": [
+    "ilott",
+    "callum benjamin ilott"
+   ],
+   "christian klien": [
+    "klien christian"
+   ],
+   "joseph siffert": [
+    "seppi siffert",
+    "joseph jo siffert",
+    "josef siffert",
+    "jo siffert"
+   ],
+   "roberto moreno": [
+    "roberto pupo moreno"
+   ],
+   "max papis": [
+    "massimiliano papis"
+   ],
+   "gunnar nilsson": [
+    "gunner nilsson",
+    "gunnar axel arvid nilsson"
+   ],
+   "joie chitwood": [
+    "george rice chitwood"
+   ],
+   "vic elford": [
+    "victor henry elford"
+   ],
+   "danny sullivan": [
+    "daniel john sullivan iii",
+    "daniel john danny sullivan iii"
+   ],
+   "derek bell": [
+    "derek reginald bell"
+   ],
+   "will stevens": [
+    "william jonathan richard stevens",
+    "william will stevens",
+    "william stevens"
+   ],
+   "sergey sirotkin": [
+    "sergey olegovich sirotkin"
+   ],
+   "piers courage": [
+    "piers raymond courage"
+   ],
+   "marc gene": [
+    "marc gene i guerrero"
+   ],
+   "gary brabham": [
+    "gary thomas brabham"
+   ],
+   "derek daly": [
+    "derek patrick daly"
+   ],
+   "bobby unser": [
+    "robert william unser"
+   ],
+   "pedro diniz": [
+    "pedro paulo falleiros dos santos diniz"
+   ],
+   "birabongse bhanudej": [
+    "prince birabongse bhanudej bhanubandh",
+    "prince bira of siam",
+    "phiraphong phanudet"
+   ],
+   "innes ireland": [
+    "robert mcgregor innes ireland"
+   ],
+   "arturo merzario": [
+    "arturo francesco merzario"
+   ],
+   "johnny cecotto": [
+    "johnny alberto cecotto persello",
+    "johnny alberto cecotto",
+    "alberto johnny cecotto persello",
+    "alberto johnny cecotto"
+   ],
+   "satoru nakajima": [
+    "nakajima satoru"
+   ],
+   "jean pierre beltoise": [
+    "jean pierre maurice georges beltoise"
+   ],
+   "robert doornbos": [
+    "robert michael doornbos"
+   ],
+   "david purley": [
+    "david charles purley"
+   ],
+   "luigi fagioli": [
+    "luigi cristiano fagioli"
+   ],
+   "jimmy stewart": [
+    "james robert stewart"
+   ],
+   "teo fabi": [
+    "teodorico fabi",
+    "teodorico teo fabi"
+   ],
+   "jean pierre jabouille": [
+    "jean pierre alain jabouille"
+   ],
+   "ricardo zonta": [
+    "luiz ricardo zonta"
+   ],
+   "geoff duke": [
+    "geoffrey ernest duke"
+   ],
+   "robert wickens": [
+    "robert tyler wickens"
+   ],
+   "vittorio brambilla": [
+    "brambilla"
+   ],
+   "jean pierre jarier": [
+    "jean pierre jacques paul jarier",
+    "jean pierre jacques jarier"
+   ],
+   "rolf stommelen": [
+    "rolf johann stommelen"
+   ],
+   "sam bird": [
+    "bird sam jamie"
+   ],
+   "ivan capelli": [
+    "ivan franco capelli"
+   ],
+   "tony brooks": [
+    "charles anthony standish brooks",
+    "anthony brooks"
+   ],
+   "maurice trintignant": [
+    "maurice bienvenu jean paul trintignant"
+   ],
+   "artem markelov": [
+    "artem valeryevich markelov"
+   ],
+   "henri pescarolo": [
+    "henri jacques william pescarolo"
+   ],
+   "divina galica": [
+    "divina mary galica"
+   ],
+   "eliseo salazar": [
+    "eliseo salazar valenzuela"
+   ],
+   "neel jani": [
+    "jani neel"
+   ],
+   "jan lammers": [
+    "johannes antonius lammers",
+    "johannes jan lammers"
+   ],
+   "roy salvadori": [
+    "roy francesco salvadori"
+   ],
+   "ralph firman": [
+    "ralph david firman jr"
+   ],
+   "jim hall": [
+    "james ellis hall"
+   ],
+   "richie ginther": [
+    "richard ginther",
+    "paul richard ginther",
+    "paul richard richie ginther"
+   ],
+   "john love": [
+    "john maxwell lineham love"
+   ],
+   "lance macklin": [
+    "lance noel macklin"
+   ],
+   "rikky von opel": [
+    "frederick von opel",
+    "frederick rikky von opel",
+    "antonio branco"
+   ],
+   "cristiano da matta": [
+    "cristiano monteiro da matta"
+   ],
+   "vern schuppan": [
+    "vernon john schuppan"
+   ],
+   "jean behra": [
+    "jean marie behra"
+   ],
+   "richard attwood": [
+    "richard james david attwood"
+   ],
+   "robin frijns": [
+    "robin christiaan maria frijns"
+   ],
+   "mike thackwell": [
+    "michael thackwell"
+   ],
+   "walt hansgen": [
+    "walter edwin hansgen"
+   ],
+   "jo schlesser": [
+    "joseph schlesser"
+   ],
+   "brett lunger": [
+    "robert brett lunger"
+   ],
+   "bob bondurant": [
+    "robert lewis bondurant"
+   ],
+   "jackie oliver": [
+    "keith jack oliver"
+   ],
+   "stephane sarrazin": [
+    "sarrazin stephane"
+   ],
+   "kunimitsu takahashi": [
+    "takahashi kunimitsu"
+   ],
+   "nakano shinji": [
+    "shinji nakano"
+   ],
+   "brian redman": [
+    "brian herman thomas redman"
+   ],
+   "chris bristow": [
+    "christopher william bristow"
+   ],
+   "slim borgudd": [
+    "karl edward tommy slim borgudd"
+   ],
+   "peter gethin": [
+    "peter kenneth gethin"
+   ],
+   "tony brise": [
+    "anthony tony william brise"
+   ],
+   "julian bailey": [
+    "julian terence bailey"
+   ],
+   "duncan hamilton": [
+    "james duncan hamilton"
+   ],
+   "marshall teague": [
+    "marshall pleasant teague"
+   ],
+   "fairuz fauzy": [
+    "muhammad fairuz bin mohd fauzy",
+    "mohammad fairuz bin mohd fauzy",
+    "mohamed fairuz fauzy"
+   ],
+   "guy ligier": [
+    "guy camille ligier"
+   ],
+   "mike spence": [
+    "michael henderson spence"
+   ],
+   "christian danner": [
+    "christian josef danner"
+   ],
+   "gianmaria bruni": [
+    "gimmi bruni",
+    "bruni gianmaria"
+   ],
+   "tony bettenhausen": [
+    "melvin eugene tony bettenhausen",
+    "melvin e bettenhausen"
+   ],
+   "mike beuttler": [
+    "michael simon brindley bream beuttler"
+   ],
+   "kevin cogan": [
+    "john kevin cogan"
+   ],
+   "raul boesel": [
+    "raul de mesquita boesel"
+   ],
+   "andrea de adamich": [
+    "andrea lodovico de adamich"
+   ],
+   "david piper": [
+    "david ruff piper"
+   ],
+   "alex caffi": [
+    "alessandro giuseppe alex caffi",
+    "caffi"
+   ],
+   "olivier gendebien": [
+    "olivier jean marie fernand gendebien"
+   ],
+   "mike parkes": [
+    "michael johnson parkes"
+   ],
+   "reg parnell": [
+    "reginald parnell"
+   ],
+   "bob anderson": [
+    "robert hugh fearon anderson",
+    "robert hugh fearon bob anderson",
+    "robert anderson"
+   ],
+   "geoff lees": [
+    "geoffrey lees"
+   ],
+   "al pease": [
+    "victor pease"
+   ],
+   "jorge de bagration": [
+    "prince george bagration moukhransky"
+   ],
+   "alfonso celis": [
+    "alfonso celis enecoiz"
+   ],
+   "gerhard mitter": [
+    "gerhard karl mitter"
+   ],
+   "tommy byrne": [
+    "thomas byrne"
+   ],
+   "oliver gavin": [
+    "oliver benjamin gavin"
+   ],
+   "adderly fong": [
+    "adderly fong cheun yue"
+   ],
+   "mauro baldi": [
+    "mauro giuseppe baldi"
+   ],
+   "tim schenken": [
+    "timothy theodore schenken"
+   ],
+   "chico serra": [
+    "francisco adolpho chico serra",
+    "francisco chico serra"
+   ],
+   "johnnie parsons": [
+    "johnnie woodrow parsons"
+   ],
+   "jean louis lafosse": [
+    "jean louis gabriel lafosse"
+   ],
+   "john fitch": [
+    "john cooper fitch"
+   ],
+   "ignazio giunti": [
+    "ignazio francesco giunti"
+   ],
+   "norberto fontana": [
+    "norberto edgardo fontana"
+   ],
+   "george eaton": [
+    "george ross eaton"
+   ],
+   "esteban tuero": [
+    "esteban eduardo tuero"
+   ],
+   "oliver turvey": [
+    "oliver jonathan turvey"
+   ],
+   "howden ganley": [
+    "james howden ganley"
+   ],
+   "gijs van lennep": [
+    "jonkheer gijsbert van lennep",
+    "gijsbert van lennep"
+   ],
+   "john taylor": [
+    "john malcolm taylor"
+   ],
+   "timmy mayer": [
+    "timothy andrew mayer"
+   ],
+   "jo gartner": [
+    "josef anton gartner",
+    "josef jo gartner",
+    "josef gartner"
+   ],
+   "jean christophe boullion": [
+    "jules boullion",
+    "jean de bouillon"
+   ],
+   "raymond sommer": [
+    "pierre raymond sommer"
+   ],
+   "peter whitehead": [
+    "peter nield whitehead"
+   ],
+   "jimmy bryan": [
+    "james ernest bryan"
+   ],
+   "mario de araujo cabral": [
+    "nicha cabral"
+   ],
+   "reine wisell": [
+    "reine tore leif wisell"
+   ],
+   "domenico schiattarella": [
+    "domenico mimmo schiattarella"
+   ],
+   "jim crawford": [
+    "james alan crawford"
+   ],
+   "johnny servoz gavin": [
+    "georges francis johnny servoz gavin",
+    "george francis servoz gavin"
+   ],
+   "jim hurtubise": [
+    "james hurtubise",
+    "james ernest hurtubise"
+   ],
+   "david walker": [
+    "dave walker"
+   ],
+   "ivor bueb": [
+    "ivor leon john bueb"
+   ],
+   "kenny acheson": [
+    "kenneth henry acheson"
+   ],
+   "ingo hoffmann": [
+    "ingo ott hoffmann"
+   ],
+   "leo kinnunen": [
+    "leo juhani kinnunen"
+   ],
+   "huub rothengatter": [
+    "hubertus rothengatter"
+   ],
+   "dave charlton": [
+    "david william charlton"
+   ],
+   "luis perez sala": [
+    "luis perez sala valls taberner"
+   ],
+   "raymond mays": [
+    "thomas raymond mays"
+   ],
+   "ricardo londono": [
+    "ricardo londono bridge"
+   ],
+   "allen berg": [
+    "allen bernard berg"
+   ],
+   "ron flockhart": [
+    "william ronald flockhart"
+   ],
+   "sam hanks": [
+    "samuel dwight hanks"
+   ],
+   "tony maggs": [
+    "anthony francis o connell maggs"
+   ],
+   "archie scott brown": [
+    "william archibald scott brown"
+   ],
+   "emanuele naspetti": [
+    "emmanuele naspetti"
+   ],
+   "george abecassis": [
+    "george edgar abecassis"
+   ],
+   "manny ayulo": [
+    "manuel leaonedas ayulo",
+    "manuel ayulo"
+   ],
+   "oscar larrauri": [
+    "oscar ruben larrauri",
+    "poppy larrauri"
+   ],
+   "dave kennedy": [
+    "david paul kennedy",
+    "david kennedy"
+   ],
+   "paul hawkins": [
+    "robert paul hawkins"
+   ],
+   "alex ribeiro": [
+    "alexandre dias ribeiro",
+    "alex dias ribeiro"
+   ],
+   "peter arundell": [
+    "peter john arundell"
+   ],
+   "brian hart": [
+    "brian roger hart"
+   ],
+   "cliff allison": [
+    "henry clifford allison"
+   ],
+   "mauri rose": [
+    "maurice rose"
+   ],
+   "mike wilds": [
+    "william michael wilds"
+   ],
+   "nello pagani": [
+    "cirillo pagani",
+    "cirillo nello pagani"
+   ],
+   "e j viso": [
+    "ernesto jose viso lossada"
+   ],
+   "chico landi": [
+    "francisco sacco landi"
+   ],
+   "lee wallard": [
+    "leland wallard"
+   ],
+   "herbert muller": [
+    "herbert mueller"
+   ],
+   "gimax": [
+    "carlo virginio franchi"
+   ],
+   "pedro chaves": [
+    "pedro antonio matos chaves"
+   ],
+   "jesus iglesias": [
+    "jesus ricardo iglesias"
+   ],
+   "ernesto brambilla": [
+    "ernesto tino brambilla",
+    "brambilla"
+   ],
+   "bob sweikert": [
+    "robert charles sweikert"
+   ],
+   "tony gaze": [
+    "frederick anthony owen gaze"
+   ],
+   "bob gerard": [
+    "frederick roberts gerard"
+   ],
+   "pat flaherty": [
+    "george francis flaherty jr"
+   ],
+   "moises solana": [
+    "moises solana arciniega"
+   ],
+   "pete lovely": [
+    "gerard carlton pete lovely"
+   ],
+   "robert manzon": [
+    "robert jean joseph manzon"
+   ],
+   "yves giraud cabantous": [
+    "yves aristide marius giraud cabantous",
+    "marius aristide yves giraud cabantous"
+   ],
+   "tony crook": [
+    "thomas anthony donald crook",
+    "anthony crook"
+   ],
+   "edgar barth": [
+    "wilfried edgar barth"
+   ],
+   "ken wharton": [
+    "frederick charles kenneth wharton"
+   ],
+   "ken downing": [
+    "kenneth henry downing"
+   ],
+   "sam tingle": [
+    "samuel tingle"
+   ],
+   "kurt ahrens": [
+    "kurt karl heinrich ahrens",
+    "kurt ahrens jr"
+   ],
+   "bill holland": [
+    "willard saulsbury holland",
+    "willard holland"
+   ],
+   "jack mcgrath": [
+    "john james mcgrath"
+   ],
+   "joe fry": [
+    "joseph gibson fry",
+    "joseph joe gibson fry"
+   ],
+   "george amick": [
+    "george r amick"
+   ],
+   "roberto mieres": [
+    "roberto casimiro mieres"
+   ],
+   "ed elisian": [
+    "edward gulbeng elisian",
+    "editor elisian"
+   ],
+   "chris craft": [
+    "christopher craft"
+   ],
+   "ken kavanagh": [
+    "thomas kenrick ken kavanagh"
+   ],
+   "piero dusio": [
+    "pietro ettore dusio"
+   ],
+   "shane summers": [
+    "shane lister summers"
+   ],
+   "chuck stevenson": [
+    "charles stevenson"
+   ],
+   "peter ryan": [
+    "peter barry ryan"
+   ],
+   "alan brown": [
+    "alan everest brown"
+   ],
+   "adolf brudes": [
+    "adolf brudes von breslau"
+   ],
+   "boy hayje": [
+    "johan boy hayje"
+   ],
+   "mikko kozarowitzky": [
+    "mikko kozarowitsky",
+    "michael kozarowitzky"
+   ],
+   "joe kelly": [
+    "joseph michael kelly"
+   ],
+   "eppie wietzes": [
+    "egbert wietzes"
+   ],
+   "bob said": [
+    "boris said"
+   ],
+   "bill brack": [
+    "william brack"
+   ],
+   "dennis poore": [
+    "w cdr roger dennistoun poore",
+    "roger dennistoun poore"
+   ],
+   "leslie johnson": [
+    "leslie george johnson"
+   ],
+   "peter ashdown": [
+    "peter hawthorn ashdown"
+   ],
+   "bob evans": [
+    "robert neville anthony evans",
+    "robert bob evans"
+   ],
+   "chuck daigh": [
+    "charles george daigh"
+   ],
+   "les leston": [
+    "alfred lazarus fingleston"
+   ],
+   "ian stewart": [
+    "ian macpherson mccallum stewart"
+   ],
+   "conny andersson": [
+    "conrad andersson"
+   ],
+   "franco bordoni": [
+    "franco bordoni bisleri"
+   ],
+   "cuth harrison": [
+    "thomas cuthbert harrison"
+   ],
+   "walt faulkner": [
+    "walter faulkner"
+   ],
+   "fritz d orey": [
+    "frederico j c themudo d orey",
+    "frederico d orey"
+   ],
+   "luiz bueno": [
+    "luiz pereira bueno",
+    "luis pereira bueno"
+   ],
+   "henry banks": [
+    "henry edwin banks"
+   ],
+   "david hampshire": [
+    "david alan hampshire"
+   ],
+   "gunther bechem": [
+    "karl gunther bechem",
+    "bernhard nacke"
+   ],
+   "brian shawe taylor": [
+    "brian newton shawe taylor"
+   ],
+   "geki": [
+    "giacomo russo"
+   ],
+   "bob cortner": [
+    "robert charles cortner"
+   ],
+   "elie bayol": [
+    "elie marcel bayol"
+   ],
+   "toni branca": [
+    "antonio branca"
+   ],
+   "john campbell jones": [
+    "michael john churchill campbell jones"
+   ],
+   "eric thompson": [
+    "eric david thompson"
+   ],
+   "jimmy davies": [
+    "james richard davies"
+   ],
+   "casimiro de oliveira": [
+    "antonio casimiro pinto de oliveira"
+   ],
+   "gino bianco": [
+    "luigi emilio rodolfo bertetti bianco"
+   ],
+   "ray crawford": [
+    "raymond crawford"
+   ],
+   "ettore chimeri": [
+    "ettore muro chimeri"
+   ],
+   "robin widdows": [
+    "robin michael widdows"
+   ],
+   "bill aston": [
+    "william aston"
+   ],
+   "jo vonlanthen": [
+    "joseph vonlanthen"
+   ],
+   "graham whitehead": [
+    "alfred graham whitehead"
+   ],
+   "jac nellemann": [
+    "jac nelleman",
+    "jacob nellemann",
+    "jacob nelleman"
+   ],
+   "leslie marr": [
+    "sir leslie lynn marr 2nd bt",
+    "leslie lynn marr"
+   ],
+   "bobby ball": [
+    "robert kay ball"
+   ],
+   "ian raby": [
+    "ian ewart raby"
+   ],
+   "rob slotemaker": [
+    "rob"
+   ],
+   "colin davis": [
+    "colin charles houghton davis"
+   ],
+   "harry blanchard": [
+    "harry cutler blanchard"
+   ],
+   "eitel cantoni": [
+    "eitel danilo cantoni"
+   ],
+   "erwin bauer": [
+    "erwin erich bauer"
+   ],
+   "don beauman": [
+    "donald bentley beauman"
+   ],
+   "bruce johnstone": [
+    "william bruce gordon johnstone"
+   ],
+   "gaetano starrabba": [
+    "prince gaetano starrabba di giardinelli"
+   ],
+   "brian naylor": [
+    "john brian naylor"
+   ],
+   "emil andres": [
+    "emil william andres"
+   ],
+   "tommy hinnershitz": [
+    "thomas paul hinnershitz"
+   ],
+   "marcel balsa": [
+    "marcel lucien balsa"
+   ],
+   "tony shelly": [
+    "anthony shelly"
+   ],
+   "vittorio marzotto": [
+    "vittorio emanuele marzotto"
+   ],
+   "george connor": [
+    "charles george connor"
+   ],
+   "emilio zapico": [
+    "emilio rodriguez zapico"
+   ],
+   "doug serrurier": [
+    "louis douglas serrurier"
+   ],
+   "giannino marzotto": [
+    "gianni marzotto",
+    "count giannino marzotto"
+   ],
+   "rob schroeder": [
+    "robert schroeder"
+   ],
+   "walt brown": [
+    "walter charles brown",
+    "walter walt brown",
+    "walter brown"
+   ],
+   "bobby grim": [
+    "robert grim"
+   ],
+   "art bisch": [
+    "arthur james bisch"
+   ],
+   "lloyd casner": [
+    "lloyd perry casner"
+   ],
+   "chris lawrence": [
+    "christopher john lawrence"
+   ],
+   "gerry ashmore": [
+    "gerald ashmore"
+   ],
+   "adolfo schwelm cruz": [
+    "adolfo julio carlos schwelm cruz",
+    "adolfo carlos julio schwelm cruz"
+   ],
+   "guy tunmer": [
+    "percival guy tunmer"
+   ],
+   "johnny mcdowell": [
+    "john maxwell mcdowell"
+   ],
+   "alan rollinson": [
+    "allan rollinson"
+   ],
+   "mike taylor": [
+    "michael taylor"
+   ],
+   "peter broeker": [
+    "peter william broeker"
+   ],
+   "van johnson": [
+    "van dale johnson",
+    "dale van johnson"
+   ],
+   "john barber": [
+    "john david barber"
+   ],
+   "john riseley prichard": [
+    "john henry augustin prichard"
+   ],
+   "robin montgomerie charrington": [
+    "robert victor campbell montgomerie",
+    "robert montgomerie charrington",
+    "monty montgomerie charrington"
+   ],
+   "ockelbo lundgren": [
+    "erik lundgren"
+   ],
+   "jorge daponte": [
+    "jorge alberto daponte"
+   ],
+   "tom jones": [
+    "earl thomas jones"
+   ],
+   "georges grignard": [
+    "auguste georges paul grignard"
+   ],
+   "george constantine": [
+    "george john constantine"
+   ],
+   "dempsey wilson": [
+    "dempsey cothrin wilson"
+   ],
+   "wally campbell": [
+    "wallace campbell"
+   ],
+   "mike macdowel": [
+    "michael george hartwell macdowel"
+   ],
+   "danny kladis": [
+    "dan peter kladis"
+   ],
+   "mike fisher": [
+    "michael jeffry fisher"
+   ],
+   "myron fohr": [
+    "myron william fohr"
+   ],
+   "alberto crespo": [
+    "alberto augusto crespo"
+   ],
+   "jack turner": [
+    "cactus jack",
+    "j turner"
+   ],
+   "theo fitzau": [
+    "theodor fitzau"
+   ],
+   "roberto bonomi": [
+    "roberto wenceslao bonomi oliva"
+   ],
+   "alain de changy": [
+    "alain carpentier de changy"
+   ],
+   "dick gibson": [
+    "richard gibson"
+   ],
+   "bill moss": [
+    "william moss"
+   ],
+   "fred gamble": [
+    "frederick kesner gamble"
+   ],
+   "ken richardson": [
+    "william kenneth richardson"
+   ],
+   "william ferguson": [
+    "willie ferguson"
+   ],
+   "jean achard": [
+    "jean jacques grosman"
+   ],
+   "george fonder": [
+    "george thomas fonder"
+   ],
+   "tom bridger": [
+    "tommy bridger",
+    "thomas bridger"
+   ],
+   "mike magill": [
+    "charles michael magill"
+   ],
+   "phil cade": [
+    "philip cade"
+   ],
+   "jim packard": [
+    "james russell packard jr",
+    "james russell packard",
+    "james r packard",
+    "james packard"
+   ],
+   "ernie de vos": [
+    "ernest nathan de vos"
+   ],
+   "vic wilson": [
+    "victor wilson"
+   ],
+   "jim rigsby": [
+    "james william rigsby"
+   ],
+   "carl forberg": [
+    "carl roy forberg"
+   ],
+   "john james": [
+    "john martin james"
+   ],
+   "david clapham": [
+    "david philip clapham"
+   ],
+   "cy marshall": [
+    "cyrus caswell marshall"
+   ],
+   "ebb rose": [
+    "jesse ebb rose"
+   ],
+   "al miller": [
+    "james allen miller",
+    "allen miller"
+   ],
+   "adolf lang": [
+    "adolf werner lang"
+   ],
+   "alexander wurz": [
+    "wurz alexander",
+    "alex wurz"
+   ],
+   "antonio giovinazzi": [
+    "antonio maria giovinazzi"
+   ],
+   "archie butterworth": [
+    "archibald james butterworth"
+   ],
+   "arthur owen": [
+    "arthur william owen"
+   ],
+   "bill bradley": [
+    "william mark campbell bradley"
+   ],
+   "bill cheesbourg": [
+    "william bernard cheesbourg"
+   ],
+   "bobbie baird": [
+    "bobby baird"
+   ],
+   "buzz barton": [
+    "emmett maurice buzz barton"
+   ],
+   "david hobbs": [
+    "david wishart hobbs"
+   ],
+   "elmer george": [
+    "elmer ray george"
+   ],
+   "eugene chaboud": [
+    "marius eugene chaboud"
+   ],
+   "francis rochat": [
+    "f rochat"
+   ],
+   "franco comotti": [
+    "gianfranco comotti"
+   ],
+   "frank armi": [
+    "frank simon armi jr"
+   ],
+   "fred agabashian": [
+    "fred levon agabashian"
+   ],
+   "gianbattista guidotti": [
+    "giovanni battista guidotti",
+    "battista guidotti"
+   ],
+   "gilles pieter cornelis de neve": [
+    "g p c de neve"
+   ],
+   "graham mcrae": [
+    "graham peter mcrae"
+   ],
+   "helmut marko": [
+    "dr helmut marko"
+   ],
+   "helmuth koinigg": [
+    "helmut koinigg"
+   ],
+   "ian ashley": [
+    "ian hugh gordon ashley"
+   ],
+   "james calado": [
+    "james john calado"
+   ],
+   "johnny claes": [
+    "octave john claes"
+   ],
+   "matteo bobbi": [
+    "matteo bobbi matteo"
+   ],
+   "nicholas latifi": [
+    "nicholas daniel latifi"
+   ],
+   "niki pls": [
+    "pedro eduardo pinto",
+    "pedrito eduardito pintito",
+    "eas pedro eduardo pinto"
+   ],
+   "paco godia": [
+    "francisco godia sales"
+   ],
+   "peter staechelin": [
+    "peter st chelin",
+    "peter gregor staechelin",
+    "peter g staechelin"
+   ],
+   "peter walker": [
+    "peter douglas conyers walker"
+   ],
+   "pietro fittipaldi": [
+    "pietro fittipaldi da cruz"
+   ],
+   "ray reed": [
+    "raymond william reed"
+   ],
+   "robert chawakij boughey": [
+    "robert tadashi chawakij boughey"
+   ],
+   "ryo hirakawa": [
+    "ryou hirakawa"
+   ],
+   "sean gelael": [
+    "muhammad sean ricardo gelael"
+   ],
+   "stuart lewis evans": [
+    "stuart nigel lewis evans"
+   ],
+   "trevor blokdyk": [
+    "john trevor blokdyk"
+   ]
+  },
+  "wrong": "Valentino Rossi"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name an actor in Avengers: Doomsday.",
+  "pool": {
+   "rookie": [
+    "Patrick Stewart",
+    "Ian McKellen",
+    "Hailee Steinfeld",
+    "Alan Cumming"
+   ],
+   "specialist": [
+    "Robert Downey Jr.",
+    "Owen Wilson",
+    "Channing Tatum",
+    "Chris Hemsworth",
+    "Tom Hiddleston",
+    "Chris Evans",
+    "Sebastian Stan"
+   ],
+   "elite": [
+    "James Marsden",
+    "Kelsey Grammer",
+    "Lewis Pullman",
+    "Wyatt Russell",
+    "Rebecca Romijn",
+    "Sandra Hüller",
+    "Paul Rudd",
+    "Kathryn Newton"
+   ],
+   "kingpin": [
+    "Ebon Moss-Bachrach",
+    "India Rose Hemsworth",
+    "Danny Ramirez",
+    "Winston Duke",
+    "Mabel Cadena",
+    "Alex Livinalli",
+    "Tenoch Huerta"
+   ]
+  },
+  "aliases": {
+   "india rose hemsworth": [
+    "india hemsworth"
+   ],
+   "mabel cadena": [
+    "mitzi mabel martinez cadena"
+   ],
+   "tenoch huerta": [
+    "tenoch huerta mejia",
+    "jose tenoch huerta mejia"
+   ]
+  },
+  "wrong": ""
+ }
+]
