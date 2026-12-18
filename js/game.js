@@ -541,15 +541,15 @@
       txt($('copyBtn'), st.copied ? 'Copied ✓' : 'Share your heist report');
       // The Criminal Average: a mask on the meter and a line under it. Hidden if the scores couldn't be fetched.
       var mob = st.mob;
-      show($('repAvgCap'), !!mob);
-      show($('repAvgTrack'), !!(mob && mob.enough));
-      if (mob) {
-        txt($('repAvgLbl'), mob.enough ? 'Criminal Average Score ' : 'Not enough criminals yet');
-        txt($('repAvg'), mob.enough ? mob.average + '%' : '');
-        if (mob.enough) {
-          prop($('repAvgPin'), 'left', Math.max(0, Math.min(100, mob.average)) + '%');
-          attr($('repAvgTrack'), 'aria-label', 'Criminal Average Score ' + mob.average + '%');
-        }
+      // Only shown once at least 5 players have finished today's heist.
+      var avgOn = !!(mob && mob.enough);
+      show($('repAvgCap'), avgOn);
+      show($('repAvgTrack'), avgOn);
+      if (avgOn) {
+        txt($('repAvgLbl'), 'Criminal Average Score ');
+        txt($('repAvg'), mob.average + '%');
+        prop($('repAvgPin'), 'left', Math.max(0, Math.min(100, mob.average)) + '%');
+        attr($('repAvgTrack'), 'aria-label', 'Criminal Average Score ' + mob.average + '%');
       }
       txt($('countdown'), DH.untilMidnight());
     }
