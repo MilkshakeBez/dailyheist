@@ -331,6 +331,7 @@
   $('rNext').addEventListener('click', next);
   $('fNext').addEventListener('click', next);
   $('copyBtn').addEventListener('click', shareResult);
+  $('pinCard').addEventListener('click', function () { countEvent('dailypin-report', 'Opened Daily Pin from the report'); });
 
   // When the player comes back to the app, check the clock straight away
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkClock(); });
