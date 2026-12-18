@@ -63,7 +63,7 @@
       // loading, lobby, opening, zoom, question, climb, tease, cash, reveal, fail, exit, door, report, error
       phase: 'loading',
       v: 0,             // which vault (0 = vault 1)
-      door: 'closed', wheel: 'locked', rattle: false, thunk: false, quick: false, sliding: false, copied: false,
+      door: 'closed', wheel: 'locked', rattle: false, thunk: false, quick: false, sliding: false, copied: false, mob: null,
       qStart: 0, time: DH.VAULT_SECONDS,
       miss: '', missKind: '', guesses: [], suggest: null,
       tier: null, ans: '', typedAs: '', climb: 0,
@@ -267,6 +267,14 @@
       save(HISTORY_KEY, hist);
       countEvent('heist-complete', 'Finished all five vaults');
     }
+    // Send the score (once) and fetch the Criminal Average. If it fails, the report just leaves it out.
+    if (window.DHScores && !state.mob) {
+      var res = state.results;
+      DHScores.sendAndFetch(today, { haul: DH.haulOf(res), pot: DH.potOf(day),
+        tiers: res.map(function (r) { return r.tier || 'locked'; }),
+        fastest: parseFloat(DH.fastestOf(res)) || null
+      }).then(function (mob) { if (mob) set({ mob: mob }); });
+    }
     // The countdown to the next heist; at midnight the page reloads into the new day
     clock = setInterval(function () {
       if (DH.ukDate() !== today) { location.reload(); return; }
@@ -274,9 +282,21 @@
     }, 1000);
   }
 
-  // "Copy daily result"
-  function copyResult() {
+  // "Share your heist report": opens the phone's share sheet (recent contacts, WhatsApp, Messages…).
+  // Where there's no share sheet (most computers), it copies the text instead.
+  function shareResult() {
     var text = DH.shareText(state.results, DH.potOf(day), today, settings.link, DH.streaks(load(HISTORY_KEY) || [], today).current);
+    if (navigator.share) {
+      countEvent('share-sheet', 'Opened the share sheet');
+      navigator.share({ text: text }).catch(function (e) {
+        // AbortError = the player closed the sheet, which is fine. Anything else: copy instead.
+        if (!e || e.name !== 'AbortError') copyText(text);
+      });
+      return;
+    }
+    copyText(text);
+  }
+  function copyText(text) {
     countEvent('share-copy', 'Copied the daily result');
     var done = function () { set({ copied: true }); at(2200, function () { set({ copied: false }); }); };
     if (navigator.clipboard && window.isSecureContext) {
@@ -310,7 +330,7 @@
   $('startBtn').addEventListener('click', start);
   $('rNext').addEventListener('click', next);
   $('fNext').addEventListener('click', next);
-  $('copyBtn').addEventListener('click', copyResult);
+  $('copyBtn').addEventListener('click', shareResult);
 
   // When the player comes back to the app, check the clock straight away
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkClock(); });
@@ -518,7 +538,19 @@
         });
         log.appendChild(row);
       }); }
-      txt($('copyBtn'), st.copied ? 'Copied ✓' : 'Copy daily result');
+      txt($('copyBtn'), st.copied ? 'Copied ✓' : 'Share your heist report');
+      // The Criminal Average: a mask on the meter and a line under it. Hidden if the scores couldn't be fetched.
+      var mob = st.mob;
+      show($('repAvgCap'), !!mob);
+      show($('repAvgTrack'), !!(mob && mob.enough));
+      if (mob) {
+        txt($('repAvgLbl'), mob.enough ? 'Criminal Average Score ' : 'Not enough criminals yet');
+        txt($('repAvg'), mob.enough ? mob.average + '%' : '');
+        if (mob.enough) {
+          prop($('repAvgPin'), 'left', Math.max(0, Math.min(100, mob.average)) + '%');
+          attr($('repAvgTrack'), 'aria-label', 'Criminal Average Score ' + mob.average + '%');
+        }
+      }
       txt($('countdown'), DH.untilMidnight());
     }
   }

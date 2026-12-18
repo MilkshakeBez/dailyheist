@@ -126,10 +126,12 @@
 <div class="dh-payout__k">Total payout extracted</div>
 <div class="dh-payout__v" id="repHaul"></div>
 <div class="dh-payout__pct"><b id="repPct"></b> of daily pot <span>· <span id="repMax"></span> max</span></div>
+<div class="dh-avgtrack" role="img" id="repAvgTrack" hidden><span class="dh-avgpin" id="repAvgPin"><svg viewBox="0 0 44 22" aria-hidden="true"><path d="M2 6 Q22 0 42 6 Q44 16 34 19 Q27 20 22 14 Q17 20 10 19 Q0 16 2 6 Z" fill="#111" stroke="#e9ecef" stroke-width="2"/><ellipse cx="12" cy="10.5" rx="5" ry="3.2" fill="#e9ecef"/><ellipse cx="32" cy="10.5" rx="5" ry="3.2" fill="#e9ecef"/></svg></span></div>
 <div class="dh-meter" role="img" id="repMeter"><div class="dh-meter__fill" id="repFill"></div></div>
+<div class="dh-avgcap" id="repAvgCap" hidden><span id="repAvgLbl"></span><b id="repAvg"></b></div>
 <div class="dh-meter__ends"><span>£0</span><span id="repMax2"></span></div>
 </div>
-<button type="button" class="dh-btn dh-btn--gold dh-copy" id="copyBtn">Copy daily result</button>
+<button type="button" class="dh-btn dh-btn--gold dh-copy" id="copyBtn">Share your heist report</button>
 <div class="dh-stats">
 <div class="dh-stat"><div class="dh-stat__k">Opened</div><div class="dh-stat__v" id="repOpened"></div></div>
 <div class="dh-stat"><div class="dh-stat__k">Best tier</div><div class="dh-stat__v"><span id="repBest"></span></div></div>
@@ -177,6 +179,7 @@
 <div id="pgSettings" hidden>
 <div id="settingsList"></div>
 <p class="dh-note">Settings are saved on this device.</p>
+<p class="dh-note">When you finish a heist, your score is sent anonymously (no name, nothing you typed) to work out the Criminal Average.</p>
 </div>
 
 </div>
@@ -199,6 +202,7 @@
 
 <script src="js/logic.js"></script>
 <script src="js/rain.js"></script>
+<script src="js/scores.js"></script>
 <script src="js/game.js"></script>
 <script src="js/menu.js"></script>
 <!-- GoatCounter: counts visits and a few named moments. No cookies, nothing personal. Dashboard: milkshakebez.goatcounter.com -->
