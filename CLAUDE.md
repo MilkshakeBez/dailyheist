@@ -27,7 +27,7 @@ The owner is a product manager who is new to coding and is learning as we build.
 - **Static site on GitHub Pages** at `milkshakebez.github.io/dailyheist`. Plain HTML, CSS and JavaScript, no framework unless there's a clear reason. No backend.
 - **Progress is saved on the device** (localStorage): today's results, history, settings. One play per day, reset at midnight UK time (Europe/London).
 - **Daily questions are files** (for example `days/2026-12-17.json`) that the game loads for today's UK date. **This repo is public**, so only past days and the coming day may ever be in it. Upcoming questions live in a separate **private** question-bank repo, and a GitHub Action copies each day's file in shortly before it's needed (see `docs/QUESTIONS.md`).
-- **Analytics: GoatCounter.** Count plays, completions, shares and Heist Pass taps (once per device).
+- **Analytics: GoatCounter.** Count plays, completions, shares and Heist Pass taps (once per phone per day).
 
 ## Rules that must not be broken
 

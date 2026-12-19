@@ -30,7 +30,7 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 - **Link preview card:** `assets/share-card.jpg` (1200×630, vault door and "Daily Heist: the vault’s open") via Open Graph tags, so the link shows a picture card in WhatsApp, iMessage and others.
 - **Menu:** Daily Heist, My Heist History, Settings. (Friendly Mob is built but hidden until Supabase.)
 - **Settings:** Reduced motion, colour-blind tier colours, answer corrections, clear wrong answers, vibration, include link when sharing.
-- **Heist Pass:** a "Coming soon" card with hazard tape. Taps are counted once per device (that's the demand signal). No email sign-up.
+- **Heist Pass:** a "Coming soon" card with hazard tape. Taps are counted once per phone per day (decided 19/12/2026; that's the demand signal). No email sign-up.
 
 ## Copy
 - Never "crack" in player-facing copy. Use "open", "break", "Lock in".
@@ -43,7 +43,7 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 
 ## Data and hosting
 - No backend in v1. Progress saved on the device.
-- GitHub Pages hosting from a **public** repo (free), GoatCounter analytics (site code `milkshakebez`). Counted: visits; `heist-start`, `returning-player`, `heist-resume`, `heist-complete`, `share-copy`, `heist-pass-tap` (once per device); per vault `vault-N-start`, `vault-N-miss` (first wrong guess), `vault-N-opened`, `vault-N-locked`; `tier-rookie/specialist/elite/kingpin`; `left-mid-vault`; `spelling-fix-used`; `menu-history`, `menu-settings`. Never anything the player types.
+- GitHub Pages hosting from a **public** repo (free), GoatCounter analytics (site code `milkshakebez`). Counted: visits; `heist-start`, `returning-player`, `heist-resume`, `heist-complete`, `share-copy`, `heist-pass-tap` (once per phone per day); per vault `vault-N-start`, `vault-N-miss` (first wrong guess), `vault-N-opened`, `vault-N-locked`; `tier-rookie/specialist/elite/kingpin`; `left-mid-vault`; `spelling-fix-used`; `menu-history`, `menu-settings`. Never anything the player types.
 - Upcoming questions stay in a separate **private** bank repo; only each next day is copied into the public repo, the evening before (see `docs/QUESTIONS.md`).
 - When the Heist Pass takes payments, move hosting off GitHub Pages (it isn't meant for commercial sites) to a host such as Netlify or Cloudflare Pages.
 - **Supabase** (free plan, London) went in on 18/12/2026, for the Criminal Average only. When a heist finishes, the device sends its score once (date, a random device id, haul, pot, tiers, fastest time: no name, nothing typed). Nobody can read rows; the game can only ask `day_stats` for the day's player count, average % and the % a score beat. The URL and publishable key in `js/scores.js` are public by design; the secret key never goes in the repo.
