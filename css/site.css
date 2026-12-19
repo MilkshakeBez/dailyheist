@@ -137,3 +137,21 @@ a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-nextjob__go { width: calc(var(--nj-big, 24px) * 1.3); height: calc(var(--nj-big, 24px) * 1.3); }
 .dh-nextjob.is-oneline .dh-nextjob__name br { display: none; } /* wide enough: DAILY LOCK PIN on one line */
 
+/* Wrong guesses never move the answer box: the message is one line, and the answers already tried sit in
+   one fixed-height row (it scrolls sideways if there are lots). The row keeps its space for the whole question,
+   so the first wrong guess doesn't push anything down. */
+.dh-input__msg { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dh-tried { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; min-height: 22px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.dh-tried::-webkit-scrollbar { display: none; }
+.dh-tried__g { flex: 0 0 auto; white-space: nowrap; }
+
+/* Heist report: the "Next job" card stays pinned to the bottom of the screen while the report scrolls,
+   so the next thing to do is always in reach (it used to sit below the fold on most phones).
+   It sits on a dark band, like the footer, so the report scrolls cleanly underneath it.
+   Very short phones (under 600px of screen) skip this: there the pinned card would cover "Share your heist report",
+   which must always stay on screen. */
+@media (min-height: 600px) {
+  .dh-body.is-report .dh-nextjob { position: sticky; bottom: 0; z-index: 3; flex-shrink: 0;
+    box-shadow: 0 0 0 2px #E9C268, 0 0 0 14px var(--vault-900), 0 18px 0 14px var(--vault-900); }
+  .dh-body.is-report { padding-bottom: 14px; }
+}

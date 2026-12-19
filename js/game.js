@@ -481,10 +481,11 @@
     txt($('lockBtn'), ph === 'climb' ? 'Locked in' : 'Lock in');
     cls($('inputWrap'), 'dh-input' + (st.missKind === 'miss' ? ' dh-input--miss' + (st.missN % 2 ? ' is-b' : '') : '') + (st.suggest && ph === 'question' ? ' dh-input--fix' : ''));
     var tried = ph === 'question' ? (st.tried || []) : [], triedBox = $('tried'), triedKey = tried.join('\u0001');
-    show(triedBox, tried.length > 0);
+    show(triedBox, ph === 'question');   // keeps its row for the whole question, so a wrong guess never moves the box
     if (triedBox.__key !== triedKey) {
       triedBox.__key = triedKey; triedBox.textContent = '';
       tried.forEach(function (g) { var c = document.createElement('span'); c.className = 'dh-tried__g'; c.textContent = g; triedBox.appendChild(c); });
+      triedBox.scrollLeft = triedBox.scrollWidth;   // one row: the newest guess stays in view
     }
     show($('fix'), !!st.suggest && ph === 'question');
     if (st.suggest) { txt($('fixFrom'), '“' + st.suggest.typed + '”'); txt($('fixTo'), '“' + st.suggest.ans + '”'); }
