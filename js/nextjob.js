@@ -47,10 +47,34 @@
     card.style.setProperty("--nj-big", s + "px");
     card.style.setProperty("--nj-sub", Math.max(12, Math.round(s * 0.57)) + "px");
   }
+  // "Played today ✓": both games live on milkshakebez.github.io, so they can see each other's saved progress.
+  // Once today's Daily Lock Pin is finished on this phone, the card says so instead of "Play as a crew",
+  // so players aren't sent round in a loop between two finished games. The card still opens Daily Lock Pin.
+  function pinDoneToday() {
+    try {
+      var key = "dailypin:" + DH.ukDate().split("/").reverse().join("-");   // Daily Lock Pin saves today as dailypin:YYYY-MM-DD
+      var s = JSON.parse(localStorage.getItem(key) || "null");
+      return !!(s && (s.status === "won" || s.status === "lost"));
+    } catch (e) { return false; }
+  }
+  function markPlayed(card) {
+    var done = pinDoneToday(), sub = card.querySelector("." + P + "sub");
+    if (card.__done === done) return false;
+    card.__done = done;
+    card.classList.toggle("is-played", done);
+    sub.textContent = done ? "Played today ✓" : "Play as a crew";
+    card.setAttribute("aria-label", "Next job: Daily Lock Pin. " + (done ? "You’ve played today." : "Play as a crew.") + " Opens in a new tab.");
+    return true;
+  }
   function start() {
     var card = document.querySelector("." + P.slice(0, -2));
     if (!card) return;
     var again = function () { fit(card); };
+    markPlayed(card);
+    // finishing Daily Lock Pin in another tab, or coming back to this one, updates the card
+    var recheck = function () { if (markPlayed(card)) again(); };
+    window.addEventListener("storage", recheck);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) recheck(); });
     if (window.ResizeObserver) new ResizeObserver(again).observe(card); else window.addEventListener("resize", again);
     again();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(again);
