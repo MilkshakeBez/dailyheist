@@ -137,3 +137,50 @@ a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-nextjob__go { width: calc(var(--nj-big, 24px) * 1.3); height: calc(var(--nj-big, 24px) * 1.3); }
 .dh-nextjob.is-oneline .dh-nextjob__name br { display: none; } /* wide enough: DAILY LOCK PIN on one line */
 
+
+/* ---------- Typing an answer with the phone keyboard open (Dec 2026) ----------
+   js/keyboard.js adds dh-kb to <html> while the keyboard is up and the answer box has focus, and sets
+   --kb-h (how much of the screen is still visible) and --kb-top (how far Safari has slid the view).
+   The game shrinks to the visible part, and the question screen goes compact so the timer, the question,
+   the answer box and Lock in all fit above the keyboard with no scrolling. Colours and type styles don't change:
+   the sizes are the ones the design already uses on short phones (max-height: 700px), a step smaller. */
+html.dh-kb .dh-device {
+  height: var(--kb-h); max-height: none;
+  transform: translateY(var(--kb-top));
+  padding-top: max(6px, calc(env(safe-area-inset-top) - var(--kb-top)));
+  padding-bottom: 6px;
+}
+/* Out of the way while typing: the top bar, the vault pips, the rarity bar and the footer.
+   (They come straight back when the keyboard closes, including for the rarity bar's climb.) */
+html.dh-kb .dh-hud, html.dh-kb .dh-wtrack, html.dh-kb .dh-ladder, html.dh-kb .dh-footbar { display: none !important; }
+html.dh-kb .dh-body { padding: 8px; gap: 8px; }
+html.dh-kb .dh-qpanel { flex: 0 1 auto; justify-content: flex-start; gap: 10px; padding: 12px; }
+html.dh-kb .dh-qhead { gap: 12px; }
+html.dh-kb .dh-qhead .dh-timer { width: 60px; height: 60px; }
+html.dh-kb .dh-qhead .dh-timer__readout { font-size: 20px; }
+html.dh-kb .dh-qhead .dh-timer--final .dh-timer__readout { font-size: 24px; }
+html.dh-kb .dh-qhead__v { font-size: 30px; }
+html.dh-kb .dh-qtext { font-size: 20px; line-height: 25px; }
+html.dh-kb .dh-input__msg { margin-top: 0; }
+html.dh-kb .dh-tried { margin-top: -4px; }
+/* No sliding or zooming of the frame while the view is resized */
+html.dh-kb .dh-device { transition: none; }
+
+/* Wrong guesses never move the answer box: the message is one line, and the answers already tried sit in
+   one fixed-height row (it scrolls sideways if there are lots). The row keeps its space for the whole question,
+   so the first wrong guess doesn't push anything down. */
+.dh-input__msg { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dh-tried { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; min-height: 22px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.dh-tried::-webkit-scrollbar { display: none; }
+.dh-tried__g { flex: 0 0 auto; white-space: nowrap; }
+
+/* Heist report: the "Next job" card stays pinned to the bottom of the screen while the report scrolls,
+   so the next thing to do is always in reach (it used to sit below the fold on most phones).
+   It sits on a dark band, like the footer, so the report scrolls cleanly underneath it.
+   Very short phones (under 600px of screen) skip this: there the pinned card would cover "Share your heist report",
+   which must always stay on screen. */
+@media (min-height: 600px) {
+  .dh-body.is-report .dh-nextjob { position: sticky; bottom: 0; z-index: 3; flex-shrink: 0;
+    box-shadow: 0 0 0 2px #E9C268, 0 0 0 14px var(--vault-900), 0 18px 0 14px var(--vault-900); }
+  .dh-body.is-report { padding-bottom: 14px; }
+}
