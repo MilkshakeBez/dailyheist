@@ -141,30 +141,39 @@ a.dh-menuitem { color: inherit; text-decoration: none; }
 /* ---------- Typing an answer with the phone keyboard open (Dec 2026) ----------
    js/keyboard.js adds dh-kb to <html> while the keyboard is up and the answer box has focus, and sets
    --kb-h (how much of the screen is still visible) and --kb-top (how far Safari has slid the view).
-   The game shrinks to the visible part, and the question screen goes compact so the timer, the question,
-   the answer box and Lock in all fit above the keyboard with no scrolling. Colours and type styles don't change:
-   the sizes are the ones the design already uses on short phones (max-height: 700px), a step smaller. */
+   The game is sized to the visible part. Nothing changes size or style: the question screen stays as it is,
+   anchored to the bottom so the clock and the answer box sit just above the keyboard (19/12: the clock
+   moved next to the answer box, so the old compact layout isn't needed). Only the footer and the rarity bar
+   step aside (the bar comes straight back for the climb when the keyboard closes). On small phones the vault
+   pips go off the top first, never the question. */
 html.dh-kb .dh-device {
   height: var(--kb-h); max-height: none;
   transform: translateY(var(--kb-top));
   padding-top: max(6px, calc(env(safe-area-inset-top) - var(--kb-top)));
   padding-bottom: 6px;
 }
-/* Out of the way while typing: the top bar, the vault pips, the rarity bar and the footer.
-   (They come straight back when the keyboard closes, including for the rarity bar's climb.) */
-html.dh-kb .dh-hud, html.dh-kb .dh-wtrack, html.dh-kb .dh-ladder, html.dh-kb .dh-footbar { display: none !important; }
-html.dh-kb .dh-body { padding: 8px; gap: 8px; }
-html.dh-kb .dh-qpanel { flex: 0 1 auto; justify-content: flex-start; gap: 10px; padding: 12px; }
-html.dh-kb .dh-qhead { gap: 12px; }
-html.dh-kb .dh-qhead .dh-timer { width: 60px; height: 60px; }
-html.dh-kb .dh-qhead .dh-timer__readout { font-size: 20px; }
-html.dh-kb .dh-qhead .dh-timer--final .dh-timer__readout { font-size: 24px; }
-html.dh-kb .dh-qhead__v { font-size: 30px; }
-html.dh-kb .dh-qtext { font-size: 20px; line-height: 25px; }
-html.dh-kb .dh-input__msg { margin-top: 0; }
-html.dh-kb .dh-tried { margin-top: -4px; }
+html.dh-kb .dh-footbar, html.dh-kb .dh-ladder { display: none !important; }
+html.dh-kb .dh-body { justify-content: flex-end; overflow: hidden; }
+html.dh-kb .dh-qpanel { flex: 0 0 auto; }
 /* No sliding or zooming of the frame while the view is resized */
 html.dh-kb .dh-device { transition: none; }
+
+/* ---------- The clock sits beside the answer box (19/12/2026) ----------
+   Like Krillion: wherever the answer box goes (above the keyboard too), the clock goes with it. */
+.dh-qhead { justify-content: flex-start; }
+.dh-answer__row { display: flex; align-items: center; gap: 10px; }
+.dh-answer__row .dh-input { flex: 1 1 auto; min-width: 0; }
+.dh-answer__row .dh-timer { width: 56px; height: 56px; flex: 0 0 auto; position: relative; }
+.dh-answer__row .dh-timer svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dh-answer__row .dh-timer__readout { font-size: 18px; }
+.dh-answer__row .dh-timer--final .dh-timer__readout { font-size: 22px; }
+
+/* ---------- The question shows while the door opens (19/12/2026) ----------
+   "Clock starts in 3, 2, 1": the wait is reading time, not dead time. */
+.dh-preq { margin: 14px 12px 0; padding: 14px 16px; text-align: center; border-radius: var(--radius-lg, 14px);
+  background: linear-gradient(180deg, rgba(8, 11, 15, 0.72), rgba(8, 11, 15, 0.88)); border: 1px solid var(--steel-600); }
+.dh-preq .dh-qtext { margin: 0; }
+.dh-preq__count { margin-top: 8px; color: var(--tier-specialist); }
 
 /* Wrong guesses never move the answer box: the message is one line, and the answers already tried sit in
    one fixed-height row (it scrolls sideways if there are lots). The row keeps its space for the whole question,
