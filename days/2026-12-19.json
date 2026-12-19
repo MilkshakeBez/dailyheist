@@ -2,361 +2,310 @@
  {
   "cat": "Geography",
   "stake": 75000,
-  "prompt": "Name a country in Africa.",
+  "prompt": "Name a country in Europe.",
   "pool": {
    "rookie": [
-    "South Africa",
-    "Egypt",
-    "Mauritius",
-    "Burkina Faso",
-    "Ethiopia",
-    "Nigeria",
-    "Morocco",
-    "Democratic Republic of the Congo",
-    "Eritrea"
+    "United Kingdom",
+    "Russia",
+    "France",
+    "Germany",
+    "Turkey",
+    "Spain",
+    "Poland",
+    "Serbia"
    ],
    "specialist": [
-    "Eswatini",
-    "Algeria",
-    "Somalia",
-    "Rwanda",
-    "Tanzania",
-    "Cape Verde",
-    "Madagascar",
-    "Seychelles",
-    "Zimbabwe",
-    "Ghana",
-    "Liberia",
-    "Libya",
-    "Sudan"
+    "Italy",
+    "Netherlands",
+    "Denmark",
+    "Kazakhstan",
+    "Albania",
+    "Czech Republic",
+    "Georgia",
+    "Ukraine",
+    "Switzerland",
+    "Cyprus",
+    "Malta",
+    "Kosovo",
+    "Monaco",
+    "Portugal"
    ],
    "elite": [
-    "Kenya",
-    "Namibia",
-    "Mauritania",
-    "Uganda",
-    "Tunisia",
-    "Benin",
-    "Equatorial Guinea",
-    "Angola",
-    "Mozambique",
-    "South Sudan",
-    "Djibouti",
-    "Senegal",
-    "Sierra Leone",
-    "Botswana",
-    "Cameroon",
-    "Ivory Coast"
+    "Liechtenstein",
+    "Sweden",
+    "Norway",
+    "Greece",
+    "Romania",
+    "Austria",
+    "Finland",
+    "Montenegro",
+    "Belgium",
+    "Bosnia and Herzegovina",
+    "Bulgaria",
+    "Croatia",
+    "Lithuania",
+    "Belarus",
+    "North Macedonia"
    ],
    "kingpin": [
-    "Mali",
-    "The Gambia",
-    "Central African Republic",
-    "Niger",
-    "Lesotho",
-    "Chad",
-    "Burundi",
-    "Zambia",
-    "Guinea",
-    "Malawi",
-    "Comoros",
-    "Gabon",
-    "Republic of the Congo",
-    "São Tomé and Príncipe",
-    "Togo",
-    "Guinea-Bissau"
+    "Iceland",
+    "Luxembourg",
+    "Hungary",
+    "Slovenia",
+    "Republic of Ireland",
+    "Vatican City",
+    "Estonia",
+    "Latvia",
+    "Slovakia",
+    "Andorra",
+    "Moldova",
+    "San Marino"
    ]
   },
   "aliases": {
-   "south africa": [
-    "zaf",
-    "republic of south africa",
-    "r s a",
-    "rsa",
-    "sa"
+   "united kingdom": [
+    "uk",
+    "u k",
+    "great britain and northern ireland",
+    "g b",
+    "great britain"
    ],
-   "egypt": [
-    "rep egypt",
-    "arab republic of egypt",
-    "arab rep egypt",
-    "republic of egypt",
-    "misr"
+   "russia": [
+    "russian federation"
    ],
-   "mauritius": [
-    "republic of mauritius",
-    "moris",
-    "mu",
-    "mri",
-    "maurice"
+   "france": [
+    "french republic"
    ],
-   "burkina faso": [
-    "republic of upper volta 1984",
-    "republic of burkina faso",
-    "bf"
+   "germany": [
+    "de",
+    "brd",
+    "frg",
+    "federal republic of germany",
+    "deu"
    ],
-   "ethiopia": [
-    "federal democratic republic of ethiopia",
-    "et"
+   "turkey": [
+    "republic of turkiye",
+    "republic of turkey"
    ],
-   "nigeria": [
-    "naija",
-    "federal republic of nigeria"
+   "spain": [
+    "kingdom of spain"
    ],
-   "morocco": [
-    "marocco",
-    "maroc",
-    "lmagrib",
-    "kingdom of morocco",
-    "al magrib"
+   "poland": [
+    "republic of poland"
    ],
-   "democratic republic of the congo": [
-    "dr congo",
-    "democratic republic of congo",
-    "dem republic of the congo",
-    "dem republic of congo",
-    "dem rep congo",
-    "congo kinshasa"
+   "serbia": [
+    "republic of serbia",
+    "rs"
    ],
-   "eritrea": [
-    "state of eritrea",
-    "iritriya",
-    "ertra",
-    "er"
+   "italy": [
+    "republic of italy",
+    "italian republic"
    ],
-   "eswatini": [
-    "umbuso weswatini",
-    "sz",
-    "kingdom of swaziland"
+   "kazakhstan": [
+    "republic of qazaqstan",
+    "republic of kazakhstan",
+    "kz"
    ],
-   "algeria": [
-    "people s democratic republic of algeria",
-    "dzayer",
-    "djazair"
+   "albania": [
+    "shqiperise",
+    "republika popullore e shqiperise",
+    "people s socialist republic of albania",
+    "people s republic of albania",
+    "republic of albania"
    ],
-   "somalia": [
-    "federal republic of somalia"
+   "czech republic": [
+    "czechia"
    ],
-   "rwanda": [
-    "land of a thousand hills",
-    "republic of rwanda"
+   "georgia": [
+    "georgia sakartvelo",
+    "republic of georgia",
+    "sakartvelo",
+    "georgia country"
    ],
-   "tanzania": [
-    "tza",
-    "tz",
-    "tanzania united republic of",
-    "united republic of tanzania"
+   "ukraine": [
+    "ukraina",
+    "ukr",
+    "ukrainia"
    ],
-   "cape verde": [
-    "republic of cape verde",
-    "republic of cabo verde",
-    "cape verde islands"
+   "switzerland": [
+    "swiss confederation",
+    "confoederatio helvetica",
+    "swiss"
    ],
-   "madagascar": [
-    "republic of madagascar",
-    "mg",
-    "malagaskar",
-    "malagascar"
+   "cyprus": [
+    "greek cypriot state",
+    "greek administration of southern cyprus",
+    "republic of cyprus"
    ],
-   "seychelles": [
-    "sey",
-    "sc",
-    "republic of seychelles"
+   "malta": [
+    "republic of malta"
    ],
-   "zimbabwe": [
-    "republic of zimbabwe",
-    "zimbabwe rhodesia",
-    "southern rhodesia",
-    "rhodesia"
+   "kosovo": [
+    "rks",
+    "republic of kosovo"
    ],
-   "liberia": [
-    "republic of liberia",
-    "lr",
-    "liber"
+   "monaco": [
+    "principaute de monaco",
+    "principatu de munegu",
+    "principato di monaco",
+    "principality of monaco",
+    "principality and diocese of monaco",
+    "munegu"
    ],
-   "libya": [
-    "state of libya",
-    "lba",
-    "ly"
+   "portugal": [
+    "portuguese republic",
+    "por"
    ],
-   "sudan": [
-    "sud",
-    "soudan",
-    "sd",
-    "republic of the sudan",
-    "republic of sudan",
-    "north sudan"
+   "liechtenstein": [
+    "principality of liechtenstein",
+    "fl",
+    "li"
    ],
-   "kenya": [
-    "republic of kenya",
-    "ke"
+   "sweden": [
+    "swedish kingdom",
+    "se",
+    "kingdom of sweden"
    ],
-   "namibia": [
-    "republic of namibia",
-    "na"
+   "norway": [
+    "kingdom of norway"
    ],
-   "mauritania": [
-    "murutaane",
-    "muritanya",
-    "mr",
-    "moritani",
-    "mauretania",
-    "islamic republic of mauritania"
+   "greece": [
+    "hellas greece",
+    "greek republic",
+    "hellenic republic",
+    "gr",
+    "el"
    ],
-   "uganda": [
-    "ugandah",
-    "ug",
-    "republic of uganda",
-    "pearl of africa",
-    "ouganda",
-    "256"
+   "romania": [
+    "roumania",
+    "rumania"
    ],
-   "tunisia": [
-    "tunisian republic",
-    "republic of tunisia",
-    "tn"
+   "austria": [
+    "republic of austria"
    ],
-   "benin": [
-    "republic of benin"
+   "finland": [
+    "suomen tasavalta",
+    "republiken finland",
+    "republic of finland",
+    "land of thousand lakes",
+    "finnia",
+    "fi"
    ],
-   "equatorial guinea": [
-    "republic of equatorial guinea",
-    "gq",
-    "geq"
+   "montenegro": [
+    "cernogoria",
+    "republic of montenegro"
    ],
-   "angola": [
-    "republic of angola",
-    "ao",
-    "ngola"
+   "belgium": [
+    "kingdom of belgium"
    ],
-   "mozambique": [
-    "republica de mocambique",
-    "republic of mozambique",
-    "mz",
-    "mocambique"
+   "bosnia and herzegovina": [
+    "bosnia herzegovina",
+    "bosnia and hercegovina",
+    "b h",
+    "ba"
    ],
-   "south sudan": [
-    "republic of south sudan",
-    "southern sudan",
-    "ss"
+   "bulgaria": [
+    "bulgarian republic",
+    "republic of bulgaria"
    ],
-   "djibouti": [
-    "republic of djibouti",
-    "jibuti",
-    "gabuuti",
-    "jabuuti",
-    "dj"
+   "croatia": [
+    "republic of croatia",
+    "rh"
    ],
-   "senegal": [
-    "republic of senegal"
+   "lithuania": [
+    "republic of lithuania"
    ],
-   "sierra leone": [
-    "sle",
-    "sl",
-    "republic of sierra leone"
+   "belarus": [
+    "white ruthenia",
+    "respublika bielarus",
+    "respublika belarus",
+    "republic of belarus",
+    "byelorussia",
+    "byeloruss"
    ],
-   "botswana": [
-    "republic of botswana",
-    "lefatshe la botswana",
-    "bw"
+   "north macedonia": [
+    "republic of north macedonia",
+    "republic of macedonia",
+    "fyr macedonia",
+    "former yugoslav republic of macedonia",
+    "mkd",
+    "makedonia"
    ],
-   "cameroon": [
-    "republic of cameroon"
+   "iceland": [
+    "republic of iceland",
+    "isl",
+    "icelandic republic",
+    "ysland"
    ],
-   "ivory coast": [
-    "republic of the ivory coast",
-    "republic of ivory coast",
-    "republic of cote d ivoire",
-    "cote d ivoire",
-    "cote ivoire",
-    "cote d lvoire"
+   "luxembourg": [
+    "grand duchy of luxembourg"
    ],
-   "mali": [
-    "republic of mali",
-    "ml"
+   "slovenia": [
+    "svn",
+    "si",
+    "slo",
+    "republic of slovenia",
+    "slovenija"
    ],
-   "gambia": [
-    "republic of the gambia",
-    "islamic republic of the gambia"
+   "republic of ireland": [
+    "irish republic",
+    "southern ireland",
+    "ireland"
    ],
-   "central african republic": [
-    "cf",
-    "central africa"
+   "vatican city": [
+    "vatican city state",
+    "status civitatis vaticanae",
+    "stato della citta del vaticano",
+    "state of vatican city",
+    "citta del vaticano",
+    "papal state"
    ],
-   "niger": [
-    "republic of the niger",
-    "republic of niger",
-    "republic niger",
-    "ne"
+   "estonia": [
+    "republic of estonia",
+    "eesti vabariik",
+    "estland",
+    "ee"
    ],
-   "lesotho": [
-    "mountain kingdom",
-    "kingdom of lesotho",
-    "ls"
+   "latvia": [
+    "republic of latvia",
+    "letm vabam",
+    "letm",
+    "latvijas republika",
+    "latvija",
+    "latvian republic"
    ],
-   "chad": [
-    "republic of chad",
-    "td",
-    "cha",
-    "gum"
+   "slovakia": [
+    "slovak republic",
+    "sk",
+    "svk"
    ],
-   "burundi": [
-    "republika y uburundi",
-    "republic of burundi",
-    "gouvernement du burundi",
-    "bi"
+   "andorra": [
+    "principality of the valleys of andorra",
+    "principality of andorra"
    ],
-   "zambia": [
-    "republic of zambia",
-    "zed"
+   "moldova": [
+    "republic of moldova"
    ],
-   "guinea": [
-    "republic of guinea",
-    "guinea conakry",
-    "gui",
-    "gn"
+   "san marino": [
+    "most serene republic of san marino",
+    "sm"
    ],
-   "malawi": [
-    "republic of malawi",
-    "mw"
+   "kingdom of the netherlands": [
+    "kingdom of netherlands",
+    "nederlanden",
+    "netherlands"
    ],
-   "comoros": [
-    "union of the comoros",
-    "union des comores",
-    "udzima wa komori",
-    "ouvoimoja wakomori",
-    "massiwa ya komori",
-    "juzur al qumur"
+   "netherlands": [
+    "holland",
+    "kingdom of the netherlands",
+    "the netherlands"
    ],
-   "gabon": [
-    "republique gabonaise",
-    "gabonese republic",
-    "gab",
-    "ga"
-   ],
-   "republic of the congo": [
-    "republique du congo",
-    "republic of congo",
-    "rep congo",
-    "congo republic",
-    "congo brazzaville",
-    "cg"
-   ],
-   "sao tome and principe": [
-    "st",
-    "sao tome og principe",
-    "sao tome principe"
-   ],
-   "togo": [
-    "togolese republic",
-    "tg"
-   ],
-   "guinea bissau": [
-    "republic of guinea bissau",
-    "gw",
-    "gbs"
+   "denmark": [
+    "kingdom of denmark",
+    "danish realm"
    ]
   },
-  "wrong": "Brazil"
+  "wrong": "Canada"
  },
  {
   "cat": "History",
