@@ -66,7 +66,6 @@
 <!-- Shown while the door opens -->
 <div id="doorHead" hidden>
 <div style="text-align: center; margin-top: 2px"><div class="label up dh-num" style="color: var(--gold-300); text-shadow: 0 1px 4px var(--vault-950)">Vault <span id="doorNum">01</span>/05 • Max <span id="doorStake"></span></div></div>
-<div class="dh-preq" id="preQ" hidden><p class="dh-qtext" id="preQText"></p><div class="dh-preq__count label up dh-num" id="preCount" aria-live="polite"></div></div>
 </div>
 
 <div class="dh-spacer" id="spacer"></div>
@@ -84,6 +83,7 @@
 <!-- The question -->
 <div class="dh-qpanel dh-rise" id="qpanel" hidden>
 <div class="dh-qhead">
+<div class="dh-timer" id="timer" role="timer" aria-live="off"><svg viewBox="0 0 68 68" aria-hidden="true"><circle class="dh-timer__track" cx="34" cy="34" r="30"></circle><circle class="dh-timer__arc dh-timer__arc--run" id="timerArc" cx="34" cy="34" r="30" stroke-dasharray="188.5"></circle></svg><span class="dh-timer__readout" id="timeText">25s</span></div>
 <div class="dh-qhead__money"><span class="dh-qhead__v dh-num" id="qStake"></span><span class="dh-qhead__k">Maximum vault value</span></div>
 </div>
 <p class="dh-qtext" id="qText"></p>
@@ -94,7 +94,7 @@
 </div>
 <form class="dh-answer" id="answerForm" autocomplete="off">
 <label class="dh-sr" for="answer">Your answer</label>
-<div class="dh-answer__row"><div class="dh-timer" id="timer" role="timer" aria-live="off"><svg viewBox="0 0 68 68" aria-hidden="true"><circle class="dh-timer__track" cx="34" cy="34" r="30"></circle><circle class="dh-timer__arc dh-timer__arc--run" id="timerArc" cx="34" cy="34" r="30" stroke-dasharray="188.5"></circle></svg><span class="dh-timer__readout" id="timeText">25s</span></div><div class="dh-input" id="inputWrap"><input id="answer" type="text" placeholder="Type your answer…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="submit" class="dh-btn dh-btn--primary" id="lockBtn">Lock in</button></div></div>
+<div class="dh-input" id="inputWrap"><input id="answer" type="text" placeholder="Type your answer…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"><button type="submit" class="dh-btn dh-btn--primary" id="lockBtn">Lock in</button></div>
 </form>
 <div class="dh-fix" id="fix" role="status" hidden><div class="dh-fix__line"><span class="dh-fix__from" id="fixFrom"></span><span class="dh-fix__arrow" aria-hidden="true">→</span><span class="dh-fix__to" id="fixTo"></span></div><div class="dh-fix__hint">lock in again to confirm · or edit</div></div>
 <div class="dh-input__msg" id="msg" aria-live="polite"></div>

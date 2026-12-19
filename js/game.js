@@ -133,7 +133,7 @@
       at(320, function () { set({ door: 'unseal' }); });
       at(440, function () { set({ door: 'open' }); });
       at(qv ? 880 : 800, function () { set({ phase: 'zoom' }); });
-      countdown(ASK_MS);
+      at(qv ? 1600 : 1500, function () { ask(Date.now()); });
       return;
     }
     if (!state.results.length) {
@@ -147,16 +147,7 @@
     at(1100, function () { set({ door: 'unseal' }); });
     at(1380, function () { set({ door: 'open' }); });
     at(v1 ? 2350 : 2050, function () { set({ phase: 'zoom' }); });
-    countdown(ASK_MS);
-  }
-
-  // While the door opens, the question is already on screen with "Clock starts in 3, 2, 1" (like Krillion),
-  // so the wait is reading time. The clock only starts when the answer box appears.
-  var ASK_MS = 3000;
-  function countdown(ms) {
-    set({ preN: Math.ceil(ms / 1000) });
-    for (var n = Math.ceil(ms / 1000) - 1; n >= 1; n--) (function (n) { at(ms - n * 1000, function () { set({ preN: n }); }); })(n);
-    at(ms, function () { ask(Date.now()); });
+    at(v1 ? 3450 : 3150, function () { ask(Date.now()); });
   }
 
   // Show the question and start the clock.
@@ -478,10 +469,7 @@
     $('startBtn').disabled = ph !== 'lobby';
     txt($('startEyebrow'), resuming ? 'Vault 0' + (st.v + 1) + ' of 05' : 'Enter the vault');
     txt($('startLabel'), resuming ? 'Continue heist →' : 'Start heist →');
-    show($('doorHead'), ph === 'door' || ph === 'opening' || ph === 'zoom');
-    show($('preQ'), (ph === 'opening' || ph === 'zoom') && !!q);
-    if (q) txt($('preQText'), q.prompt);
-    txt($('preCount'), st.preN ? 'Clock starts in ' + st.preN : '');
+    show($('doorHead'), ph === 'door' || ph === 'opening');
     cls($('spacer'), 'dh-spacer' + (ph === 'question' || ph === 'climb' || ph === 'report' ? ' is-off' : ''));
     cls(bodyEl, 'dh-body' + (ph === 'report' ? ' is-report' : ''));
     show($('loadError'), ph === 'error');
