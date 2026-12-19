@@ -1,0 +1,4295 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a country in Asia.",
+  "pool": {
+   "rookie": [
+    "India",
+    "Israel",
+    "China",
+    "Russia",
+    "Singapore",
+    "Japan",
+    "Taiwan",
+    "North Korea"
+   ],
+   "specialist": [
+    "Turkey",
+    "Philippines",
+    "Indonesia",
+    "Iran",
+    "United Arab Emirates",
+    "Bangladesh",
+    "Pakistan",
+    "Saudi Arabia",
+    "Vietnam",
+    "Kazakhstan",
+    "Malaysia",
+    "Azerbaijan"
+   ],
+   "elite": [
+    "Myanmar",
+    "Palestine",
+    "Afghanistan",
+    "South Korea",
+    "Sri Lanka",
+    "Yemen",
+    "Armenia",
+    "Thailand",
+    "Uzbekistan",
+    "Mongolia",
+    "Kyrgyzstan",
+    "Oman",
+    "Syria",
+    "Maldives"
+   ],
+   "kingpin": [
+    "Nepal",
+    "Jordan",
+    "Lebanon",
+    "Turkmenistan",
+    "Cambodia",
+    "Brunei",
+    "Bahrain",
+    "Bhutan",
+    "Iraq",
+    "Laos",
+    "Timor-Leste",
+    "Qatar",
+    "Tajikistan",
+    "Kuwait"
+   ]
+  },
+  "aliases": {
+   "india": [
+    "republic of india",
+    "indostan",
+    "bharat ganarajya",
+    "tenjiku",
+    "bharatvarsh",
+    "al hind"
+   ],
+   "israel": [
+    "yisrael",
+    "il",
+    "state of israel"
+   ],
+   "china": [
+    "people s republic of china",
+    "prc",
+    "pr china",
+    "p r c",
+    "china pr",
+    "communist china"
+   ],
+   "russia": [
+    "russian federation"
+   ],
+   "singapore": [
+    "s pore",
+    "republic of singapore",
+    "singapore city",
+    "lion city",
+    "sg",
+    "garden city"
+   ],
+   "japan": [
+    "state of japan",
+    "nippon koku",
+    "nihon koku",
+    "land of rising sun",
+    "iapon",
+    "iapan"
+   ],
+   "taiwan": [
+    "roc",
+    "chunghwa minkwo",
+    "chunghwa minkuo",
+    "taiwan roc",
+    "free china",
+    "nationalist china"
+   ],
+   "north korea": [
+    "n korea",
+    "dprk",
+    "democratic people s republic of korea",
+    "kp",
+    "dpr korea"
+   ],
+   "turkey": [
+    "republic of turkiye",
+    "republic of turkey"
+   ],
+   "philippines": [
+    "philippine islands",
+    "republic of the philippines",
+    "rp"
+   ],
+   "indonesia": [
+    "republic of indonesia",
+    "id"
+   ],
+   "iran": [
+    "islamic republic of iran",
+    "islamic rep iran",
+    "ir",
+    "iri"
+   ],
+   "united arab emirates": [
+    "u a e",
+    "uae",
+    "emirates",
+    "ae"
+   ],
+   "bangladesh": [
+    "people s republic of bangladesh",
+    "land of bengal",
+    "country of bengal",
+    "bangla desh",
+    "bd"
+   ],
+   "pakistan": [
+    "republic of pakistan",
+    "islamic republic of pakistan",
+    "pk",
+    "tay hoi",
+    "hoi quoc"
+   ],
+   "saudi arabia": [
+    "saudi",
+    "kingdom of saudi arabia"
+   ],
+   "vietnam": [
+    "socialist republic of viet nam",
+    "vie",
+    "srv",
+    "vnm"
+   ],
+   "kazakhstan": [
+    "republic of qazaqstan",
+    "republic of kazakhstan",
+    "kz"
+   ],
+   "malaysia": [
+    "malaysia federation",
+    "federation of malaysia"
+   ],
+   "azerbaijan": [
+    "republic of azerbaijan"
+   ],
+   "myanmar": [
+    "republic of the union of myanmar",
+    "birmania",
+    "union of burma",
+    "mm",
+    "mmr"
+   ],
+   "palestine": [
+    "pse",
+    "state of palestine"
+   ],
+   "afghanistan": [
+    "afghaunistaun",
+    "afghaunistan",
+    "afghanisthan",
+    "afghania",
+    "affghaunistan",
+    "affghanisthan"
+   ],
+   "south korea": [
+    "s korea",
+    "rep korea",
+    "korea republic",
+    "daehanminguk",
+    "daehan minguk",
+    "hanguk"
+   ],
+   "sri lanka": [
+    "lke",
+    "lk",
+    "lanka sri",
+    "srilanka",
+    "sri",
+    "taprobane"
+   ],
+   "yemen": [
+    "republic of yemen",
+    "rep yemen",
+    "ye"
+   ],
+   "armenia": [
+    "republic of armenia",
+    "hayastani hanrapetut yun"
+   ],
+   "thailand": [
+    "ratcha anachak thai",
+    "prathet thai",
+    "kingdom of thailand",
+    "kingdom of siam",
+    "thai",
+    "th"
+   ],
+   "uzbekistan": [
+    "republic of uzbekistan"
+   ],
+   "mongolia": [
+    "state of mongolia",
+    "mongol state"
+   ],
+   "kyrgyzstan": [
+    "kyrgyz republic",
+    "kg"
+   ],
+   "oman": [
+    "sultanate of oman",
+    "omn",
+    "om",
+    "uman"
+   ],
+   "syria": [
+    "syrian arab republic",
+    "suriya"
+   ],
+   "maldives": [
+    "republic of maldives",
+    "mv",
+    "mdv"
+   ],
+   "nepal": [
+    "palpou",
+    "pai pou",
+    "pa lo pou",
+    "pa le pou",
+    "pa eul pou",
+    "nipal"
+   ],
+   "jordan": [
+    "state of jordan",
+    "kingdom of jordan",
+    "iso 3166 1 jo",
+    "hashemite kingdom of jordan",
+    "giordania",
+    "yarden"
+   ],
+   "lebanon": [
+    "state of lebanon",
+    "republic of lebanon",
+    "lubnan",
+    "lebanese republic",
+    "lb"
+   ],
+   "turkmenistan": [
+    "turkmenia",
+    "tm"
+   ],
+   "cambodia": [
+    "kampuchea",
+    "kambodzha",
+    "campuchia",
+    "camboya",
+    "kh",
+    "kingdom of cambodia"
+   ],
+   "brunei": [
+    "negara brunei darussalam",
+    "nation of brunei the abode of peace",
+    "bn"
+   ],
+   "bahrain": [
+    "mamlakat al bahrayn",
+    "kingdom of bahrain",
+    "iso 3166 1 bh",
+    "dawlat al bahrain",
+    "bahrein islands",
+    "bh"
+   ],
+   "bhutan": [
+    "kingdom of bhutan",
+    "bhu"
+   ],
+   "iraq": [
+    "iq",
+    "republic of iraq"
+   ],
+   "laos": [
+    "lao people s democratic republic",
+    "lao pdr",
+    "la"
+   ],
+   "timor leste": [
+    "democratic republic of timor leste",
+    "east timor"
+   ],
+   "qatar": [
+    "state of qatar",
+    "qa",
+    "qat"
+   ],
+   "tajikistan": [
+    "tj",
+    "republic of tajikistan"
+   ],
+   "kuwait": [
+    "state of kuwait",
+    "kw"
+   ]
+  },
+  "wrong": "Peru"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a pharaoh of ancient Egypt.",
+  "pool": {
+   "rookie": [
+    "Cleopatra",
+    "Alexander the Great",
+    "Tutankhamun",
+    "Ramesses II",
+    "Xerxes I",
+    "Akhenaten",
+    "Nefertiti",
+    "Hatshepsut",
+    "Darius the Great",
+    "Caesarion",
+    "Ptolemy I Soter",
+    "Seti I",
+    "Khufu",
+    "Narmer",
+    "Thutmose III",
+    "Ramesses I",
+    "Amenhotep III",
+    "Darius III",
+    "Alexander IV of Macedon",
+    "Ramesses III",
+    "Ay",
+    "Cambyses II",
+    "Menes",
+    "Amenhotep II",
+    "Djoser",
+    "Horemheb",
+    "Merneptah",
+    "Ahmose I",
+    "Ptolemy XIII Theos Philopator",
+    "Pepi II Neferkare",
+    "Ptolemy XII Auletes",
+    "Neferneferuaten",
+    "Thutmose I",
+    "Sneferu",
+    "Bardiya",
+    "Ptolemy II Philadelphus",
+    "Smenkhkare",
+    "Thutmose IV",
+    "Thutmose II",
+    "Iry-Hor",
+    "Tiye",
+    "Artaxerxes II",
+    "Khafre",
+    "Necho II",
+    "Nectanebo II",
+    "Qa'a",
+    "Artaxerxes III",
+    "Darius II",
+    "Scorpion II",
+    "Ka",
+    "Hor-Aha",
+    "Seti II",
+    "Taharqa",
+    "Scorpion I",
+    "Xerxes II",
+    "Pepi I Meryre",
+    "Psusennes I",
+    "Arses of Persia",
+    "Seqenenre Tao",
+    "Senusret III",
+    "Setnakhte",
+    "Ramesses IV",
+    "Shoshenq I",
+    "Senusret I",
+    "Siptah",
+    "Khasekhemwy",
+    "Djer",
+    "Amenemhat III",
+    "Psamtik I",
+    "Apries",
+    "Senenmut",
+    "Unas",
+    "Sogdianus",
+    "Ramesses XI",
+    "Den"
+   ],
+   "specialist": [
+    "Meritaten",
+    "Merneith",
+    "Yuya",
+    "Piye",
+    "Djedefre",
+    "Ramesses VI",
+    "Ramesses V",
+    "Amasis II",
+    "Huni",
+    "Ptolemy VIII Physcon",
+    "Kamose",
+    "Ptolemy V Epiphanes",
+    "Ptolemy III Euergetes",
+    "Arsinoe II",
+    "Amenmesse",
+    "Djet",
+    "Double Falcon",
+    "Nitocris",
+    "Tausret",
+    "Ramesses IX",
+    "Neithhotep",
+    "Psamtik III",
+    "Taurus",
+    "Merenre Nemtyemsaf I",
+    "Cleopatra V",
+    "Amenemope",
+    "Cleopatra III",
+    "Sahure",
+    "Ptolemy IV Philopator",
+    "Smendes",
+    "Hotepsekhemwy",
+    "Ptolemy XIV Philopator",
+    "Ramesses VIII",
+    "Ramesses VII",
+    "Semerkhet",
+    "Seth-Peribsen",
+    "Amenemhat II",
+    "Shishak",
+    "Anedjib",
+    "Shabaka",
+    "Nynetjer",
+    "Djedkare Isesi",
+    "Ramesses X",
+    "Shepseskaf",
+    "Siamun",
+    "Psamtik II",
+    "Ptolemy X Alexander I",
+    "Nectanebo I",
+    "Tantamani",
+    "Ptolemy VI Philometor",
+    "Berenice II",
+    "Psusennes II",
+    "Neferirkare Kakai",
+    "Ahhotep I",
+    "Amyrtaeus",
+    "Senakhtenre Ahmose",
+    "Osorkon I",
+    "Sanakht",
+    "Crocodile",
+    "Ahmose",
+    "Osorkon the Elder",
+    "Osorkon II",
+    "Amenemnisu",
+    "Amenemhat IV",
+    "Apepi",
+    "Ptolemy XI Alexander II",
+    "Khaba",
+    "Kashta",
+    "Pothinus",
+    "Berenice I",
+    "Teos of Egypt",
+    "Shebitku",
+    "Arsinoe I",
+    "Mentuhotep III",
+    "Shoshenq II",
+    "Merenre Nemtyemsaf II",
+    "Shepseskare",
+    "Merneferre Ay",
+    "Salitis",
+    "Nubkheperre Intef",
+    "Bakenranef",
+    "Takelot I",
+    "Mentuhotep IV",
+    "Osorkon IV",
+    "Khyan",
+    "Sekhemre Khutawy Sobekhotep",
+    "Sobekemsaf I",
+    "Shoshenq III",
+    "Nebra",
+    "Ptolemy IX Soter",
+    "Hakor",
+    "Menkauhor Kaiu",
+    "Sobekemsaf II",
+    "Eurydice of Egypt",
+    "Sekhemre-Wepmaat Intef",
+    "Nepherites I",
+    "Netjerkare Siptah",
+    "Ahhotep II",
+    "Hat-Hor",
+    "Ptolemy VII Neos Philopator",
+    "Khamudi",
+    "Shoshenq V",
+    "Sekhemre-Heruhirmaat Intef",
+    "Pami",
+    "Shoshenq IV",
+    "Neferhotep I",
+    "Inaros II",
+    "Menkare",
+    "Wadjenes",
+    "Sekhemib-Perenmaat",
+    "Arsinoe III",
+    "Nepherites II",
+    "Pinedjem I",
+    "Intef II",
+    "Herihor",
+    "Hsekiu",
+    "Tetisheri",
+    "Qakare Ibi",
+    "Mentuhotep I",
+    "Hor Awibre",
+    "Nebka",
+    "Bikheris",
+    "Ny-Hor",
+    "Sobekhotep IV"
+   ],
+   "elite": [
+    "Senedj",
+    "Tefnakht",
+    "Khentkaus I",
+    "Nebkaure Khety",
+    "Elephant",
+    "Intef I",
+    "Intef III",
+    "Ankhesenpepi II",
+    "Ankhtifi",
+    "Wash",
+    "Yaqub-Har",
+    "Meryibre Khety",
+    "Khendjer",
+    "Sneferka",
+    "Neferirkare",
+    "Neferkare II",
+    "Alara of Kush",
+    "Menkheperre",
+    "Djedkare Shemai",
+    "Rudamun",
+    "Merikare",
+    "Nehesy",
+    "Neferkare Neby",
+    "Sobekhotep III",
+    "Osorkon III",
+    "Imyremeshaw",
+    "Nebmaatre",
+    "Petubastis III",
+    "Senebkay",
+    "Khayu",
+    "Sakir-Har",
+    "Finger Snail",
+    "Wahibre Ibiau",
+    "Bay",
+    "Wegaf",
+    "Nikare",
+    "Neferkare Khendu",
+    "Neferkamin Anu",
+    "Sekhemkare Amenemhat Senebef",
+    "Merhotepre Sobekhotep",
+    "Neferkare Pepiseneb",
+    "Horwennefer",
+    "Imhotep",
+    "Merenhor",
+    "Takelot II",
+    "Neferkamin",
+    "Neferkahor",
+    "Khabash",
+    "Neferkauhor",
+    "Yakbim Sekhaenre",
+    "Hotepibre",
+    "Nerikare",
+    "Tefnakht II",
+    "Ameny Qemau",
+    "Thamphthis",
+    "Sehetepibre",
+    "Neferkare Tereru",
+    "Seth Meribre",
+    "Djedkheperew",
+    "Hedju-Hor",
+    "Neferkaure",
+    "Ptolemy Eupator",
+    "Khaankhre Sobekhotep",
+    "Harsiese A",
+    "Sekhemrekhutawy Khabaw",
+    "Setut",
+    "Sehetepkare Intef",
+    "Dedumose II",
+    "Weneg",
+    "Ankhwennefer",
+    "Merhotepre Ini",
+    "Pedubast II",
+    "Merkawre Sobekhotep",
+    "Semqen",
+    "Qahedjet",
+    "Neferkasokar",
+    "Iufni",
+    "Mersekhemre Ined",
+    "Renseneb",
+    "Wahkare Khety",
+    "Sewadjkare Hori",
+    "Nekauba",
+    "Pedubast I",
+    "Semenkare Nebnuni",
+    "Dedumose I",
+    "Nedjemibre",
+    "Tutkheperre Shoshenq",
+    "Sewadjkare",
+    "Nubnefer",
+    "Horus Bird",
+    "Tiu",
+    "Ammeris",
+    "Neferkare I",
+    "Sankhenre Sewadjtu",
+    "Takelot III",
+    "Aperanat",
+    "Psammetichus IV",
+    "Neferu III",
+    "Segerseni",
+    "Psammuthes",
+    "Sekhemre Wahkhau Rahotep",
+    "Ba",
+    "Meryhathor",
+    "Sebkay",
+    "Mekh",
+    "Senusret IV",
+    "Sedjefakare Kay Amenemhat VII",
+    "Sobekhotep VIII",
+    "Ineni",
+    "Amenemhat VI",
+    "Ni-Neith",
+    "Wazner",
+    "Neferhotep III",
+    "Wepwawetemsaf",
+    "Neferkare VIII",
+    "Ya'ammu Nubwoserre",
+    "Neheb",
+    "Sihathor",
+    "Thesh",
+    "Neferu II",
+    "Sekhemre Sementawy Djehuty",
+    "Ini",
+    "Khahotepre Sobekhotep VI",
+    "Nebiryraw I",
+    "Iuput II",
+    "Shoshenq VI",
+    "Seankhenre Mentuhotepi",
+    "Khui",
+    "Seheqenre Sankhptahi",
+    "Pantjeny",
+    "Sekheperenre",
+    "Bebiankh",
+    "Peftjauawybast",
+    "Sedjes",
+    "Nimlot of Hermopolis",
+    "Iuput I",
+    "Qakare Ini",
+    "Merdjefare",
+    "Wadjkare",
+    "Sewadjare Mentuhotep",
+    "Horus Sa",
+    "Snaaib",
+    "Semenre",
+    "Anat-her",
+    "Wazad",
+    "Djedankhre Montemsaf",
+    "Sekhemre Shedwaset",
+    "Merankhre Mentuhotep",
+    "Neferkare VII"
+   ],
+   "kingpin": [
+    "Seneferankhre",
+    "Sehebre",
+    "Sharek",
+    "Nebsenre",
+    "Bebnum",
+    "Mershepsesre Ini II",
+    "Merkheperre",
+    "Nebiryraw II",
+    "Gemenefkhonsbak",
+    "Iyibkhentre",
+    "Merkare",
+    "Ammu Aahotepre",
+    "Sewahenre Senebmiu",
+    "Sewadjkare III",
+    "Qareh Khawoserre",
+    "Sheneh",
+    "Khuiqer",
+    "Nebdjefare",
+    "Nuya",
+    "Heribre",
+    "Shenshek",
+    "Muthis",
+    "Iytjenu",
+    "Khamure",
+    "Djehutyemhat",
+    "Yakareb",
+    "Neferka",
+    "Webenre",
+    "Penamun",
+    "Seankhibtawy Seankhibra",
+    "Amu",
+    "Anysis",
+    "Sekhmakh",
+    "Nikare II",
+    "Sekhemrekhutawy",
+    "Neferkare",
+    "...ka I",
+    "...ka II",
+    "...ka Nebnanati",
+    "...ren Hepu",
+    "...sa...",
+    "...webenra",
+    "Aaka",
+    "Aamu",
+    "Aaneterire",
+    "Abiya",
+    "Adica",
+    "Aknamkanon",
+    "Apachnas",
+    "Apophis II",
+    "Autibra",
+    "Chatitre",
+    "Djadjay",
+    "Djakareb",
+    "Djed...",
+    "Djed...ra",
+    "Djedkherura",
+    "Djedptahiefânkh",
+    "Falcon II",
+    "H...",
+    "H.2",
+    "Hab",
+    "Haba",
+    "Hemptah I.",
+    "Hepu",
+    "Hetepibra",
+    "Hor II.",
+    "Hor III",
+    "Hor-Lion",
+    "Hor...",
+    "Hotep",
+    "I...",
+    "I...ra",
+    "Ibi II.",
+    "Ineb...",
+    "Inek",
+    "Iryke-Piye-qo",
+    "Isu",
+    "Iti",
+    "Kakemutra",
+    "Kaneferre",
+    "Kha...ra",
+    "Khasekhem",
+    "Khauserra Aanu",
+    "Kheretheb Shepesu",
+    "Kheti V",
+    "Khut?hemet...",
+    "Khéty IV",
+    "Khéty VII",
+    "Maara Sobekhotep",
+    "Men...ra",
+    "Meni...",
+    "Menkamin I",
+    "Mer?en?...",
+    "Meri...",
+    "Meribre",
+    "Merikara I",
+    "Merut",
+    "Mesochris",
+    "Nebfaure",
+    "Nebkare",
+    "Nebkaure Khety II",
+    "Nebuankhra",
+    "Nefer",
+    "Neferhotep II.",
+    "Neferibra",
+    "Neferkare Cheti III.",
+    "Nefertemra",
+    "Netmaatre",
+    "Nib...",
+    "Padinemti",
+    "Penamon",
+    "Penensetensetep",
+    "Pharaoh",
+    "Qustul L2 Owner",
+    "Scharek",
+    "Schenes",
+    "Se...ra Kheti",
+    "Se..kara",
+    "Seankhibra",
+    "Seb",
+    "Sechet",
+    "Sekhem...ra",
+    "Sekhemkare",
+    "Sekhemre Kutawire",
+    "Sekhenrê",
+    "Semen...ra",
+    "Senefer...ra",
+    "Seth...",
+    "Sethos",
+    "Shed...",
+    "Shemsu",
+    "Shesh I",
+    "Sheshi",
+    "Sneferka II",
+    "So",
+    "Soyphis",
+    "Sunu...",
+    "Teti I.",
+    "Usermontu",
+    "Wadjed",
+    "Werka...",
+    "Xamuqenu",
+    "Xeixi Asehre",
+    "Xenxek",
+    "Zaket",
+    "Âaqen",
+    "Ânkhkarê"
+   ]
+  },
+  "aliases": {
+   "cleopatra": [
+    "cleopatra vii thea philopator",
+    "cleopatra vii philopator",
+    "cleopatra vii",
+    "cleopatra philopator",
+    "kleopatra"
+   ],
+   "alexander the great": [
+    "alexander iii",
+    "alexandros",
+    "sikandar",
+    "alexander",
+    "great alexander",
+    "alexandros the great"
+   ],
+   "tutankhamun": [
+    "tutenkhamon",
+    "tutenkhamen",
+    "tutankhaten",
+    "tutankhamen",
+    "king tut"
+   ],
+   "ramesses ii": [
+    "ramses the great",
+    "ramesses the great",
+    "ramses ii",
+    "ramses",
+    "rameses",
+    "ozymandias"
+   ],
+   "xerxes i": [
+    "xerxes the great",
+    "xerxes i of persia",
+    "xerxes"
+   ],
+   "akhenaten": [
+    "akhenaton",
+    "amenophis iv",
+    "echnaton",
+    "akhnaten",
+    "khuenaten",
+    "ikhnaton"
+   ],
+   "hatshepsut": [
+    "hatsehpsut",
+    "hatchepsut",
+    "hatasu",
+    "hatasou"
+   ],
+   "darius the great": [
+    "darius i",
+    "daryush",
+    "dariyush",
+    "darius i of persia",
+    "darayavaush",
+    "darayavaus"
+   ],
+   "caesarion": [
+    "ptolemy xv philopator philometor caesar",
+    "ptolemy xv cesarion",
+    "ptolemy caesar"
+   ],
+   "ptolemy i soter": [
+    "ptolemy son of lagus"
+   ],
+   "khufu": [
+    "suphis",
+    "sofe",
+    "saurid",
+    "salhuk",
+    "khnum khufu",
+    "kheops"
+   ],
+   "thutmose iii": [
+    "tuthmosis",
+    "thothmes"
+   ],
+   "ramesses i": [
+    "pa ra mes su",
+    "menpehtyre",
+    "ramesses",
+    "rameses"
+   ],
+   "amenhotep iii": [
+    "nimuwareya",
+    "nimu wareya",
+    "nimmuria",
+    "nibmuarea",
+    "amenophis iii"
+   ],
+   "darius iii": [
+    "darius iii of persia",
+    "darius iii codomannus"
+   ],
+   "ramesses iii": [
+    "usimare ramesses iii",
+    "ramses",
+    "rameses"
+   ],
+   "ay": [
+    "aya ii"
+   ],
+   "cambyses ii": [
+    "cambyses"
+   ],
+   "amenhotep ii": [
+    "amenophis ii",
+    "amenhotpe ii"
+   ],
+   "djoser": [
+    "tosorthros",
+    "sesorthos",
+    "djeser",
+    "zoser"
+   ],
+   "horemheb": [
+    "horemhab",
+    "haremhab"
+   ],
+   "ahmose i": [
+    "amosis",
+    "amoses",
+    "ahmosi",
+    "aah mes",
+    "amos",
+    "ahmes"
+   ],
+   "ptolemy xiii theos philopator": [
+    "ptolemy xii"
+   ],
+   "pepi ii neferkare": [
+    "pepi ii",
+    "pepy ii"
+   ],
+   "sneferu": [
+    "soris",
+    "snefru",
+    "snofru"
+   ],
+   "bardiya": [
+    "gaumata"
+   ],
+   "ptolemy ii philadelphus": [
+    "ptolemy philadelphus"
+   ],
+   "iry hor": [
+    "horus mouth",
+    "companion of horus"
+   ],
+   "tiye": [
+    "elder lady",
+    "kv35el",
+    "tiy",
+    "taia",
+    "tiyi"
+   ],
+   "artaxerxes ii": [
+    "artaxerxes ii mnemon"
+   ],
+   "khafre": [
+    "khafra",
+    "khefren",
+    "khaefre",
+    "cheophren",
+    "chephren"
+   ],
+   "necho ii": [
+    "necos"
+   ],
+   "artaxerxes iii": [
+    "artaxerxes iii ochus"
+   ],
+   "darius ii": [
+    "darius ii of persia",
+    "darius ii ochus",
+    "darius ii nothus"
+   ],
+   "scorpion ii": [
+    "weha",
+    "king scorpion ii",
+    "selk"
+   ],
+   "ka": [
+    "sekhen"
+   ],
+   "seti ii": [
+    "sethos ii"
+   ],
+   "scorpion i": [
+    "horus scorpion i"
+   ],
+   "xerxes ii": [
+    "xerxes ii of persia"
+   ],
+   "pepi i meryre": [
+    "pepy i"
+   ],
+   "arses of persia": [
+    "arses"
+   ],
+   "seqenenre tao": [
+    "seqenera djehuty aa",
+    "seqenenre taa",
+    "sekenenra tao",
+    "sekenenra taa"
+   ],
+   "senusret iii": [
+    "sesostris al iii lea"
+   ],
+   "setnakhte": [
+    "setnakht"
+   ],
+   "ramesses iv": [
+    "ramses",
+    "rameses"
+   ],
+   "senusret i": [
+    "paton of the arts"
+   ],
+   "siptah": [
+    "merenptah siptah",
+    "akhenre setepenre siptah"
+   ],
+   "khasekhemwy": [
+    "khasehemwy"
+   ],
+   "amenemhat iii": [
+    "amenemhet iii"
+   ],
+   "psamtik i": [
+    "nabu shezibanni",
+    "psamtek i",
+    "psammetichus i"
+   ],
+   "apries": [
+    "wahibre haaibre",
+    "wahibre"
+   ],
+   "unas": [
+    "onnos",
+    "oenas",
+    "wenis",
+    "unis"
+   ],
+   "sogdianus": [
+    "sogdianus of persia",
+    "sogdianos"
+   ],
+   "den": [
+    "den pharaoh"
+   ],
+   "meritaten": [
+    "mayati"
+   ],
+   "piye": [
+    "piankhy",
+    "piankhi"
+   ],
+   "djedefre": [
+    "djede if ra"
+   ],
+   "ramesses vi": [
+    "ramses vi"
+   ],
+   "amasis ii": [
+    "ahmose ii",
+    "amasis"
+   ],
+   "ptolemy viii physcon": [
+    "ptolemy viii euergetes ii",
+    "ptolemy vii euergetes ii",
+    "ptolemy physco"
+   ],
+   "ptolemy v epiphanes": [
+    "ptolemy v",
+    "ptolemy epiphanes"
+   ],
+   "ptolemy iii euergetes": [
+    "ptolemy iii"
+   ],
+   "arsinoe ii": [
+    "arsinoe ii philadelphus"
+   ],
+   "double falcon": [
+    "nebwy",
+    "dju"
+   ],
+   "nitocris": [
+    "nitocris of egypt"
+   ],
+   "tausret": [
+    "twosret",
+    "tawosret",
+    "tauseretsetepenmut"
+   ],
+   "ramesses ix": [
+    "ramses ix",
+    "amon her khepshef khaemwaset"
+   ],
+   "neithhotep": [
+    "neithotep"
+   ],
+   "psamtik iii": [
+    "psamtek iii",
+    "psammetichus iii",
+    "psammenitus",
+    "ankhkaenra"
+   ],
+   "taurus": [
+    "bull",
+    "touro i"
+   ],
+   "cleopatra v": [
+    "cleopatra v of egypt",
+    "cleopatra v tryphaena of egypt",
+    "cleopatra v tryphaena"
+   ],
+   "cleopatra iii": [
+    "cleopatra iii of egypt",
+    "cleopatra philometor soteira",
+    "cleopatra kokke",
+    "cleopatra euergetis"
+   ],
+   "ptolemy xiv philopator": [
+    "ptolemy xiv of egypt",
+    "ptolemy xiv the infant king",
+    "ptolemy xiv",
+    "ptolemy xiii the infant king"
+   ],
+   "ramesses viii": [
+    "ramses viii"
+   ],
+   "ramesses vii": [
+    "rameses vii"
+   ],
+   "seth peribsen": [
+    "peribsen"
+   ],
+   "amenemhat ii": [
+    "amenemhet ii"
+   ],
+   "psamtik ii": [
+    "psamtek ii",
+    "psammetichus ii",
+    "psammetichos ii"
+   ],
+   "nectanebo i": [
+    "nakhtnebef"
+   ],
+   "tantamani": [
+    "tanutamani"
+   ],
+   "ptolemy vi philometor": [
+    "ptolemy vi"
+   ],
+   "berenice ii": [
+    "berenice ii euergetis"
+   ],
+   "neferirkare kakai": [
+    "ranefer a",
+    "nefercheres"
+   ],
+   "amyrtaeus": [
+    "amyrtaios of sais",
+    "amyrtaeus of sais",
+    "amyrtaios"
+   ],
+   "crocodile": [
+    "horus crocodile",
+    "shendjw"
+   ],
+   "amenemnisu": [
+    "neferkare amenemnisu"
+   ],
+   "apepi": [
+    "apepi i"
+   ],
+   "ptolemy xi alexander ii": [
+    "ptolemy xi",
+    "ptolemy x alexander ii"
+   ],
+   "khaba": [
+    "hor khaba"
+   ],
+   "berenice i": [
+    "berenice i of egypt"
+   ],
+   "teos of egypt": [
+    "tachos",
+    "tachaos"
+   ],
+   "shebitku": [
+    "shabatka",
+    "shabataka"
+   ],
+   "mentuhotep iii": [
+    "montuhotep iii"
+   ],
+   "shoshenq ii": [
+    "sheshonk ii"
+   ],
+   "shepseskare": [
+    "shepseskare isi"
+   ],
+   "nubkheperre intef": [
+    "inyotef vii",
+    "intef vii"
+   ],
+   "bakenranef": [
+    "bocchoris"
+   ],
+   "mentuhotep iv": [
+    "montuhotep iv"
+   ],
+   "sekhemre khutawy sobekhotep": [
+    "sobekhotep ii",
+    "sobekhotep i"
+   ],
+   "shoshenq iii": [
+    "sheshonk iii"
+   ],
+   "nebra": [
+    "raneb",
+    "nebre"
+   ],
+   "ptolemy ix soter": [
+    "ptolemy ix lathyros",
+    "ptolemy viii soter ii",
+    "ptolemy lathyrus",
+    "ptolemy ix soter ii"
+   ],
+   "hakor": [
+    "achoris"
+   ],
+   "eurydice of egypt": [
+    "eurydice"
+   ],
+   "sekhemre wepmaat intef": [
+    "intef vi"
+   ],
+   "netjerkare siptah": [
+    "netjerkare",
+    "neithiqerty siptah"
+   ],
+   "hat hor": [
+    "hor hat"
+   ],
+   "khamudi": [
+    "khamudy"
+   ],
+   "shoshenq v": [
+    "aakheperre shoshenq v"
+   ],
+   "sekhemre heruhirmaat intef": [
+    "inyotef",
+    "antef"
+   ],
+   "shoshenq iv": [
+    "sheshonk iv"
+   ],
+   "arsinoe iii": [
+    "arsinoe iii of egypt",
+    "arsinoe iii philopator"
+   ],
+   "nepherites ii": [
+    "nefaarud ii"
+   ],
+   "intef ii": [
+    "inyotef ii",
+    "antef ii"
+   ],
+   "mentuhotep i": [
+    "montuhotep i"
+   ],
+   "hor awibre": [
+    "auibre"
+   ],
+   "bikheris": [
+    "baka"
+   ],
+   "tefnakht": [
+    "tefnakhte"
+   ],
+   "khentkaus i": [
+    "khentkawes"
+   ],
+   "elephant": [
+    "pe hor"
+   ],
+   "intef i": [
+    "sehertawy",
+    "inyotef i",
+    "antef i"
+   ],
+   "intef iii": [
+    "inyotef iii",
+    "antef iii"
+   ],
+   "ankhtifi": [
+    "ankhtify"
+   ],
+   "yaqub har": [
+    "yakubher"
+   ],
+   "neferirkare": [
+    "neferirkare ii"
+   ],
+   "alara of kush": [
+    "alara of nubia"
+   ],
+   "merikare": [
+    "merykare",
+    "merykara"
+   ],
+   "imyremeshaw": [
+    "smenkhkare imyremeshaw"
+   ],
+   "senebkay": [
+    "seneb kay",
+    "woseribre senebkay"
+   ],
+   "finger snail": [
+    "conch"
+   ],
+   "bay": [
+    "chancellor bay"
+   ],
+   "sekhemkare amenemhat senebef": [
+    "amenemhat senebef",
+    "sonbef",
+    "amenemhat sonbef"
+   ],
+   "merhotepre sobekhotep": [
+    "sobekhotep v"
+   ],
+   "horwennefer": [
+    "hugronaphor"
+   ],
+   "imhotep": [
+    "imhotep pharaoh"
+   ],
+   "khabash": [
+    "khababash"
+   ],
+   "thamphthis": [
+    "djedefptah"
+   ],
+   "hedju hor": [
+    "hedj hor"
+   ],
+   "neferkaure": [
+    "neferkaure ii"
+   ],
+   "khaankhre sobekhotep": [
+    "sobekhotep i",
+    "khaankhre"
+   ],
+   "harsiese a": [
+    "hedjkheperre setepenamun harsiese"
+   ],
+   "sekhemrekhutawy khabaw": [
+    "sekhemre khouitaoui",
+    "khabaw sekhemrekhutawy"
+   ],
+   "setut": [
+    "senen"
+   ],
+   "sehetepkare intef": [
+    "intef v"
+   ],
+   "dedumose ii": [
+    "djedneferre dedumose ii"
+   ],
+   "ankhwennefer": [
+    "ankhmakis"
+   ],
+   "merhotepre ini": [
+    "ini i"
+   ],
+   "pedubast ii": [
+    "sehetepibenre pedubast"
+   ],
+   "wahkare khety": [
+    "wahkare khety i",
+    "khety v wahkara"
+   ],
+   "nekauba": [
+    "nechepsos"
+   ],
+   "semenkare nebnuni": [
+    "semenkare",
+    "nebennu"
+   ],
+   "dedumose i": [
+    "djedhotepra"
+   ],
+   "horus bird": [
+    "rei ocell",
+    "horus bird horus ba"
+   ],
+   "neferkare i": [
+    "neferkara i"
+   ],
+   "aperanat": [
+    "aper anat",
+    "aper anati"
+   ],
+   "psammetichus iv": [
+    "psamtik iv"
+   ],
+   "sekhemre wahkhau rahotep": [
+    "rahotep",
+    "sekhemre wahkhau rehotep"
+   ],
+   "ba": [
+    "horus ba"
+   ],
+   "sedjefakare kay amenemhat vii": [
+    "sedjefakare",
+    "amenemhat vii"
+   ],
+   "amenemhat vi": [
+    "amenemhet vi",
+    "seankhibre ameny antef amenemhat vi"
+   ],
+   "wepwawetemsaf": [
+    "sekhemraneferkhau wepwawetemsaf"
+   ],
+   "neferkare viii": [
+    "neferkare iv"
+   ],
+   "ya ammu nubwoserre": [
+    "yaammu nubwoserre",
+    "nubwoserre ya ammu",
+    "nebououserre"
+   ],
+   "sihathor": [
+    "sahathor"
+   ],
+   "sekhemre sementawy djehuty": [
+    "djehuti"
+   ],
+   "ini": [
+    "menkheperre ini"
+   ],
+   "khahotepre sobekhotep vi": [
+    "sobekhotep vi"
+   ],
+   "pantjeny": [
+    "sekhemre khoutaoui"
+   ],
+   "iuput i": [
+    "auput i"
+   ],
+   "qakare ini": [
+    "intef"
+   ],
+   "sewadjare mentuhotep": [
+    "mentuhotep vi",
+    "montuhotep vi"
+   ],
+   "horus sa": [
+    "za"
+   ],
+   "sekhemre shedwaset": [
+    "sekhemre shedwast"
+   ],
+   "neferkare vii": [
+    "neferkare ninth dynasty",
+    "neferkare akhtoy"
+   ],
+   "seneferankhre": [
+    "pepi iii"
+   ],
+   "sharek": [
+    "shalek"
+   ],
+   "nebsenre": [
+    "nebsenra"
+   ],
+   "nebiryraw ii": [
+    "nebiriau ii"
+   ],
+   "iyibkhentre": [
+    "ijibchentre",
+    "ibkhenetre"
+   ],
+   "ammu aahotepre": [
+    "aahotepre"
+   ],
+   "sewadjkare iii": [
+    "sewadjkare ii"
+   ],
+   "qareh khawoserre": [
+    "qareh",
+    "khaouserre"
+   ],
+   "nebdjefare": [
+    "nebdjefara"
+   ],
+   "heribre": [
+    "heribra"
+   ],
+   "djehutyemhat": [
+    "thotemhat"
+   ],
+   "sekhemrekhutawy": [
+    "sekhemre khutawy"
+   ],
+   "abiya": [
+    "abai"
+   ],
+   "aknamkanon": [
+    "akhenamkhanen"
+   ],
+   "autibra": [
+    "aoutibre"
+   ],
+   "khety iv": [
+    "khety iv meryibra"
+   ],
+   "meribre": [
+    "meribra"
+   ],
+   "ankhkare": [
+    "aakara"
+   ]
+  },
+  "wrong": "Cleopatra's Needle"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a breed of dog.",
+  "pool": {
+   "rookie": [
+    "Cane Corso",
+    "Dachshund",
+    "German Shepherd",
+    "Golden Retriever",
+    "Chihuahua",
+    "Dingo",
+    "Labrador Retriever",
+    "Belgian Shepherd",
+    "Kangal Shepherd Dog",
+    "Shih Tzu",
+    "Rottweiler",
+    "Shiba Inu",
+    "Bernese Mountain Dog",
+    "Border Collie",
+    "Australian Cattle Dog",
+    "Samoyed dog",
+    "Borzoi",
+    "Beagle",
+    "Great Dane",
+    "Rhodesian Ridgeback",
+    "Xoloitzcuintle",
+    "Dobermann",
+    "Vizsla",
+    "American Bully",
+    "Poodle",
+    "Cavalier King Charles Spaniel",
+    "Jack Russell Terrier",
+    "Staffordshire Bull Terrier",
+    "American Pit Bull Terrier",
+    "Cocker Spaniel",
+    "Irish Wolfhound",
+    "Chow Chow",
+    "Pug",
+    "Bull Terrier",
+    "French Bulldog",
+    "Australian Shepherd",
+    "Akita",
+    "Boerboel",
+    "Newfoundland dog",
+    "Bulldog",
+    "Siberian Husky",
+    "Welsh Corgi",
+    "Havanese dog",
+    "Basset Hound",
+    "Alaskan Malamute",
+    "Pyrenean Mountain Dog",
+    "St. Bernard",
+    "Greyhound",
+    "Saluki",
+    "Basenji",
+    "Bichon Frisé",
+    "Dogo Argentino",
+    "Pekingese",
+    "Dalmatian dog",
+    "Caucasian Shepherd Dog",
+    "Yorkshire Terrier",
+    "Bloodhound",
+    "Black Mouth Cur",
+    "Lagotto Romagnolo",
+    "Weimaraner",
+    "Leonberger",
+    "Catahoula Leopard Dog",
+    "Tibetan Mastiff",
+    "Whippet",
+    "Afghan Hound",
+    "English Mastiff",
+    "American Staffordshire Terrier",
+    "Lhasa Apso",
+    "Maltese dog",
+    "Presa Canario",
+    "Boston Terrier",
+    "Australian Kelpie",
+    "Miniature Schnauzer",
+    "Shar Pei",
+    "Nova Scotia Duck Tolling Retriever",
+    "German Shorthaired Pointer",
+    "Airedale Terrier",
+    "English Springer Spaniel",
+    "Cairn Terrier",
+    "Boxer",
+    "Mongrel",
+    "West Highland White Terrier",
+    "Rat Terrier",
+    "Irish Setter",
+    "Italian Greyhound",
+    "Alaskan Klee Kai",
+    "Bullmastiff",
+    "Scottish Terrier",
+    "English Cocker Spaniel",
+    "Carolina Dog",
+    "Rough Collie",
+    "Dutch Shepherd",
+    "Bedlington Terrier",
+    "Coton de Tulear",
+    "Beauceron",
+    "New Guinea singing dog",
+    "Schipperke",
+    "Miniature Pinscher",
+    "King Charles Spaniel",
+    "Portuguese Water Dog",
+    "Shetland Sheepdog",
+    "Giant Schnauzer",
+    "American Bulldog",
+    "Pembroke Welsh Corgi",
+    "Keeshond",
+    "Maremmano-Abruzzese Sheepdog",
+    "Central Asian Shepherd Dog",
+    "Patterdale Terrier",
+    "Coonhound",
+    "German Spitz",
+    "Dogue de Bordeaux",
+    "Border Terrier",
+    "Neapolitan Mastiff",
+    "Collie",
+    "Old English Sheepdog",
+    "Czechoslovakian Wolfdog",
+    "Boykin Spaniel",
+    "Plott Hound",
+    "Scottish Deerhound",
+    "Miniature American Shepherd",
+    "List of U.S. state dogs",
+    "Flat-coated Retriever",
+    "Chinese Crested Dog",
+    "Bluetick Coonhound",
+    "Pointer",
+    "Soft-coated Wheaten Terrier",
+    "Parson Russell Terrier",
+    "German Pinscher",
+    "American Eskimo Dog",
+    "Bracco Italiano",
+    "Fox Terrier",
+    "Tibetan Terrier",
+    "Puli dog",
+    "Bully Kutta",
+    "Affenpinscher",
+    "Biewer Terrier",
+    "Komondor",
+    "English Setter",
+    "Korean Jindo",
+    "Silken Windhound",
+    "Black and Tan Coonhound"
+   ],
+   "specialist": [
+    "Japanese Spitz",
+    "Wire Fox Terrier",
+    "Norwegian Elkhound",
+    "American Cocker Spaniel",
+    "Chesapeake Bay Retriever",
+    "Clumber Spaniel",
+    "Bull and terrier",
+    "Bouvier des Flandres",
+    "Dandie Dinmont Terrier",
+    "Redbone Coonhound",
+    "Kooikerhondje",
+    "Mountain Cur",
+    "Tosa",
+    "Norfolk Terrier",
+    "Continental Toy Spaniel",
+    "Akbash",
+    "Finnish Lapphund",
+    "Bolonka",
+    "Treeing Walker Coonhound",
+    "Black Russian Terrier",
+    "Blue Lacy",
+    "Canadian Eskimo Dog",
+    "Karelian Bear Dog",
+    "White Swiss Shepherd Dog",
+    "German Wirehaired Pointer",
+    "Standard Schnauzer",
+    "Pharaoh Hound",
+    "Greenland Dog",
+    "Šarplaninac",
+    "Peruvian Hairless Dog",
+    "American Foxhound",
+    "Canaan Dog",
+    "Nureongi",
+    "Swedish Vallhund",
+    "Techichi",
+    "Fila Brasileiro",
+    "Koolie",
+    "Greater Swiss Mountain Dog",
+    "Molossian hound",
+    "White Shepherd",
+    "Cardigan Welsh Corgi",
+    "Africanis",
+    "Kuvasz",
+    "Teddy Roosevelt Terrier",
+    "Irish Terrier",
+    "Eurasier",
+    "Olde English Bulldogge",
+    "Skye Terrier",
+    "Wirehaired Pointing Griffon",
+    "Fuegian dog",
+    "Norwich Terrier",
+    "Smooth Collie",
+    "Briard",
+    "Miniature Bull Terrier",
+    "Bull Arab",
+    "Manchester Terrier",
+    "Ibizan Hound",
+    "Kokoni",
+    "Lakeland Terrier",
+    "Córdoba fighting dog",
+    "Spinone Italiano",
+    "Jagdterrier",
+    "Gordon Setter",
+    "Norwegian Lundehund",
+    "Rajapalayam dog",
+    "Otterhound",
+    "Indian Spitz",
+    "Spanish Mastiff",
+    "Calupoh",
+    "Bankhar dog",
+    "Smooth Fox Terrier",
+    "Galgo Español",
+    "Bearded Collie",
+    "Hovawart",
+    "Pyrenean Mastiff",
+    "Sealyham Terrier",
+    "Basset Fauve de Bretagne",
+    "Pye-dog",
+    "Himalayan Sheepdog",
+    "Huntaway",
+    "Japanese Chin",
+    "Welsh Springer Spaniel",
+    "Welsh Terrier",
+    "Mudhol Hound",
+    "Saarloos wolfdog",
+    "Spanish Water Dog",
+    "Portuguese Podengo",
+    "Field Spaniel",
+    "Irish Water Spaniel",
+    "Karakachan dog",
+    "Pudelpointer",
+    "Australian Silky Terrier",
+    "Azawakh",
+    "Glen of Imaal Terrier",
+    "Finnish Spitz",
+    "Rafeiro do Alentejo",
+    "English Shepherd",
+    "English Foxhound",
+    "Sloughi",
+    "Mi-Ki",
+    "Berger Picard",
+    "Bavarian Mountain Hound",
+    "Hokkaido",
+    "Alapaha Blue Blood Bulldog",
+    "Greek Shepherd",
+    "Russian Toy",
+    "Small Münsterländer",
+    "Kerry Blue Terrier",
+    "Kai Ken",
+    "Taiwan Dog",
+    "Kombai dog",
+    "Taigan",
+    "Laizhou Hong",
+    "Tibetan spaniel",
+    "Australian Stumpy Tail Cattle Dog",
+    "East European Shepherd",
+    "Barbet",
+    "Alano Español",
+    "Thai Ridgeback",
+    "Shikoku dog",
+    "Philippine Forest Dog",
+    "Appenzeller Sennenhund",
+    "Aksaray Malaklisi",
+    "Entlebucher Mountain Dog",
+    "Large Münsterländer",
+    "Chongqing dog",
+    "Cirneco dell'Etna",
+    "Icelandic Sheepdog",
+    "Chippiparai",
+    "Wirehaired Vizsla",
+    "Stabyhoun",
+    "Welsh Sheepdog",
+    "Lancashire Heeler",
+    "Volpino Italiano",
+    "Armenian Gampr",
+    "Bolognese",
+    "Aidi",
+    "Petit Basset Griffon Vendéen",
+    "Griffon",
+    "American English Coonhound",
+    "American Water Spaniel",
+    "American Leopard Hound",
+    "Carpathian Shepherd Dog",
+    "Harrier",
+    "Yakutian Laika",
+    "Hairless dog",
+    "Mudi",
+    "Toy Fox Terrier",
+    "Curly-coated Retriever",
+    "Prague Ratter",
+    "Australian Terrier",
+    "Pungsan dog",
+    "Löwchen",
+    "Pumi dog",
+    "Tornjak",
+    "English Water Spaniel",
+    "American Hairless Terrier",
+    "Podenco Canario",
+    "Mexican lapdog",
+    "Black and Tan Terrier",
+    "Talbot",
+    "Abyssinian sand terrier",
+    "Chinook",
+    "Laconian",
+    "Xigou",
+    "Bucovina Shepherd Dog",
+    "Danish–Swedish Farmdog",
+    "Malinois dog",
+    "Nenets Herding Laika",
+    "Ca de Bou",
+    "Sarabi dog",
+    "Kishu",
+    "Kunming dog",
+    "Pyrenean Sheepdog",
+    "Gull Terrier",
+    "German Longhaired Pointer",
+    "Bohemian Shepherd",
+    "Miniature Fox Terrier",
+    "Sussex Spaniel",
+    "Grand Basset Griffon Vendéen",
+    "Irish Red and White Setter",
+    "Podenco Andaluz",
+    "Polish Lowland Sheepdog",
+    "Tang Dog",
+    "Andalusian Terrier",
+    "Kurdish Mastiff",
+    "South Russian Ovcharka",
+    "Bergamasco Shepherd Dog",
+    "English Toy Terrier",
+    "Jämthund",
+    "Alpine Dachsbracke",
+    "Georgian Shepherd",
+    "Romanian Mioritic Shepherd Dog",
+    "Double-nosed Andean tiger hound",
+    "African village dog",
+    "Basque Shepherd Dog",
+    "German Spaniel",
+    "Broholmer",
+    "Chukotka sled dog",
+    "West Siberian Laika",
+    "Argentine polar dog",
+    "Bakharwal dog",
+    "Kromfohrländer",
+    "Transylvanian Hound",
+    "Croatian Sheepdog",
+    "Tatra Shepherd Dog",
+    "Smithfield",
+    "Landseer",
+    "Belgian Mastiff",
+    "Kanni",
+    "Toy Manchester Terrier",
+    "Estrela Mountain Dog",
+    "Catalan Sheepdog",
+    "Lapponian Herder",
+    "Polynesian Dog",
+    "Norwegian Buhund",
+    "Cretan Hound",
+    "Moscow Watchdog",
+    "Alopekis",
+    "Phu Quoc Ridgeback",
+    "Greek Harehound",
+    "Markiesje",
+    "Russian Spaniel",
+    "Dogue Brasileiro",
+    "Braque Français",
+    "Gończy Polski",
+    "Cão de Gado Transmontano",
+    "Tenterfield Terrier",
+    "Beagle-Harrier",
+    "Staghound",
+    "Argentine Pila",
+    "Kazakh Tazy",
+    "Cimarrón Uruguayo"
+   ],
+   "elite": [
+    "Moscow Water Dog",
+    "Austrian Pinscher",
+    "Continental Bulldog",
+    "New Zealand Heading Dog",
+    "Bouvier des Ardennes",
+    "Japanese Terrier",
+    "Hanover Hound",
+    "Romanian Raven Shepherd Dog",
+    "Saint Miguel Cattle Dog",
+    "Sapsali",
+    "Halls Heeler",
+    "Xiasi Dog",
+    "Billy",
+    "Paisley Terrier",
+    "Rampur Greyhound",
+    "Jonangi",
+    "Basset Artésien Normand",
+    "French Spaniel",
+    "Gull Dong",
+    "Treeing Tennessee Brindle",
+    "Cesky Terrier",
+    "German Hound",
+    "Grand Bleu de Gascogne",
+    "Basset",
+    "Dumfriesshire hound",
+    "Chortai",
+    "Pastore della Lessinia e del Lagorai",
+    "Bulgae",
+    "Scotch Collie",
+    "Welsh Hound",
+    "Barak hound",
+    "Greyster",
+    "Brazilian Terrier",
+    "Drentse Patrijshond",
+    "American Staghound",
+    "Basset Bleu de Gascogne",
+    "Dutch Smoushond",
+    "Segugio Maremmano",
+    "Tahitian Dog",
+    "Magyar Agár",
+    "Polish Hound",
+    "Campeiro Bulldog",
+    "Austrian Black and Tan Hound",
+    "Bắc Hà dog",
+    "Lupo Italiano",
+    "Black Norwegian Elkhound",
+    "Swedish Lapphund",
+    "Polish Greyhound",
+    "Zerdava",
+    "Blue Picardy Spaniel",
+    "Braque du Bourbonnais",
+    "Thai Bangkaew Dog",
+    "Bruno Jura Hound",
+    "Wetterhoun",
+    "Český Fousek",
+    "Hmong bobtail dog",
+    "Artois Hound",
+    "Grand Griffon Vendéen",
+    "Telomian",
+    "Norrbottenspets",
+    "Karst Shepherd",
+    "Treeing Feist",
+    "Briquet Griffon Vendéen",
+    "Drever",
+    "Limer",
+    "Westphalian Dachsbracke",
+    "Rastreador Brasileiro",
+    "East Siberian Laika",
+    "Posavac Hound",
+    "Donggyeongi",
+    "Russo-European Laika",
+    "Patagonian Sheepdog",
+    "Anatolian Shepherd",
+    "Ryukyu dog",
+    "Picardy Spaniel",
+    "Lucas Terrier",
+    "Macedonian Shepherd Dog",
+    "Northern Inuit Dog",
+    "Sabueso Español",
+    "Karelo-Finnish Laika",
+    "Tibetan Kyi Apso",
+    "Buckhound",
+    "Serbian Hound",
+    "Slovak Cuvac",
+    "Kintamani",
+    "Serrano Bulldog",
+    "Anglo-Français de Petite Vénerie",
+    "Fu Quan",
+    "Langqing Quan",
+    "Griffon Fauve de Bretagne",
+    "Finnish Hound",
+    "Danish Spitz",
+    "Tyrolean Hound",
+    "Pachón Navarro",
+    "Tarsus çatalburun",
+    "Ariège Pointer",
+    "Estonian Hound",
+    "Kerry Beagle",
+    "Corsican Dog",
+    "Perro Majorero",
+    "Sarail Hound",
+    "Colombian Fino Hound",
+    "Slovenský kopov",
+    "Slovak Rough-haired Pointer",
+    "Schapendoes",
+    "Burgos Pointer",
+    "Lài dog",
+    "Segugio Italiano a Pelo Raso",
+    "Sardinian Shepherd Dog",
+    "Braque d'Auvergne",
+    "Hamiltonstövare",
+    "Segugio dell'Appennino",
+    "Griffon Nivernais",
+    "Porcelaine",
+    "Welsh Hillman",
+    "Portuguese Pointer",
+    "Braque Dupuy",
+    "Gaucho sheepdog",
+    "Assyrian Mastiff",
+    "Dunker",
+    "Barbado da Terceira",
+    "Jeju dog",
+    "Grand Fauve de Bretagne",
+    "Ramanadhapuram Mandai",
+    "Cantabrian Water Dog",
+    "Pastor Garafiano",
+    "Kamchatka Sled Dog",
+    "Segugio Italiano a Pelo Forte",
+    "Valdueza",
+    "Ariégeois",
+    "Can de Palleiro",
+    "Hällefors Elkhound",
+    "Seppala Siberian Sleddog",
+    "Castro Laboreiro Dog",
+    "Terceira Mastiff",
+    "Cane Paratore",
+    "Lithuanian Hound",
+    "Ca Rater Mallorquí",
+    "Bulgarian Scenthound",
+    "Istrian Shorthaired Hound",
+    "Kunma Dog",
+    "Liangshan Dog",
+    "Chilean Terrier",
+    "Gascon Saintongeois",
+    "King's White Hound",
+    "Griffon Bleu de Gascogne",
+    "Podenco Valenciano",
+    "Treeing Cur",
+    "Old Danish Pointer",
+    "Bohemian Spotted Dog",
+    "Old Croatian Sighthound",
+    "Marquesan Dog",
+    "Sporting Lucas Terrier",
+    "Braque Saint-Germain",
+    "Erbi Txakur",
+    "Tonya Finosu",
+    "Molossus of Epirus",
+    "Ca de Bestiar",
+    "Ca Mè Mallorquí",
+    "Small Međimurje Dog",
+    "Bulgarian Hound",
+    "Maneto",
+    "Montenegrin Mountain Hound",
+    "Schweizerischer Niederlaufhund",
+    "Haofa Tangkhul Hui",
+    "Dikkulak",
+    "Mojee",
+    "Lobito Herreño",
+    "Villano de Las Encartaciones",
+    "Styrian Coarse-haired Hound",
+    "Norman Hound",
+    "German Roughhaired Pointer",
+    "Lapponian Shepherd",
+    "Serbian Tricolour Hound",
+    "Stephens Stock",
+    "Chien Français Blanc et Noir",
+    "Red Decoy Dog",
+    "Schweizer Laufhund",
+    "Istrian Coarse-haired Hound",
+    "West Country Harrier",
+    "Pont-Audemer Spaniel",
+    "Old Welsh Grey Sheepdog",
+    "Schillerstövare",
+    "Portuguese Sheepdog",
+    "Qurdbasar",
+    "Kawakami Inu",
+    "Can de Chira",
+    "Smaland Hound",
+    "Ratonero Valenciano",
+    "Ca de Conills",
+    "Briquet de Provence",
+    "Grand Anglo-Français Tricolore",
+    "Grand Anglo-Français Blanc et Noir",
+    "Petit Bleu de Gascogne",
+    "Villanuco de Las Encartaciones",
+    "St. Hubert Jura Hound",
+    "Chien Français Blanc et Orange",
+    "Halden Hound",
+    "Armant",
+    "Hygen Hound",
+    "Chien Français Tricolore",
+    "Perdigueiro Galego",
+    "Saint-Usuge Spaniel",
+    "Original Fila Brasileiro",
+    "Australian Cobberdog",
+    "Grand Anglo-Français Blanc et Orange",
+    "Segugio Italiano",
+    "Phalène",
+    "Mantiqueira Shepherd",
+    "Sulimov dog",
+    "Czech Mountain Dog",
+    "Ecuadorian Hairless Dog",
+    "Rize Koyun",
+    "King Shepherd",
+    "Groenendael dog",
+    "Poitevin",
+    "Dogo Sardesco",
+    "Majestic Tree Hound",
+    "American Akita",
+    "Ratonero Murciano",
+    "Cão do Barrocal Algarvio",
+    "Guicho",
+    "Boca-preta sertanejo",
+    "Königsberger Paukenhund",
+    "Tervuren dog",
+    "Laekenois dog",
+    "Morkie",
+    "Tatra Hound",
+    "Podengo Galego",
+    "Beskydský bundáš",
+    "Shiloh Shepherd dog",
+    "Meitei Hui",
+    "Miniature Australian Shepherd",
+    "Celtic Hounds",
+    "German Spitz Mittel",
+    "Bakhmull",
+    "Spanish dogo",
+    "Illyrian dog",
+    "German Spitz Klein",
+    "Leavitt Bulldog",
+    "Poochon",
+    "Beaglier",
+    "Zuchon",
+    "Gerberian Shepsky",
+    "Carea Castellano Manchego",
+    "Segugio Cravin",
+    "Rare dog breed",
+    "Irish bull terrier",
+    "Berner Niederlaufhund",
+    "Piccolo Segugio dell'Appennino",
+    "Adirondack Pointing Dog",
+    "Afghan Spaniel",
+    "Afghan mastiff",
+    "Agassaei",
+    "Agassin",
+    "Alano",
+    "Albanian Mountain Dog",
+    "Albanian Wolfdog",
+    "Alicant Dog",
+    "Ameri-Indian Alaskan Husky",
+    "American Alsatian",
+    "American Blue Gascon Hound",
+    "American Mastiff",
+    "American Squirrel Dog",
+    "American Wolfdog",
+    "American Working Red",
+    "Anatolian Greyhound",
+    "Anglo-Russian Hound",
+    "Anglo-Spanish Greyhound",
+    "Antebellum Bulldog",
+    "Appalachian Sighthound",
+    "Aurora Husky",
+    "Aussiedoodle",
+    "Australasian Bosdog",
+    "Australian Barb",
+    "Australian Staghound",
+    "Australian stock dog",
+    "Auvergne Shepherd",
+    "Awa Ken",
+    "Baganda Dog",
+    "Bajan Toy Terrier"
+   ],
+   "kingpin": [
+    "Balla Terrier",
+    "Bangara Mastiff",
+    "Basati alaunt",
+    "Batak Dog",
+    "Belgian Griffons",
+    "Belgian Pointer",
+    "Berger de Crau",
+    "Bernese hound",
+    "Bichon Yorkie",
+    "Bisben",
+    "Bisharin Greyhound",
+    "Black Norrlandshund",
+    "Black Pointer",
+    "Black Slovakian Shepherd",
+    "Black Spitz",
+    "Black and Tan Virginia Foxhound",
+    "Boerenfox terrier",
+    "Bolonka Franzuska",
+    "Bone-mouth",
+    "Borador",
+    "Borneo dog",
+    "Boxador",
+    "Boz Shepherd",
+    "Branchiero siciliano",
+    "Braque Charles X",
+    "Brazilian Bull-mastiff",
+    "Brittany Spaniel",
+    "Bulgarian Shepherd Dog",
+    "Bull Boxer",
+    "Bullbras",
+    "Bullnese",
+    "Burmese Spitz Dog",
+    "Camas Cur",
+    "Camus cur",
+    "Canadian cur",
+    "Cane Pecoraio Varbutu",
+    "Canis Panther",
+    "Capheaton Terrier",
+    "Carolina cur",
+    "Cesky Wire-haired Pointing Griffon",
+    "Chamuco",
+    "Chilean Dogo",
+    "Chinese Happa Dog",
+    "Chinese Hound",
+    "Chinese Imperial Dog",
+    "Chorkie",
+    "Chuandong Hound",
+    "Circassian Orloff Wolfhound",
+    "Clallam-Indian Dog",
+    "Cojack",
+    "Colima Dog",
+    "Comforter",
+    "Common Indian Dog",
+    "Creeper Terrier",
+    "Cur dog",
+    "Cyprus Poodle",
+    "Daitō Inu",
+    "Damchi",
+    "Decker Terrier",
+    "Deltari ilir",
+    "DenMark Feist",
+    "Dinka Greyhound",
+    "Egyptian Hairless Dog",
+    "English bull terrier",
+    "Farm collie",
+    "Faroese Sheepdog",
+    "Fell Hound",
+    "Field labrador",
+    "French Charnaigre Dog",
+    "French Hound",
+    "French Pointing Dog - Pyrenean type",
+    "French Pointing Dog Gascogne Type",
+    "Frenchton",
+    "Friesian Windhund",
+    "Gegar",
+    "German Silky Pinscher",
+    "Glenwherry Collie",
+    "Gollie",
+    "Gorskaja",
+    "Gos d'atura aranès",
+    "Gotland Hound",
+    "Gran Mastín de Borínquen",
+    "Grand Gascon Saintongeois",
+    "Grecian Greyhound",
+    "Gredin Spaniel",
+    "Griffon Belge",
+    "Griffon Bruxellois",
+    "Griffon à poil laineux",
+    "Großspitz",
+    "Guatemalan Dogo",
+    "Hairless Khala",
+    "Han Dog",
+    "Harlequin Pinscher",
+    "Hedehund",
+    "Hertha pointer",
+    "Hungarian sheepdog",
+    "Huslia Husky",
+    "Inca Dog",
+    "Indian Husky",
+    "Indian Tailles Dog",
+    "Inn kwe",
+    "Iwate Inu",
+    "Izcuintli, itzcuintli",
+    "Juan Fernández Sheepdog",
+    "Jōmon Dog",
+    "Kanawar Dog",
+    "Karadeniz Shepherd Dog",
+    "Kars dog",
+    "Kattai dog",
+    "Kemmer stock cur",
+    "Kentucky Shell Heap Dog",
+    "Kitler",
+    "Klamath-Indian Dog",
+    "Korean Mastiff",
+    "Koshi",
+    "Koshikiyama Inu",
+    "Kumiş",
+    "Kurdistan Greyhound",
+    "L162427-S2",
+    "Labrit",
+    "Laconian Hound",
+    "Lakeland Foxhound",
+    "Laobé",
+    "Latvian Hound",
+    "Leopard Tree Dog",
+    "Levesque",
+    "Levriero meridionale",
+    "Llewellin Setter",
+    "Long haired dachshund",
+    "Long-haired Inca Dog",
+    "Longhaired Whippet",
+    "Lottatore Brindisino",
+    "Lucernese Hound",
+    "Lyme Mastiff",
+    "Maltese Fox Terrier",
+    "Maltese Little Lion-dog",
+    "Maltese Pocket Dog",
+    "Marxdorfer Wolfshund",
+    "Medelyan",
+    "Medium-sized Anglo-French Hound",
+    "Mekverne",
+    "Miniature Shar Pei",
+    "Miniature Siberian Husky",
+    "Molossian",
+    "Mountain Feist",
+    "Mountain View Cur",
+    "Mucuchies",
+    "Mullins' feist",
+    "Multi-Colored Poodle",
+    "Murray River Curly Coated Retriever",
+    "Mâtin",
+    "Naga Dog",
+    "National Deerhound",
+    "Native Irish Pedigree Dog Breeds",
+    "Nootka Dog",
+    "Normand-Poitevin",
+    "North-Easthrly Haaling Laika",
+    "Northern terrier",
+    "Northwest farm terrier",
+    "Old Time Farm Shepherd",
+    "Oriental Shar Pei",
+    "Original Cajun Squirrel Dog",
+    "Pandikona",
+    "Pardog",
+    "Pashmi hound",
+    "Pastor Americano",
+    "Patagonian Bearded Greyhound",
+    "Patti",
+    "Perro pampa argentino",
+    "Peruvian Inca Orchid",
+    "Petit Gascon Saintongeois",
+    "Petit brabançon",
+    "Philippines Islands Dog",
+    "Pit Bullmastiff",
+    "Pit Monster",
+    "Plains-Indian Dog",
+    "Poligar Hound",
+    "Polish Hunting Spaniel",
+    "Poltalloch Terrier",
+    "Pomeranian Wolf-dog",
+    "Pomsky",
+    "Powinder Dog",
+    "Prapsos",
+    "Pueblo Dog",
+    "Pulin",
+    "Pyrenean Sheepdog Long-haired",
+    "Pyrenean Sheepdog Smooth-faced",
+    "Ramanathapuram mandai dog",
+    "Ratonero Palmero",
+    "Renascence Bulldogge",
+    "Rothbury Terrier",
+    "Ruby Spaniel",
+    "Running Walker Coonhound",
+    "Russian Hound",
+    "Russian Setter",
+    "San'in Shiba Inu",
+    "Sanshu",
+    "Satsuma Dog",
+    "Savoy Sheepdog",
+    "Schafpudel",
+    "Schwarzer",
+    "Schwyz Hound",
+    "Serbian Yellow Hound",
+    "Serbian sheep dog",
+    "Seskar Seal Dog",
+    "Shakhi",
+    "Shelburne Terrier",
+    "Shepweiler",
+    "Shilluk Greyhound",
+    "Shorty Bull",
+    "Shropshre Terrier",
+    "Siberian Sheepdog",
+    "Sicilian Sheepdog",
+    "Sila Shepherd",
+    "Silken Windsprite",
+    "Silky Spitz",
+    "Sioux Dog",
+    "South African Mastiff",
+    "Sparta Sheepdog",
+    "Spino siciliano",
+    "St. Domingo Dog",
+    "St. Hubert",
+    "Steinbracke",
+    "Strathdoon dingo killer",
+    "Strobel",
+    "Svensk vit älghund",
+    "Taimyr",
+    "Takayasu Inu",
+    "Targhee Hound)",
+    "Terry",
+    "Tibetan Hound",
+    "Timber-wolf Dog",
+    "Timon's Biter",
+    "Toy Bull Terrier",
+    "Toy Mi-Ki",
+    "Toy Munchkin",
+    "Toy Poodle",
+    "Trailhound",
+    "Transcaucasian Mountain Dog",
+    "Tripuri Dog",
+    "Turkish Greyhound",
+    "Turkmen Alabai",
+    "Tuvinskaya ovcharka",
+    "Ukrainian Sheepdog",
+    "Vaghari Dog",
+    "Valley Bulldog",
+    "Veadeiro Pampeano",
+    "Victorian Bulldog",
+    "Waeller",
+    "Walker Foxhound",
+    "Water drawer",
+    "Welsh Black-and-Tan Sheepdog",
+    "Welsh Blue-Grey",
+    "Welsh Harrier",
+    "West Greenland Dog",
+    "Westfal Terrier",
+    "White Collie",
+    "White English Bulldog",
+    "White Greek sheepdog",
+    "Wire-haired Beagle",
+    "Working Pit Bulldog",
+    "Wurttemberg Pointer",
+    "Yakki Dog",
+    "Yakushima Inu",
+    "Zagar",
+    "Zande Dog",
+    "Zanzibar Greyhound",
+    "Zlatiborski ovčar",
+    "artésien-normand",
+    "badger dog",
+    "basset d'Artois",
+    "dropper",
+    "gråhund",
+    "miniature dachshund",
+    "odis",
+    "pocket beagle",
+    "podenco palmero",
+    "tumbler",
+    "westiepoo",
+    "wire-haired dachshund"
+   ]
+  },
+  "aliases": {
+   "cane corso": [
+    "italian mastiff",
+    "italian corso dog",
+    "italian corso",
+    "italian cane corso",
+    "cane corso italiano",
+    "corso"
+   ],
+   "dachshund": [
+    "wiener dog",
+    "teckel",
+    "sausage dog",
+    "dackel"
+   ],
+   "german shepherd": [
+    "german shepherd dog",
+    "alsatian wolf dog",
+    "alsatian dog",
+    "gsd",
+    "alsatian",
+    "schaferhund"
+   ],
+   "golden retriever": [
+    "golden",
+    "goldie"
+   ],
+   "chihuahua": [
+    "chihuahueno"
+   ],
+   "dingo": [
+    "canis lupus dingo",
+    "canis familiaris dingo",
+    "canis dingo"
+   ],
+   "labrador retriever": [
+    "lab",
+    "labrador"
+   ],
+   "belgian shepherd": [
+    "belgian tervuren",
+    "belgian shepherd dog",
+    "belgian malinois"
+   ],
+   "kangal shepherd dog": [
+    "sivas kangal dog",
+    "kangal dog",
+    "kangal"
+   ],
+   "shih tzu": [
+    "xishi",
+    "xi shi"
+   ],
+   "rottweiler": [
+    "rottie"
+   ],
+   "bernese mountain dog": [
+    "berner sennenhund"
+   ],
+   "australian cattle dog": [
+    "red heeler",
+    "queensland heeler",
+    "cattle dog",
+    "blue heeler",
+    "australian heeler",
+    "heeler"
+   ],
+   "samoyed dog": [
+    "samoyed",
+    "bjelkier",
+    "sammy"
+   ],
+   "borzoi": [
+    "borzaya",
+    "russian wolfhound",
+    "barzoi"
+   ],
+   "great dane": [
+    "german mastiff",
+    "deutsche dogge"
+   ],
+   "rhodesian ridgeback": [
+    "van rooyen s lion dog",
+    "african lion dog"
+   ],
+   "xoloitzcuintle": [
+    "xoloitzquintle",
+    "mexican hairless dog",
+    "xolo"
+   ],
+   "dobermann": [
+    "dobermann pinscher",
+    "doberman pinscher",
+    "doberman"
+   ],
+   "vizsla": [
+    "hungarian vizsla"
+   ],
+   "american bully": [
+    "bully dog",
+    "bully"
+   ],
+   "cavalier king charles spaniel": [
+    "ckcs",
+    "cavi",
+    "cavalier"
+   ],
+   "staffordshire bull terrier": [
+    "staffy",
+    "staffie",
+    "staffbull"
+   ],
+   "american pit bull terrier": [
+    "apbt",
+    "pit bull"
+   ],
+   "chow chow": [
+    "chow"
+   ],
+   "pug": [
+    "carlin",
+    "mops"
+   ],
+   "bull terrier": [
+    "hinks bull terrier"
+   ],
+   "french bulldog": [
+    "frenchie"
+   ],
+   "australian shepherd": [
+    "aussie"
+   ],
+   "akita": [
+    "japanese akitainu",
+    "japanese akita",
+    "akita inu"
+   ],
+   "boerboel": [
+    "south african boerboel",
+    "boerbull",
+    "boerbol",
+    "african mastiff",
+    "african boerboel"
+   ],
+   "bulldog": [
+    "english bulldog",
+    "british bulldog"
+   ],
+   "siberian husky": [
+    "husky dog",
+    "huskie",
+    "husky"
+   ],
+   "welsh corgi": [
+    "corgi"
+   ],
+   "havanese dog": [
+    "havanese",
+    "havanese bichon"
+   ],
+   "alaskan malamute": [
+    "malamute"
+   ],
+   "pyrenean mountain dog": [
+    "great pyrenees"
+   ],
+   "st bernard": [
+    "st bernard dog",
+    "bernhardiner"
+   ],
+   "dogo argentino": [
+    "argentinian mastiff",
+    "argentine mastiff",
+    "argentine dogo",
+    "dogo"
+   ],
+   "pekingese": [
+    "pekinese"
+   ],
+   "dalmatian dog": [
+    "dalmatian"
+   ],
+   "caucasian shepherd dog": [
+    "caucasian mountain dog"
+   ],
+   "yorkshire terrier": [
+    "yorkie",
+    "yorkie terrier"
+   ],
+   "bloodhound": [
+    "saint hubert s dog"
+   ],
+   "black mouth cur": [
+    "blackmouth cur"
+   ],
+   "lagotto romagnolo": [
+    "romagna water dog",
+    "italian truffle dog"
+   ],
+   "weimaraner": [
+    "braque de weimar",
+    "braco de weimar",
+    "grey ghost"
+   ],
+   "catahoula leopard dog": [
+    "louisiana catahoula leopard dog",
+    "catahoula cur"
+   ],
+   "tibetan mastiff": [
+    "do khyi"
+   ],
+   "whippet": [
+    "snap dog",
+    "english whippet"
+   ],
+   "english mastiff": [
+    "old english mastiff",
+    "british mastiff",
+    "mastiff"
+   ],
+   "american staffordshire terrier": [
+    "amstaff",
+    "ast"
+   ],
+   "maltese dog": [
+    "maltese",
+    "maltese terrier"
+   ],
+   "presa canario": [
+    "perro de presa canario",
+    "dogo canario",
+    "canary mastiff",
+    "canary dog",
+    "presa"
+   ],
+   "shar pei": [
+    "shar pei dog"
+   ],
+   "german shorthaired pointer": [
+    "german shorthair pointer"
+   ],
+   "boxer": [
+    "deutscher boxer",
+    "german boxer"
+   ],
+   "mongrel": [
+    "mongrel dogs",
+    "mongrel dog",
+    "muts",
+    "mongrels",
+    "mutts",
+    "mutt"
+   ],
+   "west highland white terrier": [
+    "westie",
+    "poltallock terrier"
+   ],
+   "irish setter": [
+    "red setter",
+    "setter"
+   ],
+   "bullmastiff": [
+    "english bullmastiff"
+   ],
+   "scottish terrier": [
+    "scotty dog",
+    "aberdeen terrier",
+    "scottie"
+   ],
+   "carolina dog": [
+    "north american native dog",
+    "dixie dingo",
+    "american dingo"
+   ],
+   "dutch shepherd": [
+    "hollandse herdershond",
+    "dutch shepherd dog"
+   ],
+   "beauceron": [
+    "pastor de beauce",
+    "cane da pastore di beauce",
+    "boseronas",
+    "boseron",
+    "berger de beauce",
+    "beaucenpaimenkoira"
+   ],
+   "miniature pinscher": [
+    "minpin"
+   ],
+   "king charles spaniel": [
+    "english toy spaniel"
+   ],
+   "shetland sheepdog": [
+    "sheltie"
+   ],
+   "giant schnauzer": [
+    "munich schnauzer"
+   ],
+   "keeshond": [
+    "wolfspitz"
+   ],
+   "maremmano abruzzese sheepdog": [
+    "abruzzo maremma sheepdog"
+   ],
+   "central asian shepherd dog": [
+    "central asian shepherd",
+    "central asia ovcharka",
+    "alabai",
+    "cao"
+   ],
+   "dogue de bordeaux": [
+    "french mastiff",
+    "bordeaux dog"
+   ],
+   "neapolitan mastiff": [
+    "italian mastiff"
+   ],
+   "old english sheepdog": [
+    "shepherd s dog"
+   ],
+   "miniature american shepherd": [
+    "north american shepherd",
+    "mini aussie",
+    "mini american",
+    "american shepherd"
+   ],
+   "list of u s state dogs": [
+    "u s state dogs"
+   ],
+   "pointer": [
+    "english pointer"
+   ],
+   "german pinscher": [
+    "deutscher pinscher"
+   ],
+   "bracco italiano": [
+    "italian pointing dog",
+    "italian pointer",
+    "braque italien"
+   ],
+   "puli dog": [
+    "puli"
+   ],
+   "bully kutta": [
+    "sindh mastiff",
+    "pakistani mastiff",
+    "indian mastiff",
+    "alangu mastiff"
+   ],
+   "affenpinscher": [
+    "monkey dog"
+   ],
+   "korean jindo": [
+    "korean jindo dog",
+    "jindo"
+   ],
+   "bull and terrier": [
+    "half and half"
+   ],
+   "tosa": [
+    "tosa token",
+    "tosa inu",
+    "tosa fighting dog",
+    "japanese tosa",
+    "japanese mastiff",
+    "japanese fighting dog"
+   ],
+   "norfolk terrier": [
+    "norfork terrier"
+   ],
+   "continental toy spaniel": [
+    "papillon"
+   ],
+   "akbash": [
+    "akbash dog",
+    "akbas"
+   ],
+   "finnish lapphund": [
+    "lapphund",
+    "finnish lapponian dog"
+   ],
+   "bolonka": [
+    "russkaya tsvetnaya bolonka",
+    "russian tsvetnaya bolonka"
+   ],
+   "treeing walker coonhound": [
+    "walker hound",
+    "twc"
+   ],
+   "black russian terrier": [
+    "tchiorny terrier",
+    "chornyi terrier"
+   ],
+   "canadian eskimo dog": [
+    "canis familiaris borealis",
+    "qinmmik",
+    "kingmik",
+    "canadian inuit dog"
+   ],
+   "karelian bear dog": [
+    "karelian bear laika"
+   ],
+   "white swiss shepherd dog": [
+    "white swiss shepherd",
+    "berger blanc suisse"
+   ],
+   "standard schnauzer": [
+    "schnauzer"
+   ],
+   "sarplaninac": [
+    "yugoslavian shepherd dog",
+    "sharplanina"
+   ],
+   "swedish vallhund": [
+    "vastgotaspets",
+    "vallhund suedois",
+    "vallhund sueco",
+    "spitz dos visigodos",
+    "lansigootanmaanpystykorva"
+   ],
+   "fila brasileiro": [
+    "brazilian mastiff"
+   ],
+   "greater swiss mountain dog": [
+    "swissy",
+    "isosveitsinpaimenkoira",
+    "grosser schweizer sennenhund",
+    "great swiss mountain dog",
+    "grande bovaro svizzero",
+    "grand bouvier suisse"
+   ],
+   "molossian hound": [
+    "epirus mastiff",
+    "molossus",
+    "molosser"
+   ],
+   "white shepherd": [
+    "white shepherd dog",
+    "white german shepherd",
+    "white canadian shepherd",
+    "american white shepherd"
+   ],
+   "eurasier": [
+    "eurasian"
+   ],
+   "olde english bulldogge": [
+    "oeb"
+   ],
+   "briard": [
+    "berger de brie"
+   ],
+   "ibizan hound": [
+    "podenco ibicenco",
+    "xarnelo",
+    "mayorquais",
+    "ibizan warren hound",
+    "chien de baleares",
+    "charnegui"
+   ],
+   "kokoni": [
+    "kokoni dog",
+    "small greek domestic dog"
+   ],
+   "jagdterrier": [
+    "german hunting terrier"
+   ],
+   "rajapalayam dog": [
+    "rajapalayam",
+    "rajapalayam hound"
+   ],
+   "otterhound": [
+    "otter hound"
+   ],
+   "spanish mastiff": [
+    "mastin espanol"
+   ],
+   "calupoh": [
+    "perro lobo mexicano",
+    "mexican wolfdog"
+   ],
+   "bankhar dog": [
+    "buryat mongolian wolfhound"
+   ],
+   "galgo espanol": [
+    "spanish greyhound"
+   ],
+   "basset fauve de bretagne": [
+    "fawn brittany basset"
+   ],
+   "pye dog": [
+    "pariah dog"
+   ],
+   "himalayan sheepdog": [
+    "kinnaur sheepdog"
+   ],
+   "japanese chin": [
+    "japanese spaniel",
+    "chin"
+   ],
+   "saarloos wolfdog": [
+    "perro enojon"
+   ],
+   "spanish water dog": [
+    "perro de agua espanol"
+   ],
+   "portuguese podengo": [
+    "portuguese warren hound",
+    "podengo portugues"
+   ],
+   "australian silky terrier": [
+    "sydney silky terrier"
+   ],
+   "finnish spitz": [
+    "finnish pom",
+    "finnish hunting dog"
+   ],
+   "rafeiro do alentejo": [
+    "portuguese mastiff",
+    "alentejo mastiff",
+    "alentejo herder",
+    "portuguese watch dog"
+   ],
+   "english foxhound": [
+    "foxhound"
+   ],
+   "mi ki": [
+    "miki"
+   ],
+   "berger picard": [
+    "picardy shepherd"
+   ],
+   "hokkaido": [
+    "hokkaido inu",
+    "ainu ken",
+    "ainu dog",
+    "seta"
+   ],
+   "greek shepherd": [
+    "greek sheepdodg"
+   ],
+   "russian toy": [
+    "russkiy toy",
+    "russian toy terrier",
+    "russian terrier",
+    "moscow toy terrier",
+    "moscovian miniature terrier"
+   ],
+   "kai ken": [
+    "tora inu"
+   ],
+   "taiwan dog": [
+    "formosan mountain dog",
+    "takasago dog",
+    "taiwanese native dog",
+    "taiwanese dog",
+    "taiwanese canis",
+    "taiwan canis"
+   ],
+   "kombai dog": [
+    "combai"
+   ],
+   "taigan": [
+    "kyrgyzskaya borzaya taigan"
+   ],
+   "laizhou hong": [
+    "laizhou red dog"
+   ],
+   "alano espanol": [
+    "spanish bulldog",
+    "spanish alano"
+   ],
+   "thai ridgeback": [
+    "thai lang an",
+    "mah thai lang ahn"
+   ],
+   "shikoku dog": [
+    "shikoku ken",
+    "kochi ken"
+   ],
+   "appenzeller sennenhund": [
+    "blackberry pink justice"
+   ],
+   "aksaray malaklisi": [
+    "turkish mastiff",
+    "aksaray malakl s",
+    "malakl karabas",
+    "anatolian mastiff",
+    "anatolian lion"
+   ],
+   "entlebucher mountain dog": [
+    "entlebucher cattle dogs",
+    "entlebuch mountain dogs",
+    "entlebucher sennenhund"
+   ],
+   "chongqing dog": [
+    "chinese chongqing dog"
+   ],
+   "cirneco dell etna": [
+    "sicilian greyhound",
+    "etnahund"
+   ],
+   "icelandic sheepdog": [
+    "islenskur fjarhundur"
+   ],
+   "wirehaired vizsla": [
+    "drotzoru magyar vizsla"
+   ],
+   "stabyhoun": [
+    "stabijhoun",
+    "stabij",
+    "perdiguero frison",
+    "frisian pointing dog",
+    "frisian pointer",
+    "cao de aponte frisao"
+   ],
+   "lancashire heeler": [
+    "ormskirk heeler"
+   ],
+   "armenian gampr": [
+    "armenian gampr dog"
+   ],
+   "aidi": [
+    "atlas mountain dog"
+   ],
+   "petit basset griffon vendeen": [
+    "pbgv"
+   ],
+   "american english coonhound": [
+    "english coonhound"
+   ],
+   "american water spaniel": [
+    "aws"
+   ],
+   "toy fox terrier": [
+    "american toy terrier"
+   ],
+   "prague ratter": [
+    "prazsky krysarik",
+    "ratier de prague",
+    "prager rattler"
+   ],
+   "pungsan dog": [
+    "pungsan",
+    "poongsan"
+   ],
+   "pumi dog": [
+    "pumi",
+    "hungarian herding terrier"
+   ],
+   "mexican lapdog": [
+    "mexican lap dog"
+   ],
+   "black and tan terrier": [
+    "old english terrier",
+    "old english black and tan terrier"
+   ],
+   "bucovina shepherd dog": [
+    "romanian bucovina shepherd dog"
+   ],
+   "malinois dog": [
+    "belgian malinois",
+    "belgian shepherd malinois",
+    "malinois"
+   ],
+   "ca de bou": [
+    "perro de presa mallorquin"
+   ],
+   "sarabi dog": [
+    "sarabi mastiff",
+    "persian mastiff",
+    "iranian mastiff"
+   ],
+   "kishu": [
+    "taichi ken",
+    "kumano ken",
+    "kishu inu"
+   ],
+   "kunming dog": [
+    "kunming wolfdog"
+   ],
+   "pyrenean sheepdog": [
+    "pyrenean shepherd"
+   ],
+   "gull terrier": [
+    "gull terr"
+   ],
+   "bohemian shepherd": [
+    "czech sheepdog",
+    "chodsky pes",
+    "chodenhund"
+   ],
+   "grand basset griffon vendeen": [
+    "large vendeen griffon basset",
+    "gbgv"
+   ],
+   "irish red and white setter": [
+    "rossmore setter",
+    "setter"
+   ],
+   "podenco andaluz": [
+    "andalusian hound",
+    "andalusian warren hound",
+    "andalusian podenco"
+   ],
+   "tang dog": [
+    "tong gau",
+    "village dog",
+    "tang gou",
+    "chinese dog"
+   ],
+   "andalusian terrier": [
+    "ratonero bodeguero andaluz cooper",
+    "andalusian mouse hunting terrier"
+   ],
+   "kurdish mastiff": [
+    "pshdar dog",
+    "mesopotamian mastiff",
+    "kurdish dog",
+    "kurd mastiff",
+    "assyrian shepherd"
+   ],
+   "south russian ovcharka": [
+    "ukrainian vivcharka"
+   ],
+   "bergamasco shepherd dog": [
+    "bergamasco shepherd"
+   ],
+   "jamthund": [
+    "swedish elkhound"
+   ],
+   "alpine dachsbracke": [
+    "alpenlandische dachsbracke"
+   ],
+   "georgian shepherd": [
+    "nagazi dog",
+    "georgian mountain dog"
+   ],
+   "romanian mioritic shepherd dog": [
+    "mioritic"
+   ],
+   "basque shepherd dog": [
+    "euskal artzain txakurra",
+    "euskal ardi txakur"
+   ],
+   "broholmer": [
+    "danish mastiff"
+   ],
+   "croatian sheepdog": [
+    "hrvatski ovcar"
+   ],
+   "tatra shepherd dog": [
+    "polish tatra sheepdog"
+   ],
+   "smithfield": [
+    "smithfield dog"
+   ],
+   "belgian mastiff": [
+    "belgian drafting dog"
+   ],
+   "estrela mountain dog": [
+    "portuguese mountain dog"
+   ],
+   "catalan sheepdog": [
+    "pastor catala"
+   ],
+   "lapponian herder": [
+    "lapland reindeer dog",
+    "lapinporokoira"
+   ],
+   "cretan hound": [
+    "kritikos lagonikos",
+    "kritikos ichnilatis",
+    "cretan tracker",
+    "cretan harehound"
+   ],
+   "phu quoc ridgeback": [
+    "phu quoc ridgeback dog"
+   ],
+   "greek harehound": [
+    "hellenic hound"
+   ],
+   "markiesje": [
+    "dutch tulip dog"
+   ],
+   "dogue brasileiro": [
+    "brazilian dogo",
+    "brazilian dogge"
+   ],
+   "gonczy polski": [
+    "polish hunting dog",
+    "polish scenthound"
+   ],
+   "cao de gado transmontano": [
+    "transmontano mastiff",
+    "transmontano cattle dog"
+   ],
+   "staghound": [
+    "english staghound"
+   ],
+   "argentine pila": [
+    "argentine pila dog"
+   ],
+   "kazakh tazy": [
+    "middleasian greyhound",
+    "central asian tazi",
+    "tazi"
+   ],
+   "cimarron uruguayo": [
+    "uruguayan cimarron"
+   ],
+   "japanese terrier": [
+    "oyuki terrier",
+    "nippon terrier",
+    "mikado terrier",
+    "kobe terrier"
+   ],
+   "hanover hound": [
+    "hanoverian scenthound",
+    "hanoverian hound"
+   ],
+   "saint miguel cattle dog": [
+    "azores cattle dog",
+    "sao miguel cattle dog",
+    "sao miguel catch dog",
+    "cao fila de sao miguel",
+    "azores cow dog"
+   ],
+   "sapsali": [
+    "sabsal gae"
+   ],
+   "paisley terrier": [
+    "clydesdale terrier"
+   ],
+   "rampur greyhound": [
+    "rampur hound"
+   ],
+   "german hound": [
+    "deutsche bracke"
+   ],
+   "grand bleu de gascogne": [
+    "great gascony blue",
+    "great gascony hound"
+   ],
+   "chortai": [
+    "chortaj"
+   ],
+   "pastore della lessinia e del lagorai": [
+    "lessinia and lagorai shepherd"
+   ],
+   "bulgae": [
+    "korean flame dog",
+    "korean fire dog"
+   ],
+   "scotch collie": [
+    "scottish collie"
+   ],
+   "barak hound": [
+    "bosnian rough haired hound",
+    "bosnian rough coated hound",
+    "bosnian coarse haired hound",
+    "bosnian broken haired hound"
+   ],
+   "drentse patrijshond": [
+    "spaniel perdigueiro de drente",
+    "perdiguero de drenthe",
+    "hollanninpeltopyykoira",
+    "dutch partridge dog",
+    "drentsche patrijshond"
+   ],
+   "campeiro bulldog": [
+    "pampas bulldog",
+    "buldogue campeiro"
+   ],
+   "bac ha dog": [
+    "vietspitz",
+    "cho bac ha"
+   ],
+   "zerdava": [
+    "zerdeva",
+    "kapi kopegi"
+   ],
+   "thai bangkaew dog": [
+    "bangkaew dog"
+   ],
+   "bruno jura hound": [
+    "bruno saint hubert francais"
+   ],
+   "wetterhoun": [
+    "otterhoun",
+    "frisian water dog",
+    "dutch water dog",
+    "dutch spaniel"
+   ],
+   "norrbottenspets": [
+    "spitz de norboten",
+    "pohjanpystykorva",
+    "nordic spitz",
+    "norbottenspitz"
+   ],
+   "drever": [
+    "swedish dachsbracke",
+    "swedish beagle"
+   ],
+   "limer": [
+    "lyam",
+    "lime hound",
+    "lymer",
+    "limier"
+   ],
+   "donggyeongi": [
+    "dong gyeong",
+    "daeng gyeong"
+   ],
+   "anatolian shepherd": [
+    "anatolian shepherd dog"
+   ],
+   "ryukyu dog": [
+    "ryukyu inu",
+    "okinawa native dog"
+   ],
+   "macedonian shepherd dog": [
+    "macedonian karaman",
+    "makedonsko ovcharko kuche",
+    "karaman"
+   ],
+   "northern inuit dog": [
+    "northern inuit"
+   ],
+   "karelo finnish laika": [
+    "suomenpystykorva",
+    "laika karelo finskaya",
+    "karjalais suomalainen laika",
+    "karero finnish laika",
+    "karelo finskaya laika"
+   ],
+   "kintamani": [
+    "bali berghund"
+   ],
+   "serrano bulldog": [
+    "buldogue serrano"
+   ],
+   "griffon fauve de bretagne": [
+    "fawn brittany griffon"
+   ],
+   "pachon navarro": [
+    "perdiguero navarro",
+    "perdiguero comun",
+    "pachon espanol",
+    "pachon de vitoria",
+    "pachon",
+    "nafarroako eper txakur"
+   ],
+   "tarsus catalburun": [
+    "turkish fork nose",
+    "tarsus fork nose",
+    "turkish split nosed pointer",
+    "turkish pointer",
+    "tarsus pointer",
+    "catalburun pointer"
+   ],
+   "ariege pointer": [
+    "braque de l ariege"
+   ],
+   "corsican dog": [
+    "cursinu"
+   ],
+   "colombian fino hound": [
+    "perro fino colombiano"
+   ],
+   "slovak rough haired pointer": [
+    "slovakian rough haired pointer",
+    "slovakian wirehaired pointer"
+   ],
+   "burgos pointer": [
+    "burgos retriever",
+    "perdiguero de burgos"
+   ],
+   "segugio italiano a pelo raso": [
+    "italian short haired segugio"
+   ],
+   "sardinian shepherd dog": [
+    "pastore fonnese"
+   ],
+   "hamiltonstovare": [
+    "swedish foxhound",
+    "hamilton hound"
+   ],
+   "braque dupuy": [
+    "braque du puy"
+   ],
+   "gaucho sheepdog": [
+    "ovelheiro gaucho",
+    "brazilian gaucho sheepdog",
+    "brazilian collie"
+   ],
+   "dunker": [
+    "norwegian hound"
+   ],
+   "barbado da terceira": [
+    "terceira cattle dog"
+   ],
+   "pastor garafiano": [
+    "perro de pastor garafiano"
+   ],
+   "segugio italiano a pelo forte": [
+    "italian rough haired segugio"
+   ],
+   "can de palleiro": [
+    "palleiro shepherd dog",
+    "palleiro",
+    "galician palleiro dog",
+    "galician cattledog"
+   ],
+   "hallefors elkhound": [
+    "halleforshund"
+   ],
+   "castro laboreiro dog": [
+    "portuguese cattle dog",
+    "portuguese watch dog",
+    "cao de castro laboreiro"
+   ],
+   "cane paratore": [
+    "cane toccatore"
+   ],
+   "ca rater mallorqui": [
+    "mallorcan ratter",
+    "majorca ratter"
+   ],
+   "chilean terrier": [
+    "chilean fox terrier"
+   ],
+   "gascon saintongeois": [
+    "virelade hound"
+   ],
+   "king s white hound": [
+    "chien blanc du roi"
+   ],
+   "griffon bleu de gascogne": [
+    "blue gascony griffon"
+   ],
+   "podenco valenciano": [
+    "xarnego valenciano"
+   ],
+   "old danish pointer": [
+    "gammel dansk h nsehund"
+   ],
+   "bohemian spotted dog": [
+    "strakac",
+    "horakuv laboratorni pes",
+    "czech spotted dog",
+    "cesky strakaty pes"
+   ],
+   "tonya finosu": [
+    "fino of tonya",
+    "kobi"
+   ],
+   "molossus of epirus": [
+    "epirus molosser"
+   ],
+   "ca de bestiar": [
+    "majorca shepherd dog",
+    "ca de bestiar perro de pastor mallorquin"
+   ],
+   "schweizerischer niederlaufhund": [
+    "small swiss hound"
+   ],
+   "dikkulak": [
+    "turkish dikkulak",
+    "civikulak"
+   ],
+   "lobito herreno": [
+    "hierran wolfdog"
+   ],
+   "villano de las encartaciones": [
+    "villano de carranza"
+   ],
+   "german roughhaired pointer": [
+    "stichelhaar"
+   ],
+   "lapponian shepherd": [
+    "cockhill s finnish lapphound"
+   ],
+   "stephens stock": [
+    "stephens cur"
+   ],
+   "west country harrier": [
+    "somerset harrier"
+   ],
+   "portuguese sheepdog": [
+    "cao da serra de aires"
+   ],
+   "qurdbasar": [
+    "azerbaijan wolfhound"
+   ],
+   "kawakami inu": [
+    "kawakami ken"
+   ],
+   "can de chira": [
+    "pastor altoaragones"
+   ],
+   "smaland hound": [
+    "smalandsstovare"
+   ],
+   "ratonero valenciano": [
+    "gos rater valencia"
+   ],
+   "ca de conills": [
+    "can de conejos de menorca",
+    "ca de conills de menorca"
+   ],
+   "grand anglo francais tricolore": [
+    "great anglo french tricolour hound"
+   ],
+   "grand anglo francais blanc et noir": [
+    "great anglo french white and black hound"
+   ],
+   "villanuco de las encartaciones": [
+    "ratonero basco",
+    "enkarterriko billanuko",
+    "basque ratter"
+   ],
+   "chien francais blanc et orange": [
+    "francais blanc et orange"
+   ],
+   "armant": [
+    "armant dog"
+   ],
+   "hygen hound": [
+    "hygenhund"
+   ],
+   "chien francais tricolore": [
+    "french tricolour hound"
+   ],
+   "saint usuge spaniel": [
+    "st usuge spaniel"
+   ],
+   "original fila brasileiro": [
+    "old fila dog",
+    "old fila brasileiro",
+    "old brazilian mastiff",
+    "old brazilian fila",
+    "ofb"
+   ],
+   "mantiqueira shepherd": [
+    "pastor da mantiqueira"
+   ],
+   "czech mountain dog": [
+    "cesky horsky pes",
+    "tschechischer berghund",
+    "bohemian mountain dog"
+   ],
+   "rize koyun": [
+    "rize koyan"
+   ],
+   "king shepherd": [
+    "king shepherd dog"
+   ],
+   "groenendael dog": [
+    "groenendael",
+    "belgian shepherd dog groenendael"
+   ],
+   "poitevin": [
+    "poitevin hound"
+   ],
+   "dogo sardesco": [
+    "sardinian mastiff",
+    "sardinian dogo",
+    "dogo sardo"
+   ],
+   "american akita": [
+    "great japanese dog"
+   ],
+   "ratonero murciano": [
+    "murcian ratter"
+   ],
+   "cao do barrocal algarvio": [
+    "barrocal algarvio",
+    "algarvian barrocal dog"
+   ],
+   "boca preta sertanejo": [
+    "sertanejo dog",
+    "brazilian cowboy dog",
+    "brazilian black mouth dog"
+   ],
+   "tervuren dog": [
+    "tervuren"
+   ],
+   "laekenois dog": [
+    "laekenois",
+    "belgian shepherd laekenois"
+   ],
+   "tatra hound": [
+    "tatransky duric"
+   ],
+   "podengo galego": [
+    "podenco gallego",
+    "galicianpodenco",
+    "galician warren hound"
+   ],
+   "shiloh shepherd dog": [
+    "shiloh shepherd"
+   ],
+   "celtic hounds": [
+    "cu"
+   ],
+   "spanish dogo": [
+    "dogo espanol",
+    "spanish bulldog"
+   ],
+   "illyrian dog": [
+    "illyrian shepherd"
+   ],
+   "german spitz klein": [
+    "kleinspitz",
+    "small spitz",
+    "miniature spitz"
+   ],
+   "rare dog breed": [
+    "rare breed"
+   ],
+   "irish bull terrier": [
+    "irish staffordshire bull terrier"
+   ],
+   "berner niederlaufhund": [
+    "berner laufhund"
+   ],
+   "adirondack pointing dog": [
+    "canadian pointer"
+   ],
+   "alicant dog": [
+    "andalusian dog"
+   ],
+   "american wolfdog": [
+    "american tundra shepherd"
+   ],
+   "anatolian greyhound": [
+    "anadolu sultan taz s"
+   ],
+   "australasian bosdog": [
+    "australian bulldog"
+   ],
+   "australian barb": [
+    "black kelpie"
+   ],
+   "australian stock dog": [
+    "working kelpie"
+   ],
+   "basati alaunt": [
+    "presa navarro"
+   ],
+   "black slovakian shepherd": [
+    "cierny sery"
+   ],
+   "bone mouth": [
+    "traditional shar pei",
+    "guzui",
+    "chinese shar pei",
+    "chinese fighting dog"
+   ],
+   "boz shepherd": [
+    "guregh",
+    "boz shepherd dog"
+   ],
+   "braque charles x": [
+    "charlesinseisoja",
+    "charles pointer"
+   ],
+   "brazilian bull mastiff": [
+    "redcapo bandog",
+    "brazilian bullmastiff",
+    "brazilian bandog"
+   ],
+   "bulgarian shepherd dog": [
+    "balgarsko ovcharsko kuche"
+   ],
+   "bullbras": [
+    "new age bulldogge",
+    "brazilian bulldogge"
+   ],
+   "chamuco": [
+    "mexican pitbull"
+   ],
+   "chilean dogo": [
+    "dogo chileno"
+   ],
+   "chinese happa dog": [
+    "happa dog",
+    "happa"
+   ],
+   "cyprus poodle": [
+    "cyprus poodle cyprus poodle terrier"
+   ],
+   "french charnaigre dog": [
+    "charnique",
+    "charnegre",
+    "charnaigre"
+   ],
+   "french pointing dog pyrenean type": [
+    "braque francais type pyrenees"
+   ],
+   "french pointing dog gascogne type": [
+    "braco frances tipo gascuna"
+   ],
+   "frenchton": [
+    "frenchy",
+    "frenchbo",
+    "faux french bulldog",
+    "boston frenchie"
+   ],
+   "german silky pinscher": [
+    "silky pinscher"
+   ],
+   "gos d atura aranes": [
+    "aranese sheepdog"
+   ],
+   "gotland hound": [
+    "gotlandsstovare"
+   ],
+   "guatemalan dogo": [
+    "guatemalan mastiff",
+    "guatemalan bull terrier"
+   ],
+   "karadeniz shepherd dog": [
+    "karadeniz shepherd",
+    "karadeniz dog",
+    "black sea shepherd"
+   ],
+   "kars dog": [
+    "kars shepherd dog",
+    "kars shepherd",
+    "kars sheepdog"
+   ],
+   "levriero meridionale": [
+    "levriero italiano meridionale",
+    "levriero italiano centromeridionale"
+   ],
+   "lucernese hound": [
+    "lucern hound"
+   ],
+   "mekverne": [
+    "marten hunter"
+   ],
+   "mucuchies": [
+    "venezuelan sheepdog",
+    "perro paramero",
+    "perro gocho",
+    "perro de los paramos",
+    "nevado"
+   ],
+   "murray river curly coated retriever": [
+    "murray river retriever"
+   ],
+   "patagonian bearded greyhound": [
+    "patagonian greyhound"
+   ],
+   "philippines islands dog": [
+    "philippines native dog",
+    "philippines edible dog"
+   ],
+   "pit monster": [
+    "brazilian pit monster",
+    "brazilian monster pit",
+    "brazilian monster dog"
+   ],
+   "plains indian dog": [
+    "american indian dog"
+   ],
+   "polish hunting spaniel": [
+    "polski spaniel mysliwski"
+   ],
+   "pulin": [
+    "vojvodina shepherd dog",
+    "vojvodina shepherd",
+    "serbian shepherd dog",
+    "serbian shepherd"
+   ],
+   "pyrenean sheepdog long haired": [
+    "chien de berger des pyrenees a poil long"
+   ],
+   "pyrenean sheepdog smooth faced": [
+    "chien de berger des pyrenees a face rase"
+   ],
+   "ramanathapuram mandai dog": [
+    "manthai dog"
+   ],
+   "russian setter": [
+    "russian pointer",
+    "russian braque"
+   ],
+   "sanshu": [
+    "sanshu inu"
+   ],
+   "satsuma dog": [
+    "satsuma inu",
+    "satsuma"
+   ],
+   "schafpudel": [
+    "german sheeppoodle"
+   ],
+   "serbian yellow hound": [
+    "yellow balkanite"
+   ],
+   "seskar seal dog": [
+    "seskar dog"
+   ],
+   "sila shepherd": [
+    "sila sheepdog"
+   ],
+   "st hubert": [
+    "st hubert s hound",
+    "st hubert s bloodhound",
+    "st hubert hound"
+   ],
+   "tibetan hound": [
+    "tibetan hunting dog"
+   ],
+   "turkish greyhound": [
+    "turkish dog",
+    "chien turc"
+   ],
+   "turkmen alabai": [
+    "alabai",
+    "alabay"
+   ],
+   "veadeiro pampeano": [
+    "pampas deerhound",
+    "pampeano deer hound",
+    "gaucho deer hound"
+   ],
+   "water drawer": [
+    "aquarius"
+   ],
+   "wurttemberg pointer": [
+    "wurttemberginseisoja",
+    "wurttemberger vorstehhund",
+    "wurttemberger"
+   ],
+   "yakushima inu": [
+    "yaku inu"
+   ],
+   "zagar": [
+    "turkish chaser dog of zagar"
+   ],
+   "zande dog": [
+    "nyam nyam",
+    "haute agooue terrier"
+   ],
+   "miniature dachshund": [
+    "mini dachshund"
+   ],
+   "tumbler": [
+    "canis saltator"
+   ],
+   "westiepoo": [
+    "westipoo"
+   ]
+  },
+  "wrong": "Persian"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name an NBA team.",
+  "pool": {
+   "rookie": [
+    "Los Angeles Lakers",
+    "Philadelphia 76ers",
+    "Golden State Warriors",
+    "New York Knicks",
+    "Boston Celtics",
+    "Chicago Bulls"
+   ],
+   "specialist": [
+    "Miami Heat",
+    "San Antonio Spurs",
+    "Charlotte Hornets",
+    "Dallas Mavericks",
+    "Washington Wizards",
+    "Brooklyn Nets",
+    "Milwaukee Bucks",
+    "Portland Trail Blazers",
+    "Los Angeles Clippers"
+   ],
+   "elite": [
+    "Sacramento Kings",
+    "Oklahoma City Thunder",
+    "Minnesota Timberwolves",
+    "Toronto Raptors",
+    "Detroit Pistons",
+    "Cleveland Cavaliers",
+    "Memphis Grizzlies",
+    "Houston Rockets",
+    "Utah Jazz",
+    "New Orleans Pelicans",
+    "Atlanta Hawks"
+   ],
+   "kingpin": [
+    "Denver Nuggets",
+    "Orlando Magic",
+    "Indiana Pacers",
+    "Phoenix Suns",
+    "Vancouver Grizzlies",
+    "Baltimore Bullets",
+    "St. Louis Hawks",
+    "Anderson Packers",
+    "Indianapolis Olympians",
+    "Sheboygan Red Skins",
+    "Waterloo Hawks"
+   ]
+  },
+  "aliases": {
+   "los angeles lakers": [
+    "lake show",
+    "minneapolis lakers",
+    "la lakers",
+    "l a lakers",
+    "purple and gold",
+    "lakers"
+   ],
+   "philadelphia 76ers": [
+    "sixers",
+    "76ers",
+    "syracuse nationals",
+    "philly 76ers"
+   ],
+   "golden state warriors": [
+    "san francisco warriors",
+    "philadelphia warriors",
+    "dub nation",
+    "gsw",
+    "warriors"
+   ],
+   "new york knicks": [
+    "knicks",
+    "minutemen",
+    "nyk",
+    "new york knickerbockers"
+   ],
+   "boston celtics": [
+    "green and white",
+    "celtics",
+    "c s",
+    "celts"
+   ],
+   "chicago bulls": [
+    "bulls"
+   ],
+   "miami heat": [
+    "heat"
+   ],
+   "san antonio spurs": [
+    "texas chaparrals",
+    "dallas chaparrals"
+   ],
+   "charlotte hornets": [
+    "charlotte bobcats"
+   ],
+   "dallas mavericks": [
+    "mavs"
+   ],
+   "washington wizards": [
+    "washington bullets",
+    "chicago zephyrs",
+    "chicago packers",
+    "capital bullets",
+    "wiz"
+   ],
+   "brooklyn nets": [
+    "new york nets",
+    "new jersey nets"
+   ],
+   "portland trail blazers": [
+    "portland blazers"
+   ],
+   "los angeles clippers": [
+    "buffalo braves",
+    "la chokers",
+    "l a clippers",
+    "san diego clippers"
+   ],
+   "sacramento kings": [
+    "rochester royals",
+    "kansas city omaha kings",
+    "kansas city kings",
+    "cincinnati royals"
+   ],
+   "oklahoma city thunder": [
+    "okc thunder"
+   ],
+   "minnesota timberwolves": [
+    "twolves",
+    "t wolves",
+    "wolves"
+   ],
+   "toronto raptors": [
+    "raptors"
+   ],
+   "detroit pistons": [
+    "fort wayne zollner pistons",
+    "fort wayne pistons"
+   ],
+   "cleveland cavaliers": [
+    "cleveland cavs",
+    "cavs",
+    "cavaliers"
+   ],
+   "memphis grizzlies": [
+    "grizz"
+   ],
+   "houston rockets": [
+    "san diego rockets"
+   ],
+   "utah jazz": [
+    "new orleans jazz"
+   ],
+   "atlanta hawks": [
+    "tri cities blackhawks",
+    "milwaukee hawks"
+   ],
+   "denver nuggets": [
+    "nugs"
+   ],
+   "indiana pacers": [
+    "pacers"
+   ],
+   "phoenix suns": [
+    "phx suns"
+   ],
+   "baltimore bullets": [
+    "baltimore bullets 1944 1954"
+   ],
+   "sheboygan red skins": [
+    "sheboygan redskins"
+   ]
+  },
+  "wrong": "New York Yankees"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Robert Downey Jr.",
+  "pool": {
+   "rookie": [
+    "Avengers: Doomsday",
+    "Avengers: Endgame",
+    "Avengers Endgame: Encore",
+    "Oppenheimer",
+    "The Avengers",
+    "Avengers: Infinity War",
+    "Spider-Man in film",
+    "Avengers: Age of Ultron",
+    "Iron Man",
+    "Spider-Man: Homecoming",
+    "Zodiac",
+    "Spider-Man: Far From Home",
+    "Captain America: Civil War"
+   ],
+   "specialist": [
+    "Tropic Thunder",
+    "The Incredible Hulk",
+    "The Judge",
+    "Iron Man 2",
+    "Iron Man 3",
+    "Natural Born Killers",
+    "Ally McBeal",
+    "Sherlock Holmes",
+    "Gothika",
+    "Chef",
+    "Weird Science",
+    "Less than Zero",
+    "Sherlock Holmes: A Game of Shadows",
+    "Kiss Kiss Bang Bang",
+    "Chances Are",
+    "U.S. Marshals",
+    "Home for the Holidays",
+    "Chaplin",
+    "Due Date",
+    "Dolittle",
+    "A Scanner Darkly"
+   ],
+   "elite": [
+    "Good Night, and Good Luck",
+    "Only You",
+    "Short Cuts",
+    "Wonder Boys",
+    "Back to School",
+    "Heart and Souls",
+    "Bowfinger",
+    "Richard III",
+    "The Sympathizer",
+    "A Guide to Recognizing Your Saints",
+    "The Shaggy Dog",
+    "Charlie Bartlett",
+    "Air America",
+    "Tuff Turf",
+    "The Soloist",
+    "Soapdish",
+    "Love & Distrust",
+    "One Night Stand",
+    "The Gingerbread Man",
+    "Johnny Be Good",
+    "Black and White",
+    "Restoration",
+    "The Pick-up Artist",
+    "Lucky You",
+    "The Singing Detective",
+    "In Dreams"
+   ],
+   "kingpin": [
+    "Two Girls and a Guy",
+    "Firstborn",
+    "Pound",
+    "Baby It's You",
+    "Up the Academy",
+    "1969",
+    "Fur",
+    "Eros",
+    "Game 6",
+    "True Believer",
+    "Hail Caesar",
+    "Greaser's Palace",
+    "The Last Party",
+    "That's Adequate",
+    "Too Much Sun",
+    "Hugo Pool",
+    "Rented Lips",
+    "Friends & Lovers",
+    "Danger Zone",
+    "Dear America: Letters Home from Vietnam",
+    "Mr. Willowby's Christmas Tree",
+    "Charlie: The Life and Art of Charles Chaplin",
+    "The Party's Over",
+    "Sherlock Holmes 3",
+    "ll Be Better Tomorrow"
+   ]
+  },
+  "aliases": {
+   "avengers endgame": [
+    "avengers 4",
+    "endgame"
+   ],
+   "spider man in film": [
+    "film adaptations of spider man"
+   ],
+   "dolittle": [
+    "voyage of dr dolittle",
+    "voyage of doctor dolittle",
+    "dr dolittle",
+    "doctor dolittle"
+   ],
+   "a guide to recognizing your saints": [
+    "guide to recognizing your saints"
+   ],
+   "fur": [
+    "fur an imaginary portrait of diane arbus"
+   ],
+   "party s over": [
+    "last party 2000"
+   ],
+   "ll be better tomorrow": [
+    "it ll be better tomorrow"
+   ]
+  },
+  "wrong": ""
+ }
+]
