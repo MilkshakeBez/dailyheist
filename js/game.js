@@ -34,9 +34,9 @@
   function buzz(p) { if (settings.buzz) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} } }
   // GoatCounter: counts a named moment (no personal data, nothing the player types).
   // The script loads in the background, so if it isn't ready yet we try again for a few seconds.
-  // once = count it only once per device (used for Heist Pass taps).
+  // once = count it only once per device (used for Heist Pass taps). Pass a version like 'v2' to start afresh.
   function countEvent(name, title, once) {
-    var key = 'dh-counted-' + name, tries = 0;
+    var key = 'dh-counted-' + name + (typeof once === 'string' ? '-' + once : ''), tries = 0;
     if (once && load(key)) return;
     (function send() {
       if (window.goatcounter && window.goatcounter.count) {

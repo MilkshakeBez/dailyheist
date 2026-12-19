@@ -129,7 +129,7 @@
   }
 
   // ---------- Heist Pass ----------
-  // Each device's first tap is the demand signal. It's counted once, by GoatCounter when that's added.
+  // Each device's first tap is the demand signal, counted once per device in GoatCounter as 'heist-pass-tap'.
   $('passBtn').addEventListener('click', function () {
     opener = document.activeElement;
     $('pass').hidden = false;
@@ -138,5 +138,7 @@
   });
   $('passClose').addEventListener('click', closeAll);
 
-  function countOnce(name) { app.countEvent(name, 'Tapped Heist Pass (once per device)', true); }
+  // The '-v2' in the device's 'already counted' note starts the count afresh (19/12/2026): devices that tapped
+  // while testing, before GoatCounter was showing events, get counted on their next tap.
+  function countOnce(name) { app.countEvent(name, 'Tapped Heist Pass (once per device)', 'v2'); }
 })();
