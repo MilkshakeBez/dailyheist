@@ -3098,7 +3098,12 @@
     "Roberto Merhi",
     "Pedro Rodríguez",
     "Derek Warwick",
-    "Jacques Laffite"
+    "Jacques Laffite",
+    "Lewis Hamilton",
+    "Max Verstappen",
+    "Charles Leclerc",
+    "Niki Lauda",
+    "James Hunt"
    ],
    "specialist": [
     "Justin Wilson",
@@ -3355,7 +3360,12 @@
     "Norberto Fontana",
     "George Eaton",
     "Esteban Tuero",
-    "Pat O'Connor"
+    "Pat O'Connor",
+    "Ralf Schumacher",
+    "Kevin Magnussen",
+    "Robert Kubica",
+    "Martin Brundle",
+    "Giancarlo Fisichella"
    ],
    "elite": [
     "Oliver Turvey",
@@ -3663,7 +3673,10 @@
     "Tommy Hinnershitz",
     "Helm Glöckler",
     "Marcel Balsa",
-    "Tony Shelly"
+    "Tony Shelly",
+    "Nyck de Vries",
+    "Marcus Ericsson",
+    "Jochen Mass"
    ],
    "kingpin": [
     "Vittorio Marzotto",
@@ -5462,6 +5475,12 @@
    ],
    "trevor blokdyk": [
     "john trevor blokdyk"
+   ],
+   "lewis hamilton": [
+    "sir lewis hamilton"
+   ],
+   "charles leclerc": [
+    "leclerc"
    ]
   },
   "wrong": "Valentino Rossi"
