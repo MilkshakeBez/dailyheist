@@ -160,10 +160,7 @@
     setInput('');
     // the ring drains with a 25s animation; if we're resuming, start it part-way through
     $('timerArc').style.animationDelay = -((Date.now() - qStart) / 1000) + 's';
-    // If "Next vault" opened the keyboard, move it across to the answer box. On a computer, just focus the box.
-    // (A phone's first vault waits for the player to tap the box, so the keyboard doesn't cover the door.)
-    if (window.DHKeyboard && DHKeyboard.primed()) DHKeyboard.handOver();
-    else if (!matchMedia('(pointer: coarse)').matches) $('answer').focus();
+    if (!matchMedia('(pointer: coarse)').matches) $('answer').focus();
     if (tick) clearInterval(tick);
     tick = setInterval(checkClock, 250);
     checkClock();
@@ -204,7 +201,6 @@
     buzz(tier === 'kingpin' ? [40, 40, 120] : 60);
     var q = day[state.v];
     setInput(ans);
-    closeKeyboard();   // the keyboard goes down so the rarity bar's climb and the reveal have the whole screen
     var secs = Math.max(0.1, (Date.now() - state.qStart) / 1000);
     set({ phase: 'climb', tier: tier, ans: ans, typedAs: typedAs || '', suggest: null, miss: '', missKind: '', climb: 0,
       results: state.results.concat([{ tier: tier, ans: ans, pay: DH.payout(q, tier), secs: Math.round(secs * 10) / 10 }]) });
@@ -230,7 +226,6 @@
     countEvent('vault-' + (state.v + 1) + '-locked', instant ? 'Vault ' + (state.v + 1) + ' locked: left the app' : 'Vault ' + (state.v + 1) + ' locked: time ran out');
     if (instant) countEvent('left-mid-vault', 'Left the app during a question');
     if (!instant) buzz([90, 50, 90]); // no buzz when the page has just opened: phones block it before a tap
-    closeKeyboard();
     var res = state.results.concat([{ tier: null, ans: 'Clock expired', pay: 0 }]);
     if (instant) { set({ phase: 'fail', door: 'closed', wheel: 'locked', tier: null, results: res }); saveToday(); return; }
     set({ phase: 'fail', door: 'open', tier: null, miss: '', suggest: null, results: res });
@@ -245,8 +240,6 @@
   function next() {
     if (state.phase !== 'reveal' && state.phase !== 'fail') return;
     if (state.v >= day.length - 1) { report(); return; }
-    // Open the keyboard now, during the tap, so it's ready when the next question appears (phones only)
-    if (window.DHKeyboard) DHKeyboard.prime();
     var slideAt = 0;
     if (state.phase === 'reveal') {
       var ev = useVid(); vidAt(2.17);
@@ -322,31 +315,16 @@
   // ---------- The answer box ----------
   var input = $('answer');
   function setInput(v) { input.value = v; }
-  function closeKeyboard() { if (document.activeElement === input) input.blur(); }
   input.addEventListener('input', function () {
     if (state.suggest || state.missKind === 'info') set({ miss: '', missKind: '', suggest: null });
     else if (state.missKind === 'miss') set({ missKind: 'soft' });
   });
-  function submitAnswer() {
+  $('answerForm').addEventListener('submit', function (e) {
+    e.preventDefault();
     var g = state.suggest;
     if (g && DH.norm(input.value) === DH.norm(g.ans)) { countEvent('spelling-fix-used', 'Accepted a spelling suggestion'); answer(g.tier, g.typed, g.ans); return; }
     if (g) set({ suggest: null });
     tryAnswer(input.value);
-  }
-  $('answerForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var typing = document.activeElement === input;
-    submitAnswer();
-    // Still guessing: keep the keyboard up for the next try. (This runs during the tap, so phones allow it.)
-    if (typing && state.phase === 'question' && document.activeElement !== input) input.focus();
-  });
-  // Tapping Lock in on a phone would normally take focus off the answer box and close the keyboard, so every
-  // wrong guess meant tapping the box again. Instead, while the keyboard is up, the tap submits straight away
-  // and the box keeps its focus.
-  $('lockBtn').addEventListener('touchend', function (e) {
-    if (document.activeElement !== input || $('lockBtn').disabled || state.phase !== 'question') return;
-    e.preventDefault();
-    submitAnswer();
   });
 
   $('startBtn').addEventListener('click', start);
@@ -503,11 +481,10 @@
     txt($('lockBtn'), ph === 'climb' ? 'Locked in' : 'Lock in');
     cls($('inputWrap'), 'dh-input' + (st.missKind === 'miss' ? ' dh-input--miss' + (st.missN % 2 ? ' is-b' : '') : '') + (st.suggest && ph === 'question' ? ' dh-input--fix' : ''));
     var tried = ph === 'question' ? (st.tried || []) : [], triedBox = $('tried'), triedKey = tried.join('\u0001');
-    show(triedBox, ph === 'question');   // keeps its row for the whole question, so a wrong guess never moves the box
+    show(triedBox, tried.length > 0);
     if (triedBox.__key !== triedKey) {
       triedBox.__key = triedKey; triedBox.textContent = '';
       tried.forEach(function (g) { var c = document.createElement('span'); c.className = 'dh-tried__g'; c.textContent = g; triedBox.appendChild(c); });
-      triedBox.scrollLeft = triedBox.scrollWidth;   // one row: the newest guess stays in view
     }
     show($('fix'), !!st.suggest && ph === 'question');
     if (st.suggest) { txt($('fixFrom'), '“' + st.suggest.typed + '”'); txt($('fixTo'), '“' + st.suggest.ans + '”'); }
