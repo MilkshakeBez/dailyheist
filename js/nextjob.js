@@ -48,12 +48,17 @@
     card.style.setProperty("--nj-sub", Math.max(12, Math.round(s * 0.57)) + "px");
   }
   // "Played today ✓": both games live on milkshakebez.github.io, so they can see each other's saved progress.
-  // Once today's Daily Lock Pin is finished on this phone, the card says so instead of "Play as a crew",
-  // so players aren't sent round in a loop between two finished games. The card still opens Daily Lock Pin.
+  // Once today's Pin Lock Rivals race is finished on this phone, the card says so instead of "Race a rival",
+  // so players aren't sent round in a loop between two finished games. The card still opens Pin Lock Rivals.
   function pinDoneToday() {
     try {
-      var key = "dailypin:" + DH.ukDate().split("/").reverse().join("-");   // Daily Lock Pin saves today as dailypin:YYYY-MM-DD
-      var s = JSON.parse(localStorage.getItem(key) || "null");
+      var day = DH.ukDate().split("/").reverse().join("-");
+      // Pin Lock Rivals saves today's race as dailypin:race:YYYY-MM-DD = { round, rounds: { 0: { status }, 1: … } }
+      var r = JSON.parse(localStorage.getItem("dailypin:race:" + day) || "null");
+      var cur = r && r.rounds && r.rounds[r.round];
+      if (cur && (cur.status === "won" || cur.status === "lost")) return true;
+      // the older crew version saved dailypin:YYYY-MM-DD = { status }
+      var s = JSON.parse(localStorage.getItem("dailypin:" + day) || "null");
       return !!(s && (s.status === "won" || s.status === "lost"));
     } catch (e) { return false; }
   }
@@ -62,8 +67,8 @@
     if (card.__done === done) return false;
     card.__done = done;
     card.classList.toggle("is-played", done);
-    sub.textContent = done ? "Played today ✓" : "Play as a crew";
-    card.setAttribute("aria-label", "Next job: Daily Lock Pin. " + (done ? "You’ve played today." : "Play as a crew.") + " Opens in a new tab.");
+    sub.textContent = done ? "Played today ✓" : "Race a rival";
+    card.setAttribute("aria-label", "Next job: Pin Lock Rivals. " + (done ? "You’ve played today." : "Race a rival.") + " Opens in a new tab.");
     return true;
   }
   function start() {
@@ -71,7 +76,7 @@
     if (!card) return;
     var again = function () { fit(card); };
     markPlayed(card);
-    // finishing Daily Lock Pin in another tab, or coming back to this one, updates the card
+    // finishing Pin Lock Rivals in another tab, or coming back to this one, updates the card
     var recheck = function () { if (markPlayed(card)) again(); };
     window.addEventListener("storage", recheck);
     document.addEventListener("visibilitychange", function () { if (!document.hidden) recheck(); });

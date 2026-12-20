@@ -53,7 +53,8 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 - Standing ("Top X%") and Friendly Mob stay hidden (`MOB_ON = false`) until there are enough players (see `docs/CHECKLIST.md`).
 
 
-## Daily Lock Pin (our other game)
-- The heist report ends with a "Next job: Daily Lock Pin" card (a split card: Daily Heist gold and black with NEXT / JOB on the left, Daily Lock Pin's own blueprint branding with its name and arrow on the right; the line under the name, "Play as a crew", avoids the word "crack"; text shrinks to fit any phone), and the menu has a "More games" link. Both open milkshakebez.github.io/dailypin/?from=dailyheist in a new tab. Events: `dailypin-report`, `dailypin-menu`.
-- Daily Lock Pin's crew report links back to Daily Heist (?from=dailypin).
-- Once today's Daily Lock Pin is finished on the same phone, the Next job card says **"Played today ✓"** instead of "Play as a crew" (both games are on milkshakebez.github.io, so each can read the other's saved progress). Daily Lock Pin's card does the same for Daily Heist. The card still opens the other game.
+## Pin Lock Rivals (our other game, formerly Daily Lock Pin)
+- Renamed from Daily Lock Pin to **Pin Lock Rivals** (20/12/2026), now a live 1 vs 1 race. The web address stays milkshakebez.github.io/dailypin/.
+- The heist report ends with a "Next job: Pin Lock Rivals" card (a split card: Daily Heist gold and black with NEXT / JOB on the left, Pin Lock Rivals' own blueprint branding with its name and arrow on the right; the line under the name, "Race a rival", avoids the word "crack"; text shrinks to fit any phone, and the name stacks as PIN LOCK / RIVALS where it doesn't fit on one line), and the menu has a "More games" link. Both open milkshakebez.github.io/dailypin/?from=dailyheist in a new tab. Events keep their names: `dailypin-report`, `dailypin-menu`.
+- Pin Lock Rivals' race report links back to Daily Heist (?from=dailypin).
+- Once today's Pin Lock Rivals race is finished on the same phone, the Next job card says **"Played today ✓"** instead of "Race a rival" (both games are on milkshakebez.github.io, so each can read the other's saved progress: `dailypin:race:YYYY-MM-DD`). Pin Lock Rivals' card does the same for Daily Heist. The card still opens the other game.
