@@ -1,0 +1,1702 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a capital city in Europe.",
+  "pool": {
+   "rookie": [
+    "London",
+    "Berlin",
+    "Monaco",
+    "Paris",
+    "Vatican City",
+    "Rome",
+    "Prague",
+    "Moscow"
+   ],
+   "specialist": [
+    "Vienna",
+    "Budapest",
+    "Amsterdam",
+    "Madrid",
+    "Dublin",
+    "Athens",
+    "Lisbon",
+    "Warsaw",
+    "Copenhagen",
+    "Stockholm",
+    "Belgrade",
+    "Bratislava"
+   ],
+   "elite": [
+    "Ljubljana",
+    "Tbilisi",
+    "Reykjavík",
+    "Kyiv",
+    "Helsinki",
+    "Sarajevo",
+    "Bucharest",
+    "Oslo",
+    "Tallinn",
+    "Sofia",
+    "Ankara",
+    "Astana",
+    "Vilnius",
+    "Riga",
+    "Minsk"
+   ],
+   "kingpin": [
+    "Zagreb",
+    "Tirana",
+    "Skopje",
+    "Bern",
+    "Nicosia",
+    "Valletta",
+    "Chișinău",
+    "City of Brussels",
+    "Pristina",
+    "Luxembourg City",
+    "Podgorica",
+    "Vaduz",
+    "Andorra la Vella",
+    "City of San Marino"
+   ]
+  },
+  "aliases": {
+   "london": [
+    "big smoke",
+    "lundenwic",
+    "lundenburh",
+    "lundenburgh",
+    "loniniensi",
+    "london uk",
+    "london u k",
+    "londinion",
+    "londiniensium",
+    "londini"
+   ],
+   "berlin": [
+    "de be",
+    "berlin germany"
+   ],
+   "monaco": [
+    "principaute de monaco",
+    "principatu de munegu",
+    "principato di monaco",
+    "principality of monaco",
+    "principality and diocese of monaco",
+    "munegu",
+    "fort hercule",
+    "mc"
+   ],
+   "paris": [
+    "city of love",
+    "city of light",
+    "lutetia"
+   ],
+   "vatican city": [
+    "vatican city state",
+    "status civitatis vaticanae",
+    "stato della citta del vaticano",
+    "state of vatican city",
+    "citta del vaticano",
+    "papal state",
+    "holy see",
+    "vatican"
+   ],
+   "rome": [
+    "city of marble",
+    "capital of the world",
+    "city of seven hills",
+    "rome italy",
+    "eternal city"
+   ],
+   "prague": [
+    "hlavni mesto praha",
+    "city of prague"
+   ],
+   "moscow": [
+    "mosky",
+    "moskvi",
+    "moskve",
+    "moskva russia",
+    "moskva rossiya",
+    "moskva federal city russia",
+    "moskovi",
+    "moscow ussr",
+    "moscow soviet union",
+    "moscow russian sfsr"
+   ],
+   "vienna": [
+    "vienna austria"
+   ],
+   "budapest": [
+    "pesta",
+    "pest",
+    "budon",
+    "budapeszt",
+    "budapesta",
+    "buda pesth",
+    "buda pest",
+    "alt ofen",
+    "ofen",
+    "budim"
+   ],
+   "amsterdam": [
+    "amsterdam north holland",
+    "amsterdam nl",
+    "a dam",
+    "amsterdam netherlands",
+    "mokum"
+   ],
+   "dublin": [
+    "dublin ireland",
+    "dublin city",
+    "city of dublin"
+   ],
+   "athens": [
+    "athens city",
+    "athenae"
+   ],
+   "copenhagen": [
+    "kbh",
+    "kobenhavn",
+    "hafn",
+    "copenhagen denmark",
+    "cph",
+    "kopenhagen"
+   ],
+   "stockholm": [
+    "sthlm"
+   ],
+   "belgrade": [
+    "city of belgrade",
+    "belgrade serbia"
+   ],
+   "ljubljana": [
+    "lublana",
+    "labacum",
+    "ljubljana slovenia"
+   ],
+   "tbilisi": [
+    "tblisi",
+    "tpilissi",
+    "tpilisi",
+    "tbilissi",
+    "tbilisi georgia",
+    "tiflis"
+   ],
+   "reykjavik": [
+    "reykjavikurborg"
+   ],
+   "kyiv": [
+    "ky v",
+    "kyjiw",
+    "kyiw",
+    "kiyev",
+    "kiowia",
+    "kiow",
+    "kiovia",
+    "kioff",
+    "kiof",
+    "kieff"
+   ],
+   "helsinki": [
+    "stadi",
+    "helsingin kaupunki",
+    "helsingia",
+    "hesa"
+   ],
+   "sarajevo": [
+    "city of sarajevo",
+    "bosna serai"
+   ],
+   "bucharest": [
+    "paris of the east",
+    "bucuresti",
+    "little paris",
+    "bucharest romania"
+   ],
+   "oslo": [
+    "noosl",
+    "oslo norway"
+   ],
+   "tallinn": [
+    "tallinn estonia",
+    "rewel",
+    "reuel",
+    "lyndanisse",
+    "lindanas",
+    "kolywan",
+    "revel"
+   ],
+   "sofia": [
+    "sredez",
+    "sredets",
+    "serdica",
+    "sofija"
+   ],
+   "astana": [
+    "nur sultan",
+    "tselinograd",
+    "akmola",
+    "aqmola",
+    "akmolinsk"
+   ],
+   "vilnius": [
+    "vilno",
+    "vilnia",
+    "vilne",
+    "vilna",
+    "vilnyus"
+   ],
+   "riga": [
+    "rigo",
+    "riia",
+    "rija",
+    "rige"
+   ],
+   "minsk": [
+    "minskas",
+    "miensk",
+    "mensk"
+   ],
+   "skopje": [
+    "escopia",
+    "uskub",
+    "skoplje",
+    "shkupi",
+    "shkup"
+   ],
+   "bern": [
+    "city of bern",
+    "berna",
+    "berne"
+   ],
+   "nicosia": [
+    "nicosie",
+    "leuteon",
+    "leukoi theoi",
+    "leucotheon",
+    "leucopolis",
+    "lefkosa",
+    "ledron",
+    "ledroi",
+    "ledrae",
+    "ledra"
+   ],
+   "valletta": [
+    "il belt valletta",
+    "citta umilissima",
+    "capital of malta",
+    "la valleta"
+   ],
+   "chisinau": [
+    "kyshyniv",
+    "kiszyniow",
+    "kisiniv",
+    "kisinev",
+    "kishinev",
+    "kishinef",
+    "kiscinev",
+    "kischiniov",
+    "khisinau",
+    "keshinov"
+   ],
+   "city of brussels": [
+    "brussels",
+    "brussels city",
+    "brussels municipality"
+   ],
+   "pristina": [
+    "prishtine",
+    "prishtina"
+   ],
+   "luxembourg city": [
+    "luxembourg",
+    "city of luxembourg",
+    "luxemburg"
+   ],
+   "podgorica": [
+    "capital of montenegro",
+    "burgurice"
+   ],
+   "vaduz": [
+    "vaduz liechtenstein"
+   ],
+   "city of san marino": [
+    "san marino"
+   ]
+  },
+  "wrong": "Manchester"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a British prime minister.",
+  "pool": {
+   "rookie": [
+    "Andy Burnham",
+    "Winston Churchill",
+    "Margaret Thatcher",
+    "Keir Starmer",
+    "Rishi Sunak",
+    "Liz Truss",
+    "Boris Johnson",
+    "Tony Blair",
+    "Arthur Wellesley, 1st Duke of Wellington"
+   ],
+   "specialist": [
+    "Anthony Eden",
+    "Harold Wilson",
+    "David Cameron",
+    "Neville Chamberlain",
+    "Theresa May",
+    "John Major",
+    "Harold Macmillan",
+    "Gordon Brown",
+    "Clement Attlee",
+    "Benjamin Disraeli",
+    "William Pitt the Younger",
+    "Edward Heath",
+    "David Lloyd George",
+    "James Callaghan",
+    "Alec Douglas-Home"
+   ],
+   "elite": [
+    "H. H. Asquith",
+    "William Ewart Gladstone",
+    "Robert Walpole",
+    "Stanley Baldwin",
+    "Robert Peel",
+    "William Lamb, 2nd Viscount Melbourne",
+    "Henry John Temple, 3rd Viscount Palmerston",
+    "Ramsay MacDonald",
+    "Arthur Balfour",
+    "Charles Grey, 2nd Earl Grey",
+    "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury",
+    "William Pitt, 1st Earl of Chatham",
+    "Bonar Law",
+    "Spencer Perceval",
+    "Robert Jenkinson, 2nd Earl of Liverpool",
+    "John Russell, 1st Earl Russell",
+    "Henry Campbell-Bannerman",
+    "Archibald Primrose, 5th Earl of Rosebery"
+   ],
+   "kingpin": [
+    "George Canning",
+    "Edward Smith-Stanley, 14th Earl of Derby",
+    "William Cavendish-Bentinck, 3rd Duke of Portland",
+    "Frederick North, Lord North",
+    "George Hamilton-Gordon, 4th Earl of Aberdeen",
+    "John Stuart, 3rd Earl of Bute",
+    "William Cavendish, 4th Duke of Devonshire",
+    "Thomas Pelham-Holles, 1st Duke of Newcastle",
+    "Charles Watson-Wentworth, 2nd Marquess of Rockingham",
+    "George Grenville",
+    "Spencer Compton, 1st Earl of Wilmington",
+    "Henry Pelham",
+    "Henry Addington",
+    "Augustus FitzRoy, 3rd Duke of Grafton",
+    "F. J. Robinson, 1st Viscount Goderich",
+    "William Petty, 2nd Earl of Shelburne",
+    "William Grenville, 1st Baron Grenville",
+    "Basil Feilding, 6th Earl of Denbigh"
+   ]
+  },
+  "aliases": {
+   "andy burnham": [
+    "burnham"
+   ],
+   "winston churchill": [
+    "churchill",
+    "right honourable sir winston churchill",
+    "honourable sir winston spencer churchill",
+    "sir leonard spencer",
+    "colonel warden",
+    "charles maurin",
+    "winston spencer churchill",
+    "mr green",
+    "david winter"
+   ],
+   "margaret thatcher": [
+    "thatcher"
+   ],
+   "keir starmer": [
+    "starmer"
+   ],
+   "rishi sunak": [
+    "sunak"
+   ],
+   "liz truss": [
+    "truss"
+   ],
+   "boris johnson": [
+    "johnson"
+   ],
+   "tony blair": [
+    "blair",
+    "sir tony blair",
+    "sir anthony charles lynton blair",
+    "rt hon tony blair",
+    "rt hon anthony charles lynton blair",
+    "anthony charles lynton blair",
+    "anthony blair"
+   ],
+   "arthur wellesley 1st duke of wellington": [
+    "wellington",
+    "nosey",
+    "his grace the duker of wellington",
+    "duke of wellington arthur wellesley",
+    "arthur duke of wellington wellesley",
+    "arthur wesley duke of wellington",
+    "arthur wellesley duke of wellington",
+    "arthur wellesley wellington 1st duke of",
+    "1st duke of wellington arthur wellesley",
+    "1st duke of wellington",
+    "great duke"
+   ],
+   "anthony eden": [
+    "eden",
+    "sir anthony eden",
+    "robert anthony eden 1st earl of avon",
+    "lord avon",
+    "earl of avon"
+   ],
+   "harold wilson": [
+    "wilson",
+    "james harold wilson"
+   ],
+   "david cameron": [
+    "cameron"
+   ],
+   "neville chamberlain": [
+    "chamberlain",
+    "rt hon arthur neville chamberlain",
+    "arthur neville chamberlain"
+   ],
+   "theresa may": [
+    "may",
+    "theresa brasier",
+    "theresa mary brasier",
+    "prime minister theresa may",
+    "prime minister theresa mary may",
+    "prime minister may",
+    "pm theresa may",
+    "pm theresa mary may",
+    "pm may",
+    "baroness may of maidenhead"
+   ],
+   "john major": [
+    "major",
+    "sir john major",
+    "rt hon sir john major",
+    "john roy major"
+   ],
+   "harold macmillan": [
+    "macmillan",
+    "supermac",
+    "maurice harold macmillan",
+    "lord stockton",
+    "earl of stockton",
+    "1st earl of stockton"
+   ],
+   "gordon brown": [
+    "brown"
+   ],
+   "clement attlee": [
+    "attlee",
+    "lord attlee",
+    "earl attlee",
+    "clement richard lord attlee",
+    "viscount prestwood"
+   ],
+   "benjamin disraeli": [
+    "disraeli",
+    "benjamin earl of beaconsfield disraeli",
+    "lord beaconsfield",
+    "benjamin disraeli earl of beaconsfield",
+    "dizzy"
+   ],
+   "william pitt the younger": [
+    "younger",
+    "pitt the younger"
+   ],
+   "edward heath": [
+    "heath",
+    "sir edward richard george heath",
+    "ted heath",
+    "teddy"
+   ],
+   "david lloyd george": [
+    "george",
+    "lord lloyd george",
+    "george david lloyd",
+    "earl lloyd george",
+    "george lloyd"
+   ],
+   "james callaghan": [
+    "callaghan",
+    "lord callaghan of cardiff",
+    "lord callaghan",
+    "leonard james baron callaghan",
+    "leonard james callaghan",
+    "james baron callaghan",
+    "james callaghan baron callaghan",
+    "jim callaghan"
+   ],
+   "alec douglas home": [
+    "douglas home",
+    "sir alec douglas home",
+    "lord home",
+    "home of the hirsel",
+    "alexander frederick douglas home",
+    "alexander dunglass",
+    "alexander douglas home lord dunglass",
+    "alexander douglas home 14th earl of home",
+    "alec home",
+    "alec dunglass",
+    "alec douglas home lord dunglass"
+   ],
+   "h h asquith": [
+    "asquith",
+    "herbert asquith"
+   ],
+   "william ewart gladstone": [
+    "william gladstone",
+    "w e gladstone",
+    "rt hon william ewart gladstone",
+    "gladstone w e william ewart",
+    "gladstone"
+   ],
+   "robert walpole": [
+    "walpole",
+    "sir robert walpole 1st earl of orford",
+    "sir robert walpole",
+    "robert walpole earl of orford",
+    "robert walpole 1st earl of orford",
+    "robert orford",
+    "bob lynn"
+   ],
+   "stanley baldwin": [
+    "baldwin",
+    "stanley baldwin 1st earl baldwin",
+    "sir stanley baldwin",
+    "lord baldwin"
+   ],
+   "robert peel": [
+    "peel",
+    "sir robert peel 2nd bt",
+    "sir robert peel 2nd baronet",
+    "sir robert peel 1788 1850",
+    "robert sir 2nd bart peel",
+    "robert sir peel",
+    "robert 2nd baronet peel",
+    "peel collection 2nd bart",
+    "2nd bart sir robert peel",
+    "sir robert peel"
+   ],
+   "william lamb 2nd viscount melbourne": [
+    "melbourne",
+    "william lamb viscount melbourne",
+    "lord melbourne"
+   ],
+   "henry john temple 3rd viscount palmerston": [
+    "palmerston",
+    "henry temple 3rd viscount palmerston",
+    "henry john temple viscount palmerston"
+   ],
+   "ramsay macdonald": [
+    "macdonald",
+    "james ramsay macdonald",
+    "j ramsay mcdonald",
+    "j ramsay macdonald",
+    "j r m"
+   ],
+   "arthur balfour": [
+    "balfour",
+    "arthur james balfour",
+    "viscount traprain of whittingehame",
+    "first earl of balfour",
+    "arthur james earl of balfour",
+    "a j balfour",
+    "1st earl of balfour"
+   ],
+   "charles grey 2nd earl grey": [
+    "grey",
+    "earl grey",
+    "viscount howick"
+   ],
+   "robert gascoyne cecil 3rd marquess of salisbury": [
+    "salisbury",
+    "robert gascoyne cecil",
+    "robert arthur talbot gascoyne cecil"
+   ],
+   "william pitt 1st earl of chatham": [
+    "chatham",
+    "william the elder pitt",
+    "william the celebrated commoner pitt",
+    "william 1st earl of chatham pitt",
+    "william pitt earl of chatham",
+    "william pitt the elder",
+    "william chatham",
+    "great commoner",
+    "pitt the elder"
+   ],
+   "bonar law": [
+    "law",
+    "andrew bonar law"
+   ],
+   "spencer perceval": [
+    "perceval"
+   ],
+   "robert jenkinson 2nd earl of liverpool": [
+    "liverpool",
+    "robert jenkinson earl of liverpool",
+    "lord liverpool"
+   ],
+   "john russell 1st earl russell": [
+    "russell",
+    "lord john russell",
+    "john earl russell",
+    "john russell earl russell",
+    "finality john"
+   ],
+   "henry campbell bannerman": [
+    "campbell bannerman",
+    "sir henry campbell bannerman"
+   ],
+   "archibald primrose 5th earl of rosebery": [
+    "rosebery",
+    "first earl of midlothian",
+    "fifth earl of rosebery",
+    "earl midlothian",
+    "archibald philip primrose",
+    "5th earl of rosebery",
+    "lord dalmeny",
+    "archibald"
+   ],
+   "george canning": [
+    "canning"
+   ],
+   "edward smith stanley 14th earl of derby": [
+    "derby",
+    "edward stanley 14th earl of derby",
+    "edward george geoffrey smith stanley"
+   ],
+   "william cavendish bentinck 3rd duke of portland": [
+    "portland",
+    "william titchfield",
+    "william bentinck marquess of titchfield",
+    "william portland"
+   ],
+   "frederick north lord north": [
+    "north",
+    "frederick north 2nd earl of guilford",
+    "lord north",
+    "frederick lord north",
+    "frederick north"
+   ],
+   "george hamilton gordon 4th earl of aberdeen": [
+    "aberdeen",
+    "george hamilton gordon aberdeen",
+    "george hamilton gordon",
+    "george aberdeen",
+    "4th earl of aberdeen",
+    "earl of aberdeen",
+    "george gordon"
+   ],
+   "john stuart 3rd earl of bute": [
+    "bute",
+    "john earl of bute stuart",
+    "john stuart earl of bute",
+    "john stuart 3d earl of bute",
+    "john stuart bute 3rd earl of",
+    "earl of john stuart bute",
+    "earl of bute john stuart",
+    "earl of bute john",
+    "3rd earl of bute john stuart",
+    "3rd earl of bute john",
+    "john stuart bute"
+   ],
+   "william cavendish 4th duke of devonshire": [
+    "devonshire",
+    "william 4th duke of devonshire cavendish",
+    "william 4th duke of devonshire",
+    "william cavendish duke of devonshire",
+    "duke of devonshire william cavendish",
+    "4th duke of devonshire william",
+    "william devonshire"
+   ],
+   "thomas pelham holles 1st duke of newcastle": [
+    "newcastle",
+    "thomas pelham holles duke of newcastle"
+   ],
+   "charles watson wentworth 2nd marquess of rockingham": [
+    "rockingham",
+    "marquess charles watson wentworth",
+    "lord rockingham",
+    "charles marquess watson wentworth"
+   ],
+   "george grenville": [
+    "gentle shepherd"
+   ],
+   "spencer compton 1st earl of wilmington": [
+    "wilmington"
+   ],
+   "henry pelham": [
+    "pelham",
+    "rt hon henry pelham"
+   ],
+   "henry addington": [
+    "addington",
+    "henry addington 1st viscount sidmouth",
+    "henry addington viscount sidmouth"
+   ],
+   "augustus fitzroy 3rd duke of grafton": [
+    "grafton",
+    "augustus henry fitzroy",
+    "augustus henry fitzroy duke of grafton",
+    "augustus fitzroy"
+   ],
+   "f j robinson 1st viscount goderich": [
+    "goderich",
+    "lord goderich",
+    "frederick robinson 1st viscount goderich",
+    "frederick john robinson earl of ripon",
+    "viscount goderich"
+   ],
+   "william petty 2nd earl of shelburne": [
+    "shelburne",
+    "william petty marquis of lansdowne",
+    "william petty earl of shelburne",
+    "william fitzmaurice petty",
+    "earl of sherburne"
+   ],
+   "william grenville 1st baron grenville": [
+    "william wyndham lord grenville",
+    "william wyndham grenville",
+    "william grenville",
+    "lord grenville"
+   ],
+   "basil feilding 6th earl of denbigh": [
+    "denbigh"
+   ]
+  },
+  "wrong": "Abraham Lincoln"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a Beatles song.",
+  "pool": {
+   "rookie": [
+    "Hey Jude",
+    "While My Guitar Gently Weeps",
+    "Penny Lane",
+    "Helter Skelter",
+    "Let It Be",
+    "Strawberry Fields Forever",
+    "Eleanor Rigby",
+    "Something",
+    "Yellow Submarine",
+    "Come Together",
+    "Twist and Shout",
+    "A Day in the Life",
+    "Yesterday",
+    "Golden Slumbers",
+    "Here Comes the Sun",
+    "Blackbird",
+    "The Long and Winding Road",
+    "Now and Then",
+    "In My Life",
+    "With a Little Help from My Friends",
+    "Lucy in the Sky with Diamonds",
+    "I Am the Walrus",
+    "Ob-La-Di, Ob-La-Da",
+    "All You Need Is Love",
+    "Love Me Do",
+    "Get Back",
+    "Norwegian Wood",
+    "I Want to Hold Your Hand",
+    "Across the Universe",
+    "Tomorrow Never Knows",
+    "Maxwell's Silver Hammer",
+    "Back in the U.S.S.R.",
+    "Day Tripper",
+    "Revolution",
+    "We Can Work It Out",
+    "I Want You",
+    "Revolution 9",
+    "Dear Prudence"
+   ],
+   "specialist": [
+    "Paperback Writer",
+    "The Ballad of John and Yoko",
+    "She Loves You",
+    "Don't Let Me Down",
+    "Ticket to Ride",
+    "Octopus's Garden",
+    "Help!",
+    "Lady Madonna",
+    "Money",
+    "I Saw Her Standing There",
+    "Free as a Bird",
+    "When I'm Sixty-Four",
+    "Hello, Goodbye",
+    "Please Mr. Postman",
+    "Nowhere Man",
+    "Happiness Is a Warm Gun",
+    "The End",
+    "Here, There and Everywhere",
+    "Till There Was You",
+    "Michelle",
+    "Taxman",
+    "A Hard Day's Night",
+    "Got to Get You into My Life",
+    "Real Love",
+    "Carry That Weight",
+    "Please Please Me",
+    "Can't Buy Me Love",
+    "I Feel Fine",
+    "Rain",
+    "Roll Over Beethoven",
+    "Drive My Car",
+    "She's Leaving Home",
+    "From Me to You",
+    "I've Just Seen a Face",
+    "Hey Bulldog",
+    "Sexy Sadie",
+    "And I Love Her",
+    "Do You Want to Know a Secret",
+    "I Wanna Be Your Man",
+    "Oh! Darling",
+    "Two of Us",
+    "Carnival of Light",
+    "Rocky Raccoon",
+    "The Fool on the Hill",
+    "I Me Mine",
+    "All My Loving",
+    "Act Naturally",
+    "Being for the Benefit of Mr. Kite!",
+    "Baby It's You",
+    "You Know My Name",
+    "Long Tall Sally",
+    "The Inner Light",
+    "Eight Days a Week",
+    "If I Needed Someone",
+    "Baby, You're a Rich Man",
+    "She Came In Through the Bathroom Window",
+    "Within You Without You",
+    "You've Got to Hide Your Love Away",
+    "Don't Pass Me By",
+    "A Taste of Honey",
+    "And Your Bird Can Sing",
+    "Run for Your Life"
+   ],
+   "elite": [
+    "You Never Give Me Your Money",
+    "The Continuing Story of Bungalow Bill",
+    "I'm Looking Through You",
+    "She Said She Said",
+    "Old Brown Shoe",
+    "Think for Yourself",
+    "Glass Onion",
+    "Because",
+    "What Goes On",
+    "Sgt. Pepper's Lonely Hearts Club Band",
+    "I'm Only Sleeping",
+    "It's All Too Much",
+    "Birthday",
+    "Her Majesty",
+    "Good Night",
+    "For No One",
+    "Savoy Truffle",
+    "This Boy",
+    "You Won't See Me",
+    "Getting Better",
+    "Sun King",
+    "Girl",
+    "I Will",
+    "Polythene Pam",
+    "Lovely Rita",
+    "Martha My Dear",
+    "Yer Blues",
+    "Love You To",
+    "Everybody's Got Something to Hide Except Me and My Monkey",
+    "Maggie May",
+    "One After 909",
+    "The Word",
+    "Julia",
+    "I've Got a Feeling",
+    "Piggies",
+    "If I Fell",
+    "Doctor Robert",
+    "Mean Mr. Mustard",
+    "I Should Have Known Better",
+    "Cry Baby Cry",
+    "Why Don't We Do It in the Road?",
+    "Only a Northern Song",
+    "Wait",
+    "Long, Long, Long",
+    "You Can't Do That",
+    "Every Little Thing",
+    "For You Blue",
+    "Honey Pie",
+    "Fixing a Hole",
+    "I Need You",
+    "Things We Said Today",
+    "Wild Honey Pie",
+    "Blue Jay Way",
+    "I'm Down",
+    "P.S. I Love You",
+    "Anna",
+    "I'm So Tired",
+    "All Together Now",
+    "It's Only Love",
+    "I'll Follow the Sun",
+    "I'm Happy Just to Dance with You",
+    "Good Morning Good Morning",
+    "Dig a Pony",
+    "Kansas City",
+    "She's a Woman",
+    "The Night Before",
+    "Mother Nature's Son",
+    "Yes It Is",
+    "I Want to Tell You",
+    "Good Day Sunshine",
+    "Your Mother Should Know",
+    "I Call Your Name",
+    "Christmas Time",
+    "Ask Me Why",
+    "Magical Mystery Tour"
+   ],
+   "kingpin": [
+    "Misery",
+    "Flying",
+    "There's a Place",
+    "Boys",
+    "I'll Cry Instead",
+    "Don't Bother Me",
+    "No Reply",
+    "Dig It",
+    "Honey Don't",
+    "I'll Be Back",
+    "You're Going to Lose That Girl",
+    "I'm a Loser",
+    "Bad Boy",
+    "Words of Love",
+    "I'll Get You",
+    "What's the New Mary Jane",
+    "Slow Down",
+    "Baby's in Black",
+    "It Won't Be Long",
+    "I Don't Want to Spoil the Party",
+    "Tell Me Why",
+    "Thank You Girl",
+    "Not a Second Time",
+    "Hold Me Tight",
+    "Tell Me What You See",
+    "All I've Got to Do",
+    "You Like Me Too Much",
+    "Little Child",
+    "Everybody's Trying to Be My Baby",
+    "What You're Doing",
+    "Any Time at All",
+    "Another Girl",
+    "12-Bar Original",
+    "If You've Got Trouble",
+    "Watching Rainbows",
+    "When I Get Home",
+    "That Means a Lot",
+    "The Palace of the King of the Birds",
+    "You'll Be Mine",
+    "You Know What to Do",
+    "Your Feet's Too Big",
+    "Peace of Mind",
+    "Cayenne",
+    "Madman",
+    "No Other Love",
+    "Lend Me Your Comb",
+    "Etcetera",
+    "A Beginning",
+    "I Got to Find My Baby",
+    "Thinking of Linking",
+    "Lonesome Tears in My Eyes",
+    "Dizzy Miss Lizzy",
+    "Heather",
+    "Commonwealth",
+    "You Really Got a Hold on Me",
+    "Devil in Her Heart",
+    "Song of Love",
+    "Mr. Moonlight",
+    "So How Come",
+    "Rock and Roll Music",
+    "Can You Dig It?",
+    "Can You Take Me Back?",
+    "Chains",
+    "Fancy My Chances with You",
+    "Gnik Nus",
+    "Jazz Piano Song",
+    "Komm, gib mir deine Hand",
+    "Maggie Mae",
+    "Matchbox",
+    "Sgt. Pepper Inner Groove",
+    "Shirley's Wild Accordion",
+    "Sie liebt dich",
+    "Suzy Parker",
+    "The Beatles' Movie Medley"
+   ]
+  },
+  "aliases": {
+   "while my guitar gently weeps": [
+    "wmggw"
+   ],
+   "a day in the life": [
+    "day in the life a"
+   ],
+   "lucy in the sky with diamonds": [
+    "rocking horse people",
+    "plasticine porters",
+    "looking glass ties",
+    "lsd"
+   ],
+   "revolution": [
+    "revolution 1"
+   ],
+   "i want you": [
+    "i want you she s so heavy"
+   ],
+   "revolution 9": [
+    "revolution no 9"
+   ],
+   "taxman": [
+    "tax man"
+   ],
+   "can t buy me love": [
+    "can t buy my love"
+   ],
+   "hey bulldog": [
+    "she can talk to me",
+    "hey bullfrog"
+   ],
+   "you know my name": [
+    "you know my name look up the number",
+    "333"
+   ],
+   "a taste of honey": [
+    "a taste of honey song"
+   ],
+   "maggie may": [
+    "roud 1757"
+   ],
+   "fixing a hole": [
+    "i m fixing a hole",
+    "fixin a hole"
+   ],
+   "anna": [
+    "anna go to him"
+   ],
+   "kansas city": [
+    "k c loving"
+   ],
+   "christmas time": [
+    "christmas time is here again"
+   ],
+   "dig it": [
+    "1970 song by the beatles"
+   ],
+   "i ll get you": [
+    "get you in the end"
+   ],
+   "peace of mind": [
+    "peace of mind the candle burns"
+   ],
+   "mr moonlight": [
+    "mister moonlight"
+   ]
+  },
+  "wrong": "Satisfaction"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a club that has played in the Premier League.",
+  "pool": {
+   "rookie": [
+    "Manchester United",
+    "Manchester City",
+    "Arsenal",
+    "Liverpool",
+    "Chelsea",
+    "Tottenham Hotspur",
+    "Brighton & Hove Albion",
+    "Aston Villa"
+   ],
+   "specialist": [
+    "Crystal Palace",
+    "Everton",
+    "Leicester City",
+    "Newcastle United",
+    "AFC Bournemouth",
+    "West Ham United",
+    "Leeds United",
+    "Nottingham Forest",
+    "Sunderland",
+    "Brentford",
+    "Coventry City",
+    "Hull City",
+    "Burnley"
+   ],
+   "elite": [
+    "Fulham",
+    "Wolverhampton Wanderers",
+    "Ipswich Town",
+    "Middlesbrough",
+    "Blackburn Rovers",
+    "Queens Park Rangers",
+    "Sheffield Wednesday",
+    "Birmingham City",
+    "Southampton",
+    "Swansea City",
+    "Watford",
+    "Stoke City",
+    "West Bromwich Albion",
+    "Derby County",
+    "Bolton Wanderers"
+   ],
+   "kingpin": [
+    "Sheffield United",
+    "Luton Town",
+    "Portsmouth",
+    "Norwich City",
+    "Charlton Athletic",
+    "Blackpool",
+    "Cardiff City",
+    "Reading",
+    "Wigan Athletic",
+    "Barnsley",
+    "Wimbledon",
+    "Swindon Town",
+    "Huddersfield Town",
+    "Bradford City",
+    "Oldham Athletic"
+   ]
+  },
+  "aliases": {
+   "manchester united": [
+    "manchester united f c",
+    "mufc",
+    "red devils",
+    "manchester united football club",
+    "manchester united fc",
+    "man utd",
+    "man united",
+    "man u"
+   ],
+   "manchester city": [
+    "manchester city f c",
+    "mcfc",
+    "manchester city football club",
+    "manchester city fc",
+    "manchester city f c soccer",
+    "sky blues",
+    "man city",
+    "citizens",
+    "blues",
+    "city"
+   ],
+   "arsenal": [
+    "arsenal f c",
+    "arsenal london",
+    "arsenal fc",
+    "ars",
+    "arsenal football club",
+    "a f c",
+    "afc"
+   ],
+   "liverpool": [
+    "liverpool f c",
+    "liverpoolfc",
+    "liverpoolf c",
+    "l f c",
+    "reds",
+    "kop"
+   ],
+   "chelsea": [
+    "chelsea f c",
+    "pensioners",
+    "chelsea football club",
+    "chelsea fc",
+    "blues",
+    "cfc"
+   ],
+   "tottenham hotspur": [
+    "tottenham hotspur f c",
+    "tottenham hotspur football club",
+    "tottenham hotspur fc",
+    "spurs",
+    "thfc",
+    "lilywhites",
+    "tottenham",
+    "hotspur"
+   ],
+   "brighton hove albion": [
+    "brighton hove albion f c",
+    "seagulls",
+    "brighton fc",
+    "brighton f c",
+    "brighton and hove albion football club",
+    "brighton and hove albion fc",
+    "brighton and hove albion f c",
+    "brighton and hove albion",
+    "brighton hove albion football club",
+    "brighton hove albion fc",
+    "brighton hove"
+   ],
+   "aston villa": [
+    "aston villa f c",
+    "villa",
+    "villans",
+    "avfc",
+    "aston villa football club",
+    "aston villa fc",
+    "aston"
+   ],
+   "crystal palace": [
+    "crystal palace f c",
+    "glaziers",
+    "crystal palace fc",
+    "crystal palace football club",
+    "cpfc",
+    "eagles",
+    "palace",
+    "crystal"
+   ],
+   "everton": [
+    "everton f c",
+    "toffees",
+    "everton football club",
+    "everton fc",
+    "efc",
+    "blues"
+   ],
+   "leicester city": [
+    "leicester city f c",
+    "leicester fosse football club",
+    "leicester fosse fc",
+    "leicester fosse",
+    "leicester city football club",
+    "leicester city fc",
+    "l c f c",
+    "foxes",
+    "lcfc",
+    "leicester"
+   ],
+   "newcastle united": [
+    "newcastle united f c",
+    "nufc",
+    "newcastle united football club",
+    "newcastle united fc",
+    "magpies",
+    "newcastle"
+   ],
+   "afc bournemouth": [
+    "bournemouth and boscombe athletic fc",
+    "bournemouth and boscombe athletic f c",
+    "bournemouth and boscombe athletic",
+    "boscombe football club",
+    "boscombe fc",
+    "boscombe f c",
+    "afcb",
+    "a f c bournemouth",
+    "cherries",
+    "boscombe",
+    "bournemouth"
+   ],
+   "west ham united": [
+    "west ham united f c",
+    "whufc",
+    "west ham united football club",
+    "west ham united fc",
+    "west ham",
+    "irons",
+    "hammers",
+    "whu",
+    "united"
+   ],
+   "leeds united": [
+    "leeds united f c",
+    "peacocks",
+    "lufc",
+    "leedsunited",
+    "leeds utd",
+    "leeds united football club",
+    "leeds united fc",
+    "leeds united association football club",
+    "leeds united afc",
+    "leeds united a f c",
+    "leeds"
+   ],
+   "nottingham forest": [
+    "nottingham forest f c",
+    "nottm forest",
+    "nottingham forest football club",
+    "nottingham forest fc",
+    "nffc",
+    "reds",
+    "forest",
+    "tricky trees",
+    "nottingham"
+   ],
+   "sunderland": [
+    "sunderland a f c",
+    "black cats",
+    "sunderland association football club",
+    "sunderland afc",
+    "safc"
+   ],
+   "brentford": [
+    "brentford f c",
+    "brentford football club",
+    "brentford fc",
+    "bees",
+    "bfc"
+   ],
+   "coventry city": [
+    "coventry city f c",
+    "coventry city football club",
+    "coventry city fc",
+    "sky blues",
+    "ccfc",
+    "city",
+    "coventry"
+   ],
+   "hull city": [
+    "hull city a f c",
+    "hull city association football club",
+    "hull city afc",
+    "hcafc",
+    "tigers",
+    "hull",
+    "city"
+   ],
+   "burnley": [
+    "burnley f c",
+    "clarets",
+    "burnley football club",
+    "burnley fc",
+    "bfc"
+   ],
+   "fulham": [
+    "fulham f c",
+    "cottagers",
+    "fulham football club",
+    "fulham fc",
+    "ffc"
+   ],
+   "wolverhampton wanderers": [
+    "wolverhampton wanderers f c",
+    "wolverhampton wolves fc",
+    "wolverhampton wolves",
+    "wolverhampton wanderers football club",
+    "wolverhampton wanderers fc",
+    "wolverhampton fc wolves",
+    "wwfc",
+    "wanderers",
+    "wolverhampton",
+    "wolves"
+   ],
+   "ipswich town": [
+    "ipswich town f c",
+    "tractor boys",
+    "ipswich town football club",
+    "ipswich town fc",
+    "itfc",
+    "blues",
+    "town",
+    "ipswich"
+   ],
+   "middlesbrough": [
+    "middlesbrough f c",
+    "middlesbrough football club",
+    "middlesbrough fc",
+    "boro",
+    "mfc"
+   ],
+   "blackburn rovers": [
+    "blackburn rovers f c",
+    "brfc",
+    "blackburn rovers football club",
+    "blackburn rovers fc",
+    "rovers",
+    "blackburn"
+   ],
+   "queens park rangers": [
+    "queens park rangers f c",
+    "rs",
+    "queens park rangers football club",
+    "queens park rangers fc",
+    "qprfc",
+    "hoops",
+    "queens park"
+   ],
+   "sheffield wednesday": [
+    "sheffield wednesday f c",
+    "sheffield wednesday football club",
+    "sheffield wednesday fc",
+    "sheff wed",
+    "swfc",
+    "owls",
+    "wednesday"
+   ],
+   "birmingham city": [
+    "birmingham city f c",
+    "birmingham city football club",
+    "birmingham city fc",
+    "bcfc",
+    "blues",
+    "birmingham",
+    "city"
+   ],
+   "southampton": [
+    "southampton f c",
+    "sfc",
+    "s f c",
+    "southamptonfc",
+    "southampton football club",
+    "southampton fc"
+   ],
+   "swansea city": [
+    "swansea city a f c",
+    "swansea city association football club",
+    "swansea city afc",
+    "scafc",
+    "swans",
+    "jacks",
+    "swansea",
+    "city"
+   ],
+   "watford": [
+    "watford f c",
+    "watfordfootballclub",
+    "watfordfc",
+    "watford football club",
+    "watford fc",
+    "w f c",
+    "hornets",
+    "wfc"
+   ],
+   "stoke city": [
+    "stoke city f c",
+    "stoke city football club",
+    "stoke city fc",
+    "scfc",
+    "potters",
+    "stoke",
+    "city"
+   ],
+   "west bromwich albion": [
+    "west bromwich albion f c",
+    "west bromwich albion football club",
+    "west bromwich albion fc",
+    "west brom",
+    "wbafc",
+    "throstles",
+    "baggies",
+    "albion",
+    "west bromwich"
+   ],
+   "derby county": [
+    "derby county f c",
+    "derby county fc",
+    "county",
+    "rams",
+    "dcfc",
+    "derby"
+   ],
+   "bolton wanderers": [
+    "bolton wanderers f c",
+    "trotters",
+    "bwfc",
+    "bolton wanderers football club",
+    "bolton wanderers fc",
+    "wanderers",
+    "bolton"
+   ],
+   "sheffield united": [
+    "sheffield united f c",
+    "sheffield united football club",
+    "sheffield united fc",
+    "sheff utd",
+    "sufc",
+    "blades",
+    "united"
+   ],
+   "luton town": [
+    "luton town f c",
+    "luton town football club",
+    "luton town fc",
+    "hatters",
+    "ltfc",
+    "luton",
+    "town"
+   ],
+   "portsmouth": [
+    "portsmouth f c",
+    "portsmouth football club",
+    "portsmouth fc",
+    "pompey",
+    "pfc"
+   ],
+   "norwich city": [
+    "norwich city f c",
+    "canaries",
+    "norwich city football club",
+    "norwich city fc",
+    "ncfc",
+    "norwich",
+    "city"
+   ],
+   "charlton athletic": [
+    "charlton athletic f c",
+    "addicks",
+    "charlton athletic football club",
+    "charlton athletic fc",
+    "cafc",
+    "charlton",
+    "athletic"
+   ],
+   "blackpool": [
+    "blackpool f c",
+    "seasiders",
+    "blackpool football club",
+    "blackpool fc",
+    "tangerines",
+    "bfc",
+    "pool"
+   ],
+   "cardiff city": [
+    "cardiff city f c",
+    "cardiff city football club",
+    "cardiff city fc",
+    "bluebirds",
+    "ccfc",
+    "city",
+    "cardiff"
+   ],
+   "reading": [
+    "reading f c",
+    "reading football club",
+    "reading fc",
+    "royals",
+    "rfc"
+   ],
+   "wigan athletic": [
+    "wigan athletic f c",
+    "wigan athletic football club",
+    "wigan athletic fc",
+    "latics",
+    "wafc",
+    "wigan",
+    "athletic"
+   ],
+   "barnsley": [
+    "barnsley f c",
+    "tykes",
+    "barnsley st peter s",
+    "barnsley football club",
+    "barnsley fc",
+    "bfc",
+    "reds"
+   ],
+   "wimbledon": [
+    "wimbledon f c",
+    "wimbledon football club"
+   ],
+   "swindon town": [
+    "swindon town f c",
+    "swindon town football club",
+    "swindon town fc",
+    "robins",
+    "stfc",
+    "swindon",
+    "town"
+   ],
+   "huddersfield town": [
+    "huddersfield town f c",
+    "huddersfield"
+   ],
+   "bradford city": [
+    "bradford city f c",
+    "bradford"
+   ],
+   "oldham athletic": [
+    "oldham athletic f c",
+    "oldham"
+   ]
+  },
+  "wrong": "Celtic"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Anya Taylor-Joy.",
+  "pool": {
+   "rookie": [
+    "Dune: Part Three",
+    "Dune: Part Two",
+    "The Lord of the Rings: The Hunt for Gollum",
+    "Sacrifice",
+    "The Witch"
+   ],
+   "specialist": [
+    "Split",
+    "The Northman",
+    "Glass",
+    "The Queen's Gambit",
+    "The Gorge",
+    "The New Mutants",
+    "Furiosa: A Mad Max Saga"
+   ],
+   "elite": [
+    "Emma",
+    "Lucky",
+    "Peaky Blinders",
+    "Amsterdam",
+    "Last Night in Soho",
+    "The Menu",
+    "Marrowbone",
+    "Thoroughbreds"
+   ],
+   "kingpin": [
+    "Vampire Academy",
+    "Atlantis",
+    "Morgan",
+    "Radioactive",
+    "Barry",
+    "Playmobil: The Movie",
+    "How to Kill Your Family",
+    "Here Are the Young Men"
+   ]
+  },
+  "aliases": {
+   "witch": [
+    "vvitch"
+   ],
+   "furiosa a mad max saga": [
+    "furiosa"
+   ],
+   "marrowbone": [
+    "secret of marrowbone"
+   ],
+   "vampire academy": [
+    "vampire academy blood sisters"
+   ],
+   "playmobil the movie": [
+    "playmobil movie"
+   ]
+  },
+  "wrong": ""
+ }
+]
