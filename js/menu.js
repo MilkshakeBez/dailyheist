@@ -38,8 +38,8 @@
   $('goHistory').addEventListener('click', function () { app.countEvent('menu-history', 'Opened My Heist History'); openMenu('history'); });
   $('goSettings').addEventListener('click', function () { app.countEvent('menu-settings', 'Opened Settings'); openMenu('settings'); });
   $('goMob').hidden = !MOB_ON;
-  // Daily Lock Pin, our other game (opens in a new tab so the heist stays put)
-  $('goPin').addEventListener('click', function () { app.countEvent('dailypin-menu', 'Opened Daily Lock Pin from the menu'); });
+  // Pin Lock Rivals, our other game (opens in a new tab so the heist stays put)
+  $('goPin').addEventListener('click', function () { app.countEvent('dailypin-menu', 'Opened Pin Lock Rivals from the menu'); });
   // The Escape key closes whatever is open
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && (!$('menu').hidden || !$('pass').hidden)) closeAll();

@@ -107,11 +107,11 @@ body { position: fixed; inset: 0; }
 .dh-avgcap { margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--ink, #e9ecef); opacity: .85; }
 .dh-avgcap b { color: var(--gold-300, #f5c542); }
 
-/* "Next job" card for Daily Lock Pin at the bottom of the report, and the menu link */
+/* "Next job" card for Pin Lock Rivals at the bottom of the report, and the menu link */
 a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-menuitem__ico svg { display: block; margin: auto; }
 /* Next job card: a split, 75 degree seam. Left (about 20%): Daily Heist gold on black with NEXT / JOB.
-   Right: Daily Lock Pin's own branding (Coffee Blue blueprint grid, Oat Cream type, Tangerine arrow), with its name.
+   Right: Pin Lock Rivals' own branding (Coffee Blue blueprint grid, Oat Cream type, Tangerine arrow), with its name.
    The seam sits at a fixed 76px along the bottom and leans 28px right, so NEXT / JOB fits on any phone. */
 .dh-nextjob { container-type: inline-size; position: relative; display: block; height: 104px; margin-top: 6px; overflow: hidden; border-radius: 16px; text-decoration: none;
   box-shadow: 0 0 0 2px #E9C268; touch-action: manipulation; }
@@ -135,7 +135,7 @@ a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-nextjob__big { font-size: var(--nj-big, 24px); line-height: .94em; }
 .dh-nextjob__sub { font-size: var(--nj-sub, 14px); line-height: 1.25em; }
 .dh-nextjob__go { width: calc(var(--nj-big, 24px) * 1.3); height: calc(var(--nj-big, 24px) * 1.3); }
-.dh-nextjob.is-oneline .dh-nextjob__name br { display: none; } /* wide enough: DAILY LOCK PIN on one line */
+.dh-nextjob.is-oneline .dh-nextjob__name br { display: none; } /* wide enough: PIN LOCK RIVALS on one line */
 
 /* Wrong guesses never move the answer box: the message is one line, and the answers already tried sit in
    one fixed-height row (it scrolls sideways if there are lots). The row keeps its space for the whole question,
