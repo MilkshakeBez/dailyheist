@@ -4050,116 +4050,171 @@
     "sixers",
     "76ers",
     "syracuse nationals",
-    "philly 76ers"
+    "philly 76ers",
+    "philadelphia"
    ],
    "golden state warriors": [
     "san francisco warriors",
     "philadelphia warriors",
     "dub nation",
     "gsw",
-    "warriors"
+    "warriors",
+    "golden state"
    ],
    "new york knicks": [
     "knicks",
     "minutemen",
     "nyk",
-    "new york knickerbockers"
+    "new york knickerbockers",
+    "new york"
    ],
    "boston celtics": [
     "green and white",
     "celtics",
     "c s",
-    "celts"
+    "celts",
+    "boston"
    ],
    "chicago bulls": [
-    "bulls"
+    "bulls",
+    "chicago"
    ],
    "miami heat": [
-    "heat"
+    "heat",
+    "miami"
    ],
    "san antonio spurs": [
     "texas chaparrals",
-    "dallas chaparrals"
+    "dallas chaparrals",
+    "spurs",
+    "san antonio"
    ],
    "charlotte hornets": [
-    "charlotte bobcats"
+    "charlotte bobcats",
+    "hornets",
+    "charlotte"
    ],
    "dallas mavericks": [
-    "mavs"
+    "mavs",
+    "mavericks",
+    "dallas"
    ],
    "washington wizards": [
     "washington bullets",
     "chicago zephyrs",
     "chicago packers",
     "capital bullets",
-    "wiz"
+    "wiz",
+    "wizards",
+    "washington"
    ],
    "brooklyn nets": [
     "new york nets",
-    "new jersey nets"
+    "new jersey nets",
+    "nets",
+    "brooklyn"
    ],
    "portland trail blazers": [
-    "portland blazers"
+    "portland blazers",
+    "trail blazers",
+    "portland",
+    "blazers"
    ],
    "los angeles clippers": [
     "buffalo braves",
     "la chokers",
     "l a clippers",
-    "san diego clippers"
+    "san diego clippers",
+    "clippers"
    ],
    "sacramento kings": [
     "rochester royals",
     "kansas city omaha kings",
     "kansas city kings",
-    "cincinnati royals"
+    "cincinnati royals",
+    "kings",
+    "sacramento"
    ],
    "oklahoma city thunder": [
-    "okc thunder"
+    "okc thunder",
+    "thunder",
+    "oklahoma city"
    ],
    "minnesota timberwolves": [
     "twolves",
     "t wolves",
-    "wolves"
+    "wolves",
+    "timberwolves",
+    "minnesota"
    ],
    "toronto raptors": [
-    "raptors"
+    "raptors",
+    "toronto"
    ],
    "detroit pistons": [
     "fort wayne zollner pistons",
-    "fort wayne pistons"
+    "fort wayne pistons",
+    "pistons",
+    "detroit"
    ],
    "cleveland cavaliers": [
     "cleveland cavs",
     "cavs",
-    "cavaliers"
+    "cavaliers",
+    "cleveland"
    ],
    "memphis grizzlies": [
-    "grizz"
+    "grizz",
+    "grizzlies",
+    "memphis"
    ],
    "houston rockets": [
-    "san diego rockets"
+    "san diego rockets",
+    "rockets",
+    "houston"
    ],
    "utah jazz": [
-    "new orleans jazz"
+    "new orleans jazz",
+    "jazz",
+    "utah"
    ],
    "atlanta hawks": [
     "tri cities blackhawks",
-    "milwaukee hawks"
+    "milwaukee hawks",
+    "hawks",
+    "atlanta"
    ],
    "denver nuggets": [
-    "nugs"
+    "nugs",
+    "nuggets",
+    "denver"
    ],
    "indiana pacers": [
-    "pacers"
+    "pacers",
+    "indiana"
    ],
    "phoenix suns": [
-    "phx suns"
+    "phx suns",
+    "suns",
+    "phoenix"
    ],
    "baltimore bullets": [
     "baltimore bullets 1944 1954"
    ],
    "sheboygan red skins": [
     "sheboygan redskins"
+   ],
+   "milwaukee bucks": [
+    "bucks",
+    "milwaukee"
+   ],
+   "new orleans pelicans": [
+    "pelicans",
+    "new orleans"
+   ],
+   "orlando magic": [
+    "magic",
+    "orlando"
    ]
   },
   "wrong": "New York Yankees"
