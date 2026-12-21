@@ -126,6 +126,17 @@ a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-playother__go { flex: 0 0 auto; width: 36px; height: 36px; display: grid; place-items: center; background: #E9C268; color: #12110e; border-radius: 8px; }
 .dh-playother:active { transform: translateY(1px); }
 .dh-playother:focus-visible { outline: 2px solid var(--gold-300); outline-offset: 3px; }
+/* A small hop when the report opens and every 5 seconds after, to draw the eye. It stops once the game cards
+   are on screen (js/othergames.js adds .is-seen), and never runs with Reduced motion (setting or system). */
+.dh-body.is-report .dh-playother:not(.is-seen) { animation: dh-hop 5s ease-out .4s infinite; }
+@keyframes dh-hop {
+  0%, 16%, 100% { translate: 0 0; }
+  4% { translate: 0 -8px; }
+  8% { translate: 0 0; }
+  11% { translate: 0 -3px; }
+}
+.dh-reduce .dh-playother { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .dh-playother { animation: none !important; } }
 
 /* Game cards: the same shape as the old Next job card (104px, rounded), each in its own game's branding */
 .dh-othergames { display: flex; flex-direction: column; gap: 12px; padding-top: 4px; margin-top: 6px; scroll-margin-bottom: 14px; }

@@ -68,6 +68,11 @@
     var again = function () { cards.forEach(fit); };
     var recheck = function () { var changed = false; cards.forEach(function (c) { if (markPlayed(c)) changed = true; }); if (changed) again(); };
     recheck();
+    // "Play other games" stops hopping while the game cards are on screen
+    var btn = document.getElementById("otherBtn"), box = document.getElementById("otherGames");
+    if (btn && box && window.IntersectionObserver) new IntersectionObserver(function (es) {
+      btn.classList.toggle("is-seen", es[es.length - 1].isIntersecting);
+    }, { threshold: 0.5 }).observe(box);
     // finishing another game in another tab, or coming back to this one, updates the cards
     window.addEventListener("storage", recheck);
     document.addEventListener("visibilitychange", function () { if (!document.hidden) recheck(); });
