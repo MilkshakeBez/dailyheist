@@ -332,6 +332,13 @@
   $('fNext').addEventListener('click', next);
   $('copyBtn').addEventListener('click', shareResult);
   $('pinCard').addEventListener('click', function () { countEvent('dailypin-report', 'Opened Pin Lock Rivals from the report'); });
+  $('linkCard').addEventListener('click', function () { countEvent('biglink-report', 'Opened Big Link from the report'); });
+  // "Play other games" scrolls the report down to the two game cards
+  $('otherBtn').addEventListener('click', function () {
+    countEvent('other-games-tap', 'Tapped Play other games');
+    var body = document.querySelector('.dh-body');
+    body.scrollTo({ top: body.scrollHeight, behavior: reduced() ? 'auto' : 'smooth' });
+  });
 
   // When the player comes back to the app, check the clock straight away
   document.addEventListener('visibilitychange', function () { if (!document.hidden) checkClock(); });

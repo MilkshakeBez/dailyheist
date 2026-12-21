@@ -107,35 +107,59 @@ body { position: fixed; inset: 0; }
 .dh-avgcap { margin-top: 6px; font-size: 12px; font-weight: 700; color: var(--ink, #e9ecef); opacity: .85; }
 .dh-avgcap b { color: var(--gold-300, #f5c542); }
 
-/* "Next job" card for Pin Lock Rivals at the bottom of the report, and the menu link */
+/* Our other games: menu links, the "Play other games" button and the game cards at the bottom of the report */
 a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-menuitem__ico svg { display: block; margin: auto; }
-/* Next job card: a split, 75 degree seam. Left (about 20%): Daily Heist gold on black with NEXT / JOB.
-   Right: Pin Lock Rivals' own branding (Coffee Blue blueprint grid, Oat Cream type, Tangerine arrow), with its name.
-   The seam sits at a fixed 76px along the bottom and leans 28px right, so NEXT / JOB fits on any phone. */
-.dh-nextjob { container-type: inline-size; position: relative; display: block; height: 104px; margin-top: 6px; overflow: hidden; border-radius: 16px; text-decoration: none;
-  box-shadow: 0 0 0 2px #E9C268; touch-action: manipulation; }
-.dh-nextjob:active { transform: translateY(1px); }
-.dh-nextjob:focus-visible { outline: 2px solid var(--gold-300); outline-offset: 3px; }
-.dh-nextjob__home, .dh-nextjob__away, .dh-nextjob__seam { position: absolute; inset: 0; }
-.dh-nextjob__home { background: linear-gradient(180deg, #26221b, #12110e); }
-.dh-nextjob__away { clip-path: polygon(104px 0, 100% 0, 100% 100%, 76px 100%); background-color: #2589D8;
+/* Menu icons wear each game's colours, so they read as games, not as padlocks */
+.dh-menuitem__ico--pin, .dh-menuitem__ico--link { display: grid; place-items: center; border-radius: 50%; }
+.dh-menuitem__ico--pin { background-color: #2589D8; box-shadow: 0 0 0 1.5px #E9E5D6;
+  background-image: linear-gradient(rgba(233,229,214,.3) 1px, transparent 1px), linear-gradient(90deg, rgba(233,229,214,.3) 1px, transparent 1px);
+  background-size: 7px 7px; background-position: -1px -1px; }
+.dh-menuitem__ico--link { background: #F8F3EA; box-shadow: 0 0 0 1.5px #D9A75C; }
+
+/* "Play other games": Daily Heist gold on black, the same rounded shape as the game cards */
+.dh-playother { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; height: 64px; margin-top: 6px; padding: 0 14px 0 18px;
+  border: 0; border-radius: 16px; cursor: pointer; background: linear-gradient(180deg, #26221b, #12110e); box-shadow: 0 0 0 2px #E9C268;
+  font: 700 24px/1 Rajdhani, 'Avenir Next Condensed', 'Arial Narrow', sans-serif-condensed, sans-serif; letter-spacing: .04em; text-transform: uppercase; color: #E9C268;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.dh-playother > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dh-playother__go { flex: 0 0 auto; width: 36px; height: 36px; display: grid; place-items: center; background: #E9C268; color: #12110e; border-radius: 8px; }
+.dh-playother:active { transform: translateY(1px); }
+.dh-playother:focus-visible { outline: 2px solid var(--gold-300); outline-offset: 3px; }
+/* A small hop when the report opens and every 5 seconds after, to draw the eye. It stops once the game cards
+   are on screen (js/othergames.js adds .is-seen), and never runs with Reduced motion (setting or system). */
+.dh-body.is-report .dh-playother:not(.is-seen) { animation: dh-hop 5s ease-out .4s infinite; }
+@keyframes dh-hop {
+  0%, 16%, 100% { translate: 0 0; }
+  4% { translate: 0 -8px; }
+  8% { translate: 0 0; }
+  11% { translate: 0 -3px; }
+}
+.dh-reduce .dh-playother { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .dh-playother { animation: none !important; } }
+
+/* Game cards: the same shape as the old Next job card (104px, rounded), each in its own game's branding */
+.dh-othergames { display: flex; flex-direction: column; gap: 12px; padding-top: 4px; margin-top: 6px; scroll-margin-bottom: 14px; }
+.dh-gamecard { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 104px; padding: 0 14px 0 18px;
+  overflow: hidden; border-radius: 16px; text-decoration: none; white-space: nowrap; touch-action: manipulation; }
+.dh-gamecard > span:first-child { min-width: 0; }
+.dh-gamecard:active { transform: translateY(1px); }
+.dh-gamecard:focus-visible { outline: 2px solid var(--gold-300); outline-offset: 3px; }
+.dh-gamecard__name { display: block; overflow: hidden; text-overflow: ellipsis; font-size: var(--gc-big, 28px); line-height: 1; }
+.dh-gamecard__sub { display: block; margin-top: 6px; overflow: hidden; text-overflow: ellipsis; font-size: var(--gc-sub, 15px); line-height: 1.25; }
+.dh-gamecard__go { flex: 0 0 auto; width: 40px; height: 40px; display: grid; place-items: center; }
+/* Pin Lock Rivals: Coffee Blue blueprint grid, Oat Cream type, Tangerine arrow */
+.dh-gamecard--pin { background-color: #2589D8; box-shadow: 0 0 0 2px #E9E5D6;
   background-image: linear-gradient(rgba(233,229,214,.26) 1px, transparent 1px), linear-gradient(90deg, rgba(233,229,214,.26) 1px, transparent 1px);
   background-size: 13px 13px; background-position: -1px -1px; }
-.dh-nextjob__seam { background: #E9C268; clip-path: polygon(101px 0, 107px 0, 79px 100%, 73px 100%); }
-.dh-nextjob__left { position: absolute; top: 0; bottom: 0; left: 0; width: 100px; padding-left: 12px; display: flex; align-items: center; }
-.dh-nextjob__right { position: absolute; top: 0; bottom: 0; right: 0; left: 100px; padding: 0 12px 0 18px; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap; }
-.dh-nextjob__right > span:first-child { min-width: 0; }
-.dh-nextjob__big { display: block; font: 700 26px/25px Rajdhani, 'Avenir Next Condensed', 'Arial Narrow', sans-serif-condensed, sans-serif; letter-spacing: .04em; text-transform: uppercase; color: #E9C268; white-space: nowrap; }
-.dh-nextjob__name { overflow: hidden; text-overflow: ellipsis; font-family: 'Barlow Condensed', 'Avenir Next Condensed', 'Arial Narrow', sans-serif-condensed, sans-serif; font-weight: 800; letter-spacing: .02em; color: #E9E5D6; }
-.dh-nextjob__sub { display: block; margin-top: 6px; overflow: hidden; text-overflow: ellipsis; font: 600 14px/18px Barlow, system-ui, sans-serif; color: #E9E5D6; }
-.dh-nextjob__go { flex: 0 0 auto; width: 38px; height: 38px; display: grid; place-items: center; background: #FF783D; color: #0F3A61; box-shadow: 0 0 0 1.5px #E9E5D6; }
-/* Sizes: js/nextjob.js measures the card and sets --nj-big / --nj-sub so nothing is cut off on any phone or font
-   (28px words on most phones, smaller only where needed). The three big words always share one size. */
-.dh-nextjob__big { font-size: var(--nj-big, 24px); line-height: .94em; }
-.dh-nextjob__sub { font-size: var(--nj-sub, 14px); line-height: 1.25em; }
-.dh-nextjob__go { width: calc(var(--nj-big, 24px) * 1.3); height: calc(var(--nj-big, 24px) * 1.3); }
-.dh-nextjob.is-oneline .dh-nextjob__name br { display: none; } /* wide enough: PIN LOCK RIVALS on one line */
+.dh-gamecard--pin .dh-gamecard__name { font-family: 'Barlow Condensed', 'Avenir Next Condensed', 'Arial Narrow', sans-serif-condensed, sans-serif; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; color: #E9E5D6; }
+.dh-gamecard--pin .dh-gamecard__sub { font-family: Barlow, system-ui, sans-serif; font-weight: 600; color: #E9E5D6; }
+.dh-gamecard--pin .dh-gamecard__go { background: #FF783D; color: #0F3A61; box-shadow: 0 0 0 1.5px #E9E5D6; }
+/* Big Link: warm parchment, espresso serif, a gold tile with a walnut arrow */
+.dh-gamecard--link { background: #F8F3EA; box-shadow: 0 0 0 2px #D9A75C; }
+.dh-gamecard--link .dh-gamecard__name { font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif; font-weight: 700; letter-spacing: .02em; color: #2E231C; }
+.dh-gamecard--link .dh-gamecard__sub { font-family: 'Work Sans', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; color: #6A5545; }
+.dh-gamecard--link .dh-gamecard__go { background: #F2CC88; color: #6A4120; border-radius: 8px; box-shadow: 0 0 0 1.5px #D9A75C, 0 2px 0 #C48A47; }
 
 /* Wrong guesses never move the answer box: the message is one line, and the answers already tried sit in
    one fixed-height row (it scrolls sideways if there are lots). The row keeps its space for the whole question,
@@ -145,13 +169,16 @@ a.dh-menuitem { color: inherit; text-decoration: none; }
 .dh-tried::-webkit-scrollbar { display: none; }
 .dh-tried__g { flex: 0 0 auto; white-space: nowrap; }
 
-/* Heist report: the "Next job" card stays pinned to the bottom of the screen while the report scrolls,
-   so the next thing to do is always in reach (it used to sit below the fold on most phones).
-   It sits on a dark band, like the footer, so the report scrolls cleanly underneath it.
-   Very short phones (under 600px of screen) skip this: there the pinned card would cover "Share your heist report",
-   which must always stay on screen. */
+/* Heist report: "Play other games" stays pinned to the bottom of the screen while the report scrolls,
+   so the next thing to do is always in reach. Once the report is scrolled down to the game cards, it settles
+   in place just above them, as their heading. It sits on a dark band, like the footer, so the report scrolls
+   cleanly underneath it. Very short phones (under 600px of screen) skip the pinning: there it would cover
+   "Share your heist report", which must always stay on screen. */
 @media (min-height: 600px) {
-  .dh-body.is-report .dh-nextjob { position: sticky; bottom: 0; z-index: 3; flex-shrink: 0;
+  .dh-body.is-report .dh-playother { position: sticky; bottom: 0; z-index: 3; flex-shrink: 0;
     box-shadow: 0 0 0 2px #E9C268, 0 0 0 14px var(--vault-900), 0 18px 0 14px var(--vault-900); }
   .dh-body.is-report { padding-bottom: 14px; }
+  /* room for that dark band once the button settles above the game cards */
+  .dh-body.is-report .dh-othergames { margin-top: 22px; }
 }
+
