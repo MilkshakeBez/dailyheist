@@ -1,0 +1,2732 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a US state.",
+  "pool": {
+   "rookie": [
+    "California",
+    "Texas",
+    "Hawaii",
+    "Alaska",
+    "Mississippi",
+    "Florida",
+    "Michigan",
+    "Pennsylvania"
+   ],
+   "specialist": [
+    "New York",
+    "Ohio",
+    "Georgia",
+    "Massachusetts",
+    "North Carolina",
+    "New Jersey",
+    "Minnesota",
+    "Washington",
+    "New Mexico",
+    "Wisconsin",
+    "Wyoming",
+    "Virginia",
+    "Tennessee"
+   ],
+   "elite": [
+    "Maine",
+    "Missouri",
+    "Kansas",
+    "Illinois",
+    "Alabama",
+    "Colorado",
+    "Montana",
+    "Connecticut",
+    "Maryland",
+    "Louisiana",
+    "Vermont",
+    "Iowa",
+    "Arizona",
+    "Utah",
+    "Oregon"
+   ],
+   "kingpin": [
+    "Rhode Island",
+    "Oklahoma",
+    "Kentucky",
+    "New Hampshire",
+    "West Virginia",
+    "South Carolina",
+    "Indiana",
+    "Arkansas",
+    "Nebraska",
+    "Delaware",
+    "Nevada",
+    "Idaho",
+    "South Dakota",
+    "North Dakota",
+    "51st state"
+   ]
+  },
+  "aliases": {
+   "california": [
+    "cal",
+    "california united states",
+    "state of california",
+    "golden state"
+   ],
+   "texas": [
+    "us tx",
+    "texas united states",
+    "tex",
+    "state of texas",
+    "lone star state"
+   ],
+   "hawaii": [
+    "owhyhee",
+    "aloha state",
+    "state of hawaii",
+    "hawaii united states",
+    "hawaii state",
+    "kaimana hila",
+    "owyhee"
+   ],
+   "alaska": [
+    "us ak",
+    "alaska united states",
+    "state of alaska",
+    "russian america",
+    "ak",
+    "last frontier"
+   ],
+   "mississippi": [
+    "us ms",
+    "state of mississippi",
+    "mississippi united states",
+    "mississippi state",
+    "miss",
+    "magnolia state",
+    "ms"
+   ],
+   "florida": [
+    "sunshine state",
+    "gator state",
+    "state of florida",
+    "peninsular state",
+    "florida united states",
+    "fla"
+   ],
+   "michigan": [
+    "us mi",
+    "state of michigan",
+    "michigan united states",
+    "mich",
+    "great lakes state",
+    "wolverine state"
+   ],
+   "pennsylvania": [
+    "us pa",
+    "state of pennsylvania",
+    "pennsylvania united states",
+    "penna",
+    "pa",
+    "keystone state",
+    "commonwealth of pennsylvania"
+   ],
+   "new york": [
+    "us ny",
+    "state of new york",
+    "nys",
+    "ny state",
+    "ny",
+    "new york united states",
+    "new york state",
+    "empire state"
+   ],
+   "ohio": [
+    "us oh",
+    "state of ohio",
+    "ohio united states",
+    "buckeye state",
+    "oh"
+   ],
+   "georgia": [
+    "peach state",
+    "goober state",
+    "empire state of the south",
+    "georgia united states",
+    "state of georgia"
+   ],
+   "massachusetts": [
+    "commonwealth of massachusetts",
+    "bay state",
+    "taxachusetts",
+    "state of massachusetts",
+    "masshole commonwealth",
+    "massachusetts state",
+    "massachusetts u s state",
+    "commonwealth of ma",
+    "6th state",
+    "massachusetts united states"
+   ],
+   "north carolina": [
+    "tar heel state",
+    "state of north carolina",
+    "north carolina united states",
+    "north carolina us",
+    "nc united states"
+   ],
+   "new jersey": [
+    "us nj",
+    "state of new jersey",
+    "garden state",
+    "new jersey united states",
+    "new iersey",
+    "n j",
+    "iersey",
+    "nj",
+    "jersey"
+   ],
+   "minnesota": [
+    "us mn",
+    "state of minnesota",
+    "north star state",
+    "minnesota united states",
+    "minn",
+    "land of 10 000 lakes"
+   ],
+   "washington": [
+    "evergreen state",
+    "wa",
+    "washington state",
+    "us wa",
+    "state of washington"
+   ],
+   "new mexico": [
+    "state of new mexico",
+    "new mexico united states",
+    "n mex",
+    "n m",
+    "land of enchantment"
+   ],
+   "wisconsin": [
+    "wisconsin united states",
+    "wis",
+    "us wi",
+    "state of wisconsin",
+    "badger state",
+    "wi"
+   ],
+   "wyoming": [
+    "wyoming united states",
+    "wyo",
+    "wy",
+    "us wy",
+    "equality state",
+    "cowboy state",
+    "state of wyoming",
+    "big wyoming"
+   ],
+   "virginia": [
+    "virginia united states",
+    "va",
+    "us va",
+    "state of virginia",
+    "commonwealth of virginia",
+    "old dominion"
+   ],
+   "tennessee": [
+    "volunteer state",
+    "us tn",
+    "tennessee united states",
+    "tenn",
+    "state of tennessee",
+    "tn"
+   ],
+   "maine": [
+    "us me",
+    "pine tree state",
+    "maine united states",
+    "state of maine",
+    "me"
+   ],
+   "missouri": [
+    "us mo",
+    "show me state",
+    "state of missouri",
+    "mo",
+    "missouri united states"
+   ],
+   "kansas": [
+    "us ks",
+    "sunflower state",
+    "state of kansas",
+    "kansas united states of america",
+    "kans",
+    "kan"
+   ],
+   "illinois": [
+    "us il",
+    "prairie state",
+    "land of lincoln",
+    "state of illinois",
+    "lincoln state",
+    "ills",
+    "illinois united states",
+    "ill",
+    "il"
+   ],
+   "alabama": [
+    "yellowhammer state",
+    "us al",
+    "state of alabama",
+    "heart of dixie",
+    "ala",
+    "bama"
+   ],
+   "colorado": [
+    "co",
+    "us co",
+    "state of colorado",
+    "colorado united states",
+    "colo",
+    "centennial state"
+   ],
+   "montana": [
+    "us mt",
+    "treasure state",
+    "state of montana",
+    "montana united states",
+    "big sky country",
+    "mont",
+    "mt"
+   ],
+   "connecticut": [
+    "nutmeg state",
+    "us ct",
+    "state of connecticut",
+    "ct usa",
+    "conneticut",
+    "connecticut united states",
+    "connecticut u s",
+    "connecticut u s state",
+    "connecticut state",
+    "conn"
+   ],
+   "maryland": [
+    "us md",
+    "state of maryland",
+    "old line state",
+    "maryland united states",
+    "md"
+   ],
+   "louisiana": [
+    "state of louisiana",
+    "louisiana united states",
+    "18th state",
+    "pelican state"
+   ],
+   "vermont": [
+    "vt",
+    "vermont united states",
+    "us vt",
+    "green mountain state",
+    "state of vermont"
+   ],
+   "iowa": [
+    "us ia",
+    "land between two rivers",
+    "state of iowa",
+    "iowa united states",
+    "hawk eye state",
+    "ia"
+   ],
+   "arizona": [
+    "grand canyon state",
+    "state of arizona",
+    "arizona united states",
+    "ariz"
+   ],
+   "utah": [
+    "mormon state",
+    "us ut",
+    "state of utah",
+    "beehive state",
+    "ut"
+   ],
+   "oregon": [
+    "us or",
+    "beaver state",
+    "state of oregon",
+    "oreg",
+    "ore",
+    "oregon united states",
+    "or"
+   ],
+   "rhode island": [
+    "little rhodie",
+    "us ri",
+    "ocean state",
+    "state of rhode island",
+    "road island",
+    "rhode island united states",
+    "rhode island state",
+    "rhode island and providence plantations",
+    "rhode island u s state",
+    "providence plantations",
+    "rhode"
+   ],
+   "oklahoma": [
+    "uukaalaasuumaa",
+    "ot oklahoma territory",
+    "oklahumma",
+    "ogalahoma",
+    "o t oklahoma territory",
+    "ekelahema",
+    "territory of oklahoma",
+    "sooner state",
+    "state of oklahoma",
+    "oklahoma united states"
+   ],
+   "kentucky": [
+    "ky",
+    "us ky",
+    "kentucky united states",
+    "commonwealth of kentucky",
+    "bluegrass state"
+   ],
+   "new hampshire": [
+    "us nh",
+    "state of new hampshire",
+    "new hampshire united states",
+    "granite state"
+   ],
+   "west virginia": [
+    "almost heaven",
+    "wv",
+    "west virginia united states",
+    "w va",
+    "us wv",
+    "mountain state",
+    "state of west virginia"
+   ],
+   "south carolina": [
+    "us sc",
+    "state of south carolina",
+    "south carolina united states",
+    "palmetto state",
+    "s c"
+   ],
+   "indiana": [
+    "state of indiana",
+    "ind",
+    "indiana united states",
+    "hoosier state"
+   ],
+   "arkansas": [
+    "us ar",
+    "natural state",
+    "state of arkansas",
+    "ark nsaw",
+    "arkensaw",
+    "arkansaw",
+    "arkansas united states",
+    "ark",
+    "ar k n saw",
+    "ar"
+   ],
+   "nebraska": [
+    "us ne",
+    "state of nebraska",
+    "nebraska united states",
+    "nebr",
+    "neb",
+    "cornhusker state"
+   ],
+   "delaware": [
+    "delaware united states",
+    "blue hen state",
+    "de",
+    "diamond state",
+    "us de",
+    "small wonder",
+    "first state",
+    "state of delaware"
+   ],
+   "nevada": [
+    "us nv",
+    "state of nevada",
+    "nevada united states",
+    "silver state"
+   ],
+   "idaho": [
+    "us id",
+    "state of idaho",
+    "potato state",
+    "idaho united states",
+    "gem state",
+    "id"
+   ],
+   "south dakota": [
+    "us sd",
+    "mount rushmore state",
+    "coyote state",
+    "state of south dakota",
+    "south dakota united states",
+    "sodak",
+    "s d",
+    "s dakota",
+    "s dak",
+    "sd"
+   ],
+   "north dakota": [
+    "us nd",
+    "state of north dakota",
+    "roughrider state",
+    "peace garden state",
+    "north dakota united states",
+    "nodak",
+    "n dakota",
+    "n dak",
+    "flickertail state"
+   ],
+   "51st state": [
+    "51st"
+   ]
+  },
+  "wrong": "Ontario"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a king or queen of England or Britain.",
+  "pool": {
+   "rookie": [
+    "Elizabeth II",
+    "Charles III",
+    "Henry VIII",
+    "Elizabeth I",
+    "George VI",
+    "George V",
+    "Edward VIII",
+    "Mary I"
+   ],
+   "specialist": [
+    "Richard II of England",
+    "James VI and I",
+    "Charles I of England",
+    "Charles II of England",
+    "William the Conqueror",
+    "Henry VII of England",
+    "Anne, Queen of Great Britain",
+    "Edward VI",
+    "Lady Jane Grey",
+    "Richard III of England",
+    "Henry V of England",
+    "James II of England",
+    "Alfred the Great"
+   ],
+   "elite": [
+    "Henry IV of England",
+    "John, King of England",
+    "Henry VI of England",
+    "Richard I of England",
+    "Henry II of England",
+    "Edward I",
+    "Edward II",
+    "Edward III",
+    "Edward IV",
+    "Æthelstan",
+    "William III of England",
+    "Edward the Confessor",
+    "Henry III of England",
+    "Henry I of England",
+    "Cnut",
+    "Harold Godwinson"
+   ],
+   "kingpin": [
+    "Mary II",
+    "Edward V",
+    "Stephen, King of England",
+    "Edward the Elder",
+    "Æthelred the Unready",
+    "William II of England",
+    "Harthacnut",
+    "Edmund I",
+    "Edward the Martyr",
+    "Edgar, King of England",
+    "Swein Forkbeard",
+    "Eadred",
+    "Edmund Ironside",
+    "Eadwig",
+    "Harold Harefoot"
+   ]
+  },
+  "aliases": {
+   "elizabeth ii": [
+    "elizabeth alexandra mary windsor",
+    "elizabeth windsor"
+   ],
+   "charles iii": [
+    "king charles iii",
+    "his majesty",
+    "his majesty the king",
+    "king charles",
+    "prince charles",
+    "king of england",
+    "prince charles prince of wales",
+    "prince charles duke of rothesay",
+    "prince charles of edinburgh",
+    "hm king charles iii"
+   ],
+   "henry viii": [
+    "henry viii of england",
+    "henry tudor",
+    "henry the eighth"
+   ],
+   "elizabeth i": [
+    "elizabeth i of england",
+    "good queen bess",
+    "elizabeth the virgin queen",
+    "elizabeth i queen of england",
+    "elisabetta i",
+    "elisabeth i",
+    "princess elizabeth of england",
+    "virgin queen",
+    "queen elizabeth i",
+    "lady elizabeth"
+   ],
+   "george vi": [
+    "prince albert duke of york",
+    "prince albert of the united kingdom",
+    "prince albert of york",
+    "prince albert of wales",
+    "prince albert of cornwall and york",
+    "industrial prince",
+    "h m king george vi",
+    "albert windsor",
+    "albert frederick arthur george",
+    "king george vi"
+   ],
+   "george v": [
+    "george v of the united kingdom",
+    "george v king of great britain",
+    "george saxe coburg gotha",
+    "george frederick ernest albert windsor",
+    "george frederick ernest albert",
+    "king george v",
+    "george windsor"
+   ],
+   "edward viii": [
+    "prince edward duke of windsor",
+    "king edward viii",
+    "edward viii of the united kingdom",
+    "edward duke of windsor",
+    "edward windsor",
+    "david windsor",
+    "duke of windsor",
+    "prince edward",
+    "edward prince of wales"
+   ],
+   "mary i": [
+    "mary i queen of england",
+    "queen mary i of england and ireland",
+    "bloody mary",
+    "queen mary i",
+    "mary tudor",
+    "queen mary"
+   ],
+   "richard ii of england": [
+    "richard of bordeaux",
+    "richard ii"
+   ],
+   "james vi and i": [
+    "james i vi",
+    "james vi i",
+    "james king of england and scotland jame",
+    "james vi of scotland and i of england",
+    "james vi of scotland",
+    "james i king of england james i",
+    "james i and james vi",
+    "james charles duke of rothesay",
+    "charles james duke of rothesay",
+    "c philopatris"
+   ],
+   "charles i of england": [
+    "charles the 1st",
+    "king charles the martyr",
+    "king charles i"
+   ],
+   "charles ii of england": [
+    "merry monarch"
+   ],
+   "william the conqueror": [
+    "conqueror",
+    "william king of the normans",
+    "william the bastard",
+    "william of normandy",
+    "william i the conqueror",
+    "william i of england",
+    "william i"
+   ],
+   "henry vii of england": [
+    "solomon of england",
+    "henry tudor"
+   ],
+   "anne queen of great britain": [
+    "britain",
+    "anne of great britain",
+    "lady anne stuart",
+    "lady anne of england",
+    "queen anne of great britain",
+    "anne queen of scotland",
+    "anne queen of ireland",
+    "anne lord of ireland",
+    "anne queen of england",
+    "queen anne"
+   ],
+   "edward vi": [
+    "edward vi of england",
+    "king edward vi of england",
+    "edward vi king of england and ireland",
+    "edward vi king of england",
+    "king edward vi",
+    "edward tudor"
+   ],
+   "lady jane grey": [
+    "grey",
+    "nine days queen",
+    "queen jane",
+    "lady jane dudley"
+   ],
+   "richard iii of england": [
+    "king richard iii"
+   ],
+   "henry v of england": [
+    "king of england henry v",
+    "henry of monmouth",
+    "henry",
+    "henry v"
+   ],
+   "james ii of england": [
+    "king james ii and vii",
+    "james duke of york stuart",
+    "james duke of york and albany",
+    "james vii of scotland",
+    "james vii and ii",
+    "james vii",
+    "james ii stuart",
+    "james ii of england and vii of scotland",
+    "james ii and vii"
+   ],
+   "alfred the great": [
+    "great",
+    "king alfred the wise",
+    "king alfred of wessex",
+    "king alfred of england",
+    "king aelfred the great",
+    "king aelfred of wessex",
+    "king aelfred",
+    "alfred king of wessex",
+    "alfred king of the saxons",
+    "alfred king of the english",
+    "alfred king of england"
+   ],
+   "henry iv of england": [
+    "king henry iv of england",
+    "king henry bolingbroke",
+    "king henry iv",
+    "henry iv"
+   ],
+   "john king of england": [
+    "king john of england",
+    "john of england",
+    "john i lackland",
+    "king john"
+   ],
+   "henry vi of england": [
+    "henry vi"
+   ],
+   "richard i of england": [
+    "richard c ur de lion",
+    "c ur de lion",
+    "richard i",
+    "richard the lionheart",
+    "lionheart"
+   ],
+   "henry ii of england": [
+    "king henry ii of england",
+    "king henry ii",
+    "henry plantagenet",
+    "henry of anjou",
+    "henry ii",
+    "henry fitzempress",
+    "henry curtmantle"
+   ],
+   "edward i": [
+    "edward i of england",
+    "edward longshanks",
+    "edward i longshanks",
+    "hammer of the scots"
+   ],
+   "edward ii": [
+    "edward ii of england",
+    "edward of caernarvon",
+    "edward of caernarfon"
+   ],
+   "edward iii": [
+    "edward iii of england",
+    "edward of windsor"
+   ],
+   "edward iv": [
+    "edward iv of england",
+    "king edward iv of england",
+    "edward plantagenet",
+    "king edward iv",
+    "edward iv king of england"
+   ],
+   "thelstan": [
+    "king ethelstan",
+    "king athelstan",
+    "king thelstan",
+    "king aethelstan",
+    "ethelstan king of wessex",
+    "ethelstan king of england",
+    "ethelstan of wessex",
+    "ethelstan of england",
+    "athelstan king of wessex",
+    "athelstan king of england"
+   ],
+   "william iii of england": [
+    "william iii of orange",
+    "william iii and ii",
+    "william ii of scotland",
+    "william ii and iii",
+    "king billy",
+    "william of orange",
+    "king william",
+    "william"
+   ],
+   "edward the confessor": [
+    "confessor",
+    "saint edward the confessor",
+    "eduard der bekenner",
+    "ead eard se andettere",
+    "st edward the confessor"
+   ],
+   "henry iii of england": [
+    "henry of winchester",
+    "henry iii"
+   ],
+   "henry i of england": [
+    "king henry i of england",
+    "henry beauclerc",
+    "beauclerk",
+    "henry i"
+   ],
+   "cnut": [
+    "cnut the great",
+    "canute the dane",
+    "canute"
+   ],
+   "harold godwinson": [
+    "godwinson",
+    "harold ii",
+    "harold godwineson"
+   ],
+   "mary ii": [
+    "mary ii of england",
+    "lady mary stuart",
+    "lady mary of england",
+    "mary ii queen of great britain",
+    "mary ii stuart",
+    "mary ii of scotland",
+    "mary ii of ireland",
+    "mary clorine",
+    "queen mary ii",
+    "mary princess of orange"
+   ],
+   "edward v": [
+    "edward v of england",
+    "edward v plantagenet king of england"
+   ],
+   "stephen king of england": [
+    "stephen of blois",
+    "king stephen of england",
+    "king stephen",
+    "stephen"
+   ],
+   "edward the elder": [
+    "elder",
+    "king edward i the elder",
+    "king eadweard the elder",
+    "edward king of wessex",
+    "edward king of the saxons",
+    "eduuard",
+    "eadweard king of wessex",
+    "eadweard king of the saxons",
+    "eadweard the elder",
+    "eadweard",
+    "eaduueard"
+   ],
+   "thelred the unready": [
+    "unready",
+    "king aethelred",
+    "king thelr d ii",
+    "king aethelraed ii",
+    "king thelr d",
+    "king aethelraed",
+    "ethelred king of the english",
+    "ethelred king of england",
+    "ethelred the unready king of the english",
+    "ethelred the unready king of england",
+    "ethelred of england"
+   ],
+   "william ii of england": [
+    "william the red",
+    "william rufus",
+    "william ii rufus king of england",
+    "william ii"
+   ],
+   "harthacnut": [
+    "harthacanute",
+    "hardicanute",
+    "hardecanute",
+    "har acnut",
+    "cnut iii",
+    "canute iii",
+    "hardeknud"
+   ],
+   "edmund i": [
+    "king edmund i",
+    "king edmund",
+    "king eadmund i",
+    "king eadmund",
+    "edmund king of the english",
+    "edmund king of england",
+    "edmund the magnificent",
+    "edmund the just",
+    "edmund the elder",
+    "edmund the deed doer"
+   ],
+   "edward the martyr": [
+    "martyr",
+    "st edward king of the english",
+    "st edward king of england",
+    "st edward the martyr",
+    "st edward",
+    "st eadweard the martyr",
+    "st eadweard",
+    "saint edward king of the english",
+    "saint edward king of england",
+    "saint edward the martyr",
+    "saint edward"
+   ],
+   "edgar king of england": [
+    "edgar of england",
+    "king eadgar i",
+    "edgar king of mercia",
+    "edgar the saxon king of england",
+    "edgar the peaceful",
+    "edgar the peaceable",
+    "edgar of wessex",
+    "edgar i",
+    "eadgar king of mercia",
+    "eadgar the peaceful king of england"
+   ],
+   "swein forkbeard": [
+    "forkbeard",
+    "sweyn king of denmark",
+    "sweyn i of denmark",
+    "sweyn forkbeard"
+   ],
+   "eadred": [
+    "edred of england",
+    "king edred",
+    "king eadred",
+    "king eadr d",
+    "edred king of the english",
+    "edred king of england",
+    "edred the weak in the feet",
+    "eadred king of the english",
+    "eadred king of england",
+    "eadred the weak in the feet"
+   ],
+   "edmund ironside": [
+    "ironside",
+    "edmund ii of england",
+    "edmund ii"
+   ],
+   "eadwig": [
+    "edwy king of england",
+    "edwy the fair",
+    "edwy all fair",
+    "edwig king of the english",
+    "edwig king of england",
+    "edwig of england",
+    "edwig all fair",
+    "edwig",
+    "eduuig all fair",
+    "eadwig king of the english"
+   ],
+   "harold harefoot": [
+    "harefoot",
+    "harold i king of england",
+    "harold i harefoot",
+    "harold i"
+   ]
+  },
+  "wrong": "Napoleon"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a Christmas film.",
+  "pool": {
+   "rookie": [
+    "Ebenezer",
+    "Eyes Wide Shut",
+    "Guarding Stars",
+    "Little Fockers",
+    "Home Alone",
+    "Love Actually",
+    "Edward Scissorhands",
+    "It's a Wonderful Life",
+    "Clashing Through the Snow",
+    "Silver Linings Playbook",
+    "On Her Majesty's Secret Service",
+    "Die Hard",
+    "Elf",
+    "The Man with the Bag",
+    "Violent Night 2",
+    "Gremlins",
+    "The Family Stone",
+    "How the Grinch Stole Christmas",
+    "Violent Night",
+    "Home Alone 2: Lost in New York",
+    "National Lampoon's Christmas Vacation",
+    "Rocky IV",
+    "The Holiday",
+    "In Bruges",
+    "Ted",
+    "The Holdovers",
+    "Red One",
+    "The Gospel of Christmas",
+    "When Harry Met Sally...",
+    "A Christmas Story",
+    "Batman Returns",
+    "The 12 Dates of Christmas",
+    "Shazam!",
+    "You've Got Mail",
+    "4",
+    "White Christmas",
+    "Brazil",
+    "Home Alone 3",
+    "Jingle All the Way",
+    "Last Christmas",
+    "Miracle on 34th Street",
+    "Trading Places",
+    "The Santa Clause",
+    "Black Christmas",
+    "Die Hard 2",
+    "Carol",
+    "The Muppet Christmas Carol",
+    "Love the Coopers",
+    "Lethal Weapon",
+    "Christmas with the Kranks",
+    "Joy",
+    "While You Were Sleeping",
+    "The Family Man",
+    "Four Christmases",
+    "Bridget Jones's Diary",
+    "Grumpy Old Men",
+    "Krampus",
+    "The Christmas Chronicles",
+    "Less than Zero",
+    "Last Holiday",
+    "1941",
+    "Serendipity",
+    "Kiss Kiss Bang Bang",
+    "Alvin and the Chipmunks",
+    "Scrooged",
+    "Fanny and Alexander",
+    "Merry Christmas, Mr. Lawrence",
+    "Deck the Halls",
+    "Bad Santa",
+    "Noelle",
+    "The Night Before",
+    "Arthur Christmas",
+    "The Apartment",
+    "Meet Me in St. Louis",
+    "Oh. What. Fun.",
+    "Spirited",
+    "The Shop Around the Corner",
+    "The Lion in Winter",
+    "Ghosts of Girlfriends Past",
+    "The Long Kiss Goodnight",
+    "Beethoven",
+    "Fred Claus",
+    "The Best Christmas Pageant Ever",
+    "Jack Frost",
+    "The Santa Clause 2",
+    "Christmas at the Kringles",
+    "Dear Santa",
+    "The Christmas Chronicles 2",
+    "The Nutcracker in 3D",
+    "Holiday Inn",
+    "Eight Crazy Nights",
+    "The Preacher's Wife",
+    "Happiest Season",
+    "A Bad Moms Christmas",
+    "That Christmas",
+    "Nativity!",
+    "Little Women",
+    "The Hudsucker Proxy",
+    "Go",
+    "The Santa Clause 3: The Escape Clause",
+    "Surviving Christmas",
+    "Stalag 17",
+    "The Nutcracker and the Four Realms",
+    "Alvin and the Chipmunks: The Squeakquel",
+    "Daddy's Home 2",
+    "Friday After Next",
+    "Why Him?",
+    "Merry Christmas Aubrey Flint",
+    "Office Christmas Party",
+    "Midnight in the Garden of Good and Evil",
+    "Santa Claus: The Movie",
+    "Love Hard",
+    "Candy Cane Lane",
+    "Just Friends",
+    "A Merry Little Ex-Mas",
+    "Reindeer Games",
+    "A Christmas Story Christmas",
+    "Nativity 2: Danger in the Manger",
+    "Holidate",
+    "Better Watch Out",
+    "All That Heaven Allows",
+    "In a Holidaze",
+    "Santa Claus Is Comin' to Town",
+    "New Year's Eve"
+   ],
+   "specialist": [
+    "A Christmas Carol",
+    "Are We There Yet?",
+    "Tangerine",
+    "Silent Night, Deadly Night",
+    "Our Little Secret",
+    "Ben Is Back",
+    "Bad Santa 2",
+    "The Bishop's Wife",
+    "Rabid",
+    "Almost Christmas",
+    "A Very Harold & Kumar 3D Christmas",
+    "A Christmas Prince",
+    "The Man Who Invented Christmas",
+    "The Best Man Holiday",
+    "Bell, Book and Candle",
+    "Nativity 3: Dude, Where's My Donkey?",
+    "Inside",
+    "A Very Jonas Christmas Movie",
+    "Young Sherlock Holmes",
+    "Babes in Toyland",
+    "The Princess Switch",
+    "Ernest Saves Christmas",
+    "Hot Frosty",
+    "A Boy Called Christmas",
+    "The Big Green",
+    "Mickey's Twice Upon a Christmas",
+    "A Sudden Case of Christmas",
+    "Unaccompanied Minors",
+    "Mixed Nuts",
+    "The Holiday Hitman",
+    "This Christmas",
+    "The Sure Thing",
+    "The Mean One",
+    "Jingle Bell Heist",
+    "The Ref",
+    "Let It Snow",
+    "Falling for Christmas",
+    "Noel",
+    "I'll Be Home for Christmas",
+    "It Happened on 5th Avenue",
+    "A Madea Christmas",
+    "The Noel Diary",
+    "Emmet Otter's Jug-Band Christmas",
+    "Prancer",
+    "The Bells of St. Mary's",
+    "Diary of a Wimpy Kid Christmas: Cabin Fever",
+    "A Castle for Christmas",
+    "Nativity Rocks!",
+    "Jingle All the Way 2",
+    "Grandma Got Run Over by a Reindeer",
+    "All I Want for Christmas",
+    "The Search for Santa Paws",
+    "The Man Who Came to Dinner",
+    "Dead End",
+    "8-Bit Christmas",
+    "Joyeux Noël",
+    "Alice",
+    "Single All the Way",
+    "Holiday in the Wild",
+    "Christmas Carol: The Movie",
+    "Rare Exports: A Christmas Tale",
+    "This Is Christmas",
+    "P2",
+    "A Christmas Story 2",
+    "Millions",
+    "A Merry Friggin' Christmas",
+    "One Magic Christmas",
+    "I'll Be Seeing You",
+    "Look Who's Talking Now!",
+    "The Princess Switch: Switched Again",
+    "Maniac Cop 2",
+    "Remember the Night",
+    "Saving Christmas",
+    "The Nativity Story",
+    "Santa Buddies",
+    "Holiday Affair",
+    "We're No Angels",
+    "The Seeker",
+    "Silent Night, Deadly Night Part 2",
+    "Scrooge",
+    "Best. Christmas. Ever!",
+    "Anna and the Apocalypse",
+    "The Knight Before Christmas",
+    "Silent Night, Bloody Night",
+    "Jingle Jangle: A Christmas Journey",
+    "Trancers",
+    "Wind Chill",
+    "It's a Wonderful Knife",
+    "A Midnight Clear",
+    "Santa Claus Conquers the Martians",
+    "Death Wish V: The Face of Death",
+    "Annabelle's Wish",
+    "An American Carol",
+    "Father Christmas Is Back",
+    "Genie",
+    "A Christmas Prince: The Royal Baby",
+    "Frozen River",
+    "A Christmas Prince: The Royal Wedding",
+    "Rudolph and Frosty's Christmas in July",
+    "El Camino Christmas",
+    "Richie Rich's Christmas Wish",
+    "Arthur 2: On the Rocks",
+    "8 Women",
+    "The Hebrew Hammer",
+    "Meet John Doe",
+    "All I Want for Christmas Is You",
+    "Invasion U.S.A.",
+    "Your Christmas or Mine?",
+    "Dashing Through the Snow",
+    "The Gingerdead Man",
+    "The Ice Harvest",
+    "Last Train to Christmas",
+    "Santa's Slay",
+    "Bright Eyes",
+    "A Cinderella Story: Christmas Wish",
+    "Kiss of Death",
+    "'Twas the Night Before Christmas",
+    "Three Wishes for Cinderella",
+    "A Christmas Horror Story",
+    "Trapped in Paradise",
+    "Little Lord Fauntleroy",
+    "The Perfect Holiday",
+    "Meet Me Next Christmas",
+    "3 Godfathers",
+    "Night Train",
+    "The Fitzgerald Family Christmas",
+    "Godmothered",
+    "The Legend of Frosty the Snowman",
+    "Dolly Parton's Christmas of Many Colors: Circle of Love",
+    "Christmas on the Square",
+    "Brewster's Millions: Christmas",
+    "Santa Paws 2: The Santa Pups",
+    "Barbie in a Christmas Carol",
+    "The Day of the Beast",
+    "Nutcracker: The Motion Picture",
+    "Christmas Evil",
+    "Jack Frost 2: Revenge of the Mutant Killer Snowman",
+    "Angels Sing",
+    "In the Good Old Summertime",
+    "Just Getting Started",
+    "Unexpected Christmas",
+    "The Christmas Train",
+    "Lady in the Lake",
+    "Vice Versa",
+    "Happy Christmas",
+    "My Reputation",
+    "Getaway",
+    "Your Christmas or Mine 2",
+    "Silent Night, Deadly Night 3: Better Watch Out!",
+    "Christmas with the Campbells",
+    "Silent Night, Deadly Night 4: Initiation",
+    "Casper's Haunted Christmas",
+    "Comfort and Joy",
+    "Black Nativity",
+    "A Gift from Bob",
+    "Susan Slept Here",
+    "Christmas Bloody Christmas",
+    "Get Santa",
+    "Nothing like the Holidays",
+    "Fallen Angel",
+    "Christmas Eve in Miller's Point",
+    "The Associate",
+    "Operation Christmas Drop",
+    "Silent Night, Deadly Night 5: The Toy Maker",
+    "The Ghosts of Christmas Eve",
+    "Christmas with You",
+    "Rudolph the Red-Nosed Reindeer",
+    "While She Was Out",
+    "Christmas Eve",
+    "Christmas on Mistletoe Farm",
+    "There's Something in the Barn",
+    "The Silver Skates",
+    "Christmas in July",
+    "Sheitan",
+    "A Loud House Christmas",
+    "Beyond Tomorrow",
+    "Boxing Day",
+    "The Christmas Candle",
+    "Winnie the Pooh and Christmas Too",
+    "Bush Christmas",
+    "Girl, Boy, Bakla, Tomboy",
+    "The Life & Adventures of Santa Claus",
+    "Santa with Muscles",
+    "O. Henry's Full House",
+    "Space Station 76",
+    "'R Xmas",
+    "The Traveler",
+    "The Children",
+    "Troublemakers",
+    "The Christmas Note",
+    "Pottersville",
+    "Santa vs. the Snowman 3D",
+    "Come to the Stable",
+    "A Muppets Christmas: Letters to Santa",
+    "All Roads Lead to Rome",
+    "The Tower",
+    "Six Weeks",
+    "A California Christmas",
+    "Christmas as Usual",
+    "The Holiday Calendar",
+    "All Is Bright",
+    "The Dorm That Dripped Blood",
+    "Ladies of the '80s: A Divas Christmas",
+    "Blast of Silence",
+    "Christmas Holiday"
+   ],
+   "elite": [
+    "A Prince for Christmas",
+    "Love Finds Andy Hardy",
+    "Scrooge & Marley",
+    "To All a Goodnight",
+    "Alien Xmas",
+    "From All of Us to All of You",
+    "The Big Bad Fox and Other Tales...",
+    "In the Bleak Midwinter",
+    "A Bramble House Christmas",
+    "Lost Christmas",
+    "A Christmas Star",
+    "Cash on Demand",
+    "Christmas in the Smokies",
+    "All Mine to Give",
+    "Elves",
+    "Don't Open till Christmas",
+    "Red Snow",
+    "The Prince & Me: A Royal Honeymoon",
+    "Deadly Games",
+    "Christmas on Mars",
+    "Nutcracker Fantasy",
+    "The Great Rupert",
+    "The Lemon Drop Kid",
+    "Popeye's Voyage: The Quest for Pappy",
+    "Blizzard",
+    "Christmas Is Cancelled",
+    "Bachelor Mother",
+    "Buster & Chauncey's Silent Night",
+    "A Christmas Tale",
+    "Three Godfathers",
+    "A Snow White Christmas",
+    "The First Christmas: The Story of the First Christmas Snow",
+    "The Bitch Who Stole Christmas",
+    "Prep & Landing: Naughty vs. Nice",
+    "The Mistle-Tones",
+    "Gingerdead Man 2: Passion of the Crust",
+    "On Moonlight Bay",
+    "My Little Pony: A Very Minty Christmas",
+    "Carol of the Bells",
+    "Ang Tanging Ina Mo: Last Na 'To!",
+    "The Christmas Miracle of Jonathan Toomey",
+    "Alone for Christmas",
+    "Bundle of Joy",
+    "Holiday Twist",
+    "The Holly and the Ivy",
+    "Tom and Jerry: Santa's Little Helpers",
+    "The Christmas Dragon",
+    "Die Feuerzangenbowle",
+    "Last Stop on the Night Train",
+    "Mon oncle Antoine",
+    "The Christmas That Almost Wasn't",
+    "The Crowded Day",
+    "Fitzwilly",
+    "Christmas Story",
+    "Elmo's Christmas Countdown",
+    "Santa Claws",
+    "Period of Adjustment",
+    "Lost at Christmas",
+    "Ang Panday",
+    "A California Christmas: City Lights",
+    "Unnikrishnante Adyathe Christmas",
+    "Christmas Coupon",
+    "In Search of Santa",
+    "Reckless",
+    "Gingerdead Man 3: Saturday Night Cleaver",
+    "Red Christmas",
+    "Krampus: The Devil Returns",
+    "The Amazing Praybeyt Benjamin",
+    "Santa and the Ice Cream Bunny",
+    "Sint",
+    "The Big Broadcast of 1938",
+    "Where God Left His Shoes",
+    "Christmas Wedding Planner",
+    "Cover Up",
+    "Franklin's Magic Christmas",
+    "A Pistol for Ringo",
+    "Elf-Man",
+    "Holiday Rush",
+    "Karishika",
+    "Raggedy Ann and Andy in The Great Santa Claus Caper",
+    "Cosy Dens",
+    "Prancer Returns",
+    "Yolki",
+    "Some of My Best Friends Are...",
+    "Christmas in Tattertown",
+    "Make the Yuletide Gay",
+    "The Christmas Tree",
+    "Hell's Heroes",
+    "The Star of Christmas",
+    "The Great Santa Claus Switch",
+    "My Dad Is Scrooge",
+    "Christmas",
+    "A Message from Mars",
+    "Santa's Little Helper",
+    "The Legend of the Christmas Witch",
+    "Larceny, Inc.",
+    "The Polar Bears",
+    "Funny Things Happen Down Under",
+    "An Avonlea Christmas",
+    "Surviving Christmas with the Relatives",
+    "Christmas in Love",
+    "Santa Hunters",
+    "Ziggy's Gift",
+    "Krampus: The Reckoning",
+    "The Tree",
+    "Tom & Thomas",
+    "The Little Troll Prince",
+    "Carnage for Christmas",
+    "Letters to Santa",
+    "The Cheaters",
+    "Krampus Unleashed",
+    "Sophie's Revenge",
+    "Lovely, Still",
+    "Little Miss Millions",
+    "A Holiday Romance",
+    "Believe",
+    "The Night Before Christmas",
+    "A Dog of Flanders",
+    "Christmas Child",
+    "The Heist Before Christmas",
+    "Crackers",
+    "Ma and Pa Kettle at Home",
+    "Sundays and Cybèle",
+    "Christmas in Compton",
+    "Christmas vs. the Walters",
+    "An Evergreen Christmas",
+    "Christmas, Again",
+    "Care Bears: The Giving Festival",
+    "The Christmas Spirit",
+    "End of the Wicked",
+    "Breakfast with Scot",
+    "Hardrock, Coco and Joe",
+    "White Reindeer",
+    "Just Another Christmas",
+    "Elf Me",
+    "Christmas Cruelty!",
+    "Santa Claus Is a Stinker",
+    "All Through the House",
+    "Santa Fake",
+    "Shelby",
+    "Plácido",
+    "A Doggone Christmas",
+    "Christmas with a Capital C",
+    "Natale a cinque stelle",
+    "A Christmas Snow",
+    "Meant to Beh",
+    "Recess: Taking the Fifth Grade",
+    "I'll Be Next Door for Christmas",
+    "Around the World with Dot",
+    "The Country Mouse and the City Mouse: A Christmas Tale",
+    "A Martian Christmas",
+    "Sällskapsresan",
+    "Season's Beatings",
+    "The Candlemaker",
+    "Christmas Mountain",
+    "Silent Night, Bloody Night 2: Revival",
+    "Blackjack",
+    "Christmas in the Clouds",
+    "Who Killed Santa Claus?",
+    "Parenti serpenti",
+    "Tenth Avenue Angel",
+    "Switchmas",
+    "Mr. Christmas",
+    "Santa's Cousin",
+    "A Very Flattened Christmas",
+    "It's Never Too Late",
+    "Recess Christmas: Miracle on Third Street",
+    "The New Adventures of Aladdin",
+    "1000 Miles from Christmas",
+    "Curious George: A Very Monkey Christmas",
+    "Christmas Present",
+    "The Night the Animals Talked",
+    "A Doggone Hollywood",
+    "The Story of Voyages",
+    "Santa Claus. Battle of the Magi",
+    "Reisen til julestjernen",
+    "Christmas Full of Grace",
+    "Kings and Desperate Men",
+    "Jack in Time for Christmas",
+    "The Man from Majorca",
+    "Last Ounce of Courage",
+    "Vacanze di Natale",
+    "The Christmas Martian",
+    "Winky's Horse",
+    "A Christmas Storm",
+    "Jeff Dunham's Very Special Christmas Special",
+    "Igodo: The Land of the Living Dead",
+    "A Sunburnt Christmas",
+    "Mercy Christmas",
+    "Puso ng Pasko",
+    "Trail of Robin Hood",
+    "A Perfect Family",
+    "Natale a Miami",
+    "The Perfect Wedding",
+    "Christmas with the Dead",
+    "In Bed with Santa",
+    "The Three Wise Kings vs Santa",
+    "The Nutcracker",
+    "American Exorcist",
+    "The Night My Dad Saved Christmas",
+    "The Magic Christmas Tree",
+    "Magic Silver",
+    "Teddy's Christmas",
+    "The Trolls and the Christmas Express",
+    "Homeless for the Holidays",
+    "Journey to the Christmas Star",
+    "Love Is All",
+    "A Naija Christmas",
+    "Natale a New York",
+    "More About the Children of Noisy Village",
+    "Holly Hobbie and Friends: Christmas Wishes",
+    "Bedtime for Sniffles",
+    "Home of Angels",
+    "The Christmas Season Massacre",
+    "Vacanze di Natale '90",
+    "It All Began When I Met You",
+    "Deadly Little Christmas",
+    "Chilly Christmas",
+    "Catfish Christmas",
+    "Merry Christmas... Happy New Year",
+    "Vacanze di Natale '95",
+    "Alias Boston Blackie",
+    "Will It Snow for Christmas?",
+    "Christmas Crossfire",
+    "Vacanze di Natale 2000",
+    "Christmas Two Step",
+    "The Christmas Dream",
+    "Nollaí",
+    "Mongoland",
+    "Christmas Tango",
+    "Eban and Charley",
+    "Vacanze di Natale '91",
+    "Ho Ho Ho",
+    "Snowden on Ice",
+    "Santa and the Fairy Snow Queen",
+    "Merry Christmas",
+    "The Winter Stallion",
+    "Les Rois mages",
+    "La gran familia",
+    "Orient Express",
+    "Le Père Noël a les yeux bleus",
+    "Natale in India",
+    "The Santa Claus Gang",
+    "Caesar and Otto's Deadly Xmas",
+    "Christmas on the Nile",
+    "A Halfway House Christmas",
+    "The Twelve Months"
+   ],
+   "kingpin": [
+    "The Jew's Christmas",
+    "The Merry World of Leopold Z",
+    "Christmas in Vienna",
+    "Yolki 7",
+    "North Station",
+    "Christmas Crime Story",
+    "Shining Time Station: 'Tis a Gift",
+    "Guess Who's Coming for Christmas?",
+    "Holy Mess",
+    "Pasaje al amanecer",
+    "Christmas Grace",
+    "Christmas at Cattle Hill",
+    "Christmas Carole",
+    "J'ai rencontré le Père Noël",
+    "Hail Mary",
+    "When Mom Is Away... With the Family",
+    "Home for Christmas",
+    "Vacanze di Natale a Cortina",
+    "Le Père Noël",
+    "Natale in Sudafrica",
+    "Svart Lucia",
+    "Natale a Rio",
+    "Natale in crociera",
+    "Pour cent briques, t'as plus rien...",
+    "We Free Kings",
+    "Christmas at Maxwell's",
+    "Natale a Beverly Hills",
+    "Red Nose",
+    "Wild Run: The Legend",
+    "Letters to Santa 2",
+    "Peter Bell II: The Hunt for the Czar Crown",
+    "Jojo: The Violet Mystery",
+    "That Time of Year",
+    "Tomte Tummetott and the Fox",
+    "Merry Dog",
+    "Next Year, Same Time",
+    "A Visit to Santa",
+    "December",
+    "Marriages",
+    "Santa Quest",
+    "Vacanze ai Caraibi",
+    "The Worst Christmas of My Life",
+    "Messy Christmas",
+    "The Last Escape",
+    "Lotta flyttar hemifrån",
+    "Wigilia",
+    "Divin Enfant",
+    "Kisses and Hugs",
+    "Christmas Balls",
+    "Eia's Christmas at Phantom Owl Farm",
+    "Illusive Tracks",
+    "The Last Day of School Before Christmas",
+    "Christmas Under the Sun",
+    "Christmas at Camp 119",
+    "Welcome to Home Gori",
+    "Aloha Santa",
+    "Snow White and the Seven Jugglers",
+    "Our (Perfect) Xmas Retreat",
+    "En liten julsaga",
+    "A Christmas Calendar",
+    "A Lively Christmas Eve",
+    "The Toy That Saved Christmas",
+    "Noël Blank",
+    "Karla's World",
+    "Natale col Boss",
+    "Tante Pose",
+    "Nøddebo Præstegård",
+    "Christmas Wedding Baby",
+    "Father of Four in the City",
+    "Christmas with the Poor",
+    "The Veterinarian's Adopted Children",
+    "The Lovers of Midnight",
+    "Un Natale stupefacente",
+    "Niespotykanie spokojny człowiek",
+    "Montreal, White City",
+    "The Whole Year is Christmas",
+    "Julefrokosten",
+    "Night Round",
+    "A Very Christmas Story",
+    "Her Last Christmas",
+    "Don't Cry Wolf",
+    "Prisoner Number One",
+    "Yule Croak",
+    "12 Pups of Christmas",
+    "24 Bars",
+    "48 Christmas Wishes",
+    "A Child's Christmas",
+    "A Christmas Wedding",
+    "A Christmas to Remember",
+    "A Christmoose Carol",
+    "A Christmoose Story",
+    "A Different Kind of Christmas",
+    "A Guest Is Coming",
+    "A Jersey Christmas",
+    "A Little Christmas Tail",
+    "A Mouse Hunt for Christmas",
+    "All American Christmas Carol",
+    "All I Want for Christmas 2",
+    "All I want for Christmas: the Magic Time Machine",
+    "Alles ist Liebe",
+    "An Unexpected Christmas",
+    "Anjé: The Legend of the Pyrenees",
+    "Ant & Dec's Christmas Show",
+    "Anything But Christmas",
+    "As Aventuras de Jericho",
+    "Ausgerechnet Weihnachten",
+    "Bam Margera Presents: Where the ♯$&% Is Santa?",
+    "Barbie: A Perfect Christmas",
+    "Beethoven's Christmas Adventure",
+    "Believe in Santa 2",
+    "Bennie Brat",
+    "Casper and Emma’s Wonderful Christmas",
+    "Chasing My Girl",
+    "Christmas Au Pair",
+    "Christmas Bounty",
+    "Christmas Fever",
+    "Christmas Huddle",
+    "Christmas Miracle",
+    "Christmas Morning",
+    "Christmas Nightmare",
+    "Christmas Snow",
+    "Christmas With a Crown",
+    "Christmas in the Heartland",
+    "Christmas on Cobbler Street",
+    "Christmas on Division Street",
+    "Christmas on Ice",
+    "Christmas on July 24th Avenue",
+    "Christmas on the Farm",
+    "Christmas on the Range",
+    "Christmas with the Knightlys",
+    "Crumb at a Gallop",
+    "Cuidado con lo que deseas",
+    "Daiteiden no Yoru ni",
+    "Das Weihnachts-Ekel",
+    "De groeten van Mike!",
+    "Dealing with Christmas",
+    "Der Weihnachtsmann heißt Willi",
+    "Die Abstauber",
+    "Dirty Santa",
+    "Dragon Girl",
+    "Drömmar ur snö",
+    "Ein Lächeln nachts um vier",
+    "Ein Sack voll Geld",
+    "Elf Bowling the Movie: The Great North Pole Elf Strike",
+    "Emma and Santa Claus: The Quest for the Elf Queen's Heart",
+    "Evenings on a Farm near Dikanka",
+    "Familien Jul",
+    "Forgotten Christmas",
+    "Fra den gamle Købmandsgaard",
+    "Heiligabend auf St. Pauli",
+    "Hercules Saves Christmas",
+    "Hollywood, je t'aime",
+    "I Believe in Santa",
+    "Il natale della mamma imperfetta",
+    "Io sono Babbo Natale",
+    "It Nearly Wasn't Christmas",
+    "Jesus, Mary and Joseph",
+    "Jesus, the Child of God",
+    "Kiwi Christmas",
+    "Krummerne - Så er det jul igen",
+    "Last Subway Before Christmas",
+    "Last minute",
+    "Le Noël du poilu",
+    "Les Tuche 4",
+    "Lilly's Bewitched Christmas",
+    "Little Baby Jesus",
+    "Love Has Fallen",
+    "Malou's Christmas",
+    "Max",
+    "Midvinterblot",
+    "Mistletoe Over Manhattan",
+    "Moderna manniskor",
+    "My Christmas Family Tree",
+    "New York Crossing",
+    "Nine Dog Christmas",
+    "No Problem!",
+    "Noc swietego Mikolaja",
+    "Ogni maledetto Natale",
+    "Oh Tannenbaum",
+    "Olentzero and the Magic Log",
+    "On Strike for Christmas",
+    "Operation White Christmas",
+    "Our Christmas Journey",
+    "Pete’s Christmas",
+    "Pettersson and Findus 2",
+    "Pixi Post & the Gift Bringers",
+    "Poinsettias for Christmas",
+    "Psycho Santa",
+    "Puppy Star Christmas",
+    "Pyrus på pletten",
+    "Rescuing Santa",
+    "Riding Up Front",
+    "Run for Your Life",
+    "Ryang-kang-do: Merry Christmas, North!",
+    "Santa & Cie",
+    "Santa Claus",
+    "Santa Swap: Merry Christmas Mr. Andersen",
+    "Santa mi amor",
+    "Satan Claus",
+    "Silent Night",
+    "Snowman",
+    "Something in the Air",
+    "Stille Nächte",
+    "Strawberry Shortcake: Berry, Merry Christmas",
+    "Tatu and Patu",
+    "The Bears Who Saved Christmas",
+    "The Beggar's Christmas",
+    "The Christmas Calendar",
+    "The Christmas Contract",
+    "The Christmas Family 3 – And the Pixie Hotel",
+    "The Christmas Family in the Land of the Elves",
+    "The Christmas Party",
+    "The Christmas Star",
+    "The Christmas Switch",
+    "The Elf and the Christmas Wonder",
+    "The Guardians of Christmas",
+    "The Houseboy",
+    "The Legend of the Christmas Witch 2: The Origins",
+    "The Night of the Virgin",
+    "The Nights Before Christmas",
+    "The Nutcracker and the Mouse King",
+    "The President's Christmas Tree",
+    "The Snow Paradise",
+    "The Three Wise Men: The Truth",
+    "The Velveteen Rabbit",
+    "The Wizard's Daughter",
+    "The Yummy Gummy Search for Santa",
+    "Together at Last",
+    "Train to Christmas",
+    "Täydellinen joulu",
+    "Unbearable Christmas",
+    "Uncle Claus",
+    "Unmarried Couples: A Comedy That Will Break You Up",
+    "Valan: Valley of Angels",
+    "Vánocní príbeh",
+    "We Wish You a Turtle Christmas",
+    "Weihnachtsgeschichten",
+    "What She Wants for Christmas",
+    "When Edith's Bells Toll",
+    "When Santa Fell to Earth",
+    "Wie die Alten sungen...",
+    "Wings of Christmas",
+    "Wish for Christmas",
+    "Wonderland",
+    "Zoey's Extraordinary Christmas",
+    "Zólty szalik"
+   ]
+  },
+  "aliases": {
+   "on her majesty s secret service": [
+    "ohmss"
+   ],
+   "national lampoon s christmas vacation": [
+    "christmas vacation"
+   ],
+   "12 dates of christmas": [
+    "twelve dates of christmas"
+   ],
+   "black christmas": [
+    "silent night evil night",
+    "stranger in the house"
+   ],
+   "four christmases": [
+    "four holidays",
+    "anywhere but home"
+   ],
+   "alvin and the chipmunks": [
+    "alvin and the chipmunks the movie"
+   ],
+   "noelle": [
+    "nicole"
+   ],
+   "eight crazy nights": [
+    "adam sandler s eight crazy nights"
+   ],
+   "a bad moms christmas": [
+    "bad moms christmas",
+    "bad moms 2"
+   ],
+   "nutcracker and the four realms": [
+    "nutcracker and the 4 realms",
+    "disneys the nutcracker and the 4 realms",
+    "disney s the nutcracker and the 4 realms"
+   ],
+   "alvin and the chipmunks the squeakquel": [
+    "alvin and the chipmunks 2"
+   ],
+   "better watch out": [
+    "safe neighborhood"
+   ],
+   "a christmas carol": [
+    "christmas carol"
+   ],
+   "almost christmas": [
+    "a meyers christmas"
+   ],
+   "a very harold kumar 3d christmas": [
+    "a very harold kumar christmas"
+   ],
+   "a christmas prince": [
+    "christmas prince"
+   ],
+   "inside": [
+    "a l interieur"
+   ],
+   "babes in toyland": [
+    "march of the wooden soldiers"
+   ],
+   "a sudden case of christmas": [
+    "ops e gia natale"
+   ],
+   "holiday hitman": [
+    "jingle all the slay"
+   ],
+   "it happened on 5th avenue": [
+    "it happened on fifth avenue"
+   ],
+   "a madea christmas": [
+    "madea christmas",
+    "tyler perry s a madea christmas"
+   ],
+   "holiday in the wild": [
+    "christmas in the wild"
+   ],
+   "a christmas story 2": [
+    "christmas story 2"
+   ],
+   "princess switch switched again": [
+    "princess switch 2"
+   ],
+   "saving christmas": [
+    "kirk cameron s saving christmas"
+   ],
+   "seeker": [
+    "seeker the dark is rising"
+   ],
+   "anna and the apocalypse": [
+    "anna the apocalypse"
+   ],
+   "silent night bloody night": [
+    "night of the full dark moon",
+    "death house"
+   ],
+   "jingle jangle a christmas journey": [
+    "jingle jangle"
+   ],
+   "a midnight clear": [
+    "midnight clear"
+   ],
+   "frozen river": [
+    "frozen"
+   ],
+   "a christmas prince the royal wedding": [
+    "christmas prince the royal wedding"
+   ],
+   "8 women": [
+    "huit femmes",
+    "8 femmes",
+    "eight women"
+   ],
+   "twas the night before christmas": [
+    "twas the shift before christmas"
+   ],
+   "three wishes for cinderella": [
+    "three nuts for cinderella",
+    "three gifts for cinderella"
+   ],
+   "a christmas horror story": [
+    "christmas horror story"
+   ],
+   "dolly parton s christmas of many colors circle of love": [
+    "dolly parton s christmas of many colors",
+    "christmas of many colors"
+   ],
+   "christmas on the square": [
+    "dolly parton s christmas on the square"
+   ],
+   "barbie in a christmas carol": [
+    "barbie christmas carol"
+   ],
+   "day of the beast": [
+    "el dia de la bestia"
+   ],
+   "christmas evil": [
+    "you better watch out",
+    "terror in toyland"
+   ],
+   "angels sing": [
+    "when angels sing"
+   ],
+   "just getting started": [
+    "villa capri"
+   ],
+   "lady in the lake": [
+    "lady in the"
+   ],
+   "silent night deadly night 4 initiation": [
+    "initiation silent night deadly night 4",
+    "bugs"
+   ],
+   "a gift from bob": [
+    "gift from bob",
+    "a christmas gift from bob"
+   ],
+   "get santa": [
+    "untitled christmas project"
+   ],
+   "sheitan": [
+    "satan"
+   ],
+   "a loud house christmas": [
+    "loud house a very loud christmas"
+   ],
+   "beyond tomorrow": [
+    "beyond christmas"
+   ],
+   "troublemakers": [
+    "botte di natale"
+   ],
+   "come to the stable": [
+    "les s urs casse cou"
+   ],
+   "a muppets christmas letters to santa": [
+    "muppets christmas letters to santa",
+    "letters to santa a muppets christmas"
+   ],
+   "christmas as usual": [
+    "sa var det jul igjen"
+   ],
+   "all is bright": [
+    "lucky dog",
+    "almost friends"
+   ],
+   "a prince for christmas": [
+    "prince for christmas"
+   ],
+   "to all a goodnight": [
+    "to all a good night"
+   ],
+   "in the bleak midwinter": [
+    "a midwinter s tale",
+    "midwinter s tale"
+   ],
+   "a bramble house christmas": [
+    "bramble house christmas"
+   ],
+   "all mine to give": [
+    "day they gave babies away"
+   ],
+   "red snow": [
+    "punaista lunta"
+   ],
+   "prince me a royal honeymoon": [
+    "prince me 3 holiday honeymoon"
+   ],
+   "deadly games": [
+    "3615 code pere noel",
+    "game over"
+   ],
+   "christmas is cancelled": [
+    "fight before christmas"
+   ],
+   "a christmas tale": [
+    "un conte de noel",
+    "christmas tale"
+   ],
+   "a snow white christmas": [
+    "snow white christmas"
+   ],
+   "first christmas the story of the first christmas snow": [
+    "first christmas the first christmas snow"
+   ],
+   "ang tanging ina mo last na to": [
+    "ang tanging ina mo"
+   ],
+   "last stop on the night train": [
+    "l ultimo treno della notte",
+    "ultimo treno della notte"
+   ],
+   "christmas story": [
+    "joulutarina"
+   ],
+   "lost at christmas": [
+    "perfect strangers"
+   ],
+   "santa and the ice cream bunny": [
+    "santa claus and the ice cream bunny"
+   ],
+   "sint": [
+    "saint"
+   ],
+   "a pistol for ringo": [
+    "una pistola per ringo",
+    "pistol for ringo"
+   ],
+   "yolki": [
+    "new year trees",
+    "six degrees of celebration"
+   ],
+   "christmas tree": [
+    "l arbre de noel"
+   ],
+   "christmas": [
+    "navidad"
+   ],
+   "a message from mars": [
+    "message from mars"
+   ],
+   "an avonlea christmas": [
+    "happy christmas miss king",
+    "avonlea christmas"
+   ],
+   "surviving christmas with the relatives": [
+    "christmas survival"
+   ],
+   "letters to santa": [
+    "letters to st nicolas"
+   ],
+   "cheaters": [
+    "magnificent mr m"
+   ],
+   "a holiday romance": [
+    "a song for the season"
+   ],
+   "night before christmas": [
+    "night before christmas 1961 film",
+    "vechera na khutore bliz dikanki"
+   ],
+   "a dog of flanders": [
+    "dog of flanders"
+   ],
+   "heist before christmas": [
+    "joy to the world"
+   ],
+   "sundays and cybele": [
+    "les dimanches de ville d avray"
+   ],
+   "santa claus is a stinker": [
+    "pere noel est une ordure",
+    "le pere noel est une ordure"
+   ],
+   "shelby": [
+    "shelby the dog who saved christmas"
+   ],
+   "a doggone christmas": [
+    "doggone christmas"
+   ],
+   "around the world with dot": [
+    "dot and santa claus"
+   ],
+   "a martian christmas": [
+    "martian christmas"
+   ],
+   "sallskapsresan": [
+    "package tour",
+    "charter trip",
+    "charter trip the"
+   ],
+   "christmas mountain": [
+    "story of a cowboy angel"
+   ],
+   "blackjack": [
+    "black jack"
+   ],
+   "who killed santa claus": [
+    "l assassinat du pere noel"
+   ],
+   "switchmas": [
+    "ira finkelstein s christmas",
+    "all i want is christmas"
+   ],
+   "santa s cousin": [
+    "santa assist"
+   ],
+   "it s never too late": [
+    "non e mai troppo tardi"
+   ],
+   "new adventures of aladdin": [
+    "les nouvelles aventures d aladin"
+   ],
+   "1000 miles from christmas": [
+    "a thousand kilometers from christmas"
+   ],
+   "christmas present": [
+    "christmas rematch"
+   ],
+   "a doggone hollywood": [
+    "doggone hollywood"
+   ],
+   "christmas full of grace": [
+    "um natal cheio de graca"
+   ],
+   "man from majorca": [
+    "mannen fran mallorca"
+   ],
+   "igodo the land of the living dead": [
+    "igodo"
+   ],
+   "a perfect family": [
+    "una famiglia perfetta",
+    "perfect family"
+   ],
+   "in bed with santa": [
+    "tomten ar far till alla barnen"
+   ],
+   "three wise kings vs santa": [
+    "reyes contra santa"
+   ],
+   "magic silver": [
+    "julenatt i blafjell"
+   ],
+   "love is all": [
+    "alles is liefde"
+   ],
+   "more about the children of noisy village": [
+    "mer om oss barn i bullerbyn"
+   ],
+   "holly hobbie and friends christmas wishes": [
+    "holly hobbie friends marvelous makeover"
+   ],
+   "it all began when i met you": [
+    "subete wa kimi ni aeta kara"
+   ],
+   "merry christmas happy new year": [
+    "buon natale buon anno"
+   ],
+   "christmas crossfire": [
+    "wir konnen nicht anders"
+   ],
+   "nollai": [
+    "nolig"
+   ],
+   "winter stallion": [
+    "eira cynta r gaeaf"
+   ],
+   "les rois mages": [
+    "rois mages"
+   ],
+   "la gran familia": [
+    "gran familia"
+   ],
+   "le pere noel a les yeux bleus": [
+    "pere noel a les yeux bleus"
+   ],
+   "santa claus gang": [
+    "la banda dei babbi natale"
+   ],
+   "caesar and otto s deadly xmas": [
+    "caesar and otto s deadly christmas"
+   ],
+   "christmas on the nile": [
+    "natale sul nilo"
+   ],
+   "a halfway house christmas": [
+    "halfway house christmas"
+   ],
+   "merry world of leopold z": [
+    "la vie heureuse de leopold z",
+    "vie heureuse de leopold z"
+   ],
+   "yolki 7": [
+    "last christmas trees",
+    "christmas trees 7"
+   ],
+   "north station": [
+    "north"
+   ],
+   "guess who s coming for christmas": [
+    "indovina chi viene a natale"
+   ],
+   "holy mess": [
+    "en underbar javla jul",
+    "a holy mess"
+   ],
+   "christmas at cattle hill": [
+    "jul pa kutoppen"
+   ],
+   "christmas carole": [
+    "un noel en famille"
+   ],
+   "j ai rencontre le pere noel": [
+    "i believe in santa claus",
+    "here comes santa claus"
+   ],
+   "hail mary": [
+    "je vous salue marie"
+   ],
+   "when mom is away with the family": [
+    "10 giorni con babbo natale"
+   ],
+   "le pere noel": [
+    "pere noel"
+   ],
+   "pour cent briques t as plus rien": [
+    "pour cent briques"
+   ],
+   "we free kings": [
+    "i magi randagi we free kings",
+    "i magi randagi"
+   ],
+   "natale a beverly hills": [
+    "christmas in beverly hills"
+   ],
+   "wild run the legend": [
+    "chasse galerie la legende"
+   ],
+   "next year same time": [
+    "alle jahre wieder"
+   ],
+   "a visit to santa": [
+    "visit to santa"
+   ],
+   "marriages": [
+    "matrimoni"
+   ],
+   "vacanze ai caraibi": [
+    "vacanze ai caraibi il film di natale"
+   ],
+   "worst christmas of my life": [
+    "il peggior natale della mia vita"
+   ],
+   "last escape": [
+    "la derniere fugue"
+   ],
+   "kisses and hugs": [
+    "baci e abbracci"
+   ],
+   "christmas balls": [
+    "les boules de noel"
+   ],
+   "eia s christmas at phantom owl farm": [
+    "phantom owl forest",
+    "eia s christmas mission"
+   ],
+   "illusive tracks": [
+    "skenbart en film om tag",
+    "skenbart"
+   ],
+   "christmas at camp 119": [
+    "natale al campo 119"
+   ],
+   "welcome to home gori": [
+    "benvenuti in casa gori"
+   ],
+   "our perfect xmas retreat": [
+    "el refugio"
+   ],
+   "en liten julsaga": [
+    "a little christmas story",
+    "little christmas story a",
+    "little christmas"
+   ],
+   "a lively christmas eve": [
+    "lively christmas eve"
+   ],
+   "father of four in the city": [
+    "far til fire i byen",
+    "father of four in the"
+   ],
+   "veterinarian s adopted children": [
+    "dyrl gens plejeb rn"
+   ],
+   "lovers of midnight": [
+    "les amants de minuit",
+    "amants de minuit"
+   ],
+   "un natale stupefacente": [
+    "natale stupefacente"
+   ],
+   "montreal white city": [
+    "montreal la blanche",
+    "montreal white"
+   ],
+   "whole year is christmas": [
+    "todo el ano es navidad"
+   ],
+   "a very christmas story": [
+    "very christmas story"
+   ],
+   "prisoner number one": [
+    "fange nr 1"
+   ],
+   "a child s christmas": [
+    "nadolig plentyn yng nghymru"
+   ],
+   "a christmas wedding": [
+    "a natale mi sposo"
+   ],
+   "a christmoose carol": [
+    "christmoose carol"
+   ],
+   "a christmoose story": [
+    "an elk dropped in"
+   ],
+   "a different kind of christmas": [
+    "different kind of christmas"
+   ],
+   "a guest is coming": [
+    "det kom en gast"
+   ],
+   "a jersey christmas": [
+    "jersey christmas"
+   ],
+   "a little christmas tail": [
+    "little christmas tail a"
+   ],
+   "christmas au pair": [
+    "snowed in for christmas"
+   ],
+   "christmas huddle": [
+    "ziemassvetku jampadracis"
+   ],
+   "christmas in the heartland": [
+    "christmas trap"
+   ],
+   "christmas on the range": [
+    "christmas on the"
+   ],
+   "crumb at a gallop": [
+    "krummerne 2 stakkels krumme"
+   ],
+   "daiteiden no yoru ni": [
+    "until the lights come back"
+   ],
+   "elf bowling the movie the great north pole elf strike": [
+    "elf bowling the movie"
+   ],
+   "forgotten christmas": [
+    "santa swap 2"
+   ],
+   "fra den gamle k bmandsgaard": [
+    "fra den gamle k bmandsgard"
+   ],
+   "hercules saves christmas": [
+    "santa s dog"
+   ],
+   "jesus mary and joseph": [
+    "jesus maria y jose"
+   ],
+   "jesus the child of god": [
+    "jesus el nino dios"
+   ],
+   "love has fallen": [
+    "koi wa maiorita"
+   ],
+   "pixi post the gift bringers": [
+    "pixi post eta opari emaileak"
+   ],
+   "ryang kang do merry christmas north": [
+    "ryanggang children"
+   ],
+   "santa swap merry christmas mr andersen": [
+    "santa swap",
+    "merry christmas mr andersen",
+    "carpenter andersen meets santa claus"
+   ],
+   "something in the air": [
+    "noget i luften"
+   ],
+   "christmas family in the land of the elves": [
+    "christmas family 2"
+   ],
+   "guardians of christmas": [
+    "vartovi rizdva"
+   ],
+   "legend of the christmas witch 2 the origins": [
+    "la befana vien di notte le origini"
+   ],
+   "train to christmas": [
+    "potyag do rizdva"
+   ],
+   "unmarried couples a comedy that will break you up": [
+    "ogifta par en film som skiljer sig"
+   ],
+   "valan valley of angels": [
+    "valan"
+   ],
+   "when edith s bells toll": [
+    "ediths glocken der film"
+   ],
+   "when santa fell to earth": [
+    "most wonderful a time of the year",
+    "a most wonderful a time of the year"
+   ],
+   "wings of christmas": [
+    "kridla vanoc"
+   ]
+  },
+  "wrong": "Frozen"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a city that has hosted the Summer Olympics.",
+  "pool": {
+   "rookie": [
+    "Los Angeles",
+    "London",
+    "Berlin",
+    "Paris"
+   ],
+   "specialist": [
+    "Tokyo",
+    "Mexico City",
+    "Rome",
+    "Atlanta",
+    "Montreal",
+    "Moscow"
+   ],
+   "elite": [
+    "Beijing",
+    "Sydney",
+    "Melbourne",
+    "Barcelona",
+    "Amsterdam",
+    "Seoul",
+    "St. Louis"
+   ],
+   "kingpin": [
+    "Munich",
+    "Athens",
+    "Rio de Janeiro",
+    "Stockholm",
+    "Helsinki",
+    "Antwerp"
+   ]
+  },
+  "aliases": {
+   "los angeles": [
+    "city of los angeles",
+    "tinsel town",
+    "los angeles ca",
+    "pink city",
+    "city of angels",
+    "la la land",
+    "la california",
+    "double dubuque"
+   ],
+   "london": [
+    "big smoke",
+    "lundenwic",
+    "lundenburh",
+    "lundenburgh",
+    "loniniensi",
+    "london uk",
+    "london u k",
+    "londinion",
+    "londiniensium",
+    "londini"
+   ],
+   "berlin": [
+    "de be",
+    "berlin germany"
+   ],
+   "paris": [
+    "city of love",
+    "city of light",
+    "lutetia"
+   ],
+   "tokyo": [
+    "tokei",
+    "edo",
+    "tokio",
+    "yedo",
+    "tokyo to",
+    "tokyo metropolitan prefecture",
+    "tokyo metropolis",
+    "tokyo japan",
+    "jedo",
+    "tokyo prefecture"
+   ],
+   "mexico city": [
+    "mexico d f",
+    "mexico city mexico",
+    "city of mexico",
+    "mexico"
+   ],
+   "rome": [
+    "city of marble",
+    "capital of the world",
+    "city of seven hills",
+    "rome italy",
+    "eternal city"
+   ],
+   "atlanta": [
+    "big peach",
+    "atl",
+    "marthasville georgia",
+    "marthasville",
+    "hotlanta",
+    "atlanta ga",
+    "terminus"
+   ],
+   "montreal": [
+    "city of montreal",
+    "montreal canada",
+    "ville de montreal",
+    "tiohtia ke montreal",
+    "montreal tiohtia ke",
+    "montreal quebec"
+   ],
+   "moscow": [
+    "mosky",
+    "moskvi",
+    "moskve",
+    "moskva russia",
+    "moskva rossiya",
+    "moskva federal city russia",
+    "moskovi",
+    "moscow ussr",
+    "moscow soviet union",
+    "moscow russian sfsr"
+   ],
+   "beijing": [
+    "peking shi",
+    "bei jing shi",
+    "chi cheng",
+    "chi ch eng",
+    "yanking",
+    "yan ching",
+    "shuntianfu",
+    "shun tien",
+    "poh cin",
+    "pei ping"
+   ],
+   "sydney": [
+    "sydney nsw australia",
+    "sydney nsw",
+    "sydney n s w",
+    "sydney australia",
+    "harbour city",
+    "gadigal",
+    "sydney new south wales australia",
+    "emerald city",
+    "greater sydney",
+    "gadi"
+   ],
+   "melbourne": [
+    "narrm",
+    "melbs",
+    "melbourne victoria australia",
+    "melbourne victoria",
+    "melbourne vic australia",
+    "melbourne vic",
+    "melbourne australia",
+    "melbourne aus",
+    "greater melbourne",
+    "naarm"
+   ],
+   "barcelona": [
+    "city of barcelona",
+    "barcelona catalonia",
+    "barcelona city",
+    "b na",
+    "barcelona spain"
+   ],
+   "amsterdam": [
+    "amsterdam north holland",
+    "amsterdam nl",
+    "a dam",
+    "amsterdam netherlands",
+    "mokum"
+   ],
+   "seoul": [
+    "soul t ukpyolsi",
+    "seoul special city",
+    "namgyeong",
+    "keijou",
+    "hanseong",
+    "wiryeseong",
+    "keijo",
+    "gyeongseong",
+    "hanyang"
+   ],
+   "st louis": [
+    "stl",
+    "st louis mo",
+    "st louis missouri",
+    "st louis city",
+    "saint louis mo",
+    "saint louis missouri",
+    "city of st louis"
+   ],
+   "munich": [
+    "muenchen",
+    "monachium",
+    "munich germany"
+   ],
+   "athens": [
+    "athens city",
+    "athenae"
+   ],
+   "rio de janeiro": [
+    "rio de janeiro city",
+    "city of rio de janeiro"
+   ],
+   "stockholm": [
+    "sthlm"
+   ],
+   "helsinki": [
+    "helsingia",
+    "hesa",
+    "stadi",
+    "helsingin kaupunki"
+   ],
+   "antwerp": [
+    "city of antwerp",
+    "anvers"
+   ]
+  },
+  "wrong": "Manchester"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Nick Cannon.",
+  "pool": {
+   "rookie": [
+    "Men in Black II",
+    "Wild 'n Out",
+    "Day of the Dead",
+    "Shall We Dance?"
+   ],
+   "specialist": [
+    "Drumline",
+    "Chi-Raq",
+    "Bobby",
+    "Love Don't Cost a Thing",
+    "The Misfits",
+    "Roll Bounce"
+   ],
+   "elite": [
+    "Goal II: Living the Dream",
+    "The Adventures of Brer Rabbit",
+    "Weapons",
+    "The Killing Room",
+    "Even Money",
+    "Underclassman",
+    "The Nick Cannon Show",
+    "Ball Don't Lie"
+   ],
+   "kingpin": [
+    "American Son",
+    "King of the Dancehall",
+    "Nick Cannon Presents: Short Circuitz",
+    "The Nightlife",
+    "Britney Spears/Nick Cannon",
+    "Nick Cannon & Orlando Jones / Monica",
+    "TeenNick Top 10"
+   ]
+  },
+  "aliases": {
+   "wild n out": [
+    "nick cannon presents wild n out"
+   ],
+   "chi raq": [
+    "chiraq"
+   ],
+   "goal ii living the dream": [
+    "goal 2 living the dream"
+   ],
+   "nick cannon presents short circuitz": [
+    "short circuitz"
+   ]
+  },
+  "wrong": ""
+ }
+]
