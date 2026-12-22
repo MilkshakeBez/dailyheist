@@ -505,7 +505,9 @@
     "George VI",
     "George V",
     "Edward VIII",
-    "Mary I"
+    "Mary I",
+    "Queen Victoria",
+    "Edward VII"
    ],
    "specialist": [
     "Richard II of England",
@@ -520,7 +522,12 @@
     "Richard III of England",
     "Henry V of England",
     "James II of England",
-    "Alfred the Great"
+    "Alfred the Great",
+    "George III",
+    "George IV",
+    "William IV",
+    "George I of Great Britain",
+    "George II of Great Britain"
    ],
    "elite": [
     "Henry IV of England",
@@ -970,6 +977,35 @@
     "harold i king of england",
     "harold i harefoot",
     "harold i"
+   ],
+   "queen victoria": [
+    "victoria",
+    "victoria of the united kingdom",
+    "queen victoria of the united kingdom"
+   ],
+   "edward vii": [
+    "edward vii of the united kingdom",
+    "bertie"
+   ],
+   "george iii": [
+    "george iii of the united kingdom",
+    "george iii of great britain",
+    "mad king george",
+    "farmer george"
+   ],
+   "george iv": [
+    "george iv of the united kingdom",
+    "prince regent"
+   ],
+   "william iv": [
+    "william iv of the united kingdom",
+    "sailor king"
+   ],
+   "george i of great britain": [
+    "george i"
+   ],
+   "george ii of great britain": [
+    "george ii"
    ]
   },
   "wrong": "Napoleon"

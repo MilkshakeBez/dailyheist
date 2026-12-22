@@ -9,7 +9,7 @@ Everything agreed so far. Newest decisions win over older notes and over the pro
 - **Payout tiers by answer rarity:** Rookie 10%, Specialist 35%, Elite 70%, Kingpin 100% of the vault's stake.
 - **Wrong answers** don't end the vault: the player keeps guessing until the clock runs out. A repeated guess is pointed out, not counted again.
 - **Spelling help** (Krillion-style): a close spelling fills the box with the correct answer and shows a quiet note: "x" → "Y", *lock in again to confirm · or edit*. Allowed slips grow with answer length (≤3 letters: none; ≤6: 1; ≤10: 2; longer: 3). If two answers are equally close, no suggestion. Can be switched off in Settings (then close spellings count straight away).
-- **Everyday versions of answers count** (aliases), e.g. "Man Utd", "Spurs", "Holland", "UK". Roman numerals match as numbers: "Henry VIII" = "Henry 8" = "Henry the 8th".
+- **Everyday versions of answers count** (aliases), e.g. "Man Utd", "Spurs", "Holland", "UK". Roman numerals match as numbers: "Henry VIII" = "Henry 8" = "Henry the 8th" = "Henry the eighth". "King"/"Queen" and the country are optional on numbered names ("Charles I" = "Charles I of England"), and spelling help never swaps one number for another. In every category, number words, figures and numerals match ("Toy Story three"), and so do "&"/"and", St/Saint, Mt/Mount and similar. A bare name that several answers share ("Henry") doesn't count, except a film series name ("Dune").
 - **Timer keeps running if the player leaves the app**; coming back after 25 seconds = vault locked.
 
 ## Screens
