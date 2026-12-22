@@ -40,31 +40,94 @@ var DH = (function () {
       .replace(/[^a-z0-9]+/g, ' ').trim().replace(/^the /, '');
   }
 
-  // Every way of writing one answer: itself, its everyday names (aliases from the day file),
-  // and roman numerals as numbers: "Henry VIII" = "Henry 8" = "Henry 8th" = "Henry the 8th"
-  var ROMAN = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8 };
+  // Numbers in names: "Henry VIII" = "Henry 8" = "Henry 8th" = "Henry the 8th" = "Henry the eighth".
+  // Each number from 1 to 39 as a roman numeral, and 1 to 20 as a word.
+  var ROMAN = {};
+  ['', 'x', 'xx', 'xxx'].forEach(function (tens, t) {
+    ['', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix'].forEach(function (unit, u) {
+      if (t || u) ROMAN[tens + unit] = t * 10 + u;
+    });
+  });
+  var WORDS = ['', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth', 'eleventh',
+    'twelfth', 'thirteenth', 'fourteenth', 'fifteenth', 'sixteenth', 'seventeenth', 'eighteenth', 'nineteenth', 'twentieth'];
+  function nth(k) {
+    var teen = k > 10 && k < 14;
+    return k + (!teen && k % 10 === 1 ? 'st' : !teen && k % 10 === 2 ? 'nd' : !teen && k % 10 === 3 ? 'rd' : 'th');
+  }
+
+  // Split a tidied name around its number: "henry i of england" -> { name: "henry", num: 1, tail: " of england" }.
+  // The number has to end the name or come before "of ..." or "and ...". Null if there isn't one.
+  function numbered(n) {
+    var m = n.match(/^(.+?)(?: the)? (\w+)((?: of| and) .+)?$/);
+    if (!m) return null;
+    var w = m[2], digits = w.match(/^(\d{1,2})(st|nd|rd|th)?$/);
+    var num = digits ? +digits[1] : ROMAN[w] || Math.max(0, WORDS.indexOf(w));
+    return num ? { name: m[1], num: num, tail: m[3] || '', roman: !!ROMAN[w] } : null;
+  }
+
+  // A name as it is, plus every way of writing its roman numeral
+  function withNumbers(n) {
+    var p = numbered(n);
+    if (!p || !p.roman) return [n];
+    return [n].concat([p.num, nth(p.num), WORDS[p.num]].filter(Boolean).reduce(function (out, w) {
+      return out.concat(p.name + ' ' + w + p.tail, p.name + ' the ' + w + p.tail);
+    }, []));
+  }
+
+  function flat(lists) { return [].concat.apply([], lists); }
+
+  // Every way of writing one answer: itself and its everyday names (aliases from the day file)
   function formsOf(q, answer) {
     var n = norm(answer);
     var aliases = (q.aliases && q.aliases[n]) || [];
-    var out = [n].concat(aliases.map(norm));
-    var m = n.match(/^(.*) (i|ii|iii|iv|v|vi|vii|viii)$/);
-    if (m) {
-      var k = ROMAN[m[2]], sfx = k === 1 ? 'st' : k === 2 ? 'nd' : k === 3 ? 'rd' : 'th';
-      out.push(m[1] + ' ' + k, m[1] + ' ' + k + sfx, m[1] + ' the ' + k + sfx);
-    }
-    return out;
+    return flat([n].concat(aliases.map(norm)).map(withNumbers));
   }
 
-  // An exact match (after tidying) against every tier's answer list
-  function matchAns(q, typed) {
-    var n = norm(typed);
+  // The answer without its country: "Charles I" for "Charles I of England", "James VI" or "James I" for "James VI and I".
+  // Only from the answer's main name: William III is also "William II of Scotland", but "William II" is someone else.
+  function shortForms(answer) {
+    var p = numbered(norm(answer));
+    if (!p || !p.roman || !p.tail) return [];
+    var roman = norm(answer).slice(0, -p.tail.length), second = p.tail.match(/^ and (\w+)$/);
+    return withNumbers(roman).concat(second && ROMAN[second[1]] ? withNumbers(p.name + ' ' + second[1]) : []);
+  }
+
+  // One plain version of a name, so different ways of writing the same thing come out equal:
+  // small words ("the", "and", a leading "a") don't matter, nor does "part" or "volume" before a number, numbers can be words, figures or numerals, and common short
+  // forms match their long ones. "Toy Story three" = "Toy Story 3", "Mount Etna" = "Mt Etna".
+  // A single letter (I, V, X) is left alone here, because "I" is usually a word.
+  var SAME = { saint: 'st', mount: 'mt', doctor: 'dr', mister: 'mr', versus: 'vs', junior: 'jr', senior: 'sr',
+    zero: '0', one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10',
+    eleven: '11', twelve: '12' };
+  function plain(n) {
+    var words = n.replace(/^an? (?=.)/, '').split(' ').filter(function (w) { return w !== 'the' && w !== 'and'; }).map(function (w) {
+      if (SAME[w]) return SAME[w];
+      if (w.length > 1 && ROMAN[w]) return String(ROMAN[w]);
+      return WORDS.indexOf(w) > 0 ? nth(WORDS.indexOf(w)) : w;
+    });
+    return words.join(' ').replace(/ (?:part|pt|volume|vol|chapter) (?=\d)/, ' ') || n;
+  }
+
+  function findAns(q, n, forms) {
     for (var i = 0; i < TIERS.length; i++) {
       var list = q.pool[TIERS[i]] || [];
       for (var j = 0; j < list.length; j++) {
-        if (formsOf(q, list[j]).indexOf(n) >= 0) return { tier: TIERS[i], ans: list[j] };
+        if (forms(list[j]).indexOf(n) >= 0) return { tier: TIERS[i], ans: list[j] };
       }
     }
     return null;
+  }
+
+  // An exact match (after tidying) against every tier's answer list. An answer's own names always win, then
+  // shortened ones, then names that are the same once written plainly. "King" or "Queen" in front of a numbered name is optional.
+  function matchAns(q, typed) {
+    var n = norm(typed);
+    function find(x) {
+      return findAns(q, x, function (a) { return formsOf(q, a); }) || findAns(q, x, shortForms) ||
+        findAns(q, plain(x), function (a) { return formsOf(q, a).map(plain); });
+    }
+    var bare = n.replace(/^(king|queen) /, '');
+    return find(n) || (bare !== n && numbered(bare) ? find(bare) : null);
   }
 
   // Spelling help: how many letters apart two words are (swapping two neighbours counts as one slip)
@@ -85,13 +148,17 @@ var DH = (function () {
 
   // The closest answer within the allowed slips.
   // Nothing if no answer is close enough, or if two different answers are equally close.
+  // A different number is a different person, not a slip: "Henry the 9th" never becomes "Henry the 8th".
   function nearAns(q, typed) {
     var n = norm(typed).replace(/ /g, '');
     if (n.length < 3) return null;
+    var typedNum = numbered(norm(typed));
     var best = null, second = 99;
     TIERS.forEach(function (k) {
       (q.pool[k] || []).forEach(function (a) {
-        formsOf(q, a).forEach(function (f) {
+        formsOf(q, a).concat(shortForms(a)).forEach(function (f) {
+          var num = typedNum && numbered(f);
+          if (num && num.num !== typedNum.num) return;
           f = f.replace(/ /g, '');
           var dist = editDist(n, f);
           if (dist > allowed(f.length)) return;

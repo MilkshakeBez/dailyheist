@@ -24,6 +24,50 @@ test('roman numerals match as numbers', () => {
   ['Henry VIII', 'Henry 8', 'henry 8th', 'Henry the 8th'].forEach(t => assert.strictEqual(DH.matchAns(hist, t).ans, 'Henry VIII', t));
 });
 
+// Monarchs from 22/12/2026, when "Henry the 1st" was turned down and corrected to Henry VIII
+const kings = {
+  pool: {
+    rookie: ['Henry VIII', 'Elizabeth II'], specialist: ['Charles I of England', 'James VI and I', 'William III of England'],
+    elite: ['Henry I of England', 'Louis XIV'], kingpin: ['William II of England']
+  },
+  aliases: { 'henry i of england': ['henry i', 'beauclerk'], 'william iii of england': ['william ii of scotland'] }
+};
+const isKing = (typed, ans) => assert.strictEqual((DH.matchAns(kings, typed) || {}).ans, ans, typed);
+
+test('numbered names count however the number is written', () => {
+  ['Henry I', 'Henry 1', 'Henry 1st', 'Henry the 1st', 'Henry the first', 'Henry first', 'King Henry the 1st', 'Henry the 1st of England']
+    .forEach(t => isKing(t, 'Henry I of England'));
+  ['Henry the 8th', 'Henry the eighth', 'King Henry VIII'].forEach(t => isKing(t, 'Henry VIII'));
+  ['Louis 14', 'Louis the 14th', 'Louis the fourteenth'].forEach(t => isKing(t, 'Louis XIV'));
+  isKing('Queen Elizabeth the 2nd', 'Elizabeth II');
+});
+
+test('the country can be left off a numbered name', () => {
+  ['Charles I', 'Charles the 1st', 'Charles the first'].forEach(t => isKing(t, 'Charles I of England'));
+  ['James I', 'James the 1st', 'James VI', 'James the sixth'].forEach(t => isKing(t, 'James VI and I'));
+  isKing('William the 2nd', 'William II of England');            // not William III, who was William II of Scotland
+  isKing('William the 2nd of Scotland', 'William III of England');
+});
+
+test('spelling help never changes the number', () => {
+  ['Henry the 9th', 'Henry IX', 'Henry the ninth', 'Elizabeth the 3rd'].forEach(t => {
+    isKing(t, undefined);
+    assert.strictEqual(DH.nearAns(kings, t), null, t);
+  });
+  assert.strictEqual(DH.nearAns(kings, 'Henrey the 1st').ans, 'Henry I of England');
+  assert.strictEqual(DH.nearAns(kings, 'Henry the frist').ans, 'Henry I of England');
+});
+
+test('other ways of writing the same answer count, in any category', () => {
+  const q = { pool: { rookie: ['Toy Story 3', 'Dune: Part Two', 'Lilo & Stitch', 'Seven'], specialist: ['Mount Etna', 'St. Louis'],
+    elite: ['The Lord of the Rings', 'Rocky IV'], kingpin: ['I Want You', 'Men in Black II', 'Vitamin A'] }, aliases: { 'dune part two': ['dune'] } };
+  const pairs = { 'Toy Story three': 'Toy Story 3', 'Dune part 2': 'Dune: Part Two', 'Dune 2': 'Dune: Part Two', 'Vitamin A': 'Vitamin A', 'Dune': 'Dune: Part Two', 'Lilo and Stitch': 'Lilo & Stitch',
+    '7': 'Seven', 'Mt Etna': 'Mount Etna', 'Saint Louis': 'St. Louis', 'Lord of Rings': 'The Lord of the Rings', 'Rocky 4': 'Rocky IV',
+    'Rocky four': 'Rocky IV', 'Men in Black 2': 'Men in Black II', 'I Want You': 'I Want You' };
+  Object.keys(pairs).forEach(t => assert.strictEqual((DH.matchAns(q, t) || {}).ans, pairs[t], t));
+  ['Toy Story', 'Toy Story 4', 'Rocky', 'Vitamin'].forEach(t => assert.strictEqual(DH.matchAns(q, t), null, t));
+});
+
 test('accents, punctuation and a leading "the" are ignored', () => {
   assert.strictEqual(DH.matchAns(film, 'polar express').ans, 'The Polar Express');
   assert.strictEqual(DH.matchAns(film, 'Its a Wonderful Life').ans, "It's a Wonderful Life");
