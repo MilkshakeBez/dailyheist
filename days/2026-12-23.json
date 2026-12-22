@@ -1,0 +1,1046 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a landlocked country (no coastline).",
+  "pool": {
+   "rookie": [
+    "Serbia",
+    "Kazakhstan",
+    "Azerbaijan",
+    "Czech Republic",
+    "Afghanistan",
+    "Switzerland",
+    "Burkina Faso"
+   ],
+   "specialist": [
+    "Armenia",
+    "Ethiopia",
+    "Kosovo",
+    "Eswatini",
+    "Austria",
+    "Mongolia",
+    "Kyrgyzstan",
+    "Belarus",
+    "North Macedonia",
+    "Nepal",
+    "Luxembourg"
+   ],
+   "elite": [
+    "Hungary",
+    "Rwanda",
+    "Turkmenistan",
+    "Vatican City",
+    "Zimbabwe",
+    "Slovakia",
+    "Bhutan",
+    "Andorra",
+    "Moldova",
+    "San Marino",
+    "Paraguay",
+    "Laos",
+    "Uganda"
+   ],
+   "kingpin": [
+    "Tajikistan",
+    "Bolivia",
+    "South Sudan",
+    "Botswana",
+    "Mali",
+    "Central African Republic",
+    "Niger",
+    "Lesotho",
+    "Chad",
+    "Burundi",
+    "Zambia",
+    "Malawi",
+    "Unyasa"
+   ]
+  },
+  "aliases": {
+   "serbia": [
+    "republic of serbia",
+    "rs"
+   ],
+   "kazakhstan": [
+    "republic of qazaqstan",
+    "republic of kazakhstan",
+    "kz"
+   ],
+   "azerbaijan": [
+    "republic of azerbaijan"
+   ],
+   "czech republic": [
+    "czechia"
+   ],
+   "afghanistan": [
+    "afghaunistaun",
+    "afghaunistan",
+    "afghanisthan",
+    "afghania",
+    "affghaunistan",
+    "affghanisthan",
+    "affghanistan"
+   ],
+   "switzerland": [
+    "swiss confederation",
+    "confoederatio helvetica",
+    "swiss"
+   ],
+   "burkina faso": [
+    "republic of upper volta 1984",
+    "republic of burkina faso",
+    "bf"
+   ],
+   "armenia": [
+    "republic of armenia",
+    "hayastani hanrapetut yun"
+   ],
+   "ethiopia": [
+    "federal democratic republic of ethiopia",
+    "et"
+   ],
+   "kosovo": [
+    "rks",
+    "republic of kosovo"
+   ],
+   "eswatini": [
+    "umbuso weswatini",
+    "sz",
+    "kingdom of swaziland"
+   ],
+   "austria": [
+    "republic of austria"
+   ],
+   "mongolia": [
+    "state of mongolia",
+    "mongol state"
+   ],
+   "kyrgyzstan": [
+    "kyrgyz republic",
+    "kg"
+   ],
+   "belarus": [
+    "white ruthenia",
+    "respublika bielarus",
+    "respublika belarus",
+    "republic of belarus",
+    "byelorussia",
+    "byeloruss",
+    "bielorussia",
+    "bielarus",
+    "belorussia",
+    "white russia"
+   ],
+   "north macedonia": [
+    "macedonia",
+    "republic of north macedonia",
+    "republic of macedonia",
+    "fyr macedonia",
+    "former yugoslav republic of macedonia",
+    "mkd",
+    "makedonia",
+    "mk",
+    "nm"
+   ],
+   "nepal": [
+    "palpou",
+    "pai pou",
+    "pa lo pou",
+    "pa le pou",
+    "pa eul pou",
+    "nipal",
+    "niepal",
+    "ni po louo",
+    "ni po lo",
+    "nercerri"
+   ],
+   "luxembourg": [
+    "grand duchy of luxembourg"
+   ],
+   "rwanda": [
+    "land of a thousand hills",
+    "republic of rwanda"
+   ],
+   "turkmenistan": [
+    "turkmenia",
+    "tm"
+   ],
+   "vatican city": [
+    "vatican",
+    "vatican city state",
+    "status civitatis vaticanae",
+    "stato della citta del vaticano",
+    "state of vatican city",
+    "citta del vaticano",
+    "papal state",
+    "holy see"
+   ],
+   "zimbabwe": [
+    "republic of zimbabwe",
+    "zimbabwe rhodesia",
+    "southern rhodesia",
+    "rhodesia"
+   ],
+   "slovakia": [
+    "slovak republic",
+    "sk",
+    "svk"
+   ],
+   "bhutan": [
+    "kingdom of bhutan",
+    "bhu"
+   ],
+   "andorra": [
+    "principality of the valleys of andorra",
+    "principality of andorra"
+   ],
+   "moldova": [
+    "republic of moldova"
+   ],
+   "san marino": [
+    "most serene republic of san marino",
+    "sm"
+   ],
+   "paraguay": [
+    "republic of paraguay",
+    "heart of south america"
+   ],
+   "laos": [
+    "lao people s democratic republic",
+    "lao pdr",
+    "la"
+   ],
+   "uganda": [
+    "ugandah",
+    "ug",
+    "republic of uganda",
+    "pearl of africa",
+    "ouganda",
+    "256"
+   ],
+   "tajikistan": [
+    "tj",
+    "republic of tajikistan"
+   ],
+   "bolivia": [
+    "republic of bolivia",
+    "plurinational state of bolivia",
+    "bolivia plurinational state of"
+   ],
+   "south sudan": [
+    "republic of south sudan",
+    "southern sudan",
+    "ss"
+   ],
+   "botswana": [
+    "republic of botswana",
+    "lefatshe la botswana",
+    "bw"
+   ],
+   "mali": [
+    "republic of mali",
+    "ml"
+   ],
+   "central african republic": [
+    "cf",
+    "central africa"
+   ],
+   "niger": [
+    "republic of the niger",
+    "republic of niger",
+    "republic niger",
+    "ne"
+   ],
+   "lesotho": [
+    "mountain kingdom",
+    "kingdom of lesotho",
+    "ls"
+   ],
+   "chad": [
+    "republic of chad",
+    "td",
+    "cha",
+    "gum"
+   ],
+   "burundi": [
+    "republika y uburundi",
+    "republic of burundi",
+    "gouvernement du burundi",
+    "bi"
+   ],
+   "zambia": [
+    "republic of zambia",
+    "zed"
+   ],
+   "malawi": [
+    "republic of malawi",
+    "mw"
+   ],
+   "unyasa": [
+    "nyasaland protectorate"
+   ]
+  },
+  "wrong": "France"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a President of France.",
+  "pool": {
+   "rookie": [
+    "Emmanuel Macron",
+    "Charles de Gaulle",
+    "Napoleon III",
+    "Nicolas Sarkozy",
+    "François Hollande"
+   ],
+   "specialist": [
+    "François Mitterrand",
+    "Jacques Chirac",
+    "Georges Pompidou",
+    "Valéry Giscard d'Estaing",
+    "Adolphe Thiers",
+    "Patrice de MacMahon",
+    "Raymond Poincaré",
+    "Albert Lebrun"
+   ],
+   "elite": [
+    "Félix Faure",
+    "René Coty",
+    "Vincent Auriol",
+    "Sadi Carnot",
+    "Paul Doumer",
+    "Alexandre Millerand",
+    "Jules Grévy",
+    "Gaston Doumergue",
+    "Paul Deschanel",
+    "Émile Loubet"
+   ],
+   "kingpin": [
+    "Jean Casimir-Perier",
+    "Armand Fallières",
+    "Louis-Eugène Cavaignac",
+    "Jacques-Charles Dupont de l'Eure",
+    "Georges Bidault",
+    "Alain Poher",
+    "Louis-Jules Trochu",
+    "Charles Dupuy",
+    "Frédéric François-Marsal"
+   ]
+  },
+  "aliases": {
+   "emmanuel macron": [
+    "macron"
+   ],
+   "charles de gaulle": [
+    "gaulle",
+    "charles andre joseph marie de gaulle",
+    "general charles de gaulle"
+   ],
+   "napoleon iii": [
+    "louis napoleon bonaparte",
+    "louis napoleon"
+   ],
+   "nicolas sarkozy": [
+    "sarkozy",
+    "sarko"
+   ],
+   "francois hollande": [
+    "hollande",
+    "francois gerard georges nicolas hollande"
+   ],
+   "francois mitterrand": [
+    "mitterrand",
+    "francois marie adrien maurice mitterrand"
+   ],
+   "jacques chirac": [
+    "chirac"
+   ],
+   "georges pompidou": [
+    "pompidou"
+   ],
+   "valery giscard d estaing": [
+    "d estaing",
+    "giscard",
+    "giscard d estaing",
+    "vge"
+   ],
+   "adolphe thiers": [
+    "thiers",
+    "louis adolphe thiers"
+   ],
+   "patrice de macmahon": [
+    "macmahon",
+    "maurice de macmahon 1st duc de magenta"
+   ],
+   "raymond poincare": [
+    "poincare",
+    "raymond nicolas landry poincare"
+   ],
+   "albert lebrun": [
+    "lebrun",
+    "albert francois lebrun"
+   ],
+   "felix faure": [
+    "faure",
+    "francois felix faure"
+   ],
+   "rene coty": [
+    "coty",
+    "rene jules gustave coty"
+   ],
+   "vincent auriol": [
+    "auriol"
+   ],
+   "sadi carnot": [
+    "carnot",
+    "marie francois carnot"
+   ],
+   "paul doumer": [
+    "doumer",
+    "joseph athanase gaston paul doumer",
+    "joseph athanase doumer"
+   ],
+   "alexandre millerand": [
+    "millerand"
+   ],
+   "jules grevy": [
+    "grevy",
+    "francois paul jules grevy"
+   ],
+   "gaston doumergue": [
+    "doumergue",
+    "pierre paul henri gaston doumer"
+   ],
+   "paul deschanel": [
+    "deschanel"
+   ],
+   "emile loubet": [
+    "loubet"
+   ],
+   "jean casimir perier": [
+    "casimir perier"
+   ],
+   "armand fallieres": [
+    "fallieres"
+   ],
+   "louis eugene cavaignac": [
+    "cavaignac",
+    "eugene cavaignac",
+    "general cavaignac"
+   ],
+   "jacques charles dupont de l eure": [
+    "l eure",
+    "jacques charles dupont",
+    "irenee bonfils"
+   ],
+   "georges bidault": [
+    "bidault",
+    "georges augustin bidault"
+   ],
+   "alain poher": [
+    "poher"
+   ],
+   "louis jules trochu": [
+    "trochu"
+   ],
+   "charles dupuy": [
+    "dupuy"
+   ],
+   "frederic francois marsal": [
+    "francois marsal"
+   ]
+  },
+  "wrong": "Angela Merkel"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a cocktail.",
+  "pool": {
+   "rookie": [
+    "Negroni",
+    "Long Island iced tea",
+    "Martini",
+    "Old fashioned",
+    "Piña colada",
+    "Bloody Mary",
+    "White Russian",
+    "Porn star martini",
+    "Moscow mule",
+    "French 75",
+    "BuzzBallz",
+    "Margarita",
+    "Vesper",
+    "Paloma",
+    "Mai Tai",
+    "Spritz",
+    "Manhattan",
+    "Cosmopolitan",
+    "Caipirinha",
+    "Mojito",
+    "Sex on the beach",
+    "Sazerac",
+    "Sangria",
+    "Pisco sour",
+    "Singapore sling",
+    "Espresso martini"
+   ],
+   "specialist": [
+    "Harvey Wallbanger",
+    "Caesar",
+    "Mimosa",
+    "Dark 'n' stormy",
+    "Bellini",
+    "Daiquiri",
+    "Whiskey sour",
+    "Tequila sunrise",
+    "Sidecar",
+    "Gin and tonic",
+    "Screwdriver",
+    "Irish coffee",
+    "B-52",
+    "Black Russian",
+    "Kalimotxo",
+    "Paper plane",
+    "Boulevardier",
+    "Rum and Coke",
+    "Tinto de verano",
+    "French martini",
+    "Mint julep",
+    "Amaretto sour",
+    "Grasshopper",
+    "Aviation",
+    "Rusty nail",
+    "Zombie",
+    "Americano",
+    "Vieux Carré",
+    "Lemon drop",
+    "Kir",
+    "Spaghett",
+    "Godfather",
+    "Jello shot",
+    "Bee's knees",
+    "Kamikaze",
+    "Fernet con coca",
+    "Spritzer",
+    "Hand Grenade",
+    "Martinez",
+    "Orgasm",
+    "Penicillin",
+    "Bramble"
+   ],
+   "elite": [
+    "Blue Hawaii",
+    "Naked and famous",
+    "Stinger",
+    "Ranch water",
+    "John Collins",
+    "Pickleback",
+    "Clover Club cocktail",
+    "Trinidad sour",
+    "Hemingway special",
+    "Hanky panky",
+    "Suffering bastard",
+    "Queen Mary",
+    "Alexander",
+    "Champagne cocktail",
+    "Brooklyn",
+    "New York sour",
+    "Between the sheets",
+    "Horse's neck",
+    "Planter's punch",
+    "Tommy's margarita",
+    "Sea breeze",
+    "Mary Pickford",
+    "Vampiro",
+    "Vodka tonic",
+    "Yellow bird",
+    "Gatorwine",
+    "Toronto",
+    "Moose milk",
+    "Chartreuse swizzle",
+    "Tuxedo",
+    "Angel face",
+    "Gin and juice",
+    "South Side",
+    "Bacardi cocktail",
+    "Paradise",
+    "White Lady",
+    "Fog Cutter",
+    "Torpedo juice",
+    "Golden dream",
+    "Brandy crusta",
+    "Monkey gland",
+    "Atomic",
+    "Gin basil smash",
+    "Creamsicle",
+    "Casino",
+    "Illegal",
+    "Remember the Maine",
+    "Batanga",
+    "Krambambula",
+    "Q.B. Cooler",
+    "Old Cuban"
+   ],
+   "kingpin": [
+    "Rose",
+    "Porto flip",
+    "Piscola",
+    "Gin fizz",
+    "Chrysanthemum",
+    "Ancient Mariner",
+    "Sherry cobbler",
+    "Spicy Fifty",
+    "Cloister",
+    "Trumptini",
+    "Arsenic and Old Lace",
+    "Cobra's fang",
+    "Test pilot",
+    "Horsefeather",
+    "Rabo de Galo",
+    "Sumatra Kula",
+    "Hummer",
+    "Water Lily",
+    "Canchanchara",
+    "Derby",
+    "Bloody Margaret",
+    "Blackthorn",
+    "Ve.n.to",
+    "Mr. Bali Hai",
+    "Black nail",
+    "Doctor",
+    "Cuban sunset",
+    "Diki-diki",
+    "Borgoña",
+    "Cowboy",
+    "Poktanju",
+    "Brown Derby",
+    "Hirezake",
+    "Boomerang",
+    "PB2Y",
+    "Platinum blonde",
+    "Blue bird",
+    "Sunflower",
+    "Barbary coast",
+    "Russian spring punch",
+    "Cat's Eye",
+    "Cooperstown cocktail",
+    "Royal Bermuda Yacht Club",
+    "Roffignac cocktail",
+    "White Cargo",
+    "Desert healer",
+    "Adios Motherfucker",
+    "Esoteric Solipsist",
+    "Tailspin",
+    "Green Cow",
+    "Naga"
+   ]
+  },
+  "aliases": {
+   "long island iced tea": [
+    "long island ice tea"
+   ],
+   "old fashioned": [
+    "old fashioned cocktail"
+   ],
+   "porn star martini": [
+    "pornstar martini",
+    "pornstar cocktail",
+    "passion star martini",
+    "p star",
+    "maverick martini"
+   ],
+   "french 75": [
+    "jeuxde"
+   ],
+   "vesper": [
+    "vesper martini"
+   ],
+   "mai tai": [
+    "maitai"
+   ],
+   "spritz": [
+    "spritz veneziano"
+   ],
+   "manhattan": [
+    "manhattan cocktail"
+   ],
+   "cosmopolitan": [
+    "cosmo"
+   ],
+   "sazerac": [
+    "drinl",
+    "drinks"
+   ],
+   "singapore sling": [
+    "gin sling"
+   ],
+   "espresso martini": [
+    "vodka espresso"
+   ],
+   "caesar": [
+    "bloody caesar",
+    "red eye"
+   ],
+   "gin and tonic": [
+    "gin tonic",
+    "g and t"
+   ],
+   "screwdriver": [
+    "screwdriver cocktail"
+   ],
+   "b 52": [
+    "bifty",
+    "bifi",
+    "b52"
+   ],
+   "rum and coke": [
+    "cuba libre"
+   ],
+   "lemon drop": [
+    "lemon drop martini"
+   ],
+   "spaghett": [
+    "spagett"
+   ],
+   "godfather": [
+    "god father"
+   ],
+   "jello shot": [
+    "jelly shot",
+    "jell o shot",
+    "gelatin shot"
+   ],
+   "bee s knees": [
+    "bees knees"
+   ],
+   "fernet con coca": [
+    "fernet and coke",
+    "fernandito",
+    "fernando"
+   ],
+   "spritzer": [
+    "froccs"
+   ],
+   "martinez": [
+    "martinez cocktail"
+   ],
+   "hemingway special": [
+    "papa doble",
+    "hemingway daiquiri"
+   ],
+   "hanky panky": [
+    "hanky panky cocktail"
+   ],
+   "alexander": [
+    "princess mary"
+   ],
+   "south side": [
+    "southside"
+   ],
+   "bacardi cocktail": [
+    "bacardi"
+   ],
+   "brandy crusta": [
+    "crusta"
+   ],
+   "gin basil smash": [
+    "gin pesto"
+   ],
+   "casino": [
+    "casino cocktail"
+   ],
+   "krambambula": [
+    "krambambuli"
+   ],
+   "cloister": [
+    "cloister cocktail"
+   ],
+   "horsefeather": [
+    "horsefeather cocktail"
+   ],
+   "blackthorn": [
+    "blackthorn cocktail"
+   ],
+   "borgona": [
+    "borgona drink"
+   ],
+   "pb2y": [
+    "p 40 gremlin",
+    "b 17 gremlin"
+   ],
+   "royal bermuda yacht club": [
+    "royal bermuda yacht club cocktail"
+   ],
+   "adios motherfucker": [
+    "amf"
+   ]
+  },
+  "wrong": "Lager"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name an NFL team.",
+  "pool": {
+   "rookie": [
+    "San Francisco 49ers",
+    "Washington Commanders",
+    "Las Vegas Raiders",
+    "Green Bay Packers",
+    "Chicago Bears"
+   ],
+   "specialist": [
+    "Dallas Cowboys",
+    "Pittsburgh Steelers",
+    "Buffalo Bills",
+    "Cleveland Browns",
+    "New York Giants",
+    "Philadelphia Eagles",
+    "Minnesota Vikings",
+    "New England Patriots"
+   ],
+   "elite": [
+    "Kansas City Chiefs",
+    "Seattle Seahawks",
+    "Los Angeles Rams",
+    "Detroit Lions",
+    "Baltimore Ravens",
+    "Los Angeles Chargers",
+    "Arizona Cardinals",
+    "Jacksonville Jaguars",
+    "Tampa Bay Buccaneers",
+    "Indianapolis Colts"
+   ],
+   "kingpin": [
+    "New York Jets",
+    "Denver Broncos",
+    "Atlanta Falcons",
+    "Miami Dolphins",
+    "Carolina Panthers",
+    "Tennessee Titans",
+    "New Orleans Saints",
+    "Cincinnati Bengals",
+    "Houston Texans"
+   ]
+  },
+  "aliases": {
+   "san francisco 49ers": [
+    "forty niners football company llc",
+    "forty niners football co llc",
+    "49ers",
+    "san francisco"
+   ],
+   "washington commanders": [
+    "washington redskins",
+    "washington football team",
+    "boston redskins",
+    "redskins",
+    "boston braves",
+    "commanders",
+    "washington"
+   ],
+   "las vegas raiders": [
+    "oakland raiders",
+    "los angeles raiders",
+    "raiders",
+    "las vegas"
+   ],
+   "green bay packers": [
+    "gnb",
+    "green bay",
+    "packers"
+   ],
+   "chicago bears": [
+    "monsters of the midway",
+    "los kundes",
+    "da bears",
+    "bears",
+    "chicago"
+   ],
+   "dallas cowboys": [
+    "cowboys",
+    "dallas"
+   ],
+   "pittsburgh steelers": [
+    "rooneymen",
+    "pittsburgh pirates",
+    "steelers",
+    "pittsburgh"
+   ],
+   "buffalo bills": [
+    "bills",
+    "buffalo"
+   ],
+   "cleveland browns": [
+    "browns",
+    "cleveland"
+   ],
+   "new york giants": [
+    "ny giants",
+    "nyg",
+    "giants"
+   ],
+   "philadelphia eagles": [
+    "eagles",
+    "birds",
+    "philadelphia"
+   ],
+   "minnesota vikings": [
+    "vikes",
+    "vikings",
+    "minnesota"
+   ],
+   "new england patriots": [
+    "boston patriots",
+    "pats",
+    "patriots",
+    "new england"
+   ],
+   "kansas city chiefs": [
+    "kc chiefs",
+    "dallas texans",
+    "chiefs",
+    "kansas city"
+   ],
+   "seattle seahawks": [
+    "seahawks",
+    "seattle"
+   ],
+   "los angeles rams": [
+    "st louis rams",
+    "los angles rams",
+    "l a rams",
+    "cleveland rams",
+    "rams"
+   ],
+   "detroit lions": [
+    "detroit",
+    "lions"
+   ],
+   "baltimore ravens": [
+    "ravens",
+    "baltimore"
+   ],
+   "los angeles chargers": [
+    "la chargers",
+    "san diego chargers",
+    "chargers"
+   ],
+   "arizona cardinals": [
+    "racine cardinals",
+    "phoenix cardinals",
+    "morgan athletic club",
+    "st louis cardinals",
+    "chicago cardinals",
+    "cardinals",
+    "arizona"
+   ],
+   "jacksonville jaguars": [
+    "jaguars",
+    "jacksonville"
+   ],
+   "tampa bay buccaneers": [
+    "tb buccaneers",
+    "tampa bucs",
+    "tampa bay bucs football",
+    "tampa bay bucs",
+    "bucs",
+    "buccaneers",
+    "tampa bay"
+   ],
+   "indianapolis colts": [
+    "indianapolis",
+    "colts"
+   ],
+   "new york jets": [
+    "titans of new york",
+    "new york titans",
+    "jets"
+   ],
+   "denver broncos": [
+    "broncos",
+    "denver"
+   ],
+   "atlanta falcons": [
+    "falcons",
+    "atlanta"
+   ],
+   "miami dolphins": [
+    "dolphins",
+    "miami"
+   ],
+   "carolina panthers": [
+    "panthers",
+    "carolina"
+   ],
+   "tennessee titans": [
+    "tennessee oilers",
+    "houston oilers",
+    "titans",
+    "tennessee"
+   ],
+   "new orleans saints": [
+    "saints",
+    "new orleans"
+   ],
+   "cincinnati bengals": [
+    "cincinnati",
+    "bengals"
+   ],
+   "houston texans": [
+    "texans",
+    "houston"
+   ]
+  },
+  "wrong": "New York Yankees"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Timothée Chalamet.",
+  "pool": {
+   "rookie": [
+    "Dune: Part Three",
+    "Interstellar",
+    "Dune",
+    "Dune: Part Two"
+   ],
+   "specialist": [
+    "Marty Supreme",
+    "Don't Look Up",
+    "Call Me by Your Name",
+    "Little Women",
+    "The King"
+   ],
+   "elite": [
+    "Lady Bird",
+    "Wonka",
+    "A Complete Unknown",
+    "Hostiles",
+    "Bones and All",
+    "Love the Coopers",
+    "Beautiful Boy"
+   ],
+   "kingpin": [
+    "The French Dispatch",
+    "Men, Women & Children",
+    "Hot Summer Nights",
+    "A Rainy Day in New York",
+    "The Adderall Diaries",
+    "Miss Stevens"
+   ]
+  },
+  "aliases": {
+   "lady bird": [
+    "ladybird"
+   ],
+   "love the coopers": [
+    "let it snow"
+   ]
+  },
+  "wrong": ""
+ }
+]
