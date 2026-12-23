@@ -1,0 +1,1740 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a country that is an island, or made up of islands.",
+  "pool": {
+   "rookie": [
+    "United Kingdom",
+    "Singapore",
+    "Japan",
+    "Taiwan",
+    "Philippines",
+    "Indonesia",
+    "New Zealand",
+    "Mauritius"
+   ],
+   "specialist": [
+    "Sri Lanka",
+    "Cyprus",
+    "Malta",
+    "Haiti",
+    "Maldives",
+    "Iceland",
+    "Dominican Republic",
+    "Papua New Guinea",
+    "Cuba",
+    "Republic of Ireland",
+    "Cape Verde"
+   ],
+   "elite": [
+    "Fiji",
+    "Brunei",
+    "Madagascar",
+    "Seychelles",
+    "Bahrain",
+    "Kiribati",
+    "The Bahamas",
+    "Timor-Leste",
+    "Jamaica",
+    "Trinidad and Tobago",
+    "Nauru",
+    "Samoa",
+    "Vanuatu",
+    "Barbados"
+   ],
+   "kingpin": [
+    "Tonga",
+    "Palau",
+    "Grenada",
+    "Tuvalu",
+    "Saint Lucia",
+    "Marshall Islands",
+    "Solomon Islands",
+    "Dominica",
+    "Saint Kitts and Nevis",
+    "Comoros",
+    "Antigua and Barbuda",
+    "São Tomé and Príncipe",
+    "Saint Vincent and the Grenadines",
+    "Federated States of Micronesia"
+   ]
+  },
+  "aliases": {
+   "united kingdom": [
+    "uk",
+    "great britain",
+    "u k",
+    "great britain and northern ireland",
+    "g b"
+   ],
+   "singapore": [
+    "s pore",
+    "republic of singapore",
+    "singapore city",
+    "lion city",
+    "sg",
+    "garden city"
+   ],
+   "japan": [
+    "state of japan",
+    "nippon koku",
+    "nihon koku",
+    "land of rising sun",
+    "iapon",
+    "iapan",
+    "land of the rising sun"
+   ],
+   "taiwan": [
+    "nationalist china",
+    "republic of china",
+    "tw",
+    "republic of china taiwan",
+    "twn",
+    "chinese taipei",
+    "roc",
+    "chinese republic",
+    "china republic of",
+    "chunghwa minkwo"
+   ],
+   "philippines": [
+    "philippine islands",
+    "republic of the philippines",
+    "rp"
+   ],
+   "indonesia": [
+    "republic of indonesia",
+    "id"
+   ],
+   "new zealand": [
+    "aotearoa new zealand",
+    "dominion of new zealand",
+    "nz",
+    "nzl"
+   ],
+   "mauritius": [
+    "republic of mauritius",
+    "moris",
+    "mu",
+    "mri",
+    "maurice"
+   ],
+   "sri lanka": [
+    "sri",
+    "taprobane",
+    "serendib",
+    "ce",
+    "ceylan",
+    "lke",
+    "lk",
+    "lanka sri",
+    "srilanka"
+   ],
+   "cyprus": [
+    "greek cypriot state",
+    "greek administration of southern cyprus",
+    "republic of cyprus"
+   ],
+   "malta": [
+    "republic of malta"
+   ],
+   "haiti": [
+    "republic of haiti",
+    "haitian republic",
+    "ayiti",
+    "hai",
+    "ht",
+    "hayti"
+   ],
+   "maldives": [
+    "republic of maldives",
+    "mv",
+    "mdv"
+   ],
+   "iceland": [
+    "isl",
+    "icelandic republic",
+    "ysland",
+    "republic of iceland"
+   ],
+   "dominican republic": [
+    "republica dominicana",
+    "domrep",
+    "dominicana",
+    "rd"
+   ],
+   "papua new guinea": [
+    "independent state of papua new guinea"
+   ],
+   "cuba": [
+    "cu",
+    "republic of cuba"
+   ],
+   "republic of ireland": [
+    "ireland",
+    "irish republic",
+    "southern ireland"
+   ],
+   "cape verde": [
+    "republic of cape verde",
+    "republic of cabo verde",
+    "cape verde islands",
+    "verde"
+   ],
+   "fiji": [
+    "republic of the fiji islands",
+    "republic of fiji",
+    "matanitu tugalala o viti",
+    "fiji ganarajya",
+    "fj",
+    "viti"
+   ],
+   "brunei": [
+    "negara brunei darussalam",
+    "nation of brunei the abode of peace",
+    "bn"
+   ],
+   "madagascar": [
+    "republic of madagascar",
+    "mg",
+    "malagaskar",
+    "malagascar"
+   ],
+   "seychelles": [
+    "sey",
+    "sc",
+    "republic of seychelles"
+   ],
+   "bahrain": [
+    "mamlakat al bahrayn",
+    "kingdom of bahrain",
+    "iso 3166 1 bh",
+    "dawlat al bahrain",
+    "bahrein islands",
+    "bh"
+   ],
+   "kiribati": [
+    "republic of kiribati",
+    "ki"
+   ],
+   "bahamas": [
+    "bahamas the",
+    "commonwealth of the bahamas",
+    "bahama islands",
+    "bs"
+   ],
+   "timor leste": [
+    "democratic republic of timor leste",
+    "east timor"
+   ],
+   "jamaica": [
+    "commonwealth of jamaica",
+    "ja"
+   ],
+   "trinidad and tobago": [
+    "trinidad tobago",
+    "tt",
+    "republic of trinidad and tobago"
+   ],
+   "nauru": [
+    "republic of naoero",
+    "republic of nauru",
+    "naoero",
+    "pleasant island"
+   ],
+   "samoa": [
+    "independent state of samoa",
+    "western samoa",
+    "sam",
+    "ws"
+   ],
+   "vanuatu": [
+    "vut",
+    "republic of vanuatu",
+    "vu",
+    "van"
+   ],
+   "barbados": [
+    "bb",
+    "barbadoes",
+    "bar"
+   ],
+   "tonga": [
+    "friendly islands",
+    "tonga islands",
+    "kingdom of tonga",
+    "to"
+   ],
+   "palau": [
+    "republic of palau",
+    "republic of belau",
+    "pelew islands",
+    "pelew",
+    "peeloo",
+    "pellew",
+    "pw",
+    "belau"
+   ],
+   "grenada": [
+    "gd",
+    "grn"
+   ],
+   "tuvalu": [
+    "ellice islands",
+    "tuv",
+    "tv"
+   ],
+   "saint lucia": [
+    "lc",
+    "iyonola",
+    "hewanorra",
+    "lca",
+    "st lucia"
+   ],
+   "marshall islands": [
+    "republic of the marshall islands",
+    "mh",
+    "marshall"
+   ],
+   "solomon islands": [
+    "sb",
+    "sol",
+    "solomon"
+   ],
+   "dominica": [
+    "wai tu kubuli",
+    "commonwealth of dominica",
+    "island of dominica",
+    "dm",
+    "dom"
+   ],
+   "saint kitts and nevis": [
+    "st kitts and nevis",
+    "st kitts nevis",
+    "saint christopher and nevis",
+    "kitts and nevis",
+    "kitts nevis",
+    "federation of saint kitts and nevis"
+   ],
+   "comoros": [
+    "union of the comoros",
+    "union des comores",
+    "udzima wa komori",
+    "ouvoimoja wakomori",
+    "massiwa ya komori",
+    "juzur al qumur",
+    "juzur al qamar",
+    "al ittihad al qumuri",
+    "km"
+   ],
+   "antigua and barbuda": [
+    "antigua barbuda"
+   ],
+   "sao tome and principe": [
+    "st",
+    "sao tome og principe",
+    "sao tome principe"
+   ],
+   "saint vincent and the grenadines": [
+    "vct",
+    "st vincent and the grenadines",
+    "vc",
+    "saint vincent",
+    "st vincent"
+   ],
+   "federated states of micronesia": [
+    "fm",
+    "fsm",
+    "micronesia",
+    "federated states of micronesia fsm",
+    "fed sts of micronesia",
+    "fed sts micronesia"
+   ]
+  },
+  "wrong": "Brazil"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a US Vice President.",
+  "pool": {
+   "rookie": [
+    "JD Vance",
+    "Joe Biden",
+    "George H. W. Bush",
+    "Theodore Roosevelt",
+    "Richard Nixon",
+    "Lyndon B. Johnson",
+    "Harry S. Truman",
+    "Kamala Harris"
+   ],
+   "specialist": [
+    "John Adams",
+    "Thomas Jefferson",
+    "Gerald Ford",
+    "Dick Cheney",
+    "Al Gore",
+    "Mike Pence",
+    "Calvin Coolidge",
+    "Chester A. Arthur",
+    "Andrew Johnson",
+    "Martin Van Buren",
+    "Nelson Rockefeller",
+    "Aaron Burr"
+   ],
+   "elite": [
+    "John Tyler",
+    "Spiro Agnew",
+    "Dan Quayle",
+    "Millard Fillmore",
+    "Walter Mondale",
+    "Hubert Humphrey",
+    "John C. Calhoun",
+    "Henry A. Wallace",
+    "Charles Curtis",
+    "George Clinton",
+    "John Nance Garner",
+    "John C. Breckinridge",
+    "Hannibal Hamlin",
+    "Elbridge Gerry",
+    "Alben W. Barkley"
+   ],
+   "kingpin": [
+    "William R. King",
+    "Adlai Stevenson I",
+    "Schuyler Colfax",
+    "Richard Mentor Johnson",
+    "Charles G. Dawes",
+    "Thomas R. Marshall",
+    "Garret Hobart",
+    "George M. Dallas",
+    "Charles W. Fairbanks",
+    "Levi P. Morton",
+    "Thomas A. Hendricks",
+    "Daniel D. Tompkins",
+    "Henry Wilson",
+    "James S. Sherman",
+    "William A. Wheeler"
+   ]
+  },
+  "aliases": {
+   "jd vance": [
+    "vance",
+    "james donald bowman",
+    "james david vance",
+    "james david hamel",
+    "james david aikins",
+    "j d vance",
+    "j d hamel"
+   ],
+   "joe biden": [
+    "biden",
+    "joseph robinette biden jr"
+   ],
+   "george h w bush": [
+    "bush",
+    "vice president bush",
+    "president george h w bush",
+    "herbert walker bush",
+    "h w bush",
+    "ghwb",
+    "ghw bush",
+    "george w bush senior",
+    "george herbert bush",
+    "george h w",
+    "george h bush"
+   ],
+   "theodore roosevelt": [
+    "roosevelt",
+    "t roosevelt jr",
+    "t roosevelt"
+   ],
+   "richard nixon": [
+    "president nixon",
+    "tricky dick",
+    "richard m nixon",
+    "dick nixon",
+    "nixon",
+    "richard milhous nixon",
+    "r nixon",
+    "r m nixon",
+    "president richard nixon"
+   ],
+   "lyndon b johnson": [
+    "president lyndon johnson",
+    "l b johnson",
+    "president johnson",
+    "lyndon johnson",
+    "lyndon baines johnson",
+    "lbj"
+   ],
+   "harry s truman": [
+    "president truman",
+    "harry truman",
+    "h truman",
+    "h s truman",
+    "truman"
+   ],
+   "kamala harris": [
+    "harris"
+   ],
+   "john adams": [
+    "adams",
+    "j adams"
+   ],
+   "thomas jefferson": [
+    "jefferson",
+    "t jefferson",
+    "president jefferson"
+   ],
+   "gerald ford": [
+    "ford",
+    "leslie lynch king jr",
+    "gerald rudolph ford jr",
+    "gerald rudolph jerry ford jr",
+    "gerald r ford jr",
+    "gerald ford jr",
+    "g r ford",
+    "president ford",
+    "gerald r ford",
+    "leslie lynch king",
+    "leslie king"
+   ],
+   "dick cheney": [
+    "cheney"
+   ],
+   "al gore": [
+    "albert gore jr",
+    "albert arnold gore jr",
+    "albert arnold gore",
+    "albert arnold al gore jr",
+    "al gore jr",
+    "albert gore",
+    "gore"
+   ],
+   "mike pence": [
+    "pence",
+    "governor pence",
+    "rep mike pence",
+    "michael richard pence",
+    "michael richard mike pence",
+    "michael r pence",
+    "michael pence",
+    "governor mike pence",
+    "congressman mike pence",
+    "vpotus"
+   ],
+   "calvin coolidge": [
+    "coolidge",
+    "president coolidge",
+    "john calvin coolidge jr",
+    "j c coolidge",
+    "c coolidge",
+    "john calvin coolidge",
+    "silent cal coolidge",
+    "silent cal"
+   ],
+   "chester a arthur": [
+    "arthur",
+    "president arthur",
+    "c arthur",
+    "c a arthur",
+    "chester arthur"
+   ],
+   "andrew johnson": [
+    "president andrew johnson",
+    "president johnson"
+   ],
+   "martin van buren": [
+    "red fox of kinderhook",
+    "mistletoe politician",
+    "martin van ruin",
+    "president van buren",
+    "president martin van buren",
+    "old kinderhook",
+    "m van buren",
+    "van buren",
+    "buren"
+   ],
+   "nelson rockefeller": [
+    "rockefeller",
+    "nelson aldrich rockefeller",
+    "nelson a rockefeller"
+   ],
+   "aaron burr": [
+    "burr",
+    "vice president aaron burr",
+    "aaron burr jr"
+   ],
+   "john tyler": [
+    "tyler",
+    "president tyler",
+    "john tyler jr",
+    "j tyler"
+   ],
+   "spiro agnew": [
+    "agnew"
+   ],
+   "dan quayle": [
+    "quayle",
+    "james danforth quayle",
+    "james danforth dan quayle",
+    "j danforth quayle"
+   ],
+   "millard fillmore": [
+    "fillmore",
+    "president fillmore",
+    "m fillmore"
+   ],
+   "walter mondale": [
+    "mondale",
+    "walter frederick mondale",
+    "fritz mondale"
+   ],
+   "hubert humphrey": [
+    "humphrey",
+    "hubert humphrey jr",
+    "hubert h humphrey jr",
+    "hhh"
+   ],
+   "john c calhoun": [
+    "calhoun",
+    "john caldwell calhoun",
+    "john calhoun"
+   ],
+   "henry a wallace": [
+    "wallace",
+    "vice president wallace",
+    "vice president henry wallace",
+    "henry agard wallace",
+    "henry wallace"
+   ],
+   "charles curtis": [
+    "curtis"
+   ],
+   "george clinton": [
+    "clinton"
+   ],
+   "john nance garner": [
+    "garner",
+    "john nance garner iv",
+    "john nance cactus jack garner",
+    "john n garner",
+    "john nance garner iii",
+    "john garner"
+   ],
+   "john c breckinridge": [
+    "breckinridge",
+    "john breckinridge",
+    "j c breckinridge",
+    "john cabell breckinridge"
+   ],
+   "hannibal hamlin": [
+    "hamlin"
+   ],
+   "elbridge gerry": [
+    "gerry",
+    "elbridge thomas gerry"
+   ],
+   "alben w barkley": [
+    "barkley",
+    "alben william barkley",
+    "alben barkley"
+   ],
+   "william r king": [
+    "king",
+    "william rufus devane king",
+    "william rufus de vane king"
+   ],
+   "adlai stevenson i": [
+    "adlai stevenson",
+    "adlai ewing stevenson i",
+    "adlai ewing stevenson",
+    "adlai e stevenson i",
+    "adlai e stevenson"
+   ],
+   "schuyler colfax": [
+    "colfax",
+    "schuyler colfax jr"
+   ],
+   "richard mentor johnson": [
+    "richard m johnson",
+    "richard johnson"
+   ],
+   "charles g dawes": [
+    "dawes",
+    "chas g dawes",
+    "charles gates dawes",
+    "charles dawes",
+    "c g dawes"
+   ],
+   "thomas r marshall": [
+    "marshall",
+    "thomas riley marshall",
+    "thomas marshall"
+   ],
+   "garret hobart": [
+    "hobart",
+    "garret augustus hobart",
+    "garret a hobart"
+   ],
+   "george m dallas": [
+    "dallas",
+    "george miffin dallas",
+    "george mifflin dallas",
+    "george dallas"
+   ],
+   "charles w fairbanks": [
+    "fairbanks",
+    "charles warren fairbanks",
+    "charles fairbanks"
+   ],
+   "levi p morton": [
+    "morton",
+    "levi parsons morton",
+    "levi morton"
+   ],
+   "thomas a hendricks": [
+    "hendricks",
+    "thomas hendricks",
+    "thomas andrews hendricks"
+   ],
+   "daniel d tompkins": [
+    "tompkins",
+    "vice president tompkins",
+    "daniel tompkins"
+   ],
+   "henry wilson": [
+    "wilson",
+    "jeremiah jones colbath"
+   ],
+   "james s sherman": [
+    "sherman",
+    "james schoolcraft sherman",
+    "james sherman"
+   ],
+   "william a wheeler": [
+    "wheeler",
+    "william almon wheeler",
+    "william wheeler"
+   ]
+  },
+  "wrong": "Hillary Clinton"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a Harry Potter character.",
+  "pool": {
+   "rookie": [
+    "Albus Dumbledore",
+    "Severus Snape",
+    "Draco Malfoy",
+    "Voldemort",
+    "Hermione Granger",
+    "Cedric Diggory",
+    "Sirius Black",
+    "Harry Potter",
+    "Luna Lovegood",
+    "Bellatrix Lestrange",
+    "Dolores Umbridge",
+    "Ginny Weasley",
+    "Minerva McGonagall",
+    "Ron Weasley",
+    "Nicolas Flamel",
+    "Newt Scamander",
+    "Hagrid",
+    "Remus Lupin",
+    "Neville Longbottom",
+    "Gellert Grindelwald",
+    "Astoria Greengrass",
+    "Lucius Malfoy",
+    "Nymphadora Tonks",
+    "Narcissa Malfoy"
+   ],
+   "specialist": [
+    "Blaise Zabini",
+    "Filius Flitwick",
+    "Griphook",
+    "Salazar Slytherin",
+    "Fang",
+    "Gilderoy Lockhart",
+    "Regulus Black",
+    "Aberforth Dumbledore",
+    "Albus Severus Potter",
+    "Lavender Brown",
+    "Dudley Dursley",
+    "Tina Goldstein",
+    "Xenophilius Lovegood",
+    "Dobby",
+    "Molly Weasley",
+    "Marge Dursley",
+    "Credence Barebone",
+    "Fleur Delacour",
+    "The Bloody Baron",
+    "Arthur Weasley",
+    "Cornelius Fudge",
+    "Garrick Ollivander",
+    "Argus Filch",
+    "Rufus Scrimgeour",
+    "Bill Weasley",
+    "Pansy Parkinson",
+    "Lily Potter",
+    "Horace Slughorn",
+    "Scorpius Malfoy",
+    "Dean Thomas",
+    "Bartemius Crouch Sr.",
+    "Trevor",
+    "Vernon Dursley",
+    "Rose Granger-Weasley",
+    "Igor Karkaroff",
+    "Petunia Dursley",
+    "Alastor Moody",
+    "Cormac McLaggen",
+    "James Sirius Potter",
+    "Viktor Krum"
+   ],
+   "elite": [
+    "Kingsley Shacklebolt",
+    "Moaning Myrtle",
+    "Lily Luna Potter",
+    "Sybill Trelawney",
+    "Quirinus Quirrell",
+    "Fenrir Greyback",
+    "Padma Patil",
+    "Peeves",
+    "Amos Diggory",
+    "Percy Weasley",
+    "Hannah Abbott",
+    "Pomona Sprout",
+    "Barty Crouch Jr.",
+    "Angelina Johnson",
+    "The Grey Lady",
+    "Nearly Headless Nick",
+    "Charlie Weasley",
+    "Nagini",
+    "Rita Skeeter",
+    "Peter Pettigrew",
+    "Fred Weasley",
+    "Olympe Maxime",
+    "Antonin Dolohov",
+    "Godric Gryffindor",
+    "Vincent Crabbe",
+    "Norbert",
+    "Bathilda Bagshot",
+    "Helga Hufflepuff",
+    "Seamus Finnigan",
+    "Teddy Lupin",
+    "Pius Thicknesse",
+    "Mundungus Fletcher",
+    "Rowena Ravenclaw",
+    "Gregory Goyle",
+    "Poppy Pomfrey",
+    "Hugo Granger-Weasley",
+    "Queenie Goldstein",
+    "Buckbeak",
+    "Jacob Kowalski",
+    "Amycus Carrow",
+    "George Weasley",
+    "Charity Burbage",
+    "Aragog",
+    "Alecto Carrow",
+    "Delphini",
+    "Merope Gaunt",
+    "Madam Rosmerta"
+   ],
+   "kingpin": [
+    "Fluffy",
+    "Grawp",
+    "Parvati Patil",
+    "Errol",
+    "Fawkes",
+    "Dedalus Diggle",
+    "Stan Shunpike",
+    "Colin Creevey",
+    "Oliver Wood",
+    "Hedwig",
+    "Kreacher",
+    "Crookshanks",
+    "Alicia Spinnet",
+    "Scabbers",
+    "Andromeda Tonks",
+    "Gabrielle Delacour",
+    "James Potter",
+    "Firenze",
+    "Cho Chang",
+    "Justin Finch-Fletchley",
+    "Ludo Bagman",
+    "Rolanda Hooch",
+    "Augusta Longbottom",
+    "Elphias Doge",
+    "The Fat Friar",
+    "Ariana Dumbledore",
+    "Yaxley",
+    "Winky",
+    "The Sorting Hat",
+    "Katie Bell",
+    "Walden Macnair",
+    "Mrs Norris",
+    "Travers",
+    "Ernie Macmillan",
+    "Bertha Jorkins",
+    "Pigwidgeon",
+    "Irma Pince",
+    "Lee Jordan",
+    "Wilhelmina Grubbly-Plank",
+    "Cuthbert Binns",
+    "Marvolo Gaunt",
+    "The Fat Lady",
+    "Ted Tonks",
+    "Morfin Gaunt",
+    "Rabastan Lestrange",
+    "Aurora Sinistra",
+    "Marcus Flint"
+   ]
+  },
+  "aliases": {
+   "albus dumbledore": [
+    "dumbledore",
+    "professor dumbledore",
+    "albus",
+    "professor albus dumbledore",
+    "albus percival wulfric brian dumbledore"
+   ],
+   "severus snape": [
+    "snape",
+    "professor snape",
+    "half blood prince",
+    "severus"
+   ],
+   "draco malfoy": [
+    "malfoy",
+    "draco"
+   ],
+   "voldemort": [
+    "he who must not be named",
+    "you know who",
+    "lord voldemort",
+    "tom riddle",
+    "tom marvolo riddle",
+    "dark lord voldemort",
+    "dark lord"
+   ],
+   "hermione granger": [
+    "hermione",
+    "granger",
+    "hermione jean granger",
+    "hermy"
+   ],
+   "cedric diggory": [
+    "cedric",
+    "diggory"
+   ],
+   "sirius black": [
+    "sirius",
+    "padfoot",
+    "black",
+    "sirius black iii",
+    "snuffles"
+   ],
+   "harry potter": [
+    "harry",
+    "boy who lived",
+    "harry james potter",
+    "chosen one"
+   ],
+   "luna lovegood": [
+    "luna",
+    "loony lovegood",
+    "lovegood",
+    "luna scamander"
+   ],
+   "bellatrix lestrange": [
+    "bellatrix",
+    "lestrange",
+    "bellatrix black"
+   ],
+   "dolores umbridge": [
+    "umbridge",
+    "professor umbridge",
+    "professor dolores umbridge",
+    "dolores jane umbridge"
+   ],
+   "ginny weasley": [
+    "ginny",
+    "ginny potter",
+    "ginevra weasley",
+    "ginevra potter",
+    "ginevra molly weasley",
+    "ginevra molly potter"
+   ],
+   "minerva mcgonagall": [
+    "mcgonagall",
+    "professor mcgonagall",
+    "minerva",
+    "professor minerva mcgonagall"
+   ],
+   "ron weasley": [
+    "ron",
+    "ronald weasley",
+    "ronald bilius weasley",
+    "ronald bilius ron weasley"
+   ],
+   "nicolas flamel": [
+    "flamel"
+   ],
+   "newt scamander": [
+    "newt",
+    "scamander",
+    "newton scamander",
+    "newton artemis fido scamander",
+    "newton artemis fido newt scamander"
+   ],
+   "hagrid": [
+    "rubeus",
+    "rubeus hagrid"
+   ],
+   "remus lupin": [
+    "lupin",
+    "professor lupin",
+    "moony",
+    "remus",
+    "remus john lupin"
+   ],
+   "neville longbottom": [
+    "neville",
+    "longbottom"
+   ],
+   "gellert grindelwald": [
+    "grindelwald",
+    "percival graves"
+   ],
+   "astoria greengrass": [
+    "astoria malfoy"
+   ],
+   "lucius malfoy": [
+    "mr malfoy"
+   ],
+   "nymphadora tonks": [
+    "tonks",
+    "nymphadora lupin"
+   ],
+   "narcissa malfoy": [
+    "narcissa",
+    "narcissa black malfoy",
+    "narcissa black"
+   ],
+   "filius flitwick": [
+    "flitwick",
+    "professor flitwick",
+    "profesor flitwick"
+   ],
+   "salazar slytherin": [
+    "slytherin"
+   ],
+   "fang": [
+    "fangs"
+   ],
+   "gilderoy lockhart": [
+    "lockhart",
+    "gilderoy",
+    "professor lockhart"
+   ],
+   "regulus black": [
+    "regulus arcturus black",
+    "r a b"
+   ],
+   "albus severus potter": [
+    "albus potter"
+   ],
+   "lavender brown": [
+    "lavender"
+   ],
+   "dudley dursley": [
+    "dudley"
+   ],
+   "tina goldstein": [
+    "porpentina goldstein",
+    "tina scamander",
+    "porpentina scamander",
+    "porpentina esther scamander",
+    "porpentina esther goldstein"
+   ],
+   "xenophilius lovegood": [
+    "g lovegood"
+   ],
+   "dobby": [
+    "dobby the house elf",
+    "dobby the elf"
+   ],
+   "molly weasley": [
+    "mrs weasley",
+    "molly prewett"
+   ],
+   "marge dursley": [
+    "aunt marge",
+    "marjorie dursley"
+   ],
+   "credence barebone": [
+    "avrelius dumbledore"
+   ],
+   "fleur delacour": [
+    "fleur",
+    "fleur weasley"
+   ],
+   "bloody baron": [
+    "bloody baron questline"
+   ],
+   "arthur weasley": [
+    "mr weasley"
+   ],
+   "cornelius fudge": [
+    "fudge"
+   ],
+   "garrick ollivander": [
+    "ollivander",
+    "mr ollivander"
+   ],
+   "argus filch": [
+    "filch"
+   ],
+   "rufus scrimgeour": [
+    "scrimgeour"
+   ],
+   "bill weasley": [
+    "bill",
+    "william weasley",
+    "william arthur weasley",
+    "william arthur bill weasley"
+   ],
+   "lily potter": [
+    "lily evans potter",
+    "lily evans"
+   ],
+   "horace slughorn": [
+    "slughorn",
+    "professor slughorn"
+   ],
+   "scorpius malfoy": [
+    "scorpius hyperion malfoy"
+   ],
+   "dean thomas": [
+    "dean"
+   ],
+   "bartemius crouch sr": [
+    "barty crouch sr"
+   ],
+   "vernon dursley": [
+    "uncle vernon",
+    "vernon",
+    "mr dursley"
+   ],
+   "igor karkaroff": [
+    "karkaroff"
+   ],
+   "petunia dursley": [
+    "aunt petunia",
+    "petunia",
+    "mrs dursley",
+    "petunia evans dursley",
+    "petunia evans"
+   ],
+   "alastor moody": [
+    "mad eye moody",
+    "mad eye",
+    "moody",
+    "alastor mad eye moody"
+   ],
+   "james sirius potter": [
+    "james potter ii"
+   ],
+   "viktor krum": [
+    "krum"
+   ],
+   "kingsley shacklebolt": [
+    "shacklebolt",
+    "kingsley"
+   ],
+   "moaning myrtle": [
+    "myrtle",
+    "myrtle warren",
+    "myrtle elizabeth warren"
+   ],
+   "lily luna potter": [
+    "lily l potter"
+   ],
+   "sybill trelawney": [
+    "trelawney",
+    "professor trelawney",
+    "sibyll trelawney"
+   ],
+   "quirinus quirrell": [
+    "quirrell",
+    "professor quirrell",
+    "profesor quirrell"
+   ],
+   "fenrir greyback": [
+    "greyback"
+   ],
+   "padma patil": [
+    "padma"
+   ],
+   "peeves": [
+    "peeves the poltergeist"
+   ],
+   "amos diggory": [
+    "mr diggory"
+   ],
+   "percy weasley": [
+    "percy",
+    "percy ignatius weasley"
+   ],
+   "hannah abbott": [
+    "hannah longbottom"
+   ],
+   "pomona sprout": [
+    "sprout",
+    "professor sprout"
+   ],
+   "barty crouch jr": [
+    "barty crouch",
+    "crouch"
+   ],
+   "nearly headless nick": [
+    "sir nicholas",
+    "sir nicholas de mimsy porpington"
+   ],
+   "charlie weasley": [
+    "charlie",
+    "charles weasley"
+   ],
+   "rita skeeter": [
+    "skeeter"
+   ],
+   "peter pettigrew": [
+    "wormtail",
+    "pettigrew"
+   ],
+   "fred weasley": [
+    "fred",
+    "frederich weasley"
+   ],
+   "olympe maxime": [
+    "madame maxime"
+   ],
+   "godric gryffindor": [
+    "gryffindor"
+   ],
+   "vincent crabbe": [
+    "crabbe"
+   ],
+   "norbert": [
+    "norberta",
+    "norbert given name",
+    "norbert first name"
+   ],
+   "helga hufflepuff": [
+    "hufflepuff"
+   ],
+   "seamus finnigan": [
+    "seamus",
+    "finnigan"
+   ],
+   "teddy lupin": [
+    "ted lupin",
+    "edward remus lupin",
+    "edward remus teddy lupin",
+    "edward lupin"
+   ],
+   "mundungus fletcher": [
+    "mundungus",
+    "dung"
+   ],
+   "rowena ravenclaw": [
+    "ravenclaw"
+   ],
+   "gregory goyle": [
+    "goyle"
+   ],
+   "poppy pomfrey": [
+    "madam pomfrey",
+    "pomfrey"
+   ],
+   "buckbeak": [
+    "witherwings"
+   ],
+   "george weasley": [
+    "george"
+   ],
+   "delphini": [
+    "delphini riddle"
+   ],
+   "merope gaunt": [
+    "merope riddle"
+   ],
+   "parvati patil": [
+    "parvati"
+   ],
+   "stan shunpike": [
+    "stanley shunpike"
+   ],
+   "colin creevey": [
+    "creevey"
+   ],
+   "oliver wood": [
+    "wood"
+   ],
+   "andromeda tonks": [
+    "andromeda black tonks",
+    "andromeda black"
+   ],
+   "james potter": [
+    "prongs"
+   ],
+   "cho chang": [
+    "cho",
+    "chang"
+   ],
+   "ludo bagman": [
+    "ludovic bagman"
+   ],
+   "rolanda hooch": [
+    "madam hooch",
+    "hooch"
+   ],
+   "ernie macmillan": [
+    "ernest macmillan"
+   ],
+   "cuthbert binns": [
+    "professor binns",
+    "professor cuthbert binns"
+   ],
+   "marvolo gaunt": [
+    "orvoloson gaunt"
+   ],
+   "ted tonks": [
+    "edward tonks"
+   ]
+  },
+  "wrong": "Gandalf"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a football club from the Netherlands.",
+  "pool": {
+   "rookie": [
+    "Ajax",
+    "PSV Eindhoven",
+    "Feyenoord",
+    "AZ Alkmaar",
+    "Twente",
+    "NEC Nijmegen",
+    "Fortuna Sittard",
+    "Groningen",
+    "Go Ahead Eagles",
+    "Heerenveen"
+   ],
+   "specialist": [
+    "Utrecht",
+    "SBV Vitesse",
+    "ADO Den Haag",
+    "Sparta Rotterdam",
+    "NAC Breda",
+    "Excelsior Rotterdam",
+    "Willem II Tilburg",
+    "Jong Ajax",
+    "Telstar",
+    "PEC Zwolle",
+    "Cambuur",
+    "VVV-Venlo",
+    "Heracles Almelo",
+    "Almere City",
+    "Dordrecht"
+   ],
+   "elite": [
+    "Volendam",
+    "Eindhoven",
+    "Den Bosch",
+    "MVV Maastricht",
+    "RKC Waalwijk",
+    "De Graafschap",
+    "Roda JC Kerkrade",
+    "Jong PSV",
+    "Emmen",
+    "Amsterdamsche",
+    "TOP Oss",
+    "Quick Boys",
+    "HFC Haarlem",
+    "HVV Den Haag",
+    "Helmond Sport",
+    "Koninklijke HFC",
+    "Jong FC Utrecht",
+    "DWS"
+   ],
+   "kingpin": [
+    "RBC Roosendaal",
+    "XerxesDZB",
+    "Amsterdam",
+    "Blauw-Wit Amsterdam",
+    "HV & CV Quick",
+    "VV DOS",
+    "Achilles '29",
+    "Sportclub Enschede",
+    "Be Quick 1887",
+    "AGOVV",
+    "Veendam",
+    "HBS Craeyenhout",
+    "Wageningen",
+    "Britannia",
+    "Racing Club Heemstede",
+    "SVV",
+    "Juventus",
+    "A.V.V. De Volewijckers"
+   ]
+  },
+  "aliases": {
+   "ajax": [
+    "afc ajax",
+    "amsterdamsche football club ajax",
+    "ajax amsterdam"
+   ],
+   "psv eindhoven": [
+    "psv",
+    "philips sport vereniging",
+    "eindhoven football club"
+   ],
+   "feyenoord": [
+    "feyenoord rotterdam",
+    "feyenoordrotterdam"
+   ],
+   "az alkmaar": [
+    "az",
+    "alkmaar",
+    "cheese farmers",
+    "alkmaar zaanstreek",
+    "az 67"
+   ],
+   "twente": [
+    "twente enschede",
+    "fc twente",
+    "football club twente"
+   ],
+   "nec nijmegen": [
+    "nec",
+    "n e c",
+    "nijmegen eendracht combinatie",
+    "nijmegen"
+   ],
+   "fortuna sittard": [
+    "fortuna geleen",
+    "sittard",
+    "fortuna"
+   ],
+   "groningen": [
+    "fc groningen",
+    "football club groningen"
+   ],
+   "go ahead eagles": [
+    "eagles",
+    "go ahead"
+   ],
+   "heerenveen": [
+    "sc heerenveen",
+    "sportclub heerenveen"
+   ],
+   "utrecht": [
+    "fc utrecht",
+    "football club utrecht"
+   ],
+   "sbv vitesse": [
+    "vitesse",
+    "vitesse arnhem",
+    "stichting betaald voetbal vitesse",
+    "sbv vitesse arnhem",
+    "sbv"
+   ],
+   "ado den haag": [
+    "ado den"
+   ],
+   "sparta rotterdam": [
+    "sparta"
+   ],
+   "nac breda": [
+    "noad advendo combinatie",
+    "nacb",
+    "nac",
+    "breda"
+   ],
+   "excelsior rotterdam": [
+    "sbv excelsior rotterdam",
+    "sbv excelsior",
+    "excelsior"
+   ],
+   "willem ii tilburg": [
+    "willem ii",
+    "tilburg"
+   ],
+   "telstar": [
+    "sc telstar",
+    "witte leeuwen",
+    "telstar vrouwen",
+    "sportclub telstar",
+    "sct"
+   ],
+   "pec zwolle": [
+    "pec zwolle 82",
+    "fc zwolle",
+    "pec",
+    "zwolle"
+   ],
+   "cambuur": [
+    "sc cambuur",
+    "sc cambuur leeuwarden"
+   ],
+   "vvv venlo": [
+    "venlose voetbal vereniging venlo",
+    "vvv",
+    "venlo"
+   ],
+   "heracles almelo": [
+    "almelo",
+    "heracles"
+   ],
+   "almere city": [
+    "almere city fc",
+    "almere city football club",
+    "almere"
+   ],
+   "dordrecht": [
+    "fc dordrecht",
+    "football club dordrecht"
+   ],
+   "volendam": [
+    "fc volendam",
+    "football club volendam"
+   ],
+   "eindhoven": [
+    "fc eindhoven",
+    "football club eindhoven"
+   ],
+   "den bosch": [
+    "fc den bosch",
+    "football club den bosch",
+    "bosch",
+    "den"
+   ],
+   "mvv maastricht": [
+    "maastrichtse voetbal vereniging",
+    "maastricht",
+    "mvv"
+   ],
+   "rkc waalwijk": [
+    "rooms katholieke combinatie waalwijk",
+    "waalwijk",
+    "rkc"
+   ],
+   "de graafschap": [
+    "vereniging betaald voetbal de graafschap",
+    "graafschap"
+   ],
+   "roda jc kerkrade": [
+    "kerkrade",
+    "roda jc"
+   ],
+   "emmen": [
+    "fc emmen",
+    "football club emmen"
+   ],
+   "amsterdamsche": [
+    "amsterdamsche fc",
+    "amsterdamsche football club"
+   ],
+   "top oss": [
+    "fc oss",
+    "top",
+    "oss"
+   ],
+   "quick boys": [
+    "boys"
+   ],
+   "hfc haarlem": [
+    "haarlem"
+   ],
+   "hvv den haag": [
+    "hvv den"
+   ],
+   "helmond sport": [
+    "helmond",
+    "sport"
+   ],
+   "koninklijke hfc": [
+    "koninklijke"
+   ],
+   "jong fc utrecht": [
+    "jong fc"
+   ],
+   "dws": [
+    "afc dws",
+    "dws amsterdam",
+    "door wilskracht sterk"
+   ],
+   "rbc roosendaal": [
+    "roosendaalse boys combinatie roosendaal",
+    "roosendaal",
+    "rbc"
+   ],
+   "amsterdam": [
+    "fc amsterdam"
+   ],
+   "blauw wit amsterdam": [
+    "blauw wit"
+   ],
+   "hv cv quick": [
+    "quick den haag",
+    "hv cv"
+   ],
+   "vv dos": [
+    "dos"
+   ],
+   "achilles 29": [
+    "r k s v achilles 29",
+    "achilles"
+   ],
+   "sportclub enschede": [
+    "sportclub",
+    "enschede"
+   ],
+   "be quick 1887": [
+    "be quick",
+    "1887"
+   ],
+   "agovv": [
+    "agovv apeldoorn"
+   ],
+   "veendam": [
+    "sc veendam",
+    "sportclub veendam"
+   ],
+   "hbs craeyenhout": [
+    "hbs",
+    "craeyenhout"
+   ],
+   "wageningen": [
+    "fc wageningen"
+   ],
+   "britannia": [
+    "sv britannia"
+   ],
+   "racing club heemstede": [
+    "rch",
+    "racing club haarlem",
+    "heemstede",
+    "racing club"
+   ],
+   "svv": [
+    "sv svv",
+    "schiedamse voetbal vereniging"
+   ],
+   "juventus": [
+    "sv juventus"
+   ],
+   "a v v de volewijckers": [
+    "a v v de",
+    "volewijckers"
+   ]
+  },
+  "wrong": "Club Brugge"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a song by Mariah Carey.",
+  "pool": {
+   "rookie": [
+    "All I Want for Christmas Is You",
+    "Amazing Grace",
+    "Without You",
+    "Santa Claus Is Comin' to Town",
+    "We Belong Together",
+    "Hero",
+    "Always Be My Baby",
+    "Vision of Love"
+   ],
+   "specialist": [
+    "Emotions",
+    "Touch My Body",
+    "I Know What You Want",
+    "Bringin' On the Heartbreak",
+    "Never Too Far",
+    "Someday",
+    "Type Dangerous",
+    "Love Takes Time",
+    "Don't Forget About Us",
+    "Butterfly",
+    "Don't Stop",
+    "I Don't Wanna Cry",
+    "Fly Like a Bird"
+   ],
+   "elite": [
+    "Never Forget You",
+    "Sugar Sweet",
+    "It's a Wrap",
+    "Infinity",
+    "The Art of Letting Go",
+    "You're Mine",
+    "When Christmas Comes",
+    "You Don't Know What to Do",
+    "GTFO",
+    "Right to Dream",
+    "Close My Eyes",
+    "The Star",
+    "Migrate",
+    "In the Mix",
+    "I'm That Chick",
+    "Mine Again"
+   ],
+   "kingpin": [
+    "Christmas Time Is in the Air Again",
+    "Betcha Gon' Know",
+    "Somewhat Loved",
+    "100%",
+    "Side Effects",
+    "The Distance",
+    "Thirsty",
+    "One Child",
+    "Hero Medley",
+    "Joy to the World Medley",
+    "Miss You Most (At Christmas Time)",
+    "O Come All Ye Faithful / Hallelujah Chorus",
+    "O Holy Night",
+    "Silent Night",
+    "Time of Your Life"
+   ]
+  },
+  "aliases": {
+   "santa claus is comin to town": [
+    "santa claus is coming to town"
+   ],
+   "don t stop": [
+    "don t stop funkin 4 jamaica"
+   ],
+   "infinity": [
+    "infinity song"
+   ],
+   "you re mine": [
+    "you re mine eternal"
+   ],
+   "in the mix": [
+    "in the mix mariah carey song"
+   ],
+   "hero medley": [
+    "never too far hero medley"
+   ],
+   "silent night": [
+    "silent night holy night"
+   ]
+  },
+  "wrong": ""
+ }
+]
