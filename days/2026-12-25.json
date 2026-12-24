@@ -1,0 +1,5099 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a country in the European Union.",
+  "pool": {
+   "rookie": [
+    "France",
+    "Germany",
+    "Spain",
+    "Poland",
+    "Netherlands"
+   ],
+   "specialist": [
+    "Italy",
+    "Czech Republic",
+    "Cyprus",
+    "Malta",
+    "Portugal",
+    "Sweden"
+   ],
+   "elite": [
+    "Greece",
+    "Romania",
+    "Austria",
+    "Finland",
+    "Belgium",
+    "Bulgaria",
+    "Croatia",
+    "Lithuania"
+   ],
+   "kingpin": [
+    "Denmark",
+    "Luxembourg",
+    "Hungary",
+    "Slovenia",
+    "Republic of Ireland",
+    "Estonia",
+    "Latvia",
+    "Slovakia"
+   ]
+  },
+  "aliases": {
+   "france": [
+    "french republic"
+   ],
+   "germany": [
+    "deu",
+    "de",
+    "brd",
+    "frg",
+    "federal republic of germany"
+   ],
+   "spain": [
+    "kingdom of spain"
+   ],
+   "poland": [
+    "republic of poland"
+   ],
+   "netherlands": [
+    "nederlanden",
+    "de nederlanden"
+   ],
+   "italy": [
+    "republic of italy",
+    "italian republic"
+   ],
+   "czech republic": [
+    "czechia"
+   ],
+   "cyprus": [
+    "greek cypriot state",
+    "greek administration of southern cyprus",
+    "republic of cyprus"
+   ],
+   "malta": [
+    "republic of malta"
+   ],
+   "portugal": [
+    "portuguese republic",
+    "por"
+   ],
+   "sweden": [
+    "swedish kingdom",
+    "se",
+    "kingdom of sweden"
+   ],
+   "greece": [
+    "hellas greece",
+    "greek republic",
+    "hellenic republic",
+    "gr",
+    "el"
+   ],
+   "romania": [
+    "rumania",
+    "roumania"
+   ],
+   "austria": [
+    "republic of austria"
+   ],
+   "finland": [
+    "suomen tasavalta",
+    "republiken finland",
+    "republic of finland",
+    "land of thousand lakes",
+    "finnia",
+    "fi"
+   ],
+   "belgium": [
+    "kingdom of belgium"
+   ],
+   "bulgaria": [
+    "republic of bulgaria",
+    "bulgarian republic"
+   ],
+   "croatia": [
+    "republic of croatia",
+    "rh"
+   ],
+   "lithuania": [
+    "republic of lithuania"
+   ],
+   "denmark": [
+    "metropolitan denmark",
+    "denmark proper",
+    "danemark",
+    "dk",
+    "tan",
+    "dania",
+    "danmark"
+   ],
+   "luxembourg": [
+    "grand duchy of luxembourg"
+   ],
+   "slovenia": [
+    "slo",
+    "republic of slovenia",
+    "slovenija",
+    "svn",
+    "si"
+   ],
+   "republic of ireland": [
+    "irish republic",
+    "southern ireland",
+    "ireland"
+   ],
+   "estonia": [
+    "republic of estonia",
+    "eesti vabariik",
+    "estland",
+    "ee"
+   ],
+   "latvia": [
+    "republic of latvia",
+    "letm vabam",
+    "letm",
+    "latvijas republika",
+    "latvija",
+    "latvian republic",
+    "latvejas republika",
+    "latveja",
+    "lv"
+   ],
+   "slovakia": [
+    "slovak republic",
+    "sk",
+    "svk"
+   ]
+  },
+  "wrong": "Norway"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a Chancellor of the Exchequer.",
+  "pool": {
+   "rookie": [
+    "Winston Churchill",
+    "Rishi Sunak",
+    "Thomas Cromwell",
+    "John Healey",
+    "Neville Chamberlain",
+    "John Major",
+    "Harold Macmillan",
+    "Gordon Brown",
+    "Benjamin Disraeli",
+    "William Pitt the Younger",
+    "David Lloyd George",
+    "James Callaghan",
+    "Nigel Lawson",
+    "H. H. Asquith",
+    "William Ewart Gladstone",
+    "Rachel Reeves"
+   ],
+   "specialist": [
+    "Robert Walpole",
+    "Stanley Baldwin",
+    "Robert Peel",
+    "Lord Randolph Churchill",
+    "Kwasi Kwarteng",
+    "Jeremy Hunt",
+    "George Osborne",
+    "Denis Healey",
+    "Bonar Law",
+    "Spencer Perceval",
+    "Nadhim Zahawi",
+    "Roy Jenkins",
+    "Hugh Gaitskell",
+    "Sajid Javid",
+    "Kenneth Clarke",
+    "Geoffrey Howe",
+    "George Canning",
+    "Rab Butler",
+    "Frederick North, Lord North",
+    "Alistair Darling",
+    "Austen Chamberlain",
+    "Selwyn Lloyd",
+    "Norman Lamont",
+    "Philip Hammond",
+    "Reginald Maudling",
+    "George Grenville"
+   ],
+   "elite": [
+    "Edward Hyde, 1st Earl of Clarendon",
+    "Henry Pelham",
+    "Stafford Cripps",
+    "William Murray, 1st Earl of Mansfield",
+    "Anthony Ashley Cooper, 1st Earl of Shaftesbury",
+    "Robert Harley, 1st Earl of Oxford and Earl Mortimer",
+    "Henry Addington",
+    "F. J. Robinson, 1st Viscount Goderich",
+    "Iain Macleod",
+    "John Simon, 1st Viscount Simon",
+    "Hugh Dalton",
+    "Francis Dashwood, 11th Baron le Despencer",
+    "Charles Townshend",
+    "John Anderson, 1st Viscount Waverley",
+    "Anthony Barber",
+    "John Spencer, 3rd Earl Spencer",
+    "Peter Thorneycroft",
+    "Charles Montagu, 1st Earl of Halifax",
+    "Fulke Greville, 1st Baron Brooke",
+    "James Stanhope, 1st Earl Stanhope",
+    "Henry Petty-Fitzmaurice, 3rd Marquess of Lansdowne",
+    "Philip Snowden, 1st Viscount Snowden",
+    "Charles Wood, 1st Viscount Halifax",
+    "Hugh Childers",
+    "Reginald McKenna",
+    "Stafford Northcote, 1st Earl of Iddesleigh",
+    "Kingsley Wood",
+    "George Cornewall Lewis",
+    "Robert Lowe",
+    "George Goschen, 1st Viscount Goschen",
+    "William Harcourt"
+   ],
+   "kingpin": [
+    "John Baker",
+    "Sir William Wyndham, 3rd Baronet",
+    "Julius Caesar",
+    "Richard Weston, 1st Earl of Portland",
+    "Michael Hicks Beach, 1st Earl St Aldwyn",
+    "Derick Heathcoat-Amory, 1st Viscount Amory",
+    "John Colepeper, 1st Baron Colepeper",
+    "John Smith",
+    "Henry Goulburn",
+    "Thomas Spring Rice, 1st Baron Monteagle of Brandon",
+    "John Aislabie",
+    "Thomas Denman, 1st Baron Denman",
+    "Lord John Cavendish",
+    "William Barrington, 2nd Viscount Barrington",
+    "Nicholas Vansittart, 1st Baron Bexley",
+    "Richard Onslow, 1st Baron Onslow",
+    "George Ward Hunt",
+    "Charles Ritchie, 1st Baron Ritchie of Dundee",
+    "Francis Baring, 1st Baron Northbrook",
+    "John Charles Herries",
+    "John Pratt",
+    "Robert Horne, 1st Viscount Horne of Slamannan",
+    "Henry Booth, 1st Earl of Warrington",
+    "Francis Cottington, 1st Baron Cottington",
+    "William Dowdeswell",
+    "John Ernle",
+    "John Sandale",
+    "Edward Barrett, 1st Lord Barrett of Newburgh",
+    "Hervey de Stanton",
+    "Henry Somer"
+   ]
+  },
+  "aliases": {
+   "winston churchill": [
+    "churchill",
+    "right honourable sir winston churchill",
+    "honourable sir winston spencer churchill",
+    "sir leonard spencer",
+    "colonel warden",
+    "charles maurin",
+    "winston spencer churchill",
+    "mr green",
+    "david winter"
+   ],
+   "rishi sunak": [
+    "sunak"
+   ],
+   "thomas cromwell": [
+    "cromwell",
+    "thomas cromwell 1st earl of essex",
+    "thomas cromwell 1st baron cromwell",
+    "sir thomas cromwell",
+    "earl of essex thomas cromwell",
+    "1st earl of essex thomas cromwell"
+   ],
+   "john healey": [
+    "healey"
+   ],
+   "neville chamberlain": [
+    "chamberlain",
+    "rt hon arthur neville chamberlain",
+    "arthur neville chamberlain"
+   ],
+   "john major": [
+    "major",
+    "sir john major",
+    "rt hon sir john major",
+    "john roy major"
+   ],
+   "harold macmillan": [
+    "macmillan",
+    "supermac",
+    "maurice harold macmillan",
+    "lord stockton",
+    "earl of stockton",
+    "1st earl of stockton"
+   ],
+   "gordon brown": [
+    "brown"
+   ],
+   "benjamin disraeli": [
+    "disraeli",
+    "benjamin earl of beaconsfield disraeli",
+    "lord beaconsfield",
+    "benjamin disraeli earl of beaconsfield",
+    "dizzy"
+   ],
+   "william pitt the younger": [
+    "younger",
+    "pitt the younger"
+   ],
+   "david lloyd george": [
+    "george",
+    "lloyd george",
+    "lord lloyd george",
+    "george david lloyd",
+    "earl lloyd george",
+    "george lloyd"
+   ],
+   "james callaghan": [
+    "callaghan",
+    "lord callaghan of cardiff",
+    "lord callaghan",
+    "leonard james baron callaghan",
+    "leonard james callaghan",
+    "james baron callaghan",
+    "james callaghan baron callaghan",
+    "jim callaghan"
+   ],
+   "nigel lawson": [
+    "lawson",
+    "nigel lawson baron lawson of blaby",
+    "lord lawson"
+   ],
+   "h h asquith": [
+    "asquith",
+    "herbert asquith"
+   ],
+   "william ewart gladstone": [
+    "william gladstone",
+    "w e gladstone",
+    "rt hon william ewart gladstone",
+    "gladstone w e william ewart",
+    "gladstone"
+   ],
+   "rachel reeves": [
+    "reeves",
+    "rachel jane reeves"
+   ],
+   "robert walpole": [
+    "walpole",
+    "sir robert walpole 1st earl of orford",
+    "sir robert walpole",
+    "robert walpole earl of orford",
+    "robert walpole 1st earl of orford",
+    "robert orford",
+    "bob lynn"
+   ],
+   "stanley baldwin": [
+    "baldwin",
+    "stanley baldwin 1st earl baldwin",
+    "sir stanley baldwin",
+    "lord baldwin"
+   ],
+   "robert peel": [
+    "peel",
+    "sir robert peel 2nd bt",
+    "sir robert peel 2nd baronet",
+    "sir robert peel 1788 1850",
+    "robert sir 2nd bart peel",
+    "robert sir peel",
+    "robert 2nd baronet peel",
+    "peel collection 2nd bart",
+    "2nd bart sir robert peel",
+    "sir robert peel"
+   ],
+   "lord randolph churchill": [
+    "randolph spencer churchill",
+    "randolph henry spencer churchill",
+    "lord randolph spencer churchill",
+    "lord randolph henry spencer churchill",
+    "randolph churchill"
+   ],
+   "kwasi kwarteng": [
+    "kwarteng",
+    "kwasi alfred addo kwarteng",
+    "dr kwasi alfred addo kwarteng",
+    "alfred kwasi addo kwarteng"
+   ],
+   "jeremy hunt": [
+    "hunt"
+   ],
+   "george osborne": [
+    "osborne",
+    "gideon oliver osborne",
+    "george gideon oliver osborne"
+   ],
+   "denis healey": [
+    "denis winston baron healey",
+    "denis winston healey baron healey",
+    "denis winston healey"
+   ],
+   "bonar law": [
+    "law",
+    "andrew bonar law"
+   ],
+   "spencer perceval": [
+    "perceval"
+   ],
+   "nadhim zahawi": [
+    "zahawi",
+    "nadim zehawi"
+   ],
+   "roy jenkins": [
+    "jenkins",
+    "roy harris jenkins",
+    "lord jenkins of hillhead",
+    "baron jenkins of hillhead"
+   ],
+   "hugh gaitskell": [
+    "gaitskell",
+    "rt hon hugh todd naylor gaitskell",
+    "hugh todd naylor gaitskell"
+   ],
+   "sajid javid": [
+    "javid"
+   ],
+   "kenneth clarke": [
+    "clarke",
+    "kenneth harry clarke",
+    "ken clarke"
+   ],
+   "geoffrey howe": [
+    "howe",
+    "lord howe",
+    "sir geoffrey howe",
+    "baron howe of aberavon"
+   ],
+   "george canning": [
+    "canning"
+   ],
+   "rab butler": [
+    "butler",
+    "richard austen butler",
+    "r a butler"
+   ],
+   "frederick north lord north": [
+    "north",
+    "frederick north 2nd earl of guilford",
+    "lord north",
+    "frederick lord north",
+    "frederick north"
+   ],
+   "alistair darling": [
+    "darling",
+    "lord darling of roulanish",
+    "alistair maclean darling"
+   ],
+   "austen chamberlain": [
+    "sir joseph austen chamberlain"
+   ],
+   "selwyn lloyd": [
+    "lloyd",
+    "john selwyn brooke lloyd"
+   ],
+   "norman lamont": [
+    "lamont",
+    "norman lamont baron lamont of lerwick"
+   ],
+   "philip hammond": [
+    "hammond",
+    "lord hammond of runnymede",
+    "philip anthony hammond",
+    "mr hammond"
+   ],
+   "reginald maudling": [
+    "maudling"
+   ],
+   "george grenville": [
+    "grenville",
+    "gentle shepherd"
+   ],
+   "edward hyde 1st earl of clarendon": [
+    "hyde",
+    "clarendon",
+    "edward 1st earl of clarendon hyde",
+    "edward hyde lord clarendon",
+    "edward hyde earl of clarendon",
+    "earl of clarendon edward hyde"
+   ],
+   "henry pelham": [
+    "pelham",
+    "rt hon henry pelham"
+   ],
+   "stafford cripps": [
+    "cripps",
+    "sir richard stafford cripps",
+    "richard stafford cripps"
+   ],
+   "william murray 1st earl of mansfield": [
+    "mansfield",
+    "murray",
+    "william murray earl of mansfield"
+   ],
+   "anthony ashley cooper 1st earl of shaftesbury": [
+    "cooper",
+    "shaftesbury",
+    "anthony ashley cooper",
+    "achitophel",
+    "1st earl of shaftesbury",
+    "anthony cooper"
+   ],
+   "robert harley 1st earl of oxford and earl mortimer": [
+    "harley",
+    "mortimer",
+    "robert harley earl of oxford"
+   ],
+   "henry addington": [
+    "addington",
+    "henry addington 1st viscount sidmouth",
+    "henry addington viscount sidmouth"
+   ],
+   "f j robinson 1st viscount goderich": [
+    "goderich",
+    "robinson",
+    "viscount goderich",
+    "lord goderich",
+    "frederick robinson 1st viscount goderich",
+    "frederick john robinson earl of ripon"
+   ],
+   "iain macleod": [
+    "macleod",
+    "rt hon iain norman macleod",
+    "iain norman macleod"
+   ],
+   "john simon 1st viscount simon": [
+    "simon",
+    "j a simon"
+   ],
+   "hugh dalton": [
+    "dalton"
+   ],
+   "francis dashwood 11th baron le despencer": [
+    "dashwood",
+    "despencer",
+    "sir francis dashwood",
+    "le despencer francis dashwood",
+    "francis le despenser dashwood",
+    "francis dashwood"
+   ],
+   "charles townshend": [
+    "townshend",
+    "rt hon charles townshend"
+   ],
+   "john anderson 1st viscount waverley": [
+    "waverley",
+    "anderson",
+    "john anderson"
+   ],
+   "anthony barber": [
+    "barber",
+    "anthony perrinott lysberg barber"
+   ],
+   "john spencer 3rd earl spencer": [
+    "spencer",
+    "john spencer viscount althorp",
+    "john charles spencer earl spencer",
+    "john charles spencer 3rd earl spencer",
+    "john charles spencer",
+    "john spencer"
+   ],
+   "peter thorneycroft": [
+    "thorneycroft",
+    "peter thorneycroft baron thorneycroft",
+    "george edward peter thorneycroft"
+   ],
+   "charles montagu 1st earl of halifax": [
+    "montagu"
+   ],
+   "fulke greville 1st baron brooke": [
+    "brooke",
+    "greville",
+    "fulke greville"
+   ],
+   "james stanhope 1st earl stanhope": [
+    "stanhope"
+   ],
+   "henry petty fitzmaurice 3rd marquess of lansdowne": [
+    "lansdowne",
+    "petty fitzmaurice",
+    "marquis of lansdowne in bowood 1857",
+    "lord henry petty",
+    "henry third marquis of lansdowne",
+    "henry petty"
+   ],
+   "philip snowden 1st viscount snowden": [
+    "snowden"
+   ],
+   "charles wood 1st viscount halifax": [
+    "sir charles wood 3rd baronet",
+    "sir charles wood",
+    "charles wood"
+   ],
+   "hugh childers": [
+    "childers",
+    "rt hon hugh culling eardley childers",
+    "hugh c e childers"
+   ],
+   "reginald mckenna": [
+    "mckenna",
+    "rt hon reginald mckenna",
+    "reginald mackenna"
+   ],
+   "stafford northcote 1st earl of iddesleigh": [
+    "northcote",
+    "iddesleigh",
+    "stafford henry northcote",
+    "sir stafford henry northcote",
+    "stafford northcote"
+   ],
+   "kingsley wood": [
+    "sir kingsley wood",
+    "sir howard kingsley wood"
+   ],
+   "george cornewall lewis": [
+    "lewis",
+    "sir george cornwall lewis",
+    "sir george cornewall lewis 2nd bt",
+    "sir george cornewall lewis 2nd baronet",
+    "sir george cornewall lewis",
+    "rt hon sir george cornewall lewis 2nd bt",
+    "george lewis"
+   ],
+   "robert lowe": [
+    "lowe",
+    "robert low viscount sherbrooke",
+    "1st viscount sherbrooke",
+    "viscount sherbrooke",
+    "robert low"
+   ],
+   "george goschen 1st viscount goschen": [
+    "goschen",
+    "george joachim goschen",
+    "george goschen"
+   ],
+   "william harcourt": [
+    "harcourt",
+    "william vernon harcourt",
+    "vernon harcourt",
+    "sir william george granville harcourt",
+    "sir william harcourt",
+    "sir william vernon harcourt"
+   ],
+   "john baker": [
+    "baker",
+    "sir john baker"
+   ],
+   "sir william wyndham 3rd baronet": [
+    "baronet",
+    "wyndham",
+    "william wyndham",
+    "sir william wyndham"
+   ],
+   "julius caesar": [
+    "caesar",
+    "sir julius c ser",
+    "sir julius caesar",
+    "julius caesar aldemare",
+    "cesare adelmare"
+   ],
+   "richard weston 1st earl of portland": [
+    "weston",
+    "portland"
+   ],
+   "michael hicks beach 1st earl st aldwyn": [
+    "aldwyn",
+    "beach",
+    "black thomas",
+    "sir michael edward hicks beach",
+    "michael edward hicks beach"
+   ],
+   "derick heathcoat amory 1st viscount amory": [
+    "heathcoat amory",
+    "amory",
+    "derick heathcoat amory",
+    "viscount amory"
+   ],
+   "john colepeper 1st baron colepeper": [
+    "colepeper",
+    "john culpeper",
+    "john culpepper"
+   ],
+   "john smith": [
+    "smith"
+   ],
+   "henry goulburn": [
+    "goulburn"
+   ],
+   "thomas spring rice 1st baron monteagle of brandon": [
+    "brandon",
+    "rice"
+   ],
+   "john aislabie": [
+    "aislabie"
+   ],
+   "thomas denman 1st baron denman": [
+    "denman",
+    "thomas denman"
+   ],
+   "lord john cavendish": [
+    "cavendish",
+    "john cavendish"
+   ],
+   "william barrington 2nd viscount barrington": [
+    "barrington"
+   ],
+   "nicholas vansittart 1st baron bexley": [
+    "vansittart",
+    "bexley"
+   ],
+   "richard onslow 1st baron onslow": [
+    "onslow",
+    "richard onslow",
+    "sir richard onslow 2nd baronet"
+   ],
+   "charles ritchie 1st baron ritchie of dundee": [
+    "dundee",
+    "ritchie",
+    "charles thomson ritchie",
+    "c t ritchie",
+    "charles ritchie"
+   ],
+   "francis baring 1st baron northbrook": [
+    "northbrook",
+    "baring"
+   ],
+   "john charles herries": [
+    "herries"
+   ],
+   "john pratt": [
+    "pratt",
+    "sir john pratt"
+   ],
+   "robert horne 1st viscount horne of slamannan": [
+    "slamannan",
+    "horne"
+   ],
+   "henry booth 1st earl of warrington": [
+    "warrington",
+    "booth",
+    "lord dellamer",
+    "lord delamer"
+   ],
+   "francis cottington 1st baron cottington": [
+    "cottington"
+   ],
+   "william dowdeswell": [
+    "dowdeswell",
+    "rt hon william dowdeswell"
+   ],
+   "john ernle": [
+    "ernle",
+    "sir john ernle",
+    "rt hon sir john ernle",
+    "right honorable sir john ernle"
+   ],
+   "john sandale": [
+    "sandale",
+    "john sendall",
+    "john sandall"
+   ],
+   "edward barrett 1st lord barrett of newburgh": [
+    "newburgh",
+    "barrett"
+   ],
+   "hervey de stanton": [
+    "stanton"
+   ],
+   "henry somer": [
+    "somer"
+   ]
+  },
+  "wrong": "Tony Blair"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a song by Queen.",
+  "pool": {
+   "rookie": [
+    "Bohemian Rhapsody",
+    "Under Pressure",
+    "Another One Bites the Dust",
+    "We Will Rock You",
+    "I Want to Break Free",
+    "The Show Must Go On",
+    "We Are the Champions",
+    "Crazy Little Thing Called Love",
+    "Fat Bottomed Girls",
+    "Radio Ga Ga",
+    "Don't Stop Me Now",
+    "These Are the Days of Our Lives",
+    "Somebody to Love",
+    "Killer Queen",
+    "Who Wants to Live Forever",
+    "Bicycle Race",
+    "Thank God It's Christmas",
+    "Princes of the Universe",
+    "Love of My Life",
+    "Seven Seas of Rhye",
+    "One Vision",
+    "Hammer to Fall",
+    "I Want It All",
+    "Stone Cold Crazy"
+   ],
+   "specialist": [
+    "Too Much Love Will Kill You",
+    "'39",
+    "You're My Best Friend",
+    "Innuendo",
+    "A Kind of Magic",
+    "Flash",
+    "I'm in Love with My Car",
+    "Mother Love",
+    "I Was Born to Love You",
+    "Keep Yourself Alive",
+    "I'm Going Slightly Mad",
+    "Tie Your Mother Down",
+    "It's a Hard Life",
+    "You Don't Fool Me",
+    "Breakthru",
+    "There Must Be More to Life Than This",
+    "The Invisible Man",
+    "Mustapha",
+    "Play the Game",
+    "Spread Your Wings",
+    "Good Old-Fashioned Lover Boy",
+    "Heaven for Everyone",
+    "Now I'm Here",
+    "Headlong",
+    "Save Me",
+    "Body Language",
+    "Made in Heaven",
+    "Teo Torriatte",
+    "The Prophet's Song",
+    "The Miracle",
+    "Friends Will Be Friends",
+    "Death on Two Legs",
+    "Sheer Heart Attack",
+    "A Winter's Tale",
+    "Scandal",
+    "It's Late",
+    "Liar",
+    "Let Me Live",
+    "Brighton Rock",
+    "Las Palabras de Amor"
+   ],
+   "elite": [
+    "Back Chat",
+    "Face It Alone",
+    "Calling All Girls",
+    "Need Your Loving Tonight",
+    "One Year of Love",
+    "Is This the World We Created...?",
+    "Long Away",
+    "Staying Power",
+    "Pain Is So Close to Pleasure",
+    "Jealousy",
+    "Lily of the Valley",
+    "Let Me in Your Heart Again",
+    "Good Company",
+    "Ride the Wild Wind",
+    "The Fairy Feller's Master-Stroke",
+    "The March of the Black Queen",
+    "White Man",
+    "Doing All Right",
+    "Cool Cat",
+    "Dragon Attack",
+    "Man on the Prowl",
+    "Seaside Rendezvous",
+    "Sweet Lady",
+    "See What a Fool I've Been",
+    "Lazing on a Sunday Afternoon",
+    "Delilah",
+    "All Dead, All Dead",
+    "My Fairy King",
+    "It's a Beautiful Day",
+    "Father to Son",
+    "White Queen",
+    "The Night Comes Down",
+    "Action This Day",
+    "All God's People",
+    "Bijou",
+    "Bring Back That Leroy Brown",
+    "Coming Soon",
+    "Dancer",
+    "Dead on Time",
+    "Dear Friends",
+    "Don't Lose Your Head",
+    "Don't Try So Hard",
+    "Don't Try Suicide",
+    "Dreamer's Ball",
+    "Drowse",
+    "Fight from the Inside",
+    "Fun it",
+    "Funny How Love Is"
+   ],
+   "kingpin": [
+    "Get Down, Make Love",
+    "Gimme the Prize",
+    "God Save the Queen",
+    "Great King Rat",
+    "Hangman",
+    "If You Can't Beat Them",
+    "In Only Seven Days",
+    "In the Lap of the Gods",
+    "In the Lap of the Gods... Revisited",
+    "Jesus",
+    "Keep Passing the Open Windows",
+    "Khashoggi's Ship",
+    "Leaving Home Ain't Easy",
+    "Let Me Entertain You",
+    "Life is Real (Song for Lennon)",
+    "Machines",
+    "Mad The Swine",
+    "Misfire",
+    "Modern Times Rock 'n' Roll",
+    "More of That Jazz",
+    "My Baby Does Me",
+    "My Life Has Been Saved",
+    "My Melancholy Blues",
+    "Nevermore",
+    "No-One but You",
+    "Ogre Battle",
+    "Party",
+    "Procession",
+    "Put Out the Fire",
+    "Rain Must Fall",
+    "Rock It (Prime Jive)",
+    "Rock in Rio Blues",
+    "Sail Away Sweet Sister",
+    "She Makes Me (Stormtrooper in Stilettos)",
+    "Sleeping On The Sidewalk",
+    "Some Day One Day",
+    "Son and Daughter",
+    "Tear It Up",
+    "Tenement Funster",
+    "The Hero",
+    "The Hitman",
+    "The Loser in the End",
+    "The Millionaire Waltz",
+    "Warboys",
+    "Was It All Worth It",
+    "Who Needs You",
+    "You Take My Breath Away",
+    "You and I"
+   ]
+  },
+  "aliases": {
+   "another one bites the dust": [
+    "bites the dust"
+   ],
+   "we will rock you": [
+    "wwry"
+   ],
+   "we are the champions": [
+    "champions"
+   ],
+   "bicycle race": [
+    "bicycle",
+    "i want to ride my bicycle"
+   ],
+   "seven seas of rhye": [
+    "seven seas"
+   ],
+   "39": [
+    "39 queen song"
+   ],
+   "flash": [
+    "flash gordon",
+    "flash s theme"
+   ],
+   "teo torriatte": [
+    "teo torriatte let us cling together"
+   ],
+   "death on two legs": [
+    "death on two legs dedicated to"
+   ],
+   "back chat": [
+    "backchat"
+   ],
+   "lily of the valley": [
+    "lily of the"
+   ],
+   "white queen": [
+    "white queen as it began"
+   ],
+   "life is real song for lennon": [
+    "life is real"
+   ],
+   "machines": [
+    "machines or back to humans",
+    "back to humans"
+   ],
+   "no one but you": [
+    "no one but you only the good die young"
+   ]
+  },
+  "wrong": "Wonderwall"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a footballer who has played for Manchester United.",
+  "pool": {
+   "rookie": [
+    "Cristiano Ronaldo",
+    "Michael Carrick",
+    "JJ Gabriel",
+    "Wayne Rooney",
+    "David Beckham",
+    "Bruno Fernandes",
+    "Zlatan Ibrahimović",
+    "Romelu Lukaku",
+    "Michael Owen",
+    "Mason Greenwood",
+    "Jadon Sancho",
+    "Roy Keane",
+    "Alexis Sánchez",
+    "Marcus Rashford",
+    "Paul Pogba",
+    "Rasmus Højlund",
+    "Juan Mata",
+    "Diogo Dalot",
+    "Carlos Tevez",
+    "Robbie Savage",
+    "Lisandro Martínez",
+    "George Best",
+    "Gerard Piqué",
+    "Alejandro Garnacho",
+    "Ryan Giggs",
+    "Matthijs de Ligt",
+    "Gary Neville",
+    "Scott McTominay",
+    "Harry Maguire",
+    "Mason Mount",
+    "Eric Cantona",
+    "Ashley Young",
+    "Robin van Persie",
+    "Bryan Mbeumo",
+    "Danny Welbeck",
+    "Matheus Cunha",
+    "Ruud van Nistelrooy",
+    "Rio Ferdinand",
+    "Dimitar Berbatov",
+    "Leny Yoro",
+    "Bobby Charlton",
+    "Youri Tielemans",
+    "Peter Schmeichel",
+    "Ángel Di María",
+    "Chris Smalling",
+    "Carlos Baleba",
+    "Jesse Lingard",
+    "David de Gea",
+    "Edinson Cavani",
+    "Javier Hernández",
+    "Ole Gunnar Solskjær",
+    "Casemiro",
+    "Paul Scholes",
+    "Joshua Zirkzee",
+    "Luke Shaw",
+    "Dion Dublin",
+    "Diego Forlán",
+    "Anthony Martial",
+    "Christian Eriksen",
+    "Senne Lammens",
+    "Dwight Yorke",
+    "Antony",
+    "Phil Neville",
+    "André Onana",
+    "Andy Cole",
+    "Wilfried Zaha",
+    "Memphis Depay",
+    "Nani",
+    "Edwin van der Sar",
+    "Benjamin Šeško",
+    "Amad Diallo",
+    "Ander Herrera",
+    "Raphaël Varane",
+    "Alessia Russo",
+    "Owen Hargreaves",
+    "Bryan Robson",
+    "Fabien Barthez",
+    "Gabriel Heinze",
+    "Mark Hughes",
+    "Gordon Strachan",
+    "James Garner",
+    "Henrik Larsson",
+    "Radamel Falcao",
+    "Henrikh Mkhitaryan",
+    "Teddy Sheringham",
+    "Darren Fletcher",
+    "Denis Law",
+    "Louis Saha",
+    "Patrice Evra",
+    "Ayden Heaven",
+    "Daniel James",
+    "Tim Howard",
+    "Kobbie Mainoo",
+    "Nemanja Vidić",
+    "Paul Ince",
+    "Nicky Butt",
+    "Juan Sebastián Verón",
+    "Patrick Dorgu",
+    "Victor Lindelöf",
+    "Danny Drinkwater",
+    "Steve Bruce",
+    "Park Ji-sung",
+    "Mary Earps",
+    "Alan Smith",
+    "Noussair Mazraoui",
+    "Marouane Fellaini",
+    "Jaap Stam",
+    "Donny van de Beek",
+    "Bastian Schweinsteiger",
+    "Mark Crossley",
+    "Aaron Wan-Bissaka",
+    "Brandon Williams",
+    "Peter Beardsley",
+    "Paul McGrath",
+    "Wout Weghorst",
+    "Álvaro Carreras",
+    "Ravel Morrison",
+    "Denis Irwin",
+    "Laurent Blanc",
+    "Chido Obi",
+    "Manuel Ugarte",
+    "Nemanja Matić",
+    "Fred",
+    "Vanja Milinković-Savić",
+    "Adnan Januzaj",
+    "Sergio Reguilón",
+    "Darren Ferguson",
+    "Jonny Evans",
+    "Dean Henderson",
+    "Phil Jones",
+    "Víctor Valdés",
+    "Antonio Valencia",
+    "Federico Macheda",
+    "Ashley Westwood",
+    "Lee Sharpe",
+    "Anthony Elanga",
+    "Anderson",
+    "Tom Cleverley",
+    "Tom Heaton"
+   ],
+   "specialist": [
+    "Marcel Sabitzer",
+    "Jordi Cruyff",
+    "Alan Brazil",
+    "Darron Gibson",
+    "Ben Foster",
+    "Daley Blind",
+    "John O'Shea",
+    "Shinji Kagawa",
+    "Phil Bardsley",
+    "Wes Brown",
+    "Joshua King",
+    "Angel Gomes",
+    "Duncan Edwards",
+    "Sofyan Amrabat",
+    "Mark Robins",
+    "Tyrell Malacia",
+    "Michael Keane",
+    "Marcos Rojo",
+    "Sam Johnstone",
+    "George Graham",
+    "Andrei Kanchelskis",
+    "Altay Bayındır",
+    "Ray Wilkins",
+    "Matteo Darmian",
+    "Jack Butland",
+    "Eric Bailly",
+    "Willy Kambwala",
+    "Odion Ighalo",
+    "Frank Stapleton",
+    "Lauren James",
+    "Ethan Galbraith",
+    "Brian McClair",
+    "Ella Toone",
+    "Andy Goram",
+    "Laurie Cunningham",
+    "Mikaël Silvestre",
+    "Gary Pallister",
+    "Steve Coppell",
+    "Chris Eagles",
+    "David Healy",
+    "Oliver Norwood",
+    "Alex Greenwood",
+    "Tahith Chong",
+    "Ona Batlle",
+    "Andreas Pereira",
+    "Liam Miller",
+    "David Platt",
+    "Danny Simpson",
+    "Nobby Stiles",
+    "Mark Bosnich",
+    "Morgan Schneiderlin",
+    "Paddy McNair",
+    "Nick Powell",
+    "Will Keane",
+    "Johnny Giles",
+    "Lou Macari",
+    "Rafael",
+    "Bebé",
+    "Facundo Pellistri",
+    "Martin Dúbravka",
+    "James Scanlon",
+    "Alex Telles",
+    "Giuseppe Rossi",
+    "Ted MacDougall",
+    "Brian Kidd",
+    "Viv Anderson",
+    "Sergio Romero",
+    "Quinton Fortune",
+    "Norman Whiteside",
+    "Gabriel Obertan",
+    "Alex Bruce",
+    "Joe Jordan",
+    "Fraizer Campbell",
+    "Henning Berg",
+    "Axel Tuanzebe",
+    "Kieran Richardson",
+    "Fabio",
+    "Hannibal Mejbri",
+    "Paul Parker",
+    "Amir Ibragimov",
+    "Harry Gregg",
+    "Rodrigo Possebon",
+    "Ronny Johnsen",
+    "Paul Heckingbottom",
+    "Barry Fry",
+    "Eric Djemba-Djemba",
+    "Luke Chadwick",
+    "Karel Poborský",
+    "Tom Lawrence",
+    "Melvine Malard",
+    "Keith Gillespie",
+    "Terry Cooke",
+    "Robbie Brady",
+    "Garth Crooks",
+    "Jesper Blomqvist",
+    "Guillermo Varela",
+    "Alexander Büttner",
+    "Shaun Goater",
+    "James Wilson",
+    "Richie Wellens",
+    "Dong Fangzhuo",
+    "Ryan Shawcross",
+    "Tobin Heath",
+    "Jim Leighton",
+    "Danny Higginbotham",
+    "Mike Phelan",
+    "David May",
+    "Tomasz Kuszczak",
+    "Timothy Fosu-Mensah",
+    "Ashley Fletcher",
+    "Ben Amos",
+    "Mame Biram Diouf",
+    "Gordon McQueen",
+    "Roy Carroll",
+    "Harry McShane",
+    "Danny Webber",
+    "Jonathan Spector",
+    "Jonathan Greening",
+    "Alex Stepney",
+    "David Johnson",
+    "Kléberson",
+    "Les Sealey",
+    "Ron-Robert Zieler",
+    "Clayton Blackmore",
+    "Ritchie De Laet",
+    "Matty James",
+    "Manucho",
+    "Anders Lindegaard",
+    "Kevin Moran",
+    "Paul McShane",
+    "Joe Rothwell",
+    "Massimo Taibi",
+    "Tommy Taylor",
+    "Reece James",
+    "David Bellion",
+    "Harry Catterick",
+    "Billy Meredith",
+    "Cameron Borthwick-Jackson",
+    "Gary Bailey",
+    "Ronnie Wallwork",
+    "Jordan Thompson",
+    "Michael Stewart",
+    "Hasney Aljofree",
+    "Garry Birtles",
+    "David Gray",
+    "Jackie Blanchflower",
+    "Zoran Tošić",
+    "Neil Webb",
+    "Katie Zelem",
+    "Mickey Thomas",
+    "Jimmy Greenhoff",
+    "Paul Rachubka",
+    "Raimond van der Gouw",
+    "D'Mani Mellor",
+    "Bill Foulkes",
+    "Rui Faria",
+    "Michael Gray",
+    "Tyler Blackett",
+    "Joel Castro Pereira",
+    "Dennis Viollet",
+    "Michael Appleton",
+    "Michael Barnes",
+    "Ethan Hamilton",
+    "Ronnie Cope",
+    "Regan Poole",
+    "Chris Casper",
+    "Ethan Laird",
+    "Sylvan Ebanks-Blake",
+    "Simi Awujo",
+    "Michael Clegg",
+    "Johnny Berry",
+    "Matty Willock",
+    "Ángelo Henríquez",
+    "Roger Byrne",
+    "Sammy McIlroy",
+    "Wilf McGuinness",
+    "Martin Buchan",
+    "James Chester",
+    "Peter Barnes",
+    "Erik Nevland",
+    "Di'Shon Bernard",
+    "Danny Guthrie",
+    "Teden Mengi",
+    "Bojan Djordjic",
+    "Brian Greenhoff",
+    "Kevin Pilkington",
+    "Stuart Pearson",
+    "Jimmy Nicholl",
+    "Ryan Tunnicliffe",
+    "Danny Wallace",
+    "Jon Macken",
+    "Floribert N'Galula",
+    "Eamon Dunphy",
+    "Walter Winterbottom",
+    "Arnold Mühren",
+    "Jesper Olsen",
+    "Billy Whelan",
+    "Craig Cathcart",
+    "Jimmy Rimmer",
+    "Noel Cantwell",
+    "Ernest Mangnall",
+    "Saidy Janko",
+    "Eddie Colman",
+    "Ian Storey-Moore",
+    "Billy Davies",
+    "Arthur Albiston",
+    "Lee Martin",
+    "Gordon Hill",
+    "David Pegg",
+    "Demetri Mitchell",
+    "Millie Turner",
+    "Paddy Crerand",
+    "Remi Moses",
+    "Daniel Nardiello",
+    "Ben Thornley",
+    "Zeki Fryers",
+    "Don Givens",
+    "Kirsty Hanson",
+    "Geoff Bent",
+    "Terry Gibson",
+    "Jim Holton",
+    "Mark Jones",
+    "Geyse",
+    "Corry Evans",
+    "Lal Hilditch",
+    "Willie Morgan",
+    "Peter Davenport",
+    "Luke Steele",
+    "Ben Pearson",
+    "Joe Thompson",
+    "Josh Harrop"
+   ],
+   "elite": [
+    "Tony Coton",
+    "Simon Davies",
+    "John Alexander",
+    "Estelle Cascarino",
+    "Joe Riley",
+    "Dylan Levitt",
+    "Donald Love",
+    "Gary Walsh",
+    "Wyn Davies",
+    "John Connelly",
+    "John Curtis",
+    "Ian Ure",
+    "Adriana Leon",
+    "Mal Donaghy",
+    "Davide Petrucci",
+    "Stewart Houston",
+    "Oliver Gill",
+    "Ben Clark",
+    "Philip Mulryne",
+    "William Prunier",
+    "Scott Wootton",
+    "Nathan Bishop",
+    "Celin Bizet Dønnum",
+    "Jim McCalliog",
+    "Danny Pugh",
+    "Jovan Kirovski",
+    "Kieran Lee",
+    "Andy Ritchie",
+    "David Herd",
+    "David Sadler",
+    "Tony Dunne",
+    "George Tanner",
+    "David Jeffrey",
+    "Ralph Milne",
+    "Cameron Stewart",
+    "Safia Middleton-Patel",
+    "Febian Brandy",
+    "John Rankin",
+    "Alan Davies",
+    "Mads Timm",
+    "Ricardo",
+    "Jack Barmby",
+    "Leah Galton",
+    "Patrick O'Connell",
+    "Albert Scanlon",
+    "Jackie Groenen",
+    "Chris Turner",
+    "Johnny Carey",
+    "Jimmy Davis",
+    "Arthur Graham",
+    "Ivana Fuso",
+    "Mike Duxbury",
+    "Russell Beardsmore",
+    "Dennis Walker",
+    "Ian Greaves",
+    "John Gidman",
+    "Shay Brennan",
+    "Richard Eckersley",
+    "Lisa Naalsund",
+    "Alan Tate",
+    "Mats Møller Dæhli",
+    "Ben Marshall",
+    "Ray Wood",
+    "Mike Pollitt",
+    "Nick Culkin",
+    "Peter Doherty",
+    "Gerry Daly",
+    "Walter Crickmer",
+    "Reece Brown",
+    "John Aston Jr.",
+    "Ron Davies",
+    "Magnus Wolff Eikrem",
+    "Jack Rowley",
+    "Billy Garton",
+    "Ashley Grimes",
+    "Charlie Mitten",
+    "Steve Paterson",
+    "Maurice Setters",
+    "Graeme Hogg",
+    "Ebony Salmon",
+    "Arnie Sidebottom",
+    "A. H. Albut",
+    "Hayley Ladd",
+    "Lee O'Connor",
+    "Joshua Bohui",
+    "Michael Tonge",
+    "John Sivebæk",
+    "Tom Thorpe",
+    "Neil McBain",
+    "Kieran O'Hara",
+    "Kenny Morgans",
+    "Marnick Vermijl",
+    "Albert Quixall",
+    "Alan McLoughlin",
+    "Paul Tierney",
+    "David McCreery",
+    "Alan Gowling",
+    "Colin Gibson",
+    "Sean Goss",
+    "Sean McGinty",
+    "Rob McKinnon",
+    "Stephen Pears",
+    "Kirsty Smith",
+    "Larnell Cole",
+    "Mark Wilson",
+    "Tom Sang",
+    "Fraser Digby",
+    "Alex Forsyth",
+    "Tommy Baldwin",
+    "Frédéric Veseli",
+    "Pat McGibbon",
+    "Carlo Sartori",
+    "Nicky Ajose",
+    "Emily Ramsey",
+    "Frank Buckley",
+    "Giuliano Maiorana",
+    "Aidan Barlow",
+    "Kenny Cooper",
+    "Alan Foggon",
+    "Tommy Rowe",
+    "Danny Rose",
+    "Jimmy Ryan",
+    "John Pemberton",
+    "Neil Wood",
+    "Bert Whalley",
+    "Luke Daniels",
+    "Mick Martin",
+    "Fran Bentley",
+    "Adam Eckersley",
+    "Etzaz Hussain",
+    "David Fox",
+    "John Thorrington",
+    "Phil Chisnall",
+    "Frank Kopel",
+    "Hussein Yasser",
+    "Sandy Turnbull",
+    "Mark Dempsey",
+    "Jim McDonagh",
+    "Martha Harris",
+    "Paddy Roche",
+    "Chloe Williams",
+    "John Fitzpatrick",
+    "Francis Burns",
+    "Mark Higgins",
+    "Grant Brebner",
+    "David Gaskell",
+    "Nikola Jovanović",
+    "Paul McGuinness",
+    "Phil Marsh",
+    "Freddie Goodwin",
+    "Luke Hendrie",
+    "Jim Brown",
+    "James Weir",
+    "Sadiq El Fitouri",
+    "Tommy Jackson",
+    "Alex Dawson",
+    "Alex Notman",
+    "Leslie Lievesley",
+    "Steve James",
+    "Tony Gill",
+    "Colin Murdock",
+    "Liam O'Brien",
+    "Harold Hardman",
+    "Ritchie Jones",
+    "Eddie Johnson",
+    "Enoch West",
+    "Mike Pinner",
+    "Ernie Taylor",
+    "Deiniol Graham",
+    "Trevor Anderson",
+    "Peter Bodak",
+    "Derek Brazil",
+    "Carrie Jones",
+    "Jane Ross",
+    "Stan Pearson",
+    "Willie Anderson",
+    "Colin Webster",
+    "John Cofie",
+    "Chris McGrath",
+    "Andy Kellett",
+    "Danny Galbraith",
+    "Jimmy Delaney",
+    "Sam Hewson",
+    "Harry Stafford",
+    "Sean McAuley",
+    "Jeff Whitefoot",
+    "John Aston Sr.",
+    "Herbert Bamlett",
+    "Liam Grimshaw",
+    "Charlie Devlin",
+    "Warren Bradley",
+    "Jamie Wood",
+    "Luke McCullough",
+    "Matthew Olosunde",
+    "Ben Williams",
+    "Lee Roche",
+    "Jessica Sigsworth",
+    "Johnny Morris",
+    "Don Gibson",
+    "Joe Spence",
+    "Amy James-Turner",
+    "Joe Dudgeon",
+    "Simon Ratcliffe",
+    "Zak Dearnley",
+    "Pat Dunne",
+    "Aimee Palmer",
+    "Maria Thorisdottir",
+    "Ben Collett",
+    "Tommy Bamford",
+    "Jack Crompton",
+    "Stan Crowther",
+    "Neil Whitworth",
+    "Charlie Roberts",
+    "Gary Woods",
+    "Joe Carolan",
+    "Sam Byrne",
+    "Allenby Chilton",
+    "Brian Birch",
+    "Arthur Gómez",
+    "Johnny Gorman",
+    "Eddie Lewis",
+    "Gyliano van Velzen",
+    "Di Jones",
+    "Ed McIlvenny",
+    "Mark Howard",
+    "Souleymane Mamam",
+    "Aurora Mikalsen",
+    "Tony Young",
+    "Mark Lynch",
+    "Ray Baartz",
+    "John Willie Sutcliffe",
+    "Tommy Blackstock",
+    "Peter Coyne",
+    "Ben Muirhead",
+    "Henry Cockburn",
+    "Tommy Finney",
+    "Markus Neumayr",
+    "Paul Edwards",
+    "George Wall",
+    "Jimmy Nicholson",
+    "Paul Dalton",
+    "Graham Moore",
+    "Anthony Whelan",
+    "Alex Bell",
+    "John Doherty",
+    "Herbert Burgess",
+    "Michele Fornasier",
+    "Frank Barson",
+    "Jock Dodds",
+    "Michael Rose",
+    "Louis Page",
+    "Caesar Jenkyns",
+    "Colin Heath",
+    "Bob Hardisty",
+    "George Livingstone",
+    "Ernie Hine",
+    "Richie Baker",
+    "Jimmy Turnbull",
+    "Paddy Sloan",
+    "Billy Behan",
+    "Peter Fletcher",
+    "Billy Hood",
+    "Jonny Rödlund",
+    "Lucy Roberts",
+    "Martin Russell",
+    "Bill Ridding",
+    "Jackie Sheldon",
+    "Harold Halse",
+    "James McCrae",
+    "Evandro Brandão",
+    "Jonathan Clark",
+    "Tommy Hamilton",
+    "George Mutch",
+    "David Brown",
+    "Ronnie Briggs",
+    "John Connaughton",
+    "Nicky Wood"
+   ],
+   "kingpin": [
+    "Ian Moir",
+    "Stuart Brightwell",
+    "Eric Westwood",
+    "Phil Hughes",
+    "Jack Doughty",
+    "Willie Watson",
+    "Tom Miller",
+    "Barney Daniels",
+    "Neil Dewar",
+    "Paddy Kennedy",
+    "Albert Kinsey",
+    "Joe Cassidy",
+    "Tony Grimshaw",
+    "Charlie Sagar",
+    "Tom Sloan",
+    "Sammy McMillan",
+    "Tommy Breen",
+    "Reg Allen",
+    "Jackie Scott",
+    "Charlie Spencer",
+    "Alf Edge",
+    "Billy Chapman",
+    "Jami Puustinen",
+    "John Anderson",
+    "Andy Arnott",
+    "David Wilson",
+    "Maria Edwards",
+    "Matthew Williams",
+    "Paul Bielby",
+    "John McCartney",
+    "Bobby Noble",
+    "John Ball",
+    "Harry Moger",
+    "Tommy Reid",
+    "Arthur Lochhead",
+    "Ted Savage",
+    "Thomas McNulty",
+    "Jack Powell",
+    "Dick Duckworth",
+    "Vince Hayes",
+    "Wayne Bullimore",
+    "Bill Gorman",
+    "Tommy Lang",
+    "Bobby Harrop",
+    "Karl Goddard",
+    "George McLachlan",
+    "Ramón Hicks",
+    "Tom Manley",
+    "Clive Griffiths",
+    "Jack Griffiths",
+    "Mickey Hamill",
+    "Jack Peddie",
+    "Matt Barrass",
+    "Bill Dale",
+    "Bert Cartman",
+    "Carmelo Valencia",
+    "Jimmy Bannister",
+    "Alf Steward",
+    "Bill Rawlings",
+    "Bob Donaldson",
+    "Johnny Downie",
+    "Tom Chorlton",
+    "Ian Fitzpatrick",
+    "George Stacey",
+    "Tommy Meehan",
+    "Jackie Mooney",
+    "Roy John",
+    "Jack Picken",
+    "Jack Ball",
+    "Harry Baird",
+    "Jack Hacking",
+    "Peter Abbott",
+    "Billy McGlen",
+    "Tommy Robertson",
+    "Fred Erentz",
+    "George Clegg",
+    "Jimmy Warner",
+    "Frank McPherson",
+    "Gordon Clayton",
+    "Fred Hopkin",
+    "John Lowey",
+    "Ronnie Burke",
+    "Henry Boyd",
+    "Alf Farman",
+    "Charlie Moore",
+    "James McNaught",
+    "Jimmy Hanlon",
+    "Harold Bratt",
+    "Jack Silcock",
+    "Billy Walsh",
+    "Harry Rowley",
+    "Laurie Cassidy",
+    "Jack Mew",
+    "Ray Bennion",
+    "Charlie Richards",
+    "Kyle Moran",
+    "Ross Greenwood",
+    "Peter Dougall",
+    "Frank Brett",
+    "Willie Carrick",
+    "Billy Bryant",
+    "Herbert Birchenough",
+    "Hugh McLenahan",
+    "Jack Peden",
+    "Jimmy Bullock",
+    "Tommy Morrison",
+    "Ernie Bond",
+    "Frank Barrett",
+    "Joe Lancaster",
+    "George Roughton",
+    "Bill McKay",
+    "Jack Breedon",
+    "Owen Williams",
+    "Jimmy Broad",
+    "John Cunliffe",
+    "Roger Doughty",
+    "Frank Mann",
+    "George Hunter",
+    "Willie Stewart",
+    "Jack Wilson",
+    "George Anderson",
+    "David Bradley",
+    "Ernie Ackerley",
+    "Matthew Gillespie",
+    "Bob Bonthron",
+    "Tommy Jones",
+    "Alex Downie",
+    "Bob McFarlane",
+    "John Earp",
+    "Noel McFarlane",
+    "Ted Buckle",
+    "Ernest Payne",
+    "Frank Clempson",
+    "Reg Hunter",
+    "Steve Jones",
+    "Tommy Boyle",
+    "Beaumont Asquith",
+    "Billy Ball",
+    "Charlie Rennox",
+    "Hubert Redwood",
+    "Jimmy Bain",
+    "John Moody",
+    "Ashley Dodd",
+    "Bobby Beale",
+    "David Bain",
+    "Sam Blott",
+    "George Vose",
+    "Arthur Beadsworth",
+    "Ken Ayres",
+    "Tom Barrett",
+    "Tony Hawksworth",
+    "Berry Brown",
+    "Bill Bainbridge",
+    "John Banks",
+    "Tom Jones",
+    "Tom Nuttall",
+    "Arthur Cashmore",
+    "Billy Harrison",
+    "David Byrne",
+    "Dick Black",
+    "Joe Curry",
+    "Bob Ramsay",
+    "Dick Holden",
+    "Cyril Briggs",
+    "Jack Barber",
+    "Jimmy Hanson",
+    "Tom Burke",
+    "Billy Griffiths",
+    "George Albinson",
+    "Jack Cape",
+    "Joe Dale",
+    "Sid Jones",
+    "William Campbell",
+    "Billy Johnston",
+    "Cliff Birkett",
+    "Jimmy Collinson",
+    "Dick Smith",
+    "Billy Draycott",
+    "Fred Kennedy",
+    "Jack Mellor",
+    "Ron Ferrier",
+    "Jack Fitchett",
+    "Alf Ainsworth",
+    "Jack Allan",
+    "Jimmy Hodge",
+    "John Clements",
+    "Ralph Gaudie",
+    "Teddy Partridge",
+    "Walter Cartwright",
+    "William Henry Dean",
+    "Albert Pape",
+    "Bill Fielding",
+    "Clem Beddow",
+    "Leslie Hofton",
+    "Sid Ireland",
+    "Ben Morton",
+    "Charlie Craven",
+    "David Cork",
+    "Herbert Broomfield",
+    "Ted Connor",
+    "Alf Schofield",
+    "Steve Carter",
+    "Tommy Arkesden",
+    "Alec Gaskell",
+    "Arthur Allman",
+    "Bob Valentine",
+    "Dennis Cronin",
+    "James Brown",
+    "John Aitken",
+    "John Grimwood",
+    "Stanley Gallimore",
+    "Ted Dalton",
+    "Tony Donnelly",
+    "William Bryant",
+    "Billy Dennis",
+    "Joe Ford",
+    "Dick Gardner",
+    "Fred Williams",
+    "Alf Bellis",
+    "Bill Berry",
+    "Frank Gill",
+    "Joe Norton",
+    "Cyril Barlow",
+    "Harry Thomas",
+    "Peter Blackmore",
+    "Tom Wilcox",
+    "Billy Morgan",
+    "Billy Richards",
+    "Reg Chester",
+    "Charlie Hannaford",
+    "Cliff Collinson",
+    "Owen Jones",
+    "Albert Butterworth",
+    "Arthur Chesters",
+    "Freddy Capper",
+    "Alfred Ambler",
+    "Arthur Fitton",
+    "Charlie Butler",
+    "Jimmy Dyer",
+    "Joe Astley",
+    "William Booth",
+    "Arthur Caldwell",
+    "Harold Dean",
+    "John Brocklehurst",
+    "Joe Fall",
+    "Frank Knowles",
+    "Tom Hay",
+    "George Evans",
+    "Len Bradbury",
+    "Sidney Evans",
+    "Harry Williams",
+    "Jack Flanagan",
+    "Ken MacDonald",
+    "Richard Gibson",
+    "Billy Porter",
+    "William Jackson",
+    "Charlie Radford",
+    "Jack Owen",
+    "Harry Leonard",
+    "John Ferguson",
+    "Eric Eastwood",
+    "William Brooks",
+    "Eddie Green",
+    "Frank Harris",
+    "William Hunter",
+    "Wilson Greenwood",
+    "Aaron Hulme",
+    "Ronald Haworth",
+    "Albert Broome",
+    "John Graham",
+    "Albert Prince",
+    "David Jones",
+    "Frank Hodges",
+    "Herbert Dale",
+    "Joe Kinloch",
+    "James Colville",
+    "Sam Cookson"
+   ]
+  },
+  "aliases": {
+   "cristiano ronaldo": [
+    "ronaldo",
+    "cristiano ronaldo dos santos aveiro",
+    "cr7"
+   ],
+   "michael carrick": [
+    "carrick"
+   ],
+   "jj gabriel": [
+    "gabriel",
+    "joseph junior andreou o cearuill",
+    "joseph junior andreou gabriel"
+   ],
+   "wayne rooney": [
+    "rooney",
+    "wayne mark rooney"
+   ],
+   "david beckham": [
+    "beckham",
+    "sir david robert joseph beckham",
+    "sir david beckham",
+    "david robert joseph beckham"
+   ],
+   "bruno fernandes": [
+    "fernandes"
+   ],
+   "zlatan ibrahimovic": [
+    "ibrahimovic"
+   ],
+   "romelu lukaku": [
+    "lukaku",
+    "romelu lukaku bolingoli"
+   ],
+   "michael owen": [
+    "owen",
+    "michael james owen"
+   ],
+   "mason greenwood": [
+    "greenwood",
+    "mason will john greenwood"
+   ],
+   "jadon sancho": [
+    "sancho",
+    "jadon malik sancho"
+   ],
+   "roy keane": [
+    "keane",
+    "roy maurice keane"
+   ],
+   "alexis sanchez": [
+    "sanchez",
+    "alexis alejandro sanchez sanchez"
+   ],
+   "marcus rashford": [
+    "rashford"
+   ],
+   "paul pogba": [
+    "pogba",
+    "paul labile pogba"
+   ],
+   "rasmus h jlund": [
+    "hojlund",
+    "rasmus hojlund",
+    "haaland of temu",
+    "rasmus winther h jlund"
+   ],
+   "juan mata": [
+    "mata",
+    "juan manuel mata garcia"
+   ],
+   "diogo dalot": [
+    "dalot",
+    "jose diogo dalot teixeira"
+   ],
+   "carlos tevez": [
+    "tevez",
+    "carlos alberto tevez"
+   ],
+   "robbie savage": [
+    "savage",
+    "robert william savage"
+   ],
+   "lisandro martinez": [
+    "martinez"
+   ],
+   "george best": [
+    "best",
+    "georgie best"
+   ],
+   "gerard pique": [
+    "pique"
+   ],
+   "alejandro garnacho": [
+    "garnacho",
+    "alejandro garnacho ferreyra"
+   ],
+   "ryan giggs": [
+    "giggs",
+    "ryan joseph giggs",
+    "ryan wilson"
+   ],
+   "matthijs de ligt": [
+    "ligt"
+   ],
+   "gary neville": [
+    "el putito neville",
+    "gary alexander neville"
+   ],
+   "scott mctominay": [
+    "mctominay",
+    "scott francis mctominay"
+   ],
+   "harry maguire": [
+    "maguire"
+   ],
+   "mason mount": [
+    "mount",
+    "mason tony mount"
+   ],
+   "eric cantona": [
+    "cantona",
+    "eric the red",
+    "eric daniel pierre cantona"
+   ],
+   "ashley young": [
+    "young",
+    "ashley simon young"
+   ],
+   "robin van persie": [
+    "persie"
+   ],
+   "bryan mbeumo": [
+    "mbeumo",
+    "bryan tetsadong marceau mbeumo"
+   ],
+   "danny welbeck": [
+    "welbeck",
+    "daniel welbeck",
+    "daniel nii tackie mensah welbeck"
+   ],
+   "matheus cunha": [
+    "cunha",
+    "matheus santos carneiro da cunha"
+   ],
+   "ruud van nistelrooy": [
+    "nistelrooy",
+    "ruud van nistelrooij"
+   ],
+   "rio ferdinand": [
+    "ferdinand",
+    "rio gavin ferdinand"
+   ],
+   "dimitar berbatov": [
+    "berbatov",
+    "dimitar ivanov berbatov"
+   ],
+   "leny yoro": [
+    "yoro",
+    "leny jean luc yoro"
+   ],
+   "bobby charlton": [
+    "charlton",
+    "sir robert charlton",
+    "sir bobby charlton",
+    "robert charlton"
+   ],
+   "youri tielemans": [
+    "tielemans",
+    "youri marion a tielemans"
+   ],
+   "peter schmeichel": [
+    "schmeichel",
+    "peter boles aw schmeichel",
+    "peter boleslaw schmeichel"
+   ],
+   "angel di maria": [
+    "maria",
+    "angel fabian di maria hernandez",
+    "angel fabian di maria"
+   ],
+   "chris smalling": [
+    "smalling",
+    "christopher lloyd smalling"
+   ],
+   "carlos baleba": [
+    "baleba",
+    "carlos noom quomah baleba"
+   ],
+   "jesse lingard": [
+    "lingard",
+    "jesse ellis lingard"
+   ],
+   "david de gea": [
+    "gea",
+    "de gea",
+    "david de gea quintana"
+   ],
+   "edinson cavani": [
+    "cavani"
+   ],
+   "javier hernandez": [
+    "hernandez",
+    "chicharito hernandez",
+    "chicharito",
+    "chichabuelo"
+   ],
+   "ole gunnar solskj r": [
+    "solskjaer",
+    "ole gunnar solskjaer",
+    "ole solskj r",
+    "ole solskjaer",
+    "baby faced assassin",
+    "ogs"
+   ],
+   "casemiro": [
+    "carlos henrique casemiro"
+   ],
+   "paul scholes": [
+    "scholes"
+   ],
+   "joshua zirkzee": [
+    "zirkzee",
+    "joshua orobosa zirkzee"
+   ],
+   "luke shaw": [
+    "shaw",
+    "luke paul hoare shaw"
+   ],
+   "dion dublin": [
+    "dublin"
+   ],
+   "diego forlan": [
+    "forlan",
+    "diego forlan corazo"
+   ],
+   "anthony martial": [
+    "martial",
+    "anthony jordan martial"
+   ],
+   "christian eriksen": [
+    "eriksen",
+    "christian dannemann eriksen"
+   ],
+   "senne lammens": [
+    "lammens"
+   ],
+   "dwight yorke": [
+    "yorke",
+    "dwight eversley yorke"
+   ],
+   "antony": [
+    "antony dos santos",
+    "antony matheus dos santos"
+   ],
+   "phil neville": [
+    "philip john neville",
+    "philip john phil neville"
+   ],
+   "andre onana": [
+    "onana",
+    "andre onana onana"
+   ],
+   "andy cole": [
+    "cole",
+    "andrew alexander cole",
+    "andrew cole"
+   ],
+   "wilfried zaha": [
+    "zaha",
+    "dazet wilfried armel zaha"
+   ],
+   "memphis depay": [
+    "depay"
+   ],
+   "edwin van der sar": [
+    "sar"
+   ],
+   "benjamin sesko": [
+    "sesko"
+   ],
+   "amad diallo": [
+    "diallo",
+    "diallo amad traore",
+    "amad traore",
+    "amad diallo traore"
+   ],
+   "ander herrera": [
+    "herrera",
+    "miau"
+   ],
+   "raphael varane": [
+    "varane",
+    "raphael xavier varane"
+   ],
+   "alessia russo": [
+    "russo",
+    "alessia mia teresa russo"
+   ],
+   "owen hargreaves": [
+    "hargreaves"
+   ],
+   "bryan robson": [
+    "robson"
+   ],
+   "fabien barthez": [
+    "barthez",
+    "fabien alain barthez"
+   ],
+   "gabriel heinze": [
+    "heinze",
+    "gringo"
+   ],
+   "mark hughes": [
+    "hughes",
+    "leslie mark hughes"
+   ],
+   "gordon strachan": [
+    "strachan"
+   ],
+   "james garner": [
+    "garner",
+    "james david garner"
+   ],
+   "henrik larsson": [
+    "larsson",
+    "edward henrik larsson"
+   ],
+   "radamel falcao": [
+    "falcao"
+   ],
+   "henrikh mkhitaryan": [
+    "mkhitaryan",
+    "mkhitaryan henrikh"
+   ],
+   "teddy sheringham": [
+    "sheringham",
+    "edward paul sheringham"
+   ],
+   "darren fletcher": [
+    "fletcher",
+    "darren barr fletcher"
+   ],
+   "denis law": [
+    "law"
+   ],
+   "louis saha": [
+    "saha",
+    "louis laurent saha"
+   ],
+   "patrice evra": [
+    "evra",
+    "patrice latyr evra"
+   ],
+   "ayden heaven": [
+    "heaven",
+    "ayden edford thien uong",
+    "ayden edford mot thien uong"
+   ],
+   "daniel james": [
+    "daniel owen james"
+   ],
+   "tim howard": [
+    "howard",
+    "timothy matthew howard"
+   ],
+   "kobbie mainoo": [
+    "mainoo",
+    "kobbie boateng mainoo"
+   ],
+   "nemanja vidic": [
+    "vidic",
+    "nemanya vidic"
+   ],
+   "paul ince": [
+    "ince",
+    "paul emerson carlyle ince"
+   ],
+   "nicky butt": [
+    "butt",
+    "nicholas butt"
+   ],
+   "juan sebastian veron": [
+    "veron",
+    "la brujita veron",
+    "juan veron"
+   ],
+   "patrick dorgu": [
+    "dorgu",
+    "patrick chinazaekpere dorgu"
+   ],
+   "victor lindelof": [
+    "lindelof",
+    "victor jorgen nilsson lindelof"
+   ],
+   "danny drinkwater": [
+    "drinkwater",
+    "daniel noel drinkwater"
+   ],
+   "park ji sung": [
+    "ji sung",
+    "park jisung",
+    "ji sung park",
+    "bak ji seong",
+    "jisung park"
+   ],
+   "mary earps": [
+    "earps"
+   ],
+   "alan smith": [
+    "smith"
+   ],
+   "noussair mazraoui": [
+    "mazraoui"
+   ],
+   "marouane fellaini": [
+    "fellaini",
+    "marouane fellaini bakkioui"
+   ],
+   "jaap stam": [
+    "stam",
+    "jakob stam"
+   ],
+   "donny van de beek": [
+    "beek"
+   ],
+   "bastian schweinsteiger": [
+    "schweinsteiger"
+   ],
+   "mark crossley": [
+    "crossley",
+    "mark geoffrey crossley"
+   ],
+   "aaron wan bissaka": [
+    "wan bissaka"
+   ],
+   "brandon williams": [
+    "williams",
+    "brandon paul brian williams"
+   ],
+   "peter beardsley": [
+    "beardsley"
+   ],
+   "paul mcgrath": [
+    "mcgrath"
+   ],
+   "wout weghorst": [
+    "weghorst",
+    "wout francois maria weghorst"
+   ],
+   "alvaro carreras": [
+    "carreras",
+    "alvaro fernandez",
+    "alvaro fernandez carreras"
+   ],
+   "ravel morrison": [
+    "morrison",
+    "ravel ryan morrison"
+   ],
+   "denis irwin": [
+    "irwin",
+    "joseph denis irwin"
+   ],
+   "laurent blanc": [
+    "blanc",
+    "laurent robert blanc"
+   ],
+   "chido obi": [
+    "obi",
+    "chidozie obi martin",
+    "chido obi martin"
+   ],
+   "manuel ugarte": [
+    "ugarte",
+    "manuel ugarte ribeiro"
+   ],
+   "nemanja matic": [
+    "matic"
+   ],
+   "fred": [
+    "frederico rodrigues de paula santos"
+   ],
+   "vanja milinkovic savic": [
+    "milinkovic savic"
+   ],
+   "adnan januzaj": [
+    "januzaj"
+   ],
+   "sergio reguilon": [
+    "reguilon",
+    "sergio reguilon rodriguez"
+   ],
+   "darren ferguson": [
+    "ferguson"
+   ],
+   "jonny evans": [
+    "evans",
+    "jonathan grant evans"
+   ],
+   "dean henderson": [
+    "henderson",
+    "dean bradley henderson"
+   ],
+   "phil jones": [
+    "jones",
+    "philip anthony jones"
+   ],
+   "victor valdes": [
+    "valdes"
+   ],
+   "antonio valencia": [
+    "valencia",
+    "luis antonio valencia mosqueras"
+   ],
+   "federico macheda": [
+    "macheda",
+    "federico kiko macheda"
+   ],
+   "ashley westwood": [
+    "westwood",
+    "ashley michael westwood"
+   ],
+   "lee sharpe": [
+    "sharpe"
+   ],
+   "anthony elanga": [
+    "elanga"
+   ],
+   "tom cleverley": [
+    "cleverley"
+   ],
+   "tom heaton": [
+    "heaton",
+    "thomas david heaton"
+   ],
+   "marcel sabitzer": [
+    "sabitzer"
+   ],
+   "jordi cruyff": [
+    "johan jordi cruyff",
+    "cruyff"
+   ],
+   "alan brazil": [
+    "brazil",
+    "alan bernard brazil"
+   ],
+   "darron gibson": [
+    "gibson",
+    "darron thomas daniel gibson"
+   ],
+   "ben foster": [
+    "foster",
+    "ben anthony foster"
+   ],
+   "daley blind": [
+    "blind"
+   ],
+   "john o shea": [
+    "o shea",
+    "john francis o shea"
+   ],
+   "shinji kagawa": [
+    "kagawa",
+    "kagawa shinji"
+   ],
+   "phil bardsley": [
+    "bardsley",
+    "phillip anthony bardsley"
+   ],
+   "wes brown": [
+    "brown",
+    "wesley michael brown"
+   ],
+   "joshua king": [
+    "king",
+    "josh king"
+   ],
+   "angel gomes": [
+    "gomes",
+    "adilson angel abreu de almeida gomes"
+   ],
+   "duncan edwards": [
+    "edwards"
+   ],
+   "sofyan amrabat": [
+    "amrabat"
+   ],
+   "mark robins": [
+    "robins",
+    "mark gordon robins"
+   ],
+   "tyrell malacia": [
+    "malacia",
+    "tyrell johannes chicco malacia"
+   ],
+   "michael keane": [
+    "michael vincent keane"
+   ],
+   "marcos rojo": [
+    "rojo",
+    "marquitos rojo",
+    "marquinoooo",
+    "marquitos"
+   ],
+   "sam johnstone": [
+    "johnstone",
+    "samuel luke johnstone"
+   ],
+   "george graham": [
+    "graham"
+   ],
+   "andrei kanchelskis": [
+    "kanchelskis",
+    "andrei antanasovich kanchelskis"
+   ],
+   "altay bay nd r": [
+    "bayindir",
+    "altay bayindir"
+   ],
+   "ray wilkins": [
+    "wilkins",
+    "raymond colin wilkins"
+   ],
+   "matteo darmian": [
+    "darmian"
+   ],
+   "jack butland": [
+    "butland"
+   ],
+   "eric bailly": [
+    "bailly",
+    "eric bertrand bailly"
+   ],
+   "willy kambwala": [
+    "kambwala",
+    "willy kambwala ndengushi"
+   ],
+   "odion ighalo": [
+    "ighalo"
+   ],
+   "frank stapleton": [
+    "stapleton",
+    "francis stapleton",
+    "francis anthony stapleton"
+   ],
+   "lauren james": [
+    "lauren elizabeth james",
+    "laureen james"
+   ],
+   "ethan galbraith": [
+    "galbraith",
+    "ethan stuart william galbraith"
+   ],
+   "brian mcclair": [
+    "mcclair",
+    "brian john mcclair"
+   ],
+   "ella toone": [
+    "toone",
+    "ella ann toone"
+   ],
+   "andy goram": [
+    "goram"
+   ],
+   "laurie cunningham": [
+    "cunningham"
+   ],
+   "mikael silvestre": [
+    "silvestre",
+    "mikael samy silvestre"
+   ],
+   "gary pallister": [
+    "pallister",
+    "sir gary andrew pallister",
+    "gary andrew pallister"
+   ],
+   "steve coppell": [
+    "coppell"
+   ],
+   "chris eagles": [
+    "eagles",
+    "christopher mark chris eagles"
+   ],
+   "david healy": [
+    "healy",
+    "david jonathan healy"
+   ],
+   "oliver norwood": [
+    "norwood"
+   ],
+   "tahith chong": [
+    "chong",
+    "tahith jose girigorio djorkaef chong"
+   ],
+   "ona batlle": [
+    "batlle",
+    "o batlle"
+   ],
+   "andreas pereira": [
+    "andreas hugo hoelgebaum pereira"
+   ],
+   "liam miller": [
+    "miller",
+    "william peter miller"
+   ],
+   "david platt": [
+    "platt",
+    "david andrew platt"
+   ],
+   "danny simpson": [
+    "simpson",
+    "daniel peter simpson"
+   ],
+   "nobby stiles": [
+    "stiles"
+   ],
+   "mark bosnich": [
+    "bosnich"
+   ],
+   "morgan schneiderlin": [
+    "schneiderlin",
+    "morgan fernand gerard schneiderlin"
+   ],
+   "paddy mcnair": [
+    "mcnair",
+    "patrick james coleman mcnair",
+    "patrick james coleman paddy mcnair"
+   ],
+   "nick powell": [
+    "powell",
+    "nicholas edward powell"
+   ],
+   "will keane": [
+    "william david will keane"
+   ],
+   "johnny giles": [
+    "giles",
+    "michael john giles"
+   ],
+   "lou macari": [
+    "macari",
+    "luigi macari"
+   ],
+   "rafael": [
+    "rafael pereira da silva",
+    "rafael da silva"
+   ],
+   "bebe": [
+    "tiago manuel dias correia"
+   ],
+   "facundo pellistri": [
+    "pellistri",
+    "facundo pellistri rebollo"
+   ],
+   "martin dubravka": [
+    "dubravka"
+   ],
+   "james scanlon": [
+    "scanlon"
+   ],
+   "alex telles": [
+    "telles",
+    "alex nicolao telles"
+   ],
+   "giuseppe rossi": [
+    "rossi"
+   ],
+   "ted macdougall": [
+    "macdougall",
+    "edward john macdougall"
+   ],
+   "brian kidd": [
+    "kidd"
+   ],
+   "viv anderson": [
+    "vivian alexander viv anderson"
+   ],
+   "sergio romero": [
+    "romero",
+    "sergio german romero"
+   ],
+   "quinton fortune": [
+    "fortune"
+   ],
+   "norman whiteside": [
+    "whiteside"
+   ],
+   "gabriel obertan": [
+    "obertan",
+    "gabriel antoine obertan"
+   ],
+   "joe jordan": [
+    "jordan",
+    "joseph jordan"
+   ],
+   "fraizer campbell": [
+    "campbell"
+   ],
+   "henning berg": [
+    "berg"
+   ],
+   "axel tuanzebe": [
+    "tuanzebe"
+   ],
+   "kieran richardson": [
+    "richardson",
+    "kieran edward richardson"
+   ],
+   "fabio": [
+    "fabio pereira da silva"
+   ],
+   "hannibal mejbri": [
+    "mejbri"
+   ],
+   "paul parker": [
+    "parker"
+   ],
+   "amir ibragimov": [
+    "ibragimov"
+   ],
+   "harry gregg": [
+    "gregg",
+    "henry gregg"
+   ],
+   "rodrigo possebon": [
+    "possebon",
+    "rodrigo pereira possebon"
+   ],
+   "ronny johnsen": [
+    "johnsen"
+   ],
+   "paul heckingbottom": [
+    "heckingbottom"
+   ],
+   "barry fry": [
+    "fry"
+   ],
+   "eric djemba djemba": [
+    "djemba djemba",
+    "eric daniel djemba djemba"
+   ],
+   "luke chadwick": [
+    "chadwick"
+   ],
+   "karel poborsky": [
+    "poborsky"
+   ],
+   "tom lawrence": [
+    "lawrence",
+    "thomas morris lawrence"
+   ],
+   "melvine malard": [
+    "malard"
+   ],
+   "keith gillespie": [
+    "gillespie",
+    "keith robert gillespie"
+   ],
+   "terry cooke": [
+    "cooke",
+    "terence john cooke"
+   ],
+   "robbie brady": [
+    "brady",
+    "robert robbie brady"
+   ],
+   "garth crooks": [
+    "crooks",
+    "garth anthony crooks"
+   ],
+   "jesper blomqvist": [
+    "blomqvist"
+   ],
+   "guillermo varela": [
+    "guillermo varela olivera",
+    "varela"
+   ],
+   "alexander buttner": [
+    "buttner"
+   ],
+   "shaun goater": [
+    "goater"
+   ],
+   "james wilson": [
+    "wilson",
+    "james antony wilson"
+   ],
+   "richie wellens": [
+    "wellens",
+    "richard paul wellens"
+   ],
+   "dong fangzhuo": [
+    "fangzhuo"
+   ],
+   "ryan shawcross": [
+    "shawcross"
+   ],
+   "tobin heath": [
+    "heath"
+   ],
+   "jim leighton": [
+    "leighton",
+    "james leighton"
+   ],
+   "danny higginbotham": [
+    "higginbotham"
+   ],
+   "mike phelan": [
+    "phelan",
+    "michael christopher phelan"
+   ],
+   "david may": [
+    "may"
+   ],
+   "tomasz kuszczak": [
+    "kuszczak",
+    "tomasz miros aw kuszczak",
+    "tomasz miroslaw kuszczak"
+   ],
+   "timothy fosu mensah": [
+    "fosu mensah",
+    "evans timothy fosu fosu mensah"
+   ],
+   "ben amos": [
+    "amos"
+   ],
+   "mame biram diouf": [
+    "diouf"
+   ],
+   "gordon mcqueen": [
+    "mcqueen"
+   ],
+   "roy carroll": [
+    "carroll"
+   ],
+   "harry mcshane": [
+    "harold mcshane"
+   ],
+   "danny webber": [
+    "webber",
+    "daniel vaughn webber"
+   ],
+   "jonathan spector": [
+    "spector"
+   ],
+   "jonathan greening": [
+    "greening"
+   ],
+   "alex stepney": [
+    "stepney",
+    "alexander cyril alex stepney"
+   ],
+   "david johnson": [
+    "johnson",
+    "david johnson footballer born 1976"
+   ],
+   "kleberson": [
+    "jose kleberson",
+    "jose kleberson pereira"
+   ],
+   "les sealey": [
+    "sealey",
+    "leslie sealey",
+    "leslie jesse sealey"
+   ],
+   "ron robert zieler": [
+    "zieler"
+   ],
+   "clayton blackmore": [
+    "blackmore",
+    "clayton graham blackmore"
+   ],
+   "ritchie de laet": [
+    "laet",
+    "ritchie ria alfons de laet"
+   ],
+   "manucho": [
+    "mateus alberto contreiras goncalves"
+   ],
+   "anders lindegaard": [
+    "lindegaard"
+   ],
+   "kevin moran": [
+    "moran"
+   ],
+   "paul mcshane": [
+    "paul david mcshane"
+   ],
+   "joe rothwell": [
+    "rothwell",
+    "joseph matthew rothwell"
+   ],
+   "massimo taibi": [
+    "taibi"
+   ],
+   "tommy taylor": [
+    "taylor",
+    "thomas tommy taylor",
+    "thomas taylor"
+   ],
+   "david bellion": [
+    "bellion"
+   ],
+   "harry catterick": [
+    "catterick"
+   ],
+   "billy meredith": [
+    "meredith",
+    "william meredith",
+    "william henry meredith"
+   ],
+   "cameron borthwick jackson": [
+    "borthwick jackson",
+    "cameron jake borthwick jackson"
+   ],
+   "gary bailey": [
+    "bailey"
+   ],
+   "ronnie wallwork": [
+    "wallwork"
+   ],
+   "jordan thompson": [
+    "jordan andrew thompson"
+   ],
+   "hasney aljofree": [
+    "aljofree"
+   ],
+   "garry birtles": [
+    "birtles"
+   ],
+   "jackie blanchflower": [
+    "blanchflower",
+    "john blanchflower"
+   ],
+   "zoran tosic": [
+    "tosic"
+   ],
+   "neil webb": [
+    "webb"
+   ],
+   "katie zelem": [
+    "zelem",
+    "katie leigh zelem"
+   ],
+   "mickey thomas": [
+    "thomas",
+    "michael reginald thomas"
+   ],
+   "jimmy greenhoff": [
+    "james greenhoff"
+   ],
+   "paul rachubka": [
+    "rachubka",
+    "paul stephen rachubka"
+   ],
+   "raimond van der gouw": [
+    "gouw"
+   ],
+   "d mani mellor": [
+    "mellor",
+    "d mani lucell bughail mellor"
+   ],
+   "bill foulkes": [
+    "foulkes",
+    "william anthony foulkes"
+   ],
+   "rui faria": [
+    "faria",
+    "rui filipe da cunha faria"
+   ],
+   "tyler blackett": [
+    "blackett",
+    "tyler nathan blackett"
+   ],
+   "joel castro pereira": [
+    "joel pereira",
+    "joel dinis castro pereira"
+   ],
+   "dennis viollet": [
+    "viollet",
+    "dennis sydney viollet"
+   ],
+   "michael appleton": [
+    "appleton",
+    "michael antony appleton"
+   ],
+   "michael barnes": [
+    "michael thomas barnes"
+   ],
+   "ethan hamilton": [
+    "hamilton",
+    "ethan billy hamilton"
+   ],
+   "ronnie cope": [
+    "cope",
+    "ronald cope"
+   ],
+   "regan poole": [
+    "poole",
+    "regan leslie poole"
+   ],
+   "chris casper": [
+    "casper"
+   ],
+   "ethan laird": [
+    "laird"
+   ],
+   "sylvan ebanks blake": [
+    "ebanks blake",
+    "sylvan augustus ebanks blake"
+   ],
+   "simi awujo": [
+    "awujo"
+   ],
+   "michael clegg": [
+    "clegg"
+   ],
+   "johnny berry": [
+    "berry",
+    "john james johnny berry"
+   ],
+   "matty willock": [
+    "willock",
+    "matthew anthony willock"
+   ],
+   "angelo henriquez": [
+    "henriquez",
+    "el arquitecto del gol gohan"
+   ],
+   "roger byrne": [
+    "byrne",
+    "roger william byrne"
+   ],
+   "sammy mcilroy": [
+    "mcilroy",
+    "samuel baxter mcilroy"
+   ],
+   "wilf mcguinness": [
+    "mcguinness",
+    "wilfred mcguinness"
+   ],
+   "martin buchan": [
+    "buchan",
+    "martin mclean buchan"
+   ],
+   "james chester": [
+    "chester"
+   ],
+   "peter barnes": [
+    "peter simon barnes",
+    "simon engel"
+   ],
+   "erik nevland": [
+    "nevland"
+   ],
+   "di shon bernard": [
+    "bernard"
+   ],
+   "danny guthrie": [
+    "guthrie",
+    "danny sean guthrie"
+   ],
+   "teden mengi": [
+    "mengi"
+   ],
+   "bojan djordjic": [
+    "djordjic",
+    "bojan or ic"
+   ],
+   "kevin pilkington": [
+    "pilkington"
+   ],
+   "stuart pearson": [
+    "stuart james pearson"
+   ],
+   "jimmy nicholl": [
+    "nicholl"
+   ],
+   "ryan tunnicliffe": [
+    "tunnicliffe"
+   ],
+   "danny wallace": [
+    "wallace"
+   ],
+   "jon macken": [
+    "macken"
+   ],
+   "floribert n galula": [
+    "n galula"
+   ],
+   "eamon dunphy": [
+    "dunphy",
+    "eamon martin dunphy"
+   ],
+   "walter winterbottom": [
+    "winterbottom",
+    "sir walter winterbottom"
+   ],
+   "arnold muhren": [
+    "muhren",
+    "arnold johannes hyacinthus muhren"
+   ],
+   "jesper olsen": [
+    "olsen"
+   ],
+   "billy whelan": [
+    "whelan",
+    "liam billy whelan"
+   ],
+   "craig cathcart": [
+    "cathcart"
+   ],
+   "jimmy rimmer": [
+    "rimmer",
+    "james rimmer",
+    "john james rimmer",
+    "john rimmer"
+   ],
+   "noel cantwell": [
+    "cantwell",
+    "noel euchuria cornelius cantwell"
+   ],
+   "ernest mangnall": [
+    "mangnall",
+    "james ernest mangnall"
+   ],
+   "saidy janko": [
+    "janko"
+   ],
+   "eddie colman": [
+    "colman",
+    "edward colman"
+   ],
+   "ian storey moore": [
+    "storey moore"
+   ],
+   "billy davies": [
+    "william mcintosh billy davies"
+   ],
+   "arthur albiston": [
+    "albiston",
+    "arthur richard albiston"
+   ],
+   "lee martin": [
+    "lee robert martin"
+   ],
+   "gordon hill": [
+    "hill",
+    "gordon alec hill"
+   ],
+   "david pegg": [
+    "pegg"
+   ],
+   "demetri mitchell": [
+    "mitchell",
+    "demetri kareem mitchell"
+   ],
+   "paddy crerand": [
+    "crerand",
+    "patrick timothy crerand",
+    "patrick timothy paddy crerand",
+    "pat crerand"
+   ],
+   "remi moses": [
+    "moses",
+    "remi mark moses"
+   ],
+   "daniel nardiello": [
+    "nardiello",
+    "daniel antony nardiello"
+   ],
+   "ben thornley": [
+    "thornley",
+    "benjamin lindsay thornley"
+   ],
+   "zeki fryers": [
+    "fryers",
+    "ezekiel david zeki fryers"
+   ],
+   "don givens": [
+    "givens",
+    "daniel joseph givens"
+   ],
+   "kirsty hanson": [
+    "hanson"
+   ],
+   "geoff bent": [
+    "bent"
+   ],
+   "jim holton": [
+    "holton",
+    "james allan holton"
+   ],
+   "geyse": [
+    "geyse ferreira",
+    "geyse da silva ferreira"
+   ],
+   "lal hilditch": [
+    "hilditch"
+   ],
+   "willie morgan": [
+    "morgan",
+    "william morgan"
+   ],
+   "peter davenport": [
+    "davenport"
+   ],
+   "luke steele": [
+    "steele",
+    "luke david steele"
+   ],
+   "ben pearson": [
+    "benjamin david pearson"
+   ],
+   "joe thompson": [
+    "joseph thompson"
+   ],
+   "josh harrop": [
+    "harrop",
+    "joshua andrew harrop"
+   ],
+   "tony coton": [
+    "coton",
+    "anthony philip coton"
+   ],
+   "john alexander": [
+    "alexander"
+   ],
+   "estelle cascarino": [
+    "cascarino"
+   ],
+   "joe riley": [
+    "riley"
+   ],
+   "dylan levitt": [
+    "levitt",
+    "dylan james christopher levitt"
+   ],
+   "donald love": [
+    "love",
+    "donald alistair love"
+   ],
+   "gary walsh": [
+    "walsh"
+   ],
+   "wyn davies": [
+    "ronald wyn davies"
+   ],
+   "john connelly": [
+    "connelly",
+    "john michael connelly"
+   ],
+   "john curtis": [
+    "curtis",
+    "john charles keyworth curtis"
+   ],
+   "ian ure": [
+    "ure",
+    "john francombe ure"
+   ],
+   "adriana leon": [
+    "leon",
+    "adriana kristina leon"
+   ],
+   "mal donaghy": [
+    "donaghy"
+   ],
+   "davide petrucci": [
+    "petrucci"
+   ],
+   "stewart houston": [
+    "houston"
+   ],
+   "oliver gill": [
+    "oliver david gill"
+   ],
+   "ben clark": [
+    "clark",
+    "benjamin clark"
+   ],
+   "philip mulryne": [
+    "mulryne",
+    "philip patrick stephen mulryne",
+    "phil mulryne"
+   ],
+   "william prunier": [
+    "prunier"
+   ],
+   "scott wootton": [
+    "wootton"
+   ],
+   "nathan bishop": [
+    "bishop"
+   ],
+   "celin bizet d nnum": [
+    "donnum",
+    "celin bizet donnum",
+    "celin ildhus y",
+    "celin bizet"
+   ],
+   "jim mccalliog": [
+    "mccalliog"
+   ],
+   "danny pugh": [
+    "pugh",
+    "daniel adam pugh",
+    "daniel pugh"
+   ],
+   "jovan kirovski": [
+    "kirovski"
+   ],
+   "kieran lee": [
+    "lee"
+   ],
+   "andy ritchie": [
+    "ritchie",
+    "andrew timothy ritchie"
+   ],
+   "david herd": [
+    "herd",
+    "david george herd"
+   ],
+   "david sadler": [
+    "sadler"
+   ],
+   "tony dunne": [
+    "dunne",
+    "anthony peter dunne"
+   ],
+   "george tanner": [
+    "tanner"
+   ],
+   "david jeffrey": [
+    "jeffrey"
+   ],
+   "ralph milne": [
+    "milne"
+   ],
+   "safia middleton patel": [
+    "middleton patel"
+   ],
+   "febian brandy": [
+    "brandy",
+    "febian earlston brandy"
+   ],
+   "john rankin": [
+    "rankin"
+   ],
+   "mads timm": [
+    "timm"
+   ],
+   "jack barmby": [
+    "barmby"
+   ],
+   "leah galton": [
+    "galton"
+   ],
+   "patrick o connell": [
+    "o connell",
+    "patricio o connell",
+    "paddy o connell"
+   ],
+   "albert scanlon": [
+    "albert joseph scanlon"
+   ],
+   "jackie groenen": [
+    "groenen",
+    "jackie noelle groenen"
+   ],
+   "chris turner": [
+    "christopher robert turner"
+   ],
+   "johnny carey": [
+    "carey",
+    "john joseph carey"
+   ],
+   "jimmy davis": [
+    "davis"
+   ],
+   "ivana fuso": [
+    "fuso",
+    "ivana ferreira fuso"
+   ],
+   "mike duxbury": [
+    "duxbury",
+    "michael duxbury"
+   ],
+   "russell beardsmore": [
+    "beardsmore",
+    "russell peter beardsmore"
+   ],
+   "dennis walker": [
+    "walker",
+    "dennis allen walker"
+   ],
+   "ian greaves": [
+    "greaves",
+    "ian denzil greaves"
+   ],
+   "john gidman": [
+    "gidman"
+   ],
+   "shay brennan": [
+    "brennan"
+   ],
+   "richard eckersley": [
+    "richard jon eckersley"
+   ],
+   "lisa naalsund": [
+    "naalsund",
+    "lisa fjeldstad naalsund"
+   ],
+   "alan tate": [
+    "tate"
+   ],
+   "mats m ller d hli": [
+    "daehli",
+    "mats moller daehli"
+   ],
+   "ben marshall": [
+    "marshall"
+   ],
+   "ray wood": [
+    "raymond ernest wood"
+   ],
+   "mike pollitt": [
+    "pollitt",
+    "michael francis pollitt"
+   ],
+   "nick culkin": [
+    "culkin",
+    "nicholas james culkin"
+   ],
+   "peter doherty": [
+    "doherty",
+    "peter dermot doherty"
+   ],
+   "gerry daly": [
+    "daly",
+    "gerard anthony daly"
+   ],
+   "walter crickmer": [
+    "crickmer",
+    "walter raymond crickmer"
+   ],
+   "ron davies": [
+    "ronald tudor davies"
+   ],
+   "magnus wolff eikrem": [
+    "eikrem",
+    "magnus eikrem"
+   ],
+   "jack rowley": [
+    "rowley",
+    "john frederick rowley"
+   ],
+   "billy garton": [
+    "garton",
+    "william francis garton"
+   ],
+   "ashley grimes": [
+    "grimes",
+    "augustine ashley grimes"
+   ],
+   "charlie mitten": [
+    "mitten",
+    "charles mitten"
+   ],
+   "steve paterson": [
+    "paterson",
+    "steven william paterson"
+   ],
+   "maurice setters": [
+    "setters",
+    "maurice edgar setters"
+   ],
+   "graeme hogg": [
+    "hogg",
+    "graeme james hogg"
+   ],
+   "ebony salmon": [
+    "salmon"
+   ],
+   "arnie sidebottom": [
+    "sidebottom"
+   ],
+   "a h albut": [
+    "albut",
+    "alfred hubert albut",
+    "alf albut",
+    "ah albut"
+   ],
+   "hayley ladd": [
+    "ladd",
+    "hayley elizabeth ladd"
+   ],
+   "lee o connor": [
+    "o connor",
+    "lee patrick o connor"
+   ],
+   "joshua bohui": [
+    "bohui",
+    "joshua raymond bohui"
+   ],
+   "michael tonge": [
+    "tonge"
+   ],
+   "john siveb k": [
+    "sivebaek",
+    "john sivebaek"
+   ],
+   "tom thorpe": [
+    "thorpe",
+    "thomas joseph thorpe",
+    "thomas joseph tom thorpe",
+    "thomas thorpe"
+   ],
+   "neil mcbain": [
+    "mcbain"
+   ],
+   "kieran o hara": [
+    "o hara",
+    "kieran michael o hara"
+   ],
+   "kenny morgans": [
+    "morgans",
+    "kenneth godfrey morgans"
+   ],
+   "marnick vermijl": [
+    "vermijl",
+    "marnick danny vermijl",
+    "marnick danny ingrid vermijl"
+   ],
+   "albert quixall": [
+    "quixall"
+   ],
+   "alan mcloughlin": [
+    "mcloughlin"
+   ],
+   "paul tierney": [
+    "tierney",
+    "paul thomas tierney"
+   ],
+   "david mccreery": [
+    "mccreery"
+   ],
+   "alan gowling": [
+    "gowling",
+    "alan edwin gowling"
+   ],
+   "colin gibson": [
+    "colin john gibson"
+   ],
+   "sean goss": [
+    "goss",
+    "sean richard goss"
+   ],
+   "sean mcginty": [
+    "mcginty",
+    "sean andrew mcginty"
+   ],
+   "rob mckinnon": [
+    "mckinnon",
+    "robert mckinnon"
+   ],
+   "stephen pears": [
+    "pears"
+   ],
+   "larnell cole": [
+    "larnell james cole"
+   ],
+   "mark wilson": [
+    "mark antony wilson"
+   ],
+   "tom sang": [
+    "sang",
+    "thomas roy sang"
+   ],
+   "fraser digby": [
+    "digby",
+    "fraser charles digby"
+   ],
+   "alex forsyth": [
+    "forsyth",
+    "alexander forsyth"
+   ],
+   "tommy baldwin": [
+    "baldwin",
+    "thomas baldwin"
+   ],
+   "frederic veseli": [
+    "veseli",
+    "frederic shtjefan veseli",
+    "freddie veseli"
+   ],
+   "pat mcgibbon": [
+    "mcgibbon",
+    "patrick colm mcgibbon"
+   ],
+   "carlo sartori": [
+    "sartori",
+    "carlo domenico sartori"
+   ],
+   "nicky ajose": [
+    "ajose"
+   ],
+   "emily ramsey": [
+    "ramsey"
+   ],
+   "frank buckley": [
+    "buckley",
+    "major frank buckley",
+    "franklin charles buckley"
+   ],
+   "giuliano maiorana": [
+    "maiorana",
+    "jules maiorana"
+   ],
+   "aidan barlow": [
+    "barlow"
+   ],
+   "kenny cooper": [
+    "cooper"
+   ],
+   "alan foggon": [
+    "foggon"
+   ],
+   "tommy rowe": [
+    "rowe",
+    "thomas malcolm rowe"
+   ],
+   "danny rose": [
+    "daniel stephen rose"
+   ],
+   "jimmy ryan": [
+    "ryan",
+    "james ryan"
+   ],
+   "john pemberton": [
+    "pemberton",
+    "john matthew pemberton"
+   ],
+   "neil wood": [
+    "neil anthony wood"
+   ],
+   "bert whalley": [
+    "whalley",
+    "herbert whalley"
+   ],
+   "luke daniels": [
+    "daniels",
+    "luke matthew daniels"
+   ],
+   "mick martin": [
+    "michael paul martin",
+    "michael martin"
+   ],
+   "fran bentley": [
+    "bentley",
+    "francesca bentley"
+   ],
+   "etzaz hussain": [
+    "hussain",
+    "etzaz muzafar hussain"
+   ],
+   "david fox": [
+    "fox",
+    "david lee fox"
+   ],
+   "john thorrington": [
+    "thorrington",
+    "john gerard thorrington"
+   ],
+   "phil chisnall": [
+    "chisnall",
+    "john philip chisnall"
+   ],
+   "frank kopel": [
+    "kopel"
+   ],
+   "hussein yasser": [
+    "yasser",
+    "hussein yasser el mohammadi abdulrahman"
+   ],
+   "sandy turnbull": [
+    "alexander turnbull"
+   ],
+   "mark dempsey": [
+    "dempsey",
+    "mark james dempsey"
+   ],
+   "jim mcdonagh": [
+    "mcdonagh",
+    "seamus martin mcdonagh"
+   ],
+   "martha harris": [
+    "harris"
+   ],
+   "john fitzpatrick": [
+    "fitzpatrick"
+   ],
+   "francis burns": [
+    "burns"
+   ],
+   "mark higgins": [
+    "higgins",
+    "mark nicholas higgins"
+   ],
+   "grant brebner": [
+    "brebner",
+    "grant ian brebner"
+   ],
+   "david gaskell": [
+    "gaskell",
+    "john david gaskell"
+   ],
+   "nikola jovanovic": [
+    "jovanovic"
+   ],
+   "phil marsh": [
+    "marsh",
+    "philip marsh"
+   ],
+   "freddie goodwin": [
+    "goodwin"
+   ],
+   "luke hendrie": [
+    "hendrie",
+    "luke john hendrie"
+   ],
+   "james weir": [
+    "weir",
+    "james michael weir"
+   ],
+   "sadiq el fitouri": [
+    "fitouri"
+   ],
+   "tommy jackson": [
+    "jackson",
+    "thomas jackson"
+   ],
+   "alex dawson": [
+    "dawson",
+    "alexander downie dawson"
+   ],
+   "alex notman": [
+    "notman",
+    "alexander mckeachie notman"
+   ],
+   "leslie lievesley": [
+    "lievesley"
+   ],
+   "tony gill": [
+    "anthony dean gill"
+   ],
+   "colin murdock": [
+    "murdock",
+    "colin james murdock"
+   ],
+   "liam o brien": [
+    "o brien"
+   ],
+   "harold hardman": [
+    "hardman",
+    "harold p hardman",
+    "harold payne hardman"
+   ],
+   "eddie johnson": [
+    "edward william johnson",
+    "edward johnson"
+   ],
+   "enoch west": [
+    "west",
+    "enoch james west"
+   ],
+   "mike pinner": [
+    "pinner",
+    "michael john pinner"
+   ],
+   "ernie taylor": [
+    "ernest taylor"
+   ],
+   "deiniol graham": [
+    "deiniol william thomas graham"
+   ],
+   "peter bodak": [
+    "bodak",
+    "peter john bodak"
+   ],
+   "derek brazil": [
+    "derek michael brazil"
+   ],
+   "jane ross": [
+    "ross",
+    "jane celestina ross"
+   ],
+   "stan pearson": [
+    "stanley clare pearson"
+   ],
+   "willie anderson": [
+    "willy anderson",
+    "william john anderson",
+    "william anderson"
+   ],
+   "colin webster": [
+    "webster"
+   ],
+   "john cofie": [
+    "cofie",
+    "john erzuah cofie"
+   ],
+   "andy kellett": [
+    "kellett",
+    "andrew paul kellett"
+   ],
+   "danny galbraith": [
+    "daniel william galbraith"
+   ],
+   "jimmy delaney": [
+    "delaney",
+    "james delaney"
+   ],
+   "sam hewson": [
+    "hewson"
+   ],
+   "harry stafford": [
+    "stafford"
+   ],
+   "sean mcauley": [
+    "mcauley"
+   ],
+   "jeff whitefoot": [
+    "whitefoot",
+    "jeffrey whitefoot"
+   ],
+   "john aston sr": [
+    "john aston"
+   ],
+   "herbert bamlett": [
+    "bamlett"
+   ],
+   "liam grimshaw": [
+    "liam david grimshaw"
+   ],
+   "charlie devlin": [
+    "devlin",
+    "charlotte devlin"
+   ],
+   "warren bradley": [
+    "bradley"
+   ],
+   "luke mccullough": [
+    "mccullough"
+   ],
+   "matthew olosunde": [
+    "olosunde",
+    "matthew olawale olosunde"
+   ],
+   "ben williams": [
+    "benjamin philip williams"
+   ],
+   "lee roche": [
+    "lee paul roche"
+   ],
+   "jessica sigsworth": [
+    "sigsworth",
+    "jess sigsworth"
+   ],
+   "johnny morris": [
+    "morris",
+    "john morris"
+   ],
+   "don gibson": [
+    "thomas richard donald gibson",
+    "thomas richard donald don gibson"
+   ],
+   "joe spence": [
+    "spence"
+   ],
+   "amy james turner": [
+    "james turner",
+    "amy turner"
+   ],
+   "joe dudgeon": [
+    "dudgeon",
+    "joseph patrick dudgeon"
+   ],
+   "simon ratcliffe": [
+    "ratcliffe"
+   ],
+   "zak dearnley": [
+    "dearnley",
+    "zachary harry dearnley"
+   ],
+   "aimee palmer": [
+    "palmer"
+   ],
+   "maria thorisdottir": [
+    "thorisdottir"
+   ],
+   "ben collett": [
+    "collett",
+    "benjamin ben collett",
+    "benjamin collett"
+   ],
+   "tommy bamford": [
+    "bamford",
+    "thomas bamford"
+   ],
+   "jack crompton": [
+    "crompton"
+   ],
+   "stan crowther": [
+    "crowther",
+    "stanley crowther"
+   ],
+   "neil whitworth": [
+    "whitworth",
+    "neil anthony whitworth"
+   ],
+   "gary woods": [
+    "woods"
+   ],
+   "joe carolan": [
+    "carolan",
+    "joseph carolan"
+   ],
+   "sam byrne": [
+    "sam john byrne"
+   ],
+   "allenby chilton": [
+    "chilton"
+   ],
+   "brian birch": [
+    "birch"
+   ],
+   "arthur gomez": [
+    "gomez"
+   ],
+   "johnny gorman": [
+    "rory john mccaughan gorman"
+   ],
+   "eddie lewis": [
+    "lewis",
+    "edward lewis"
+   ],
+   "gyliano van velzen": [
+    "velzen",
+    "gyliano mauritzio marvin van velzen"
+   ],
+   "ed mcilvenny": [
+    "mcilvenny",
+    "edward joseph mcilvenny"
+   ],
+   "mark howard": [
+    "mark james howard"
+   ],
+   "souleymane mamam": [
+    "mamam"
+   ],
+   "aurora mikalsen": [
+    "mikalsen",
+    "aurora watten mikalsen"
+   ],
+   "tony young": [
+    "thomas anthony young",
+    "terence anthony young",
+    "anthony young"
+   ],
+   "mark lynch": [
+    "lynch",
+    "mark john lynch"
+   ],
+   "ray baartz": [
+    "baartz"
+   ],
+   "john willie sutcliffe": [
+    "sutcliffe",
+    "john william sutcliffe"
+   ],
+   "tommy blackstock": [
+    "blackstock",
+    "thomas blackstock"
+   ],
+   "peter coyne": [
+    "coyne",
+    "peter david coyne"
+   ],
+   "ben muirhead": [
+    "muirhead",
+    "benjamin robinson muirhead",
+    "benjamin muirhead"
+   ],
+   "henry cockburn": [
+    "cockburn"
+   ],
+   "tommy finney": [
+    "finney"
+   ],
+   "markus neumayr": [
+    "neumayr"
+   ],
+   "paul edwards": [
+    "paul francis edwards"
+   ],
+   "george wall": [
+    "wall"
+   ],
+   "jimmy nicholson": [
+    "nicholson",
+    "james joseph nicholson"
+   ],
+   "paul dalton": [
+    "dalton"
+   ],
+   "alex bell": [
+    "bell",
+    "alexander bell"
+   ],
+   "john doherty": [
+    "john peter doherty"
+   ],
+   "herbert burgess": [
+    "burgess",
+    "herbert larry burgess"
+   ],
+   "michele fornasier": [
+    "fornasier"
+   ],
+   "frank barson": [
+    "barson"
+   ],
+   "jock dodds": [
+    "dodds",
+    "ephraim dodds"
+   ],
+   "louis page": [
+    "page"
+   ],
+   "caesar jenkyns": [
+    "jenkyns",
+    "caesar augustus llewellyn jenkyns"
+   ],
+   "bob hardisty": [
+    "hardisty"
+   ],
+   "george livingstone": [
+    "livingstone"
+   ],
+   "ernie hine": [
+    "hine",
+    "ernest william hine"
+   ],
+   "richie baker": [
+    "baker",
+    "richard peter baker"
+   ],
+   "billy behan": [
+    "behan",
+    "william behan"
+   ],
+   "billy hood": [
+    "hood",
+    "william hood"
+   ],
+   "jonny rodlund": [
+    "rodlund"
+   ],
+   "martin russell": [
+    "russell",
+    "martin christopher russell"
+   ],
+   "bill ridding": [
+    "ridding",
+    "william ridding"
+   ],
+   "jackie sheldon": [
+    "sheldon",
+    "john sheldon"
+   ],
+   "harold halse": [
+    "halse"
+   ],
+   "james mccrae": [
+    "mccrae",
+    "james clark fulton mccrae"
+   ],
+   "evandro brandao": [
+    "brandao",
+    "evandro elmer de carvalho brandao"
+   ],
+   "george mutch": [
+    "mutch"
+   ],
+   "david brown": [
+    "david alistair brown"
+   ],
+   "ronnie briggs": [
+    "william ronald briggs"
+   ],
+   "john connaughton": [
+    "connaughton",
+    "patrick john connaughton"
+   ],
+   "nicky wood": [
+    "nicholas anthony wood"
+   ],
+   "ian moir": [
+    "moir"
+   ],
+   "stuart brightwell": [
+    "brightwell"
+   ],
+   "phil hughes": [
+    "philip anthony hughes"
+   ],
+   "jack doughty": [
+    "john doughty"
+   ],
+   "willie watson": [
+    "watson",
+    "william watson"
+   ],
+   "tom miller": [
+    "thomas miller"
+   ],
+   "neil dewar": [
+    "dewar",
+    "neil hamilton dewar"
+   ],
+   "paddy kennedy": [
+    "patrick anthony kennedy"
+   ],
+   "albert kinsey": [
+    "kinsey",
+    "albert john kinsey"
+   ],
+   "joe cassidy": [
+    "joseph cassidy"
+   ],
+   "tony grimshaw": [
+    "anthony grimshaw"
+   ],
+   "charlie sagar": [
+    "sagar"
+   ],
+   "tom sloan": [
+    "thomas sloan"
+   ],
+   "sammy mcmillan": [
+    "mcmillan",
+    "samuel thomas mcmillan"
+   ],
+   "tommy breen": [
+    "breen",
+    "thomas breen"
+   ],
+   "reg allen": [
+    "allen"
+   ],
+   "jackie scott": [
+    "scott"
+   ],
+   "charlie spencer": [
+    "spencer",
+    "charles william spencer"
+   ],
+   "alf edge": [
+    "edge",
+    "alfred edge"
+   ],
+   "billy chapman": [
+    "chapman",
+    "william chapman"
+   ],
+   "jami puustinen": [
+    "puustinen",
+    "jami petteri puustinen"
+   ],
+   "andy arnott": [
+    "arnott",
+    "andrew john arnott"
+   ],
+   "david wilson": [
+    "david graham wilson"
+   ],
+   "paul bielby": [
+    "bielby",
+    "paul anthony bielby"
+   ],
+   "john mccartney": [
+    "mccartney",
+    "william john mccartney"
+   ],
+   "bobby noble": [
+    "noble",
+    "robert noble"
+   ],
+   "harry moger": [
+    "moger"
+   ],
+   "tommy reid": [
+    "reid",
+    "thomas reid",
+    "thomas joseph reid"
+   ],
+   "arthur lochhead": [
+    "lochhead",
+    "arthur william lochhead"
+   ],
+   "ted savage": [
+    "robert edward savage"
+   ],
+   "thomas mcnulty": [
+    "mcnulty"
+   ],
+   "dick duckworth": [
+    "duckworth",
+    "richard hargreaves duckworth",
+    "richard duckworth"
+   ],
+   "vince hayes": [
+    "hayes",
+    "james vincent"
+   ],
+   "wayne bullimore": [
+    "bullimore"
+   ],
+   "tommy lang": [
+    "lang",
+    "thomas lang"
+   ],
+   "bobby harrop": [
+    "bob harrop",
+    "robert harrop"
+   ],
+   "karl goddard": [
+    "goddard",
+    "karl eric goddard"
+   ],
+   "george mclachlan": [
+    "mclachlan"
+   ],
+   "ramon hicks": [
+    "hicks"
+   ],
+   "tom manley": [
+    "manley"
+   ],
+   "clive griffiths": [
+    "clive leslie griffiths"
+   ],
+   "jack griffiths": [
+    "john griffiths"
+   ],
+   "mickey hamill": [
+    "hamill",
+    "michael hamill"
+   ],
+   "jack peddie": [
+    "peddie",
+    "jock peddie"
+   ],
+   "matt barrass": [
+    "barrass",
+    "matthew robert barrass",
+    "matthew barrass"
+   ],
+   "bill dale": [
+    "william dale"
+   ],
+   "bert cartman": [
+    "cartman",
+    "herbert redvers cartman"
+   ],
+   "carmelo valencia": [
+    "carmelo enrique valencia chaverra"
+   ],
+   "jimmy bannister": [
+    "bannister",
+    "james bannister"
+   ],
+   "alf steward": [
+    "steward",
+    "alfred steward"
+   ],
+   "bill rawlings": [
+    "rawlings",
+    "william ernest rawlings"
+   ],
+   "bob donaldson": [
+    "donaldson",
+    "robert bob donaldson",
+    "robert donaldson"
+   ],
+   "johnny downie": [
+    "john downie",
+    "john dennis downie"
+   ],
+   "tom chorlton": [
+    "chorlton"
+   ],
+   "ian fitzpatrick": [
+    "ian matthew fitzpatrick"
+   ],
+   "george stacey": [
+    "stacey",
+    "george william stacey"
+   ],
+   "tommy meehan": [
+    "meehan"
+   ],
+   "jackie mooney": [
+    "mooney"
+   ],
+   "roy john": [
+    "john"
+   ],
+   "jack picken": [
+    "picken",
+    "john barclay picken"
+   ],
+   "jack ball": [
+    "john thomas ball"
+   ],
+   "harry baird": [
+    "baird"
+   ],
+   "jack hacking": [
+    "hacking",
+    "john hacking"
+   ],
+   "peter abbott": [
+    "abbott",
+    "peter ashley abbott"
+   ],
+   "billy mcglen": [
+    "mcglen",
+    "william mcglen"
+   ],
+   "tommy robertson": [
+    "robertson",
+    "tom robertson",
+    "thomas robertson"
+   ],
+   "fred erentz": [
+    "erentz"
+   ],
+   "george clegg": [
+    "george gerald clegg"
+   ],
+   "jimmy warner": [
+    "warner"
+   ],
+   "frank mcpherson": [
+    "mcpherson",
+    "francis comber mcpherson"
+   ],
+   "gordon clayton": [
+    "clayton"
+   ],
+   "fred hopkin": [
+    "hopkin",
+    "frederick hopkin"
+   ],
+   "john lowey": [
+    "lowey",
+    "john anthony lowey"
+   ],
+   "ronnie burke": [
+    "ronald stewart burke"
+   ],
+   "henry boyd": [
+    "boyd"
+   ],
+   "alf farman": [
+    "farman"
+   ],
+   "charlie moore": [
+    "charles william moore"
+   ],
+   "james mcnaught": [
+    "mcnaught",
+    "james rankin mcnaught"
+   ],
+   "jimmy hanlon": [
+    "hanlon",
+    "john james hanlon"
+   ],
+   "harold bratt": [
+    "bratt"
+   ],
+   "jack silcock": [
+    "silcock",
+    "john silcock"
+   ],
+   "billy walsh": [
+    "william walsh"
+   ],
+   "laurie cassidy": [
+    "laurence cassidy"
+   ],
+   "jack mew": [
+    "mew",
+    "john william mew"
+   ],
+   "ray bennion": [
+    "bennion"
+   ],
+   "charlie richards": [
+    "charles henry richards"
+   ],
+   "ross greenwood": [
+    "ross michael greenwood"
+   ],
+   "peter dougall": [
+    "dougall"
+   ],
+   "frank brett": [
+    "brett",
+    "frank bernard brett"
+   ],
+   "herbert birchenough": [
+    "birchenough"
+   ],
+   "hugh mclenahan": [
+    "mclenahan"
+   ],
+   "jack peden": [
+    "peden",
+    "john peden"
+   ],
+   "jimmy bullock": [
+    "bullock",
+    "james bullock"
+   ],
+   "tommy morrison": [
+    "thomas morrison"
+   ],
+   "ernie bond": [
+    "bond",
+    "james ernest bond"
+   ],
+   "frank barrett": [
+    "francis barrett"
+   ],
+   "joe lancaster": [
+    "lancaster",
+    "joseph gerald lancaster"
+   ],
+   "george roughton": [
+    "roughton",
+    "william george roughton"
+   ],
+   "bill mckay": [
+    "mckay",
+    "william mckay"
+   ],
+   "jack breedon": [
+    "breedon",
+    "john norman breedon"
+   ],
+   "jimmy broad": [
+    "broad",
+    "james board",
+    "james broad"
+   ],
+   "john cunliffe": [
+    "cunliffe"
+   ],
+   "frank mann": [
+    "mann",
+    "frank drury mann"
+   ],
+   "george hunter": [
+    "george charles hunter"
+   ],
+   "jack wilson": [
+    "john thomas wilson"
+   ],
+   "george anderson": [
+    "george walter anderson"
+   ],
+   "ernie ackerley": [
+    "ackerley"
+   ],
+   "bob bonthron": [
+    "bonthron",
+    "robert pollock bonthron"
+   ],
+   "tommy jones": [
+    "thomas john jones"
+   ],
+   "alex downie": [
+    "alexander leck brown downie"
+   ],
+   "bob mcfarlane": [
+    "robert mcfarlane"
+   ],
+   "john earp": [
+    "earp"
+   ],
+   "ted buckle": [
+    "buckle",
+    "herbert edward william buckle"
+   ],
+   "ernest payne": [
+    "payne",
+    "ernie payne"
+   ],
+   "frank clempson": [
+    "clempson"
+   ],
+   "reg hunter": [
+    "reginald john hunter",
+    "john reginald hunter"
+   ],
+   "steve jones": [
+    "steve francis jones"
+   ],
+   "tommy boyle": [
+    "boyle",
+    "thomas boyle"
+   ],
+   "beaumont asquith": [
+    "asquith"
+   ],
+   "billy ball": [
+    "william henry ball",
+    "william ball"
+   ],
+   "charlie rennox": [
+    "rennox"
+   ],
+   "hubert redwood": [
+    "redwood"
+   ],
+   "john moody": [
+    "moody"
+   ],
+   "ashley dodd": [
+    "dodd",
+    "ashley michael dodd"
+   ],
+   "bobby beale": [
+    "beale",
+    "robert hughes beale"
+   ],
+   "sam blott": [
+    "blott",
+    "samuel prince blott"
+   ],
+   "george vose": [
+    "vose"
+   ],
+   "arthur beadsworth": [
+    "beadsworth"
+   ],
+   "ken ayres": [
+    "ayres",
+    "kenneth edward ayres"
+   ],
+   "tony hawksworth": [
+    "hawksworth",
+    "anthony hawksworth"
+   ],
+   "berry brown": [
+    "robert beresford brown"
+   ],
+   "bill bainbridge": [
+    "bainbridge",
+    "william bainbridge"
+   ],
+   "john banks": [
+    "banks"
+   ],
+   "tom jones": [
+    "thomas jones"
+   ],
+   "tom nuttall": [
+    "nuttall",
+    "thomas albert bradshaw nuttall"
+   ],
+   "arthur cashmore": [
+    "cashmore"
+   ],
+   "billy harrison": [
+    "harrison",
+    "william ewart harrison"
+   ],
+   "dick black": [
+    "black",
+    "arthur richard black"
+   ],
+   "joe curry": [
+    "curry",
+    "joseph curry"
+   ],
+   "bob ramsay": [
+    "ramsay",
+    "bob ramsey",
+    "daniel robertson ramsay"
+   ],
+   "dick holden": [
+    "holden"
+   ],
+   "jack barber": [
+    "barber",
+    "john barber"
+   ],
+   "jimmy hanson": [
+    "james hanson"
+   ],
+   "tom burke": [
+    "thomas burke"
+   ],
+   "george albinson": [
+    "albinson"
+   ],
+   "jack cape": [
+    "cape",
+    "john phillips cape"
+   ],
+   "joe dale": [
+    "joseph dale"
+   ],
+   "sid jones": [
+    "sidney jones"
+   ],
+   "william campbell": [
+    "william cecil campbell"
+   ],
+   "billy johnston": [
+    "johnston",
+    "william gifford johnston"
+   ],
+   "cliff birkett": [
+    "birkett",
+    "clifford birkett"
+   ],
+   "dick smith": [
+    "richard dick smith"
+   ],
+   "billy draycott": [
+    "draycott",
+    "william levi draycott"
+   ],
+   "fred kennedy": [
+    "frederick kennedy"
+   ],
+   "jack mellor": [
+    "john mellor"
+   ],
+   "ron ferrier": [
+    "ferrier",
+    "ronald johnson ferrier"
+   ],
+   "jack fitchett": [
+    "fitchett",
+    "john fitchett"
+   ],
+   "alf ainsworth": [
+    "ainsworth",
+    "alphonso ainsworth"
+   ],
+   "jack allan": [
+    "allan",
+    "john thomas allan"
+   ],
+   "jimmy hodge": [
+    "hodge",
+    "james hodge"
+   ],
+   "john clements": [
+    "clements",
+    "john ernest clements"
+   ],
+   "ralph gaudie": [
+    "gaudie"
+   ],
+   "teddy partridge": [
+    "partridge",
+    "edward wooldridge partridge"
+   ],
+   "walter cartwright": [
+    "cartwright"
+   ],
+   "william henry dean": [
+    "billy dean"
+   ],
+   "albert pape": [
+    "pape",
+    "albert arthur pape"
+   ],
+   "bill fielding": [
+    "fielding",
+    "william fielding"
+   ],
+   "clem beddow": [
+    "beddow"
+   ],
+   "leslie hofton": [
+    "hofton",
+    "leslie brown hofton"
+   ],
+   "sid ireland": [
+    "ireland",
+    "sidney ireland"
+   ],
+   "ben morton": [
+    "morton"
+   ],
+   "charlie craven": [
+    "craven",
+    "charles craven"
+   ],
+   "david cork": [
+    "cork"
+   ],
+   "herbert broomfield": [
+    "broomfield"
+   ],
+   "ted connor": [
+    "connor"
+   ],
+   "alf schofield": [
+    "schofield",
+    "alfred john schofield"
+   ],
+   "steve carter": [
+    "carter",
+    "stephen george carter"
+   ],
+   "tommy arkesden": [
+    "arkesden",
+    "thomas arthur arkesden"
+   ],
+   "alec gaskell": [
+    "alexander gaskell"
+   ],
+   "arthur allman": [
+    "allman"
+   ],
+   "bob valentine": [
+    "valentine",
+    "robert valentine"
+   ],
+   "dennis cronin": [
+    "cronin"
+   ],
+   "john aitken": [
+    "aitken"
+   ],
+   "john grimwood": [
+    "grimwood",
+    "john barton grimwood"
+   ],
+   "stanley gallimore": [
+    "gallimore",
+    "stanley hugh gallimore"
+   ],
+   "ted dalton": [
+    "edward dalton"
+   ],
+   "tony donnelly": [
+    "donnelly",
+    "anthony donnelly"
+   ],
+   "billy dennis": [
+    "dennis",
+    "william dennis"
+   ],
+   "joe ford": [
+    "ford",
+    "joseph bertram ford"
+   ],
+   "dick gardner": [
+    "gardner",
+    "charles richard gardner"
+   ],
+   "fred williams": [
+    "frederick williams"
+   ],
+   "alf bellis": [
+    "bellis",
+    "alfred bellis"
+   ],
+   "bill berry": [
+    "william alexander berry"
+   ],
+   "joe norton": [
+    "norton",
+    "joseph patrick norton"
+   ],
+   "cyril barlow": [
+    "cyril arthur barlow"
+   ],
+   "harry thomas": [
+    "henry thomas"
+   ],
+   "tom wilcox": [
+    "wilcox"
+   ],
+   "billy morgan": [
+    "william henry morgan"
+   ],
+   "billy richards": [
+    "william richards"
+   ],
+   "reg chester": [
+    "reginald alfred chester"
+   ],
+   "charlie hannaford": [
+    "hannaford",
+    "charles hannaford"
+   ],
+   "cliff collinson": [
+    "clifford collinson"
+   ],
+   "owen jones": [
+    "chorley jones",
+    "john owen jones"
+   ],
+   "albert butterworth": [
+    "butterworth"
+   ],
+   "arthur chesters": [
+    "chesters"
+   ],
+   "freddy capper": [
+    "capper",
+    "alfred capper"
+   ],
+   "alfred ambler": [
+    "ambler"
+   ],
+   "arthur fitton": [
+    "fitton",
+    "george arthur fitton"
+   ],
+   "charlie butler": [
+    "butler",
+    "charles joseph wells butler"
+   ],
+   "jimmy dyer": [
+    "dyer",
+    "james arthur dyer"
+   ],
+   "joe astley": [
+    "astley"
+   ],
+   "william booth": [
+    "booth"
+   ],
+   "arthur caldwell": [
+    "caldwell",
+    "arthur john caldwell"
+   ],
+   "john brocklehurst": [
+    "brocklehurst",
+    "john fletcher brocklehurst"
+   ],
+   "joe fall": [
+    "fall",
+    "joseph william fall",
+    "joseph fall"
+   ],
+   "frank knowles": [
+    "knowles"
+   ],
+   "tom hay": [
+    "hay",
+    "thomas hay"
+   ],
+   "len bradbury": [
+    "bradbury",
+    "leonard bradbury"
+   ],
+   "sidney evans": [
+    "sidney t evans"
+   ],
+   "jack flanagan": [
+    "flanagan"
+   ],
+   "ken macdonald": [
+    "macdonald",
+    "kenneth macdonald"
+   ],
+   "richard gibson": [
+    "richard samuel gibson"
+   ],
+   "billy porter": [
+    "porter"
+   ],
+   "william jackson": [
+    "william james jackson"
+   ],
+   "charlie radford": [
+    "radford",
+    "charles radford"
+   ],
+   "harry leonard": [
+    "leonard",
+    "henry droxford leonard"
+   ],
+   "john ferguson": [
+    "john joseph ferguson"
+   ],
+   "eric eastwood": [
+    "eastwood"
+   ],
+   "william brooks": [
+    "brooks",
+    "william henry brooks"
+   ],
+   "eddie green": [
+    "green",
+    "robert edward green"
+   ],
+   "frank harris": [
+    "francis edgar harris"
+   ],
+   "aaron hulme": [
+    "hulme"
+   ],
+   "ronald haworth": [
+    "haworth"
+   ],
+   "albert broome": [
+    "broome",
+    "albert henry broome"
+   ],
+   "albert prince": [
+    "prince",
+    "albert james prince"
+   ],
+   "david jones": [
+    "david gwilym jones"
+   ],
+   "frank hodges": [
+    "hodges",
+    "frank charles hodges"
+   ],
+   "joe kinloch": [
+    "kinloch"
+   ],
+   "james colville": [
+    "colville"
+   ],
+   "sam cookson": [
+    "cookson",
+    "samuel percy cookson"
+   ]
+  },
+  "wrong": "Michael Jordan"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Florence Pugh.",
+  "pool": {
+   "rookie": [
+    "East of Eden",
+    "Avengers: Doomsday",
+    "Spider-Man: Brand New Day",
+    "Dune: Part Three"
+   ],
+   "specialist": [
+    "Oppenheimer",
+    "Dune: Part Two",
+    "Thunderbolts*",
+    "Midsommar",
+    "Don't Worry Darling",
+    "Black Widow"
+   ],
+   "elite": [
+    "Little Women",
+    "We Live in Time",
+    "The Wonder",
+    "Hawkeye",
+    "A Good Person",
+    "Fighting with My Family",
+    "Lady Macbeth"
+   ],
+   "kingpin": [
+    "The Falling",
+    "Outlaw King",
+    "The Little Drummer Girl",
+    "The Commuter",
+    "Father of the Bride Part 3",
+    "King Lear"
+   ]
+  },
+  "aliases": {
+   "spider man brand new day": [
+    "spider man 4"
+   ],
+   "dune part three": [
+    "dune"
+   ],
+   "thunderbolts": [
+    "thunderbolts the new avengers",
+    "new avengers"
+   ],
+   "lady macbeth": [
+    "lady m"
+   ],
+   "father of the bride part 3": [
+    "father of the bride part 3 ish"
+   ]
+  },
+  "wrong": ""
+ }
+]
