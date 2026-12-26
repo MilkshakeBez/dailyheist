@@ -1,0 +1,5540 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a London Underground (Tube) station.",
+  "pool": {
+   "rookie": [
+    "Aldwych",
+    "King's Cross St Pancras",
+    "Bethnal Green",
+    "Baker Street",
+    "Moorgate",
+    "Balham",
+    "Charing Cross",
+    "Farringdon",
+    "Barbican",
+    "Angel",
+    "Harrow & Wealdstone",
+    "Canary Wharf",
+    "Tottenham Court Road",
+    "Battersea Power Station",
+    "Piccadilly Circus",
+    "Whitechapel",
+    "Westminster",
+    "Hampstead",
+    "Waterloo",
+    "Embankment",
+    "York Road",
+    "Earl's Court",
+    "South Kensington",
+    "Oxford Circus",
+    "Elephant & Castle",
+    "Ealing Broadway",
+    "Bond Street",
+    "Holborn",
+    "Arsenal",
+    "Down Street",
+    "Chesham",
+    "Green Park",
+    "Covent Garden",
+    "British Museum",
+    "Aldgate",
+    "Richmond",
+    "Russell Square",
+    "Edgware Road",
+    "Heathrow Terminal 5",
+    "Old Street",
+    "Camden Town",
+    "Aldgate East",
+    "North Greenwich",
+    "Euston"
+   ],
+   "specialist": [
+    "Stockwell",
+    "Gants Hill",
+    "Gloucester Road",
+    "Blake Hall",
+    "Cockfosters",
+    "Willesden Junction",
+    "Putney Bridge",
+    "Highgate",
+    "Mornington Crescent",
+    "Shoreditch",
+    "Roding Valley",
+    "Canada Water",
+    "Amersham",
+    "Upminster",
+    "Barking",
+    "Temple",
+    "Heathrow Terminals 2 & 3",
+    "Paddington",
+    "Morden",
+    "Epping",
+    "Arnos Grove",
+    "Wembley Park",
+    "West Ham",
+    "Barons Court",
+    "Leicester Square",
+    "Nine Elms",
+    "Fulham Broadway",
+    "Tower Hill",
+    "Kennington",
+    "Uxbridge",
+    "Euston Square",
+    "Turnham Green",
+    "North End",
+    "Mill Hill East",
+    "Acton Town",
+    "Canning Town",
+    "Brixton",
+    "Pimlico",
+    "Sloane Square",
+    "Hatton Cross",
+    "Hammersmith",
+    "Harrow-on-the-Hill",
+    "Goodge Street",
+    "West Brompton",
+    "King William Street",
+    "Notting Hill Gate",
+    "Mansion House",
+    "Edgware",
+    "Warren Street",
+    "Watford",
+    "Blackhorse Road",
+    "South Kentish Town",
+    "St John's Wood",
+    "Finchley Road",
+    "Swiss Cottage",
+    "Wood Lane",
+    "Brompton Road",
+    "High Street Kensington",
+    "Kew Gardens",
+    "Lambeth North",
+    "Queen's Park",
+    "North Weald",
+    "Chalfont & Latimer",
+    "Wembley Central",
+    "Heathrow Terminal 4",
+    "Clapham Common",
+    "St James's Park",
+    "Chancery Lane",
+    "Archway",
+    "West Ruislip",
+    "Golders Green",
+    "Tooting Broadway",
+    "St Paul's"
+   ],
+   "elite": [
+    "Stanmore",
+    "Knightsbridge",
+    "Shepherd's Bush",
+    "High Barnet",
+    "Marble Arch",
+    "Greenford",
+    "Great Portland Street",
+    "Southgate",
+    "Westbourne Park",
+    "Leytonstone",
+    "City Road",
+    "Chalk Farm",
+    "Victoria",
+    "East Finchley",
+    "White City",
+    "Wood Green",
+    "Turnpike Lane",
+    "East Ham",
+    "Mile End",
+    "Southwark",
+    "Royal Oak",
+    "Holloway Road",
+    "Finchley Central",
+    "Manor House",
+    "Gunnersbury",
+    "Colindale",
+    "Regent's Park",
+    "Maida Vale",
+    "Moor Park",
+    "Bromley-by-Bow",
+    "Warwick Avenue",
+    "Oval",
+    "Hounslow West",
+    "Caledonian Road",
+    "Hendon Central",
+    "Bayswater",
+    "Shepherd's Bush Market",
+    "Clapham North",
+    "Newbury Park",
+    "Hainault",
+    "Willesden Green",
+    "Mark Lane",
+    "Loughton",
+    "Borough",
+    "Rayners Lane",
+    "Clapham South",
+    "Hanger Lane",
+    "Boston Manor",
+    "Woodford",
+    "Hyde Park Corner",
+    "North Acton",
+    "East Putney",
+    "Hillingdon",
+    "Tooting Bec",
+    "Latimer Road",
+    "Stonebridge Park",
+    "Redbridge",
+    "Rickmansworth",
+    "Queensway",
+    "Chiswick Park",
+    "South Ealing",
+    "South Woodford",
+    "Theydon Bois",
+    "Ladbroke Grove",
+    "Belsize Park",
+    "Stepney Green",
+    "Parsons Green",
+    "Harlesden",
+    "Kensal Green",
+    "Kilburn",
+    "Northfields",
+    "Park Royal",
+    "Neasden",
+    "Oakwood",
+    "Leyton",
+    "Osterley",
+    "Stamford Brook",
+    "Grange Hill",
+    "Tufnell Park",
+    "Ealing Common",
+    "Lancaster Gate",
+    "Burnt Oak",
+    "Bermondsey",
+    "Preston Road",
+    "West Hampstead",
+    "Chorleywood",
+    "East Acton"
+   ],
+   "kingpin": [
+    "Kilburn Park",
+    "Marlborough Road",
+    "Bounds Green",
+    "Dollis Hill",
+    "Upton Park",
+    "South Wimbledon",
+    "Northolt",
+    "Debden",
+    "Bow Road",
+    "St Mary's (Whitechapel Road)",
+    "Sudbury Town",
+    "Croxley",
+    "Brent Cross",
+    "Goldhawk Road",
+    "Perivale",
+    "Southfields",
+    "Colliers Wood",
+    "South Ruislip",
+    "Lord's",
+    "Ruislip",
+    "West Kensington",
+    "Buckhurst Hill",
+    "Canons Park",
+    "South Harrow",
+    "Alperton",
+    "Kenton",
+    "Hounslow East",
+    "Dagenham East",
+    "Dagenham Heathway",
+    "Ravenscourt Park",
+    "South Kenton",
+    "Becontree",
+    "Pinner",
+    "Upminster Bridge",
+    "Totteridge & Whetstone",
+    "Hornchurch",
+    "Hounslow Central",
+    "Chigwell",
+    "Ickenham",
+    "Plaistow",
+    "Holland Park",
+    "Northwood",
+    "Upney",
+    "Eastcote",
+    "Wanstead",
+    "Osterley & Spring Grove",
+    "West Acton",
+    "Woodside Park",
+    "Northwick Park",
+    "Kingsbury",
+    "Queensbury",
+    "Ruislip Gardens",
+    "Barkingside",
+    "Wimbledon Park",
+    "North Wembley",
+    "Snaresbrook",
+    "North Ealing",
+    "Sudbury Hill",
+    "Elm Park",
+    "Fairlop",
+    "West Finchley",
+    "Northwood Hills",
+    "Ruislip Manor",
+    "North Harrow",
+    "Hounslow Town",
+    "Uxbridge Road",
+    "West Harrow",
+    "Park Royal & Twyford Abbey",
+    "Vauxhall",
+    "Cannon Street",
+    "Beckton",
+    "Blackfriars",
+    "Bank",
+    "Finsbury Park",
+    "Highbury & Islington",
+    "Kensington (Olympia)",
+    "Kentish Town",
+    "Liverpool Street",
+    "London Bridge",
+    "Marylebone",
+    "Monument",
+    "Seven Sisters",
+    "Stratford",
+    "Tottenham Hale",
+    "Walthamstow Central",
+    "Wapping",
+    "Wimbledon"
+   ]
+  },
+  "aliases": {
+   "aldwych": [
+    "aldwych tube station",
+    "aldwych underground station",
+    "strand underground station",
+    "strand tube station"
+   ],
+   "king s cross st pancras": [
+    "king s cross",
+    "st pancras",
+    "king s cross st pancras tube station",
+    "kings cross st pancras tube station",
+    "king s cross underground station",
+    "king s cross tube station",
+    "king s cross st pancras station",
+    "king s cross for st pancras tube station"
+   ],
+   "bethnal green": [
+    "bethnal green tube station",
+    "bethnal green underground station"
+   ],
+   "baker street": [
+    "baker street tube station",
+    "baker street underground station",
+    "zbs"
+   ],
+   "moorgate": [
+    "moorgate station",
+    "moorgate tube station",
+    "moorgate underground station",
+    "moorgate street station",
+    "mog"
+   ],
+   "balham": [
+    "balham station",
+    "balham tube station",
+    "balham underground station",
+    "bal"
+   ],
+   "charing cross": [
+    "charing cross tube station",
+    "trafalgar square underground station",
+    "trafalgar square tube station",
+    "strand underground station",
+    "charing cross strand underground station",
+    "charing cross strand tube station",
+    "strand tube station",
+    "charing cross underground station"
+   ],
+   "farringdon": [
+    "farringdon station",
+    "farringdon underground station",
+    "farringdon tube station",
+    "farringdon street underground station",
+    "farringdon street tube station",
+    "farringdon high holborn tube station",
+    "farringdon railway station",
+    "zfd"
+   ],
+   "barbican": [
+    "barbican tube station",
+    "barbican underground station",
+    "barbican station",
+    "barbican railway station",
+    "aldersgate underground station",
+    "aldersgate tube station",
+    "aldersgate street underground station",
+    "aldersgate street tube station",
+    "aldersgate barbican underground station",
+    "aldersgate barbican tube station"
+   ],
+   "angel": [
+    "angel tube station",
+    "angel underground station"
+   ],
+   "harrow wealdstone": [
+    "wealdstone",
+    "harrow wealdstone station",
+    "harrow and wealdstone station",
+    "harrow wealdstone underground station",
+    "harrow wealdstone tube station",
+    "harrow wealdstone railway station",
+    "hrw"
+   ],
+   "canary wharf": [
+    "canary wharf tube station"
+   ],
+   "tottenham court road": [
+    "tottenham court road station",
+    "tottenham court road tube station",
+    "tottenham court road underground station",
+    "tcr"
+   ],
+   "battersea power station": [
+    "battersea power station tube station",
+    "battersea underground station",
+    "battersea power"
+   ],
+   "piccadilly circus": [
+    "piccadilly circus tube station",
+    "piccadilly circus underground station",
+    "piccadilly circus station"
+   ],
+   "whitechapel": [
+    "whitechapel station",
+    "whitechapel underground station",
+    "whitechapel tube station",
+    "whitechapel mile end station",
+    "zlw"
+   ],
+   "westminster": [
+    "westminster tube station",
+    "westminster underground station",
+    "westminster station"
+   ],
+   "hampstead": [
+    "hampstead tube station",
+    "hampstead underground station"
+   ],
+   "waterloo": [
+    "waterloo tube station",
+    "waterloo underground station",
+    "waterloo station"
+   ],
+   "embankment": [
+    "embankment tube station",
+    "embankment underground station",
+    "embankment station",
+    "charing cross underground station",
+    "charing cross tube station",
+    "charing cross embankment tube station"
+   ],
+   "york road": [
+    "york road tube station",
+    "york road underground station"
+   ],
+   "earl s court": [
+    "earl s court tube station",
+    "earl s court underground station",
+    "earl s court station",
+    "earls court station"
+   ],
+   "south kensington": [
+    "south kensington tube station",
+    "south kensington underground station",
+    "south kensington station"
+   ],
+   "oxford circus": [
+    "oxford circus tube station",
+    "oxford circus underground station"
+   ],
+   "elephant castle": [
+    "elephant",
+    "elephant castle tube station",
+    "zel",
+    "elephant and castle underground station",
+    "elephant castle underground station",
+    "elephant castle station",
+    "elephant and castle"
+   ],
+   "ealing broadway": [
+    "ealing broadway station",
+    "ealing broadway underground station",
+    "ealing broadway tube station",
+    "ealing broadway railway station",
+    "eal"
+   ],
+   "bond street": [
+    "bond street station",
+    "bond street tube station",
+    "bond street underground station"
+   ],
+   "holborn": [
+    "holborn tube station",
+    "holborn underground station",
+    "holborn station",
+    "holborn kingway underground station",
+    "holborn kingway tube station"
+   ],
+   "arsenal": [
+    "arsenal tube station",
+    "gillespie road underground station",
+    "gillespie road tube station",
+    "arsenal underground station",
+    "arsenal highbury hill tube station"
+   ],
+   "down street": [
+    "down street tube station",
+    "down street underground station"
+   ],
+   "chesham": [
+    "chesham tube station",
+    "chesham underground station"
+   ],
+   "green park": [
+    "green park tube station",
+    "green park underground station",
+    "dover street underground station",
+    "dover street tube station",
+    "dover street",
+    "green"
+   ],
+   "covent garden": [
+    "covent garden tube station",
+    "covent garden underground station",
+    "covent garden station"
+   ],
+   "british museum": [
+    "british museum tube station",
+    "british"
+   ],
+   "aldgate": [
+    "aldgate tube station",
+    "aldgate underground station",
+    "aldgate station"
+   ],
+   "richmond": [
+    "richmond station",
+    "richmond underground station",
+    "richmond tube station",
+    "richmond railway station",
+    "rmd"
+   ],
+   "russell square": [
+    "russell square tube station",
+    "russell square underground station"
+   ],
+   "edgware road": [
+    "edgware road tube station",
+    "edgware road underground station",
+    "edgware road station"
+   ],
+   "heathrow terminal 5": [
+    "heathrow terminal 5 station",
+    "heathrow terminal 5 underground station",
+    "heathrow terminal 5 tube station",
+    "heathrow terminal 5 railway station",
+    "hwv"
+   ],
+   "old street": [
+    "old street station",
+    "old street underground station",
+    "old street tube station",
+    "old street railway station",
+    "old"
+   ],
+   "camden town": [
+    "camden town tube station",
+    "camden town underground station"
+   ],
+   "aldgate east": [
+    "aldgate east tube station",
+    "aldgate east underground station"
+   ],
+   "north greenwich": [
+    "north greenwich tube station",
+    "north greenwich underground station",
+    "north greenwich station"
+   ],
+   "euston": [
+    "euston tube station",
+    "euston underground station"
+   ],
+   "stockwell": [
+    "stockwell tube station",
+    "stockwell underground station",
+    "stockwell station"
+   ],
+   "gants hill": [
+    "gants hill tube station",
+    "gant s hill underground station"
+   ],
+   "gloucester road": [
+    "gloucester road tube station",
+    "gloucester road underground station",
+    "brompton gloucester road tube station"
+   ],
+   "blake hall": [
+    "blake hall tube station",
+    "blake hall station"
+   ],
+   "cockfosters": [
+    "cockfosters tube station",
+    "cockfosters underground station",
+    "cockfosters station"
+   ],
+   "willesden junction": [
+    "willesden junction station",
+    "willesden junction underground station",
+    "willesden junction tube station",
+    "willesden junction railway station"
+   ],
+   "putney bridge": [
+    "putney bridge tube station",
+    "putney bridge underground station",
+    "putney bridge station",
+    "putney bridge hurlingham tube station",
+    "putney bridge fulham underground station",
+    "putney bridge fulham tube station",
+    "putney"
+   ],
+   "highgate": [
+    "highgate tube station",
+    "highgate underground station",
+    "highgate railway station",
+    "highgate high level station"
+   ],
+   "mornington crescent": [
+    "mornington crescent tube station",
+    "mornington crescent underground station"
+   ],
+   "shoreditch": [
+    "shoreditch tube station"
+   ],
+   "roding valley": [
+    "roding valley tube station",
+    "roding valley station",
+    "roding valley underground station",
+    "roding"
+   ],
+   "canada water": [
+    "canada water station",
+    "canada water underground station",
+    "canada water tube station",
+    "zcw"
+   ],
+   "amersham": [
+    "amersham station",
+    "amersham underground station",
+    "amersham tube station",
+    "amersham chesham bois tube station",
+    "amersham chesham bois station",
+    "amr"
+   ],
+   "upminster": [
+    "upminster station",
+    "upminster underground station",
+    "upminster tube station",
+    "upminster railway station",
+    "upm"
+   ],
+   "barking": [
+    "barking station",
+    "barking underground station",
+    "barking tube station",
+    "barking railway station",
+    "bkg"
+   ],
+   "temple": [
+    "temple tube station",
+    "temple underground station",
+    "temple station"
+   ],
+   "heathrow terminals 2 3": [
+    "heathrow",
+    "heathrow terminals 2 3 tube station",
+    "heathrow terminal 2 3 tube station",
+    "heathrow central underground station",
+    "heathrow central tube station"
+   ],
+   "paddington": [
+    "paddington tube station",
+    "paddington praed street tube station",
+    "paddington underground station",
+    "paddington circle district lines",
+    "paddington bakerloo line"
+   ],
+   "morden": [
+    "morden tube station",
+    "morden underground station"
+   ],
+   "epping": [
+    "epping tube station",
+    "epping underground station"
+   ],
+   "arnos grove": [
+    "arnos grove tube station",
+    "arnos grove underground station",
+    "arnos grove tube staton"
+   ],
+   "wembley park": [
+    "wembley park tube station",
+    "wembley park underground station",
+    "wembley"
+   ],
+   "west ham": [
+    "west ham station",
+    "west ham underground station",
+    "west ham tube station",
+    "west ham railway station",
+    "weh",
+    "west ham dlr station"
+   ],
+   "barons court": [
+    "barons court tube station",
+    "barons court underground station",
+    "barons court station"
+   ],
+   "leicester square": [
+    "leicester square tube station",
+    "leicester square underground station"
+   ],
+   "nine elms": [
+    "nine elms tube station",
+    "nine elms underground station"
+   ],
+   "fulham broadway": [
+    "fulham broadway tube station",
+    "walham green underground station",
+    "walham green tube station",
+    "fulham broadway underground station",
+    "fulham broadway station"
+   ],
+   "tower hill": [
+    "tower hill tube station",
+    "tower hill underground station",
+    "mark lane underground station",
+    "mark lane tube station",
+    "tower hill station"
+   ],
+   "kennington": [
+    "kennington tube station",
+    "kennington underground station"
+   ],
+   "uxbridge": [
+    "uxbridge tube station",
+    "uxbridge underground station"
+   ],
+   "euston square": [
+    "euston square tube station",
+    "gower street underground station",
+    "gower street tube station",
+    "euston square underground station",
+    "euston square station"
+   ],
+   "turnham green": [
+    "turnham green tube station",
+    "turnham green underground station"
+   ],
+   "north end": [
+    "north end tube station",
+    "north end underground station",
+    "bull bush underground station",
+    "bull bush tube station"
+   ],
+   "mill hill east": [
+    "mill hill east tube station",
+    "mill hill railway station",
+    "mill hill east underground station"
+   ],
+   "acton town": [
+    "acton town tube station",
+    "mill hill park underground station",
+    "mill hill park tube station",
+    "acton town underground station",
+    "acton town station"
+   ],
+   "canning town": [
+    "canning town station",
+    "zcb",
+    "canning town underground station",
+    "canning town tube station"
+   ],
+   "brixton": [
+    "brixton tube station",
+    "brixton underground station"
+   ],
+   "pimlico": [
+    "pimlico tube station",
+    "pimlico underground station"
+   ],
+   "sloane square": [
+    "sloane square tube station",
+    "sloane square underground station",
+    "sloane square station"
+   ],
+   "hatton cross": [
+    "hatton cross tube station",
+    "hatton cross underground station"
+   ],
+   "hammersmith": [
+    "hammersmith tube station",
+    "hammersmith underground station",
+    "hammersmith station"
+   ],
+   "harrow on the hill": [
+    "harrow on the hill station",
+    "harrow on the hill underground station",
+    "harrow on the hill tube station",
+    "harrow on the hill railway station"
+   ],
+   "goodge street": [
+    "goodge street tube station",
+    "goodge street underground station"
+   ],
+   "west brompton": [
+    "west brompton station",
+    "west brompton underground station",
+    "west brompton tube station",
+    "west brompton railway station",
+    "wbp"
+   ],
+   "king william street": [
+    "king william street tube station"
+   ],
+   "notting hill gate": [
+    "notting hill gate tube station",
+    "notting hill gate underground station",
+    "notting hill gate station"
+   ],
+   "mansion house": [
+    "mansion house tube station",
+    "mansion house underground station",
+    "mansion house station"
+   ],
+   "edgware": [
+    "edgware tube station",
+    "edgware underground station"
+   ],
+   "warren street": [
+    "warren street tube station",
+    "warren street underground station",
+    "euston road underground station",
+    "euston road tube station",
+    "warren street station"
+   ],
+   "watford": [
+    "watford tube station",
+    "watford met",
+    "watford station",
+    "watford underground station"
+   ],
+   "blackhorse road": [
+    "blackhorse road station",
+    "blackhorse road underground station",
+    "blackhorse road tube station",
+    "blackhorse road railway station",
+    "bho"
+   ],
+   "south kentish town": [
+    "south kentish town tube station",
+    "south kentish town underground station",
+    "castle road underground station",
+    "castle road tube station"
+   ],
+   "st john s wood": [
+    "st john s wood tube station",
+    "st john s wood underground station",
+    "st john s wood station"
+   ],
+   "finchley road": [
+    "finchley road tube station",
+    "finchley road underground station"
+   ],
+   "swiss cottage": [
+    "swiss cottage tube station",
+    "swiss cottage underground station"
+   ],
+   "wood lane": [
+    "wood lane tube station",
+    "wood lane underground station",
+    "wood lane station"
+   ],
+   "brompton road": [
+    "brompton road tube station",
+    "brompton road underground station"
+   ],
+   "high street kensington": [
+    "high street kensington tube station",
+    "high street kensington station",
+    "zhs"
+   ],
+   "kew gardens": [
+    "kew gardens station",
+    "kew gardens underground station",
+    "kew gardens tube station",
+    "kew gardens railway station",
+    "kwg"
+   ],
+   "lambeth north": [
+    "lambeth north tube station",
+    "westminster bridge road tube station",
+    "lambeth north underground station",
+    "lambeth north station",
+    "kennington road underground station",
+    "kennington road tube station"
+   ],
+   "queen s park": [
+    "queen s park station",
+    "queen s park railway station",
+    "qpw",
+    "queen s park underground station",
+    "queen s park tube station",
+    "queen s"
+   ],
+   "north weald": [
+    "north weald railway station",
+    "north weald station"
+   ],
+   "chalfont latimer": [
+    "chalfont latimer station",
+    "chalfont road railway station",
+    "chalfont latimer underground station",
+    "chalfont latimer tube station",
+    "chalfont latimer railway station",
+    "cfo"
+   ],
+   "wembley central": [
+    "wembley central station",
+    "wembley for sudbury underground station",
+    "wembley for sudbury tube station",
+    "wembley for sudbury railway station",
+    "wembley central underground station",
+    "wembley central tube station",
+    "wembley central railway station",
+    "sudbury wembley railway station",
+    "sudbury railway station",
+    "wmb"
+   ],
+   "heathrow terminal 4": [
+    "heathrow terminal 4 tube station",
+    "heathrow terminal 4 underground station"
+   ],
+   "clapham common": [
+    "clapham common tube station",
+    "clapham common underground station"
+   ],
+   "st james s park": [
+    "st james s park tube station",
+    "st james s park underground station",
+    "st james s park station",
+    "st james s"
+   ],
+   "chancery lane": [
+    "chancery lane tube station",
+    "chancery lane underground station",
+    "chancery lane grays inn tube station"
+   ],
+   "archway": [
+    "archway tube station",
+    "highgate archway underground station",
+    "highgate archway tube station",
+    "archway underground station",
+    "archway highgate underground station",
+    "archway highgate tube station",
+    "highgate underground station",
+    "highgate tube station"
+   ],
+   "west ruislip": [
+    "west ruislip station",
+    "west ruislip underground station",
+    "west ruislip tube station",
+    "west ruislip for ickenham tube station"
+   ],
+   "golders green": [
+    "golders green tube station",
+    "golders green underground station"
+   ],
+   "tooting broadway": [
+    "tooting broadway tube station",
+    "tooting broadway underground station"
+   ],
+   "st paul s": [
+    "st paul s tube station",
+    "st paul s underground station",
+    "st paul s station",
+    "post office underground station",
+    "post office tube station"
+   ],
+   "stanmore": [
+    "stanmore tube station",
+    "stanmore underground station",
+    "stanmore station"
+   ],
+   "knightsbridge": [
+    "knightsbridge tube station",
+    "knightsbridge underground station"
+   ],
+   "shepherd s bush": [
+    "shepherd s bush tube station",
+    "shephjerd s bush underground station",
+    "shepherd s bush station"
+   ],
+   "high barnet": [
+    "high barnet tube station",
+    "hign barnet underground station"
+   ],
+   "marble arch": [
+    "marble arch tube station",
+    "marble arch underground station"
+   ],
+   "greenford": [
+    "greenford station",
+    "greenford underground station",
+    "greenford tube station",
+    "greenford railway station",
+    "gfd"
+   ],
+   "great portland street": [
+    "great portland street tube station",
+    "portland road underground station",
+    "great portland street station"
+   ],
+   "southgate": [
+    "southgate tube station",
+    "southgate underground station"
+   ],
+   "westbourne park": [
+    "westbourne park tube station",
+    "westbourne park underground station",
+    "westbourne"
+   ],
+   "leytonstone": [
+    "leytonstone tube station",
+    "leytsonstone underground station"
+   ],
+   "city road": [
+    "city road tube station"
+   ],
+   "chalk farm": [
+    "chalk farm tube station",
+    "chalk farm underground station"
+   ],
+   "victoria": [
+    "victoria tube station",
+    "victoria underground station"
+   ],
+   "east finchley": [
+    "east finchley tube station",
+    "east finchley underground station"
+   ],
+   "white city": [
+    "white city tube station",
+    "white city underground station",
+    "white city station",
+    "white"
+   ],
+   "wood green": [
+    "wood green tube station",
+    "wood green underground station"
+   ],
+   "turnpike lane": [
+    "turnpike lane tube station",
+    "turnpike lane underground station"
+   ],
+   "east ham": [
+    "east ham tube station",
+    "east ham underground station",
+    "east ham railway station"
+   ],
+   "mile end": [
+    "mile end tube station",
+    "mile end underground station"
+   ],
+   "southwark": [
+    "southwark tube station",
+    "southwark london underground station",
+    "southwark underground station"
+   ],
+   "royal oak": [
+    "royal oak tube station",
+    "royal oak underground station"
+   ],
+   "holloway road": [
+    "holloway road tube station",
+    "holloway road underground station"
+   ],
+   "finchley central": [
+    "finchley central tube station",
+    "finchley central underground station",
+    "finchley hendon railway station",
+    "finchley church end railway station",
+    "finchley railway station"
+   ],
+   "manor house": [
+    "manor house tube station",
+    "manor house underground station"
+   ],
+   "gunnersbury": [
+    "gunnersbury station",
+    "gun",
+    "gunnersbury underground station",
+    "gunnersbury tube station",
+    "gunnersbury railway station"
+   ],
+   "colindale": [
+    "colindale tube station",
+    "colindale underground station"
+   ],
+   "regent s park": [
+    "regent s park tube station",
+    "regen ts park underground station",
+    "regent s"
+   ],
+   "maida vale": [
+    "maida vale tube station",
+    "maida vale underground station"
+   ],
+   "moor park": [
+    "moor park tube station",
+    "sandy lodge station",
+    "moor park underground station",
+    "moor park sandy lodge tube station",
+    "moor"
+   ],
+   "bromley by bow": [
+    "bromley by bow tube station",
+    "bromley by bow underground station",
+    "bromley underground station",
+    "bromley tube station",
+    "bromley railway station"
+   ],
+   "warwick avenue": [
+    "warwick avenue tube station",
+    "warwick avenue underground station"
+   ],
+   "oval": [
+    "oval tube station",
+    "oval underground station"
+   ],
+   "hounslow west": [
+    "hounslow west tube station",
+    "hounslow west underground station",
+    "hounslow west station",
+    "hounslow barracks underground station",
+    "hounslow barracks tube station"
+   ],
+   "caledonian road": [
+    "caledonian road tube station",
+    "caledonian road underground station"
+   ],
+   "hendon central": [
+    "hendon central tube station",
+    "hendon central underground station"
+   ],
+   "bayswater": [
+    "bayswater tube station",
+    "bayswater underground station",
+    "bayswater queensway underground station",
+    "bayswater station"
+   ],
+   "shepherd s bush market": [
+    "shepherd s bush market tube station",
+    "shepherd s bush underground station",
+    "shepherd s bush market station",
+    "shepherd s bush tube station"
+   ],
+   "clapham north": [
+    "clapham north tube station",
+    "clapham road underground station",
+    "clapham road tube station",
+    "clapham north underground station"
+   ],
+   "newbury park": [
+    "newbury park tube station",
+    "newbury park underground station",
+    "newbury park railway station",
+    "newbury"
+   ],
+   "hainault": [
+    "hainault tube station",
+    "hainault underground station"
+   ],
+   "willesden green": [
+    "willesden green tube station",
+    "willesden green underground station"
+   ],
+   "mark lane": [
+    "mark lane tube station",
+    "tower hill tube station"
+   ],
+   "loughton": [
+    "loughton tube station",
+    "loughton underground station",
+    "loughton railway station"
+   ],
+   "borough": [
+    "borough tube station",
+    "borough underground station"
+   ],
+   "rayners lane": [
+    "rayners lane tube station",
+    "rayners lane underground station",
+    "rayner s lane underground station",
+    "rayner s lane tube station"
+   ],
+   "clapham south": [
+    "clapham south tube station",
+    "clapham south underground station"
+   ],
+   "hanger lane": [
+    "hanger lane tube station",
+    "hanger lane underground station"
+   ],
+   "boston manor": [
+    "boston manor tube station",
+    "boston road underground station",
+    "boston road tube station",
+    "boston manor underground station"
+   ],
+   "woodford": [
+    "woodford tube station",
+    "woodford underground station"
+   ],
+   "hyde park corner": [
+    "hyde park corner tube station",
+    "hyde park corner underground station"
+   ],
+   "north acton": [
+    "north acton tube station",
+    "north acton underground station",
+    "north acton station"
+   ],
+   "east putney": [
+    "east putney tube station",
+    "east putney underground station",
+    "east putney station"
+   ],
+   "hillingdon": [
+    "hillingdon tube station",
+    "hillingdon underground station",
+    "hillingdon swakeleys underground station",
+    "hillingdon swakeleys tube station"
+   ],
+   "tooting bec": [
+    "tooting bec tube station",
+    "trinity road tooting bec tube station",
+    "tooting bec underground station",
+    "tooting bec station"
+   ],
+   "latimer road": [
+    "latimer road tube station",
+    "latimer road underground station"
+   ],
+   "stonebridge park": [
+    "stonebridge park station",
+    "stonebridge park underground station",
+    "stonebridge park tube station",
+    "stonebridge park railway station",
+    "sbp",
+    "stonebridge"
+   ],
+   "redbridge": [
+    "redbridge tube station",
+    "redbridge underground station"
+   ],
+   "rickmansworth": [
+    "rickmansworth station",
+    "rickmansworth underground station",
+    "rickmansworth tube station",
+    "rickmansworth railway station",
+    "ric"
+   ],
+   "queensway": [
+    "queensway tube station",
+    "queensway underground station",
+    "queen s road undergound station",
+    "queen s road tube station"
+   ],
+   "chiswick park": [
+    "chiswick park tube station",
+    "chiswick park underground station",
+    "chiswick park acton green tube station",
+    "acton green underground station",
+    "acton green tube station",
+    "chiswick"
+   ],
+   "south ealing": [
+    "south ealing tube station",
+    "south ealing underground station",
+    "south ealing station"
+   ],
+   "south woodford": [
+    "south woodford tube station",
+    "south woodford underground station",
+    "south woodford george lane tube station",
+    "george lane railway station"
+   ],
+   "theydon bois": [
+    "theydon bois tube station",
+    "theydon railway station",
+    "theydon bois underground station"
+   ],
+   "ladbroke grove": [
+    "ladbroke grove tube station",
+    "notting hill underground station",
+    "ladbroke grove underground station"
+   ],
+   "belsize park": [
+    "belsize park tube station",
+    "belsize park underground station",
+    "belsize"
+   ],
+   "stepney green": [
+    "stepney green tube station",
+    "stepney green underground station"
+   ],
+   "parsons green": [
+    "parsons green tube station",
+    "parsons green underground station",
+    "parsons green station"
+   ],
+   "harlesden": [
+    "harlesden station",
+    "harlesden underground station",
+    "harlesden tube station",
+    "harlesden railway station",
+    "hdn"
+   ],
+   "kensal green": [
+    "kensal green station",
+    "kensal green underground station",
+    "kensal green tube station",
+    "knl"
+   ],
+   "kilburn": [
+    "kilburn tube station",
+    "kilburn underground station"
+   ],
+   "northfields": [
+    "northfields tube station",
+    "northfields underground station",
+    "northfields little ealing tube station",
+    "northfield halt underground station",
+    "northfield halt tube station"
+   ],
+   "park royal": [
+    "park royal tube station",
+    "park royal underground station",
+    "park royal hanger hill tube station"
+   ],
+   "neasden": [
+    "neasden tube station",
+    "neaden underground station"
+   ],
+   "oakwood": [
+    "oakwood tube station",
+    "oakwood underground station",
+    "enfield west underground station",
+    "enfield west tube station",
+    "enfield west oakwood underground station",
+    "enfield west oakwood tube station"
+   ],
+   "leyton": [
+    "leyton tube station",
+    "low leyton railway station",
+    "leyton underground station",
+    "leyton station"
+   ],
+   "osterley": [
+    "osterley tube station",
+    "osterley underground station"
+   ],
+   "stamford brook": [
+    "stamford brook tube station",
+    "stamford brook underground station"
+   ],
+   "grange hill": [
+    "grange hill tube station",
+    "grange hill underground station"
+   ],
+   "tufnell park": [
+    "tufnell park tube station",
+    "tufnell park underground station",
+    "tufnell"
+   ],
+   "ealing common": [
+    "ealing common tube station",
+    "ealing common underground station",
+    "ealing common station"
+   ],
+   "lancaster gate": [
+    "lancaster gate tube station",
+    "lancaster gate underground station"
+   ],
+   "burnt oak": [
+    "burnt oak tube station",
+    "burnt oak underground station",
+    "burnt oak watling underground station",
+    "burnt oak watling tube station"
+   ],
+   "bermondsey": [
+    "bermondsey tube station",
+    "bermondsey underground station"
+   ],
+   "preston road": [
+    "preston road tube station",
+    "preston road underground station",
+    "zpr"
+   ],
+   "west hampstead": [
+    "west hampstead tube station",
+    "west hampstead underground station"
+   ],
+   "chorleywood": [
+    "chorleywood station",
+    "chorleywood underground station",
+    "chorleywood tube station",
+    "chorleywood railway station",
+    "chorley wood underground station",
+    "chorley wood tube station",
+    "chorley wood station",
+    "chorley wood railway station",
+    "chorley wood chenies station",
+    "clw"
+   ],
+   "east acton": [
+    "east acton tube station",
+    "east acton underground station",
+    "east acton station"
+   ],
+   "kilburn park": [
+    "kilburn park tube station",
+    "kilburn park underground station"
+   ],
+   "marlborough road": [
+    "marlborough road tube station",
+    "marlborough road station",
+    "marlborough road railway station"
+   ],
+   "bounds green": [
+    "bounds green tube station",
+    "bounds green underground station"
+   ],
+   "dollis hill": [
+    "dollis hill tube station",
+    "dollis hill underground station"
+   ],
+   "upton park": [
+    "upton park tube station",
+    "upton park underground station",
+    "upton"
+   ],
+   "south wimbledon": [
+    "south wimbledon tube station",
+    "south wimbledon underground station",
+    "south wimbledon merton tube station"
+   ],
+   "northolt": [
+    "northolt tube station",
+    "northolt underground station",
+    "northolt station"
+   ],
+   "debden": [
+    "debden tube station",
+    "debden underground station",
+    "chigwell road railway station",
+    "chigwell lane railway station"
+   ],
+   "bow road": [
+    "bow road tube station",
+    "bow road underground station"
+   ],
+   "st mary s whitechapel road": [
+    "st mary s whitechapel road tube station",
+    "st mary s tube station"
+   ],
+   "sudbury town": [
+    "sudbury town tube station",
+    "sudbury town underground station"
+   ],
+   "croxley": [
+    "croxley tube station",
+    "croxley green underground station",
+    "croxley green tube station",
+    "croxley underground station"
+   ],
+   "brent cross": [
+    "brent cross tube station",
+    "brent underground station",
+    "brent tube station",
+    "brent cross underground station"
+   ],
+   "goldhawk road": [
+    "goldhawk road tube station",
+    "goldhawk road underground station",
+    "goldhawk road station"
+   ],
+   "perivale": [
+    "perivale tube station",
+    "perivale underground station",
+    "perivale halt railway station"
+   ],
+   "southfields": [
+    "southfields tube station",
+    "southfields underground station",
+    "southfields station"
+   ],
+   "colliers wood": [
+    "colliers wood tube station",
+    "colliers wood underground station"
+   ],
+   "south ruislip": [
+    "south ruislip station",
+    "south ruislip underground station",
+    "south ruislip tube station",
+    "northolt junction railway station",
+    "south ruislip railway station"
+   ],
+   "lord s": [
+    "lord s tube station",
+    "st john s wood road"
+   ],
+   "ruislip": [
+    "ruislip tube station",
+    "ruislip underground station"
+   ],
+   "west kensington": [
+    "west kensington tube station",
+    "west kensington underground station",
+    "west kensington station"
+   ],
+   "buckhurst hill": [
+    "buckhurst hill tube station",
+    "buckhurst hill underground station"
+   ],
+   "canons park": [
+    "canons park tube station",
+    "canons park underground station",
+    "canons park edgware underground station",
+    "canons park edgware tube station",
+    "canons"
+   ],
+   "south harrow": [
+    "south harrow tube station",
+    "south harrow underground station"
+   ],
+   "alperton": [
+    "alperton tube station",
+    "perivale alperton railway station",
+    "alperton underground station"
+   ],
+   "kenton": [
+    "kenton station",
+    "kenton railway station",
+    "kenton underground station",
+    "kenton tube station",
+    "knt"
+   ],
+   "hounslow east": [
+    "hounslow east tube station",
+    "hounslow town underground station",
+    "hounslow town tube station",
+    "hounslow east underground station",
+    "hounslow east station"
+   ],
+   "dagenham east": [
+    "dagenham east tube station",
+    "dagenham underground station",
+    "dagenham east underground station"
+   ],
+   "dagenham heathway": [
+    "dagenham heathway tube station",
+    "dagenham heathway underground station"
+   ],
+   "ravenscourt park": [
+    "ravenscourt park tube station",
+    "shaftesbury road railway station",
+    "ravenscourt park underground station",
+    "ravenscourt"
+   ],
+   "south kenton": [
+    "south kenton station",
+    "south kenton underground station",
+    "south kenton tube station",
+    "south kenton railway station",
+    "sok"
+   ],
+   "becontree": [
+    "becontree tube station",
+    "gale street railway station",
+    "becontree underground station",
+    "becontree railway station"
+   ],
+   "pinner": [
+    "pinner tube station",
+    "pinner underground station",
+    "zpi"
+   ],
+   "upminster bridge": [
+    "upminster bridge tube station",
+    "upminster bridge underground station",
+    "upminster bridge station"
+   ],
+   "totteridge whetstone": [
+    "totteridge",
+    "totteridge whetstone tube station",
+    "totteridge and whetstone tube station",
+    "totteridge railway station",
+    "totteridge whetstone underground station"
+   ],
+   "hornchurch": [
+    "hornchurch tube station",
+    "hornchurch underground station",
+    "hornchurch railway station"
+   ],
+   "hounslow central": [
+    "hounslow central tube station",
+    "hounslow central underground station",
+    "hounslow central station",
+    "heston hounslow underground station",
+    "heston hounslow tube station"
+   ],
+   "chigwell": [
+    "chigwell tube station",
+    "chigwell underground station"
+   ],
+   "ickenham": [
+    "ickenham tube station",
+    "ickenham underground station"
+   ],
+   "plaistow": [
+    "plaistow tube station",
+    "plaistow underground station"
+   ],
+   "holland park": [
+    "holland park tube station",
+    "holland park underground station",
+    "holland park station",
+    "holland"
+   ],
+   "northwood": [
+    "northwood tube station",
+    "northwood underground station",
+    "znd"
+   ],
+   "upney": [
+    "upney tube station",
+    "upney underground station"
+   ],
+   "eastcote": [
+    "eastcote tube station",
+    "eastcote underground station"
+   ],
+   "wanstead": [
+    "wanstead tube station",
+    "wanstead underground station"
+   ],
+   "osterley spring grove": [
+    "osterley spring grove tube station"
+   ],
+   "west acton": [
+    "west acton tube station",
+    "west acton underground station",
+    "west acton station"
+   ],
+   "woodside park": [
+    "woodside park tube station",
+    "woodside park underground station",
+    "torrington park woodside railway station",
+    "woodside"
+   ],
+   "northwick park": [
+    "northwick park tube station",
+    "northwick park underground station",
+    "northwick park kenton tube station",
+    "northwick"
+   ],
+   "kingsbury": [
+    "kingsbury tube station",
+    "kingsbury underground station"
+   ],
+   "queensbury": [
+    "queensbury tube station",
+    "queensbury underground station"
+   ],
+   "ruislip gardens": [
+    "ruislip gardens tube station",
+    "ruislip gardens underground station",
+    "ruislip gardens station",
+    "ruislip gardens railway station"
+   ],
+   "barkingside": [
+    "barkingside tube station",
+    "barkingside underground station"
+   ],
+   "wimbledon park": [
+    "wimbledon park tube station",
+    "wimbledon park underground station",
+    "wimbledon park station",
+    "wpk"
+   ],
+   "north wembley": [
+    "north wembley station",
+    "north wembley underground station",
+    "north wembley tube station",
+    "north wembley railway station",
+    "nwb"
+   ],
+   "snaresbrook": [
+    "snaresbrook tube station",
+    "snaresbrook underground station",
+    "snaresbrook wanstead railway station"
+   ],
+   "north ealing": [
+    "north ealing tube station",
+    "north ealing underground station"
+   ],
+   "sudbury hill": [
+    "sudbury hill tube station",
+    "sudbury hill underground station"
+   ],
+   "elm park": [
+    "elm park tube station",
+    "elm park underground station"
+   ],
+   "fairlop": [
+    "fairlop tube station",
+    "fairlop underground station"
+   ],
+   "west finchley": [
+    "west finchley tube station",
+    "west finchley underground station"
+   ],
+   "northwood hills": [
+    "northwood hills tube station",
+    "northwood hills underground station"
+   ],
+   "ruislip manor": [
+    "ruislip manor tube station",
+    "ruislip manor underground station"
+   ],
+   "north harrow": [
+    "north harrow tube station",
+    "znh"
+   ],
+   "hounslow town": [
+    "hounslow town tube station",
+    "hounslow town station"
+   ],
+   "uxbridge road": [
+    "uxbridge road tube station"
+   ],
+   "west harrow": [
+    "west harrow tube station",
+    "west harrow underground station"
+   ],
+   "park royal twyford abbey": [
+    "park royal twyford abbey tube station",
+    "park royal twyford"
+   ],
+   "vauxhall": [
+    "vauxhall tube station",
+    "vxh",
+    "vauxhall underground station"
+   ],
+   "cannon street": [
+    "cannon street tube station",
+    "cannon street station"
+   ],
+   "beckton": [
+    "beckton tube station"
+   ],
+   "blackfriars": [
+    "blackfriars tube station",
+    "blackfriars underground station",
+    "blackfriars tube"
+   ],
+   "bank": [
+    "bank tube station"
+   ],
+   "finsbury park": [
+    "finsbury park tube station",
+    "finsbury park underground station",
+    "finsbury"
+   ],
+   "highbury islington": [
+    "highbury",
+    "islington",
+    "highbury islington tube station"
+   ],
+   "kensington olympia": [
+    "olympia"
+   ],
+   "kentish town": [
+    "kentish town tube station",
+    "kentish town underground station"
+   ],
+   "liverpool street": [
+    "liverpool street tube station"
+   ],
+   "london bridge": [
+    "london bridge tube station",
+    "london bridge station",
+    "london bridge underground station",
+    "london"
+   ],
+   "marylebone": [
+    "marylebone tube station",
+    "marylebone undeground station"
+   ],
+   "monument": [
+    "monument tube station"
+   ],
+   "seven sisters": [
+    "seven sisters station",
+    "seven sisters underground station",
+    "seven sisters tube station",
+    "seven sisters railway station",
+    "svs"
+   ],
+   "stratford": [
+    "stratford tube station",
+    "stratford underground station"
+   ],
+   "tottenham hale": [
+    "tottenham hale tube station"
+   ],
+   "walthamstow central": [
+    "walthamstow",
+    "walthamstow central tube station"
+   ],
+   "wapping": [
+    "wapping tube station"
+   ],
+   "wimbledon": [
+    "wimbledon underground stop",
+    "wimbledon underground station",
+    "wimbledon tube stop",
+    "wimbledon tube station"
+   ]
+  },
+  "wrong": "Clapham Junction"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a winner of the Nobel Prize in Physics.",
+  "pool": {
+   "rookie": [
+    "Albert Einstein",
+    "Marie Curie",
+    "Francis Halzen",
+    "Geoffrey Hinton",
+    "Richard Feynman",
+    "Niels Bohr",
+    "Werner Heisenberg",
+    "Erwin Schrödinger",
+    "Roger Penrose",
+    "C. V. Raman",
+    "Enrico Fermi",
+    "Max Planck",
+    "Paul Dirac",
+    "Guglielmo Marconi",
+    "Subrahmanyan Chandrasekhar",
+    "Max Born",
+    "Pierre Curie",
+    "Ernest Lawrence",
+    "William Shockley",
+    "Wilhelm Röntgen",
+    "J. J. Thomson",
+    "Abdus Salam",
+    "Kip Thorne",
+    "Wolfgang Pauli",
+    "Lev Landau",
+    "Aage Bohr",
+    "John Bardeen",
+    "Luis Walter Alvarez",
+    "Hans Bethe",
+    "Charles K. Kao",
+    "Shuji Nakamura",
+    "Peter Higgs",
+    "Murray Gell-Mann",
+    "Steven Chu",
+    "James Chadwick"
+   ],
+   "specialist": [
+    "David Gross",
+    "Eugene Wigner",
+    "Claude Cohen-Tannoudji",
+    "Louis de Broglie",
+    "Yang Chen-Ning",
+    "Steven Weinberg",
+    "Hendrik Lorentz",
+    "Henri Becquerel",
+    "John Hopfield",
+    "Donna Strickland",
+    "Isidor Rabi",
+    "Jack Kilby",
+    "Julian Schwinger",
+    "Patrick Blackett",
+    "Andre Geim",
+    "Heike Kamerlingh Onnes",
+    "Frank Wilczek",
+    "John M. Martinis",
+    "Lawrence Bragg",
+    "John William Strutt, 3rd Baron Rayleigh",
+    "Tsung-Dao Lee",
+    "Pyotr Kapitsa",
+    "Arthur B. McDonald",
+    "Anne L'Huillier",
+    "Albert A. Michelson",
+    "Robert Millikan",
+    "Gerard 't Hooft",
+    "John Clarke",
+    "Eric Allin Cornell",
+    "Konstantin Novoselov",
+    "George Smoot",
+    "Maria Goeppert Mayer",
+    "Felix Bloch",
+    "Philipp Lenard",
+    "Arthur Compton",
+    "Brian Josephson",
+    "Michel Devoret",
+    "Hideki Yukawa",
+    "John Clauser",
+    "Johannes Diderik van der Waals",
+    "John Cockcroft",
+    "Giorgio Parisi",
+    "Alain Aspect",
+    "Max von Laue",
+    "Pavel Cherenkov",
+    "Anton Zeilinger",
+    "Sheldon Glashow",
+    "William Henry Bragg",
+    "Shin'ichirō Tomonaga",
+    "François Englert",
+    "Samuel C. C. Ting",
+    "Andrea M. Ghez",
+    "Didier Queloz",
+    "James Franck",
+    "Dennis Gabor",
+    "William Daniel Phillips",
+    "George Paget Thomson"
+   ],
+   "elite": [
+    "Walter Brattain",
+    "Robert Woodrow Wilson",
+    "Yoichiro Nambu",
+    "Ernest Walton",
+    "Saul Perlmutter",
+    "Emilio Segrè",
+    "Adam Riess",
+    "Ferenc Krausz",
+    "Brian Schmidt",
+    "Kenneth G. Wilson",
+    "Jim Peebles",
+    "Arthur Ashkin",
+    "Barry Barish",
+    "Michel Mayor",
+    "Rainer Weiss",
+    "Arno Allan Penzias",
+    "Vitaly Ginzburg",
+    "Leon M. Lederman",
+    "Igor Tamm",
+    "Syukuro Manabe",
+    "Philip W. Anderson",
+    "Leo Esaki",
+    "Pierre Agostini",
+    "Serge Haroche",
+    "Robert Hofstadter",
+    "Charles H. Townes",
+    "Otto Stern",
+    "Wolfgang Ketterle",
+    "Gabriel Lippmann",
+    "Antony Hewish",
+    "Johannes Stark",
+    "Georges Charpak",
+    "Frederick Reines",
+    "Hannes Alfvén",
+    "Carl Wieman",
+    "Edward Mills Purcell",
+    "Carl David Anderson",
+    "Walther Bothe",
+    "John C. Mather",
+    "Roy J. Glauber",
+    "Reinhard Genzel",
+    "Isamu Akasaki",
+    "Carlo Rubbia",
+    "Ivar Giaever",
+    "Leon Cooper",
+    "Pieter Zeeman",
+    "Zhores Alferov",
+    "Jack Steinberger",
+    "Wilhelm Wien",
+    "Percy Williams Bridgman",
+    "Takaaki Kajita",
+    "Pierre-Gilles de Gennes",
+    "John Robert Schrieffer",
+    "Hiroshi Amano",
+    "John L. Hall",
+    "Gustav Ludwig Hertz",
+    "Anthony Leggett",
+    "Klaus Hasselmann",
+    "Gustaf Dalén",
+    "Robert B. Laughlin",
+    "Ernst Ruska",
+    "Wolfgang Paul",
+    "Duncan Haldane",
+    "K. Ferdinand Braun",
+    "John Hasbrouck Van Vleck",
+    "Jean Perrin",
+    "Klaus von Klitzing",
+    "Theodor W. Hänsch",
+    "Gérard Mourou"
+   ],
+   "kingpin": [
+    "Alexander Prokhorov",
+    "Frits Zernike",
+    "J. Michael Kosterlitz",
+    "Jerome Isaac Friedman",
+    "Edward Victor Appleton",
+    "Masatoshi Koshiba",
+    "Martin Ryle",
+    "David J. Wineland",
+    "Willis Lamb",
+    "Joseph Hooton Taylor Jr.",
+    "Alfred Kastler",
+    "Daniel C. Tsui",
+    "Henry Way Kendall",
+    "Alexei Abrikosov",
+    "Clinton Davisson",
+    "Ilya Frank",
+    "Hugh David Politzer",
+    "Arthur Leonard Schawlow",
+    "Raymond Davis Jr.",
+    "William Alfred Fowler",
+    "Burton Richter",
+    "Nevill Mott",
+    "Riccardo Giacconi",
+    "Martinus J. G. Veltman",
+    "Makoto Kobayashi",
+    "Peter Grünberg",
+    "Gerd Binnig",
+    "Herbert Kroemer",
+    "Rudolf Mössbauer",
+    "C. T. R. Wilson",
+    "Victor Hess",
+    "Richard E. Taylor",
+    "Owen Chamberlain",
+    "Willard Boyle",
+    "Nicolaas Bloembergen",
+    "George E. Smith",
+    "Nikolay Basov",
+    "David Thouless",
+    "Polykarp Kusch",
+    "Melvin Schwartz",
+    "C. F. Powell",
+    "Toshihide Maskawa",
+    "Martin Lewis Perl",
+    "David Lee",
+    "Norman Ramsey Jr.",
+    "Louis Néel",
+    "Simon van der Meer",
+    "Albert Fert",
+    "Manne Siegbahn",
+    "Douglas Osheroff",
+    "James Cronin",
+    "Russell Alan Hulse",
+    "Bertram Brockhouse",
+    "Charles Barkla",
+    "Kai Siegbahn",
+    "Georg Bednorz",
+    "Heinrich Rohrer",
+    "J. Hans D. Jensen",
+    "Donald Glaser",
+    "Owen Richardson",
+    "James Rainwater",
+    "K. Alex Müller",
+    "Hans Georg Dehmelt",
+    "Ben Roy Mottelson",
+    "Robert Coleman Richardson",
+    "Horst Ludwig Störmer",
+    "Val Logsdon Fitch",
+    "Clifford Shull",
+    "Charles-Édouard Guillaume"
+   ]
+  },
+  "aliases": {
+   "albert einstein": [
+    "einstein"
+   ],
+   "marie curie": [
+    "curie"
+   ],
+   "francis halzen": [
+    "halzen",
+    "f halzen",
+    "francis l halzen",
+    "francis louis halzen"
+   ],
+   "geoffrey hinton": [
+    "hinton",
+    "geoff hinton",
+    "g e hinton"
+   ],
+   "richard feynman": [
+    "feynman"
+   ],
+   "niels bohr": [
+    "n h d bohr"
+   ],
+   "werner heisenberg": [
+    "werner karl heisenberg",
+    "werner k heisenberg",
+    "heisenberg"
+   ],
+   "erwin schrodinger": [
+    "erwin schroedinger",
+    "schrodinger"
+   ],
+   "roger penrose": [
+    "penrose",
+    "sir roger penrose",
+    "r penrose"
+   ],
+   "c v raman": [
+    "chandrasekhara venkata raman",
+    "sir cv raman",
+    "sir chandrasekhara raman",
+    "sir c v raman",
+    "cv raman",
+    "raman",
+    "sir chandrasekhara venkata raman"
+   ],
+   "enrico fermi": [
+    "fermi"
+   ],
+   "max planck": [
+    "planck"
+   ],
+   "paul dirac": [
+    "dirac",
+    "paul adrien maurice dirac",
+    "paul a m dirac",
+    "p a m dirac"
+   ],
+   "guglielmo marconi": [
+    "marconi",
+    "senatore guglielmo marconi"
+   ],
+   "subrahmanyan chandrasekhar": [
+    "chandrasekhar",
+    "subramanyan chandrasekhar",
+    "subrahmanya chandrasekhar",
+    "chandrasekhar subrahmanyan"
+   ],
+   "max born": [
+    "born"
+   ],
+   "ernest lawrence": [
+    "lawrence"
+   ],
+   "william shockley": [
+    "shockley",
+    "william bradford shockley"
+   ],
+   "wilhelm rontgen": [
+    "rontgen",
+    "wilhelm konrad von rontgen",
+    "wilhelm c rontgen"
+   ],
+   "j j thomson": [
+    "thomson",
+    "joseph john thomson",
+    "john thompson",
+    "sir joseph thomson",
+    "sir joseph john thomson"
+   ],
+   "abdus salam": [
+    "salam",
+    "mohammad abdus salam",
+    "muhammad abdus salam"
+   ],
+   "kip thorne": [
+    "thorne",
+    "kip s thorne",
+    "kip stephen thorne",
+    "k s thorne",
+    "dr kip thorne"
+   ],
+   "wolfgang pauli": [
+    "pauli",
+    "wolfgang ernst pauli"
+   ],
+   "lev landau": [
+    "landau",
+    "lev davydovitch landau",
+    "lev davidovich landau",
+    "l d landau"
+   ],
+   "aage bohr": [
+    "aage niels bohr"
+   ],
+   "john bardeen": [
+    "bardeen"
+   ],
+   "luis walter alvarez": [
+    "alvarez",
+    "luis w alvarez",
+    "luis alvarez"
+   ],
+   "hans bethe": [
+    "bethe",
+    "hans albrecht bethe",
+    "hans a bethe"
+   ],
+   "charles k kao": [
+    "kao",
+    "sir charles kuen kao",
+    "sir charles kao kuen",
+    "kuen kao",
+    "kao kuen",
+    "charles kuen kao",
+    "charles kao",
+    "gao kun"
+   ],
+   "shuji nakamura": [
+    "nakamura"
+   ],
+   "peter higgs": [
+    "higgs",
+    "peter w higgs",
+    "p higgs",
+    "higgs p"
+   ],
+   "murray gell mann": [
+    "gell mann"
+   ],
+   "steven chu": [
+    "chu"
+   ],
+   "james chadwick": [
+    "chadwick",
+    "sir james chadwick"
+   ],
+   "david gross": [
+    "gross",
+    "d j gross"
+   ],
+   "eugene wigner": [
+    "wigner",
+    "eugene paul wigner",
+    "eugene p wigner"
+   ],
+   "claude cohen tannoudji": [
+    "cohen tannoudji",
+    "c cohen tannoudji"
+   ],
+   "louis de broglie": [
+    "broglie",
+    "prince louis victor de broglie"
+   ],
+   "yang chen ning": [
+    "chen ning",
+    "chen ning yang",
+    "yang zhenning",
+    "chen ning franklin yang",
+    "c n yang"
+   ],
+   "steven weinberg": [
+    "weinberg"
+   ],
+   "hendrik lorentz": [
+    "h lorentz",
+    "h a lorentz",
+    "lorentz",
+    "hendrik antoon lorentz"
+   ],
+   "henri becquerel": [
+    "becquerel",
+    "antoine henri becquerel"
+   ],
+   "john hopfield": [
+    "john joseph hopfield",
+    "john j hopfield",
+    "hopfield"
+   ],
+   "donna strickland": [
+    "strickland",
+    "donna theo strickland",
+    "d strickland"
+   ],
+   "isidor rabi": [
+    "rabi",
+    "isidor isaac rabi",
+    "israel isaac rabi",
+    "i i rabi"
+   ],
+   "jack kilby": [
+    "kilby",
+    "jack st clair kilby",
+    "jack s kilby",
+    "jack clair kilby"
+   ],
+   "julian schwinger": [
+    "schwinger",
+    "julian seymour schwinger"
+   ],
+   "patrick blackett": [
+    "blackett",
+    "patrick maynard stuart blackett",
+    "patrick blackett baron blackett"
+   ],
+   "andre geim": [
+    "geim",
+    "sir andre konstantin geim",
+    "andrey k geim",
+    "andrey geim",
+    "andre konstantin geim",
+    "andre k geim",
+    "ak geim",
+    "a k geim",
+    "a geim"
+   ],
+   "heike kamerlingh onnes": [
+    "onnes",
+    "h kamerlingh onnes",
+    "h k onnes"
+   ],
+   "frank wilczek": [
+    "wilczek",
+    "frank a wilczek",
+    "frank anthony wilczek"
+   ],
+   "john m martinis": [
+    "martinis"
+   ],
+   "lawrence bragg": [
+    "william lawrence bragg"
+   ],
+   "john william strutt 3rd baron rayleigh": [
+    "strutt",
+    "rayleigh",
+    "john william strutt",
+    "john strutt lord rayleigh",
+    "lord rayleigh"
+   ],
+   "tsung dao lee": [
+    "lee",
+    "t d lee",
+    "li zhengdao"
+   ],
+   "pyotr kapitsa": [
+    "kapitsa",
+    "pyotr leonidovich kapitsa",
+    "peter kapitza"
+   ],
+   "arthur b mcdonald": [
+    "mcdonald",
+    "arthur bruce mcdonald",
+    "arthur mcdonald"
+   ],
+   "anne l huillier": [
+    "l huillier a",
+    "anne l huillier wahlstrom",
+    "a l huillier",
+    "l huillier"
+   ],
+   "albert a michelson": [
+    "michelson",
+    "albert abraham michelson",
+    "albert michelson",
+    "a a michelson"
+   ],
+   "robert millikan": [
+    "millikan",
+    "robert andrews millikan",
+    "r a millikan"
+   ],
+   "gerard t hooft": [
+    "hooft",
+    "gerardus",
+    "gerard",
+    "gerardus t hooft",
+    "gerardus gerard t hooft",
+    "g w t hooft",
+    "g hooft"
+   ],
+   "john clarke": [
+    "clarke"
+   ],
+   "eric allin cornell": [
+    "cornell",
+    "eric cornell",
+    "eric a cornell",
+    "e a cornell"
+   ],
+   "konstantin novoselov": [
+    "novoselov",
+    "sir konstantin sergeevich novoselov",
+    "ks novoselov",
+    "kostya s novoselov",
+    "k s novoselov"
+   ],
+   "george smoot": [
+    "smoot",
+    "george f smoot",
+    "george fitzgerald smoot iii"
+   ],
+   "maria goeppert mayer": [
+    "mayer",
+    "maria goppert mayer",
+    "m goppert mayer",
+    "maria goppert",
+    "maria gertrude goeppert mayer",
+    "maria g mayer",
+    "maria mayer"
+   ],
+   "felix bloch": [
+    "f bloch",
+    "bloch"
+   ],
+   "philipp lenard": [
+    "lenard",
+    "philipp von lenard",
+    "philipp eduard anton von lenard"
+   ],
+   "arthur compton": [
+    "compton",
+    "arthur holly compton",
+    "arthur h compton"
+   ],
+   "brian josephson": [
+    "josephson",
+    "brian david josephson"
+   ],
+   "michel devoret": [
+    "devoret"
+   ],
+   "hideki yukawa": [
+    "yukawa"
+   ],
+   "john clauser": [
+    "clauser",
+    "john francis clauser",
+    "john f clauser"
+   ],
+   "johannes diderik van der waals": [
+    "waals",
+    "johannes van der waals",
+    "j d van der waals"
+   ],
+   "john cockcroft": [
+    "cockcroft",
+    "john d cockcroft",
+    "sir john douglas cockcroft",
+    "john douglas cockcroft"
+   ],
+   "giorgio parisi": [
+    "parisi g",
+    "g parisi",
+    "parisi"
+   ],
+   "alain aspect": [
+    "aspect"
+   ],
+   "max von laue": [
+    "laue",
+    "max theodor felix von laue"
+   ],
+   "pavel cherenkov": [
+    "cherenkov",
+    "pavel alekseyevich cherenkov"
+   ],
+   "anton zeilinger": [
+    "zeilinger a",
+    "a zeilinger",
+    "zeilinger"
+   ],
+   "sheldon glashow": [
+    "sheldon lee glashow",
+    "sheldon l glashow",
+    "glashow"
+   ],
+   "shin ichiro tomonaga": [
+    "tomonaga",
+    "shinichiro tomonaga",
+    "sin itiro tomonaga"
+   ],
+   "francois englert": [
+    "englert"
+   ],
+   "samuel c c ting": [
+    "ting",
+    "samuel ting",
+    "samuel chao chung ting"
+   ],
+   "andrea m ghez": [
+    "ghez",
+    "andrea ghez"
+   ],
+   "didier queloz": [
+    "queloz dp",
+    "queloz d p",
+    "queloz d",
+    "queloz",
+    "didier p queloz",
+    "d queloz",
+    "d p queloz"
+   ],
+   "james franck": [
+    "franck"
+   ],
+   "dennis gabor": [
+    "gabor",
+    "denis gabor"
+   ],
+   "william daniel phillips": [
+    "phillips",
+    "william d phillips",
+    "bill phillips"
+   ],
+   "george paget thomson": [
+    "sir george thomson",
+    "sir george paget thomson",
+    "george thomson"
+   ],
+   "walter brattain": [
+    "brattain",
+    "walter houser brattain"
+   ],
+   "robert woodrow wilson": [
+    "robert wilson"
+   ],
+   "yoichiro nambu": [
+    "nambu",
+    "yoichiro nanbu",
+    "nanbu yoichiro",
+    "nambu yoichiro"
+   ],
+   "ernest walton": [
+    "walton",
+    "ernest thomas sinton walton"
+   ],
+   "saul perlmutter": [
+    "perlmutter"
+   ],
+   "emilio segre": [
+    "segre",
+    "emilio g segre",
+    "emilio gino segre"
+   ],
+   "adam riess": [
+    "riess",
+    "adam guy riess",
+    "adam g riess",
+    "a g riess"
+   ],
+   "ferenc krausz": [
+    "krausz"
+   ],
+   "brian schmidt": [
+    "schmidt",
+    "b p schmidt",
+    "brian paul schmidt",
+    "brian p schmidt"
+   ],
+   "kenneth g wilson": [
+    "kenneth geddes wilson",
+    "kenneth geddes"
+   ],
+   "jim peebles": [
+    "peebles",
+    "peebles p j e phillip james edwin",
+    "p peebles",
+    "p james peebles",
+    "p james e peebles",
+    "p j peebles",
+    "j peebles",
+    "james peebles"
+   ],
+   "arthur ashkin": [
+    "ashkin"
+   ],
+   "barry barish": [
+    "barish",
+    "barry c barish",
+    "barry clark barish",
+    "b c barish"
+   ],
+   "michel mayor": [
+    "mayor",
+    "michel gustave mayor",
+    "michel gustave e mayor",
+    "michel g e mayor",
+    "m mayor",
+    "m g mayor",
+    "m g e mayor"
+   ],
+   "rainer weiss": [
+    "weiss",
+    "rainer rai weiss"
+   ],
+   "arno allan penzias": [
+    "penzias",
+    "arno penzias",
+    "arno a penzias"
+   ],
+   "vitaly ginzburg": [
+    "ginzburg",
+    "vitaly lazarevich ginzburg",
+    "vitaly l ginzburg"
+   ],
+   "leon m lederman": [
+    "lederman",
+    "leon lederman",
+    "leon max lederman"
+   ],
+   "igor tamm": [
+    "tamm",
+    "igor yevgenyevich tamm"
+   ],
+   "syukuro manabe": [
+    "manabe",
+    "shukuro manabe"
+   ],
+   "philip w anderson": [
+    "philip warren anderson",
+    "p w anderson",
+    "p anderson",
+    "philip anderson"
+   ],
+   "leo esaki": [
+    "esaki",
+    "reona esaki"
+   ],
+   "pierre agostini": [
+    "agostini",
+    "pierre a agostini",
+    "p agostini"
+   ],
+   "serge haroche": [
+    "haroche"
+   ],
+   "robert hofstadter": [
+    "hofstadter"
+   ],
+   "charles h townes": [
+    "townes",
+    "charles hard townes"
+   ],
+   "otto stern": [
+    "stern",
+    "o stern"
+   ],
+   "wolfgang ketterle": [
+    "ketterle"
+   ],
+   "gabriel lippmann": [
+    "lippmann",
+    "m lippmann",
+    "joseph ferdinand gabriel lippmann",
+    "jonas ferdinand gabriel lippmann",
+    "gabriel j f lippmann"
+   ],
+   "antony hewish": [
+    "hewish"
+   ],
+   "johannes stark": [
+    "stark",
+    "johannes nikolaus stark"
+   ],
+   "georges charpak": [
+    "charpak"
+   ],
+   "frederick reines": [
+    "reines"
+   ],
+   "hannes alfven": [
+    "alfven",
+    "olof johannesson",
+    "hannes olof gosta alfven"
+   ],
+   "carl wieman": [
+    "wieman",
+    "carl edwin wieman",
+    "carl e wieman",
+    "c e wieman"
+   ],
+   "edward mills purcell": [
+    "purcell",
+    "ed purcell",
+    "edward purcell"
+   ],
+   "walther bothe": [
+    "walther wilhelm georg bothe",
+    "walter bothe",
+    "bothe"
+   ],
+   "john c mather": [
+    "mather",
+    "john mather",
+    "john cromwell mather"
+   ],
+   "roy j glauber": [
+    "glauber",
+    "roy jay glauber",
+    "r j glauber"
+   ],
+   "reinhard genzel": [
+    "r genzel",
+    "genzel r",
+    "genzel"
+   ],
+   "isamu akasaki": [
+    "akasaki",
+    "akasaki isamu"
+   ],
+   "carlo rubbia": [
+    "rubbia"
+   ],
+   "ivar giaever": [
+    "ivar gi ver",
+    "i giaever",
+    "giaever i",
+    "giaever"
+   ],
+   "leon cooper": [
+    "cooper",
+    "leon neil cooper"
+   ],
+   "pieter zeeman": [
+    "zeeman",
+    "p zeeman"
+   ],
+   "zhores alferov": [
+    "alferov",
+    "zhores ivanovich alferov",
+    "zhores alfyorov"
+   ],
+   "jack steinberger": [
+    "steinberger",
+    "j steinberger"
+   ],
+   "wilhelm wien": [
+    "wien"
+   ],
+   "percy williams bridgman": [
+    "bridgman",
+    "percy bridgman"
+   ],
+   "takaaki kajita": [
+    "kajita",
+    "kajita takaaki",
+    "t kajita"
+   ],
+   "pierre gilles de gennes": [
+    "gennes",
+    "pierre degennes",
+    "p de gennes",
+    "de gennes p g"
+   ],
+   "john robert schrieffer": [
+    "schrieffer",
+    "john schrieffer",
+    "john r schrieffer",
+    "j robert schrieffer"
+   ],
+   "hiroshi amano": [
+    "amano"
+   ],
+   "john l hall": [
+    "hall",
+    "john lewis hall",
+    "john hall"
+   ],
+   "gustav ludwig hertz": [
+    "hertz",
+    "gustav hertz"
+   ],
+   "anthony leggett": [
+    "leggett",
+    "anthony james leggett",
+    "sir anthony leggett",
+    "sir anthony james leggett"
+   ],
+   "klaus hasselmann": [
+    "hasselmann",
+    "k f hasselmann",
+    "klaus ferdinand hasselmann"
+   ],
+   "gustaf dalen": [
+    "dalen",
+    "nils gustaf dalen",
+    "nils dalen"
+   ],
+   "robert b laughlin": [
+    "laughlin",
+    "robert laughlin",
+    "robert betts laughlin"
+   ],
+   "ernst ruska": [
+    "ruska",
+    "ernst august friedrich ruska"
+   ],
+   "wolfgang paul": [
+    "paul"
+   ],
+   "duncan haldane": [
+    "haldane",
+    "frederick duncan michael haldane",
+    "frederick d haldane",
+    "f d m haldane",
+    "f duncan m haldane",
+    "f duncan haldane"
+   ],
+   "k ferdinand braun": [
+    "braun",
+    "karl ferdinand braun",
+    "ferdinand braun"
+   ],
+   "john hasbrouck van vleck": [
+    "vleck",
+    "john van vleck",
+    "john h van vleck",
+    "j h van vleck"
+   ],
+   "jean perrin": [
+    "perrin",
+    "jean baptiste perrin"
+   ],
+   "klaus von klitzing": [
+    "klitzing",
+    "von klitzing",
+    "von klitzing k",
+    "k von klitzing",
+    "k v klitzing"
+   ],
+   "theodor w hansch": [
+    "hansch"
+   ],
+   "gerard mourou": [
+    "mourou",
+    "gerard albert mourou",
+    "gerard a mourou",
+    "g mourou"
+   ],
+   "alexander prokhorov": [
+    "prokhorov",
+    "alexander mikhailovich prokhorov",
+    "aleksandr prokhorov"
+   ],
+   "frits zernike": [
+    "zernike"
+   ],
+   "j michael kosterlitz": [
+    "kosterlitz",
+    "michael kosterlitz",
+    "john m kosterlitz",
+    "john kosterlitz",
+    "mike kosterlitz"
+   ],
+   "jerome isaac friedman": [
+    "friedman",
+    "jerome i friedman",
+    "jerome friedman"
+   ],
+   "edward victor appleton": [
+    "appleton",
+    "sir edward victor appleton",
+    "sir edward appleton"
+   ],
+   "masatoshi koshiba": [
+    "koshiba"
+   ],
+   "martin ryle": [
+    "ryle",
+    "sir martin ryle"
+   ],
+   "david j wineland": [
+    "wineland",
+    "david jeffrey wineland"
+   ],
+   "willis lamb": [
+    "lamb",
+    "willis lamb junior",
+    "willis lamb jr",
+    "willis eugene lamb",
+    "willis e lamb"
+   ],
+   "joseph hooton taylor jr": [
+    "joseph hooton taylor"
+   ],
+   "alfred kastler": [
+    "kastler"
+   ],
+   "daniel c tsui": [
+    "tsui",
+    "daniel chee tsui"
+   ],
+   "henry way kendall": [
+    "kendall",
+    "henry w kendall",
+    "henry kendall"
+   ],
+   "alexei abrikosov": [
+    "aleksey abrikosov",
+    "alexei alexeyevich abrikosov",
+    "aleksey alekseyevich abrikosov",
+    "aleksey a abrikosov",
+    "abrikosov aa",
+    "abrikosov a a",
+    "abrikosov a",
+    "abrikosov",
+    "aa abrikosov",
+    "a a abrikosov"
+   ],
+   "clinton davisson": [
+    "davisson",
+    "c davisson",
+    "clinton j davisson",
+    "clinton joseph davisson",
+    "c j davisson"
+   ],
+   "ilya frank": [
+    "frank",
+    "ilya mikhailovich frank"
+   ],
+   "hugh david politzer": [
+    "politzer",
+    "hugh politzer",
+    "h david politzer"
+   ],
+   "arthur leonard schawlow": [
+    "schawlow",
+    "arthur schawlow",
+    "arthur l schawlow"
+   ],
+   "raymond davis jr": [
+    "davis"
+   ],
+   "william alfred fowler": [
+    "fowler",
+    "william alfred willy fowler",
+    "william fowler"
+   ],
+   "burton richter": [
+    "richter"
+   ],
+   "nevill mott": [
+    "mott",
+    "nevill francis mott",
+    "sir nevill mott",
+    "sir nevill francis mott",
+    "n f mott"
+   ],
+   "riccardo giacconi": [
+    "giacconi"
+   ],
+   "martinus j g veltman": [
+    "veltman",
+    "martinus veltman",
+    "martin veltman",
+    "m j g veltman"
+   ],
+   "makoto kobayashi": [
+    "kobayashi"
+   ],
+   "peter grunberg": [
+    "grunberg"
+   ],
+   "gerd binnig": [
+    "gerd karl binnig",
+    "gerd k binnig",
+    "binnig"
+   ],
+   "herbert kroemer": [
+    "kroemer"
+   ],
+   "rudolf mossbauer": [
+    "mossbauer",
+    "rudolf ludwig mossbauer",
+    "rudolf l mossbauer"
+   ],
+   "c t r wilson": [
+    "charles thomson rees wilson",
+    "wilson c t r",
+    "professor c t r wilson",
+    "c wilson"
+   ],
+   "victor hess": [
+    "hess",
+    "victor francis hess",
+    "victor franz hess"
+   ],
+   "richard e taylor": [
+    "richard edward taylor",
+    "richard taylor"
+   ],
+   "owen chamberlain": [
+    "chamberlain"
+   ],
+   "willard boyle": [
+    "boyle",
+    "willard sterling boyle",
+    "willard s boyle"
+   ],
+   "nicolaas bloembergen": [
+    "bloembergen",
+    "nico bloembergen",
+    "n bloembergen"
+   ],
+   "george e smith": [
+    "smith",
+    "george elwood smith",
+    "george smith"
+   ],
+   "nikolay basov": [
+    "basov",
+    "nikolay gennadiyevich basov",
+    "nicolay gennadijevitj basov"
+   ],
+   "david thouless": [
+    "thouless",
+    "david j thouless",
+    "thouless d j",
+    "thouless d",
+    "david james thouless"
+   ],
+   "polykarp kusch": [
+    "kusch"
+   ],
+   "melvin schwartz": [
+    "schwartz"
+   ],
+   "c f powell": [
+    "powell",
+    "cecil frank powell",
+    "cecil powell"
+   ],
+   "toshihide maskawa": [
+    "maskawa",
+    "toshihide masukawa",
+    "masukawa toshihide"
+   ],
+   "martin lewis perl": [
+    "perl",
+    "martin perl"
+   ],
+   "david lee": [
+    "david morris lee"
+   ],
+   "norman ramsey jr": [
+    "ramsey",
+    "norman foster ramsey",
+    "norman foster ramsey jr",
+    "norman f ramsey jr",
+    "norman ramsey"
+   ],
+   "louis neel": [
+    "neel",
+    "louis eugene felix neel"
+   ],
+   "simon van der meer": [
+    "meer"
+   ],
+   "albert fert": [
+    "fert"
+   ],
+   "manne siegbahn": [
+    "karl manne georg siegbahn"
+   ],
+   "douglas osheroff": [
+    "osheroff",
+    "douglas dean osheroff"
+   ],
+   "james cronin": [
+    "cronin",
+    "james watson cronin"
+   ],
+   "russell alan hulse": [
+    "hulse",
+    "russell a hulse",
+    "russell hulse"
+   ],
+   "bertram brockhouse": [
+    "brockhouse",
+    "bertram neville brockhouse"
+   ],
+   "charles barkla": [
+    "barkla",
+    "charles glover barkla"
+   ],
+   "kai siegbahn": [
+    "manne kai siegbahn"
+   ],
+   "georg bednorz": [
+    "bednorz",
+    "johannes georg bednorz",
+    "johannes bednorz"
+   ],
+   "heinrich rohrer": [
+    "rohrer"
+   ],
+   "j hans d jensen": [
+    "jensen",
+    "johannes hans daniel jensen",
+    "hans jensen"
+   ],
+   "donald glaser": [
+    "glaser",
+    "donald arthur glaser",
+    "donald a glaser"
+   ],
+   "owen richardson": [
+    "owen willans richardson",
+    "sir owen willans richardson",
+    "sir owen richardson"
+   ],
+   "james rainwater": [
+    "rainwater",
+    "leo rainwater",
+    "leo james rainwater"
+   ],
+   "k alex muller": [
+    "muller",
+    "karl alexander muller",
+    "karl alexander mueller",
+    "karl alex muller",
+    "alex mueller"
+   ],
+   "hans georg dehmelt": [
+    "dehmelt"
+   ],
+   "ben roy mottelson": [
+    "mottelson",
+    "benjamin roy mottelson",
+    "ben r mottelson",
+    "ben mottelson",
+    "b r mottelson"
+   ],
+   "robert coleman richardson": [
+    "bob richardson"
+   ],
+   "horst ludwig stormer": [
+    "stormer"
+   ],
+   "val logsdon fitch": [
+    "fitch",
+    "val l fitch",
+    "val fitch"
+   ],
+   "clifford shull": [
+    "shull",
+    "clifford glenwood shull"
+   ],
+   "charles edouard guillaume": [
+    "guillaume",
+    "charles guillaume"
+   ]
+  },
+  "wrong": "Isaac Newton"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a film or TV show starring Tom Hanks.",
+  "pool": {
+   "rookie": [
+    "Toy Story 5",
+    "The Green Mile",
+    "Forrest Gump",
+    "Saving Private Ryan",
+    "Catch Me If You Can",
+    "The Polar Express",
+    "Toy Story",
+    "Toy Story 3",
+    "The Da Vinci Code",
+    "The Terminal",
+    "Cast Away",
+    "Inferno",
+    "Toy Story 4",
+    "The Phoenician Scheme"
+   ],
+   "specialist": [
+    "A League of Their Own",
+    "A Man Called Otto",
+    "The Post",
+    "Sleepless in Seattle",
+    "You've Got Mail",
+    "Captain Phillips",
+    "Angels & Demons",
+    "Charlie Wilson's War",
+    "Sully",
+    "Philadelphia",
+    "Bridge of Spies",
+    "Toy Story 2",
+    "Asteroid City",
+    "Apollo 13",
+    "Cloud Atlas",
+    "Borat Subsequent Moviefilm",
+    "Greyhound",
+    "Big",
+    "Elvis",
+    "Road to Perdition",
+    "Radio Flyer",
+    "The 'Burbs"
+   ],
+   "elite": [
+    "That Thing You Do!",
+    "Here",
+    "Splash",
+    "The Simpsons Movie",
+    "Saving Mr. Banks",
+    "Pinocchio",
+    "A Beautiful Day in the Neighborhood",
+    "The Comebacker",
+    "Lincoln in the Bardo",
+    "The Circle",
+    "The Ladykillers",
+    "News of the World",
+    "The Bonfire of the Vanities",
+    "Finch",
+    "Turner & Hooch",
+    "Extremely Loud & Incredibly Close",
+    "Joe Versus the Volcano",
+    "The Money Pit",
+    "Bosom Buddies",
+    "Freaky Tales",
+    "Dragnet",
+    "Larry Crowne",
+    "Bachelor Party",
+    "Nothing in Common",
+    "Toy Story of Terror!",
+    "Ithaca",
+    "Saturday Night Live 50th Anniversary Special"
+   ],
+   "kingpin": [
+    "The Great Buck Howard",
+    "Volunteers",
+    "A Hologram for the King",
+    "He Knows You're Alone",
+    "The David S. Pumpkins Halloween Special",
+    "Mazes and Monsters",
+    "Toy Story That Time Forgot",
+    "The Man with One Red Shoe",
+    "Punchline",
+    "Every Time We Say Goodbye",
+    "The Celluloid Closet",
+    "Hawaiian Vacation",
+    "Small Fry",
+    "Partysaurus Rex",
+    "Bart's Birthday",
+    "Elvis Has Left the Building",
+    "The Pixar Story",
+    "Electric City",
+    "Prohibition",
+    "California Typewriter",
+    "Concert for George",
+    "Defying the Nazis: The Sharps' War",
+    "Return with Honor",
+    "And the Oscar Goes To...",
+    "Barbra: The Concert",
+    "I Really Like You",
+    "The Extraordinary Voyage"
+   ]
+  },
+  "aliases": {
+   "a league of their own": [
+    "league of their own"
+   ],
+   "captain phillips": [
+    "capitaine phillips",
+    "a captain s duty"
+   ],
+   "asteroid city": [
+    "asteroid"
+   ],
+   "borat subsequent moviefilm": [
+    "bor t subseque t moviefilm",
+    "borat 2"
+   ],
+   "simpsons movie": [
+    "simpsons"
+   ],
+   "pinocchio": [
+    "pinocchio 2022 disney film"
+   ],
+   "a beautiful day in the neighborhood": [
+    "you are my friend",
+    "beautiful day in the neighborhood"
+   ],
+   "finch": [
+    "bios"
+   ],
+   "extremely loud incredibly close": [
+    "extremely loud and incredibly close"
+   ],
+   "joe versus the volcano": [
+    "joe versus the"
+   ],
+   "freaky tales": [
+    "freaky tales film"
+   ],
+   "saturday night live 50th anniversary special": [
+    "snl50",
+    "snl 50th anniversary special",
+    "snl 50"
+   ],
+   "a hologram for the king": [
+    "hologram for the king"
+   ],
+   "he knows you re alone": [
+    "han ved du er alene"
+   ],
+   "david s pumpkins halloween special": [
+    "david s pumpkins special"
+   ],
+   "hawaiian vacation": [
+    "toy story toons hawaiian vacation"
+   ],
+   "electric city": [
+    "electric"
+   ],
+   "defying the nazis the sharps war": [
+    "two who dared the sharp s war"
+   ],
+   "barbra the concert": [
+    "barbra streisand the concert"
+   ]
+  },
+  "wrong": "The Godfather"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a player who has played for the Los Angeles Lakers.",
+  "pool": {
+   "rookie": [
+    "LeBron James",
+    "Shaquille O'Neal",
+    "Kobe Bryant",
+    "Luka Dončić",
+    "Magic Johnson",
+    "Dennis Rodman",
+    "Kareem Abdul-Jabbar",
+    "Bronny James",
+    "Walker Kessler",
+    "Wilt Chamberlain",
+    "Lonzo Ball",
+    "Lamar Odom",
+    "Russell Westbrook",
+    "Carmelo Anthony",
+    "Andre Drummond",
+    "Steve Nash",
+    "Dalton Knecht",
+    "Anthony Davis",
+    "Karl Malone",
+    "Nick Young",
+    "Dwight Howard",
+    "Jeremy Lin",
+    "Matt Barnes",
+    "Austin Reaves",
+    "D'Angelo Russell",
+    "Rick Fox",
+    "Phil Jackson",
+    "Carlos Boozer",
+    "Julius Randle",
+    "Kyle Kuzma",
+    "DeMarcus Cousins",
+    "Pat Riley",
+    "Isaiah Thomas",
+    "Kentavious Caldwell-Pope",
+    "Jerry West",
+    "Mike Brown",
+    "Rui Hachimura",
+    "Brook Lopez",
+    "Dennis Schröder",
+    "Metta Sandiford-Artest",
+    "Jordan Clarkson",
+    "Deandre Ayton",
+    "Pau Gasol",
+    "Gary Payton",
+    "Robert Horry",
+    "Ime Udoka",
+    "Ron Harper",
+    "Brandon Ingram",
+    "Josh Hart",
+    "Stan Love",
+    "Marcus Smart",
+    "Michael Beasley",
+    "Rajon Rondo",
+    "James Worthy",
+    "Moritz Wagner",
+    "Spencer Haywood",
+    "Cameron Carr",
+    "Don Nelson",
+    "Derek Fisher",
+    "JaVale McGee",
+    "Norm Nixon",
+    "Jake LaRavia",
+    "Patrick Beverley",
+    "Marc Gasol",
+    "Alex Caruso",
+    "Danny Green",
+    "George Mikan",
+    "Lou Williams"
+   ],
+   "specialist": [
+    "Elgin Baylor",
+    "Jarred Vanderbilt",
+    "Tyronn Lue",
+    "Jaxson Hayes",
+    "Doug Christie",
+    "Luke Walton",
+    "Bob McAdoo",
+    "John Salley",
+    "Cedric Ceballos",
+    "Kwame Brown",
+    "Vlade Divac",
+    "Kendrick Nunn",
+    "Horace Grant",
+    "Andrew Bynum",
+    "Ivica Zubac",
+    "Mychal Thompson",
+    "Max Christie",
+    "Kostas Antetokounmpo",
+    "Caron Butler",
+    "Bud Grant",
+    "Larry Nance Jr.",
+    "LaMarcus Aldridge",
+    "Quin Snyder",
+    "Gabe Vincent",
+    "Sam Bowie",
+    "Luol Deng",
+    "Sviatoslav Mykhailiuk",
+    "Rudy Tomjanovich",
+    "Sasha Vujačić",
+    "Michael Cooper",
+    "Lance Stephenson",
+    "Antawn Jamison",
+    "Andre Ingram",
+    "Adrian Dantley",
+    "Talen Horton-Tucker",
+    "Trevor Ariza",
+    "Byron Scott",
+    "Quinn Cook",
+    "Glen Rice",
+    "Mitch Richmond",
+    "Markieff Morris",
+    "Shannon Brown",
+    "Javaris Crittenton",
+    "Kurt Rambis",
+    "Ed Davis",
+    "Eddie Jones",
+    "Jim Jackson",
+    "Joe Smith",
+    "Nick Van Exel",
+    "Smush Parker",
+    "Billy Ray Bates",
+    "Avery Bradley",
+    "Adam Morrison",
+    "Darvin Ham",
+    "Connie Hawkins",
+    "Jordan Farmar",
+    "Samaki Walker",
+    "Jamaal Wilkes",
+    "Kermit Washington",
+    "Sam Perkins",
+    "A. C. Green",
+    "Isaac Bonga",
+    "Theo Ratliff",
+    "Derrick Williams",
+    "K.C. Jones",
+    "Chris Kaman",
+    "Gail Goodrich",
+    "Mike Smrek",
+    "Roy Hibbert",
+    "Alex Len",
+    "Isaiah Rider",
+    "Bill Sharman",
+    "Timofey Mozgov",
+    "Ruben Patterson",
+    "Mark Madsen",
+    "Craig Hodges",
+    "Derek Harper",
+    "Maurice Lucas",
+    "Jared Dudley",
+    "Brandon Bass",
+    "Stu Lantz",
+    "Brian Shaw",
+    "Steve Blake",
+    "José Calderón",
+    "Bernie Bickerstaff",
+    "Joe Kleine",
+    "Ronny Turiaf",
+    "Eddie Jordan",
+    "Elden Campbell",
+    "Chuck Nevitt",
+    "Kent Bazemore",
+    "Jon Barry",
+    "J. R. Reid",
+    "Jason Kapono",
+    "Lindsey Hunter",
+    "Mitch Kupchak",
+    "Wayne Ellington",
+    "Marcelinho Huertas",
+    "Sedale Threatt",
+    "Ryan Kelly",
+    "Vladimir Radmanović",
+    "Orlando Woolridge",
+    "Sun Yue",
+    "Aaron McKie",
+    "James Edwards",
+    "Sekou Doumbouya",
+    "Jerome Kersey",
+    "Bob Boozer",
+    "Dick Barnett",
+    "Anthony Brown",
+    "Jannero Pargo"
+   ],
+   "elite": [
+    "Devean George",
+    "Wesley Johnson",
+    "Jodie Meeks",
+    "Cazzie Russell",
+    "Bryon Russell",
+    "Swen Nater",
+    "Benoit Benjamin",
+    "Chris Duhon",
+    "Brian Grant",
+    "Jack Haley",
+    "Jordan Hill",
+    "Kareem Rush",
+    "Shammond Williams",
+    "Walt Hazzard",
+    "Don Chaney",
+    "Rumeal Robinson",
+    "Josh Powell",
+    "Charlie Scott",
+    "Milt Wagner",
+    "Josh McRoberts",
+    "Butch Carter",
+    "Anthony Peeler",
+    "Ernie DiGregorio",
+    "D. J. Mbenga",
+    "Larry Drew",
+    "Elmore Smith",
+    "Troy Daniels",
+    "Earl Clark",
+    "Robert Sacre",
+    "Chucky Atkins",
+    "Vander Blue",
+    "Ramon Sessions",
+    "Lloyd Daniels",
+    "Danny Schayes",
+    "Brian Winters",
+    "Kendall Marshall",
+    "Jim Brewer",
+    "Lou Hudson",
+    "Chris Mihm",
+    "Coby Karl",
+    "Butch Lee",
+    "George Lynch",
+    "Joe Crispin",
+    "MarShon Brooks",
+    "Zelmo Beaty",
+    "Troy Murphy",
+    "Frank Selvy",
+    "Larry Krystkowiak",
+    "Tracy Murray",
+    "Travis Knight",
+    "Hot Rod Hundley",
+    "Brian Cook",
+    "Cliff Robinson",
+    "Chucky Brown",
+    "Von Wafer",
+    "Ettore Messina",
+    "Lucius Allen",
+    "David Rivers",
+    "Brad Davis",
+    "Greg Foster",
+    "Wes Matthews",
+    "Xavier Henry",
+    "Bobby Leonard",
+    "Jim Pollard",
+    "Ron Boone",
+    "Frank Brickowski",
+    "Jim Cleamons",
+    "Shawne Williams",
+    "Slater Martin",
+    "Tarik Black",
+    "Andrew Goudelock",
+    "Happy Hairston",
+    "Jim Chones",
+    "Slava Medvedenko",
+    "Mel Counts",
+    "Steve Mix",
+    "Darrall Imhoff",
+    "Corie Blount",
+    "Billy Thompson",
+    "Darius Morris",
+    "Jumaine Jones",
+    "Jelani McCoy",
+    "George McCloud",
+    "Davon Reed",
+    "Ray Felix",
+    "Trey Johnson",
+    "Keith Erickson",
+    "Dave Meyers",
+    "Sean Rooks",
+    "Bill Bridges",
+    "Tony Campbell",
+    "Derrick Caracter",
+    "Johnathan Williams",
+    "Archie Clark",
+    "Rudy LaRusso",
+    "Manny Harris",
+    "Mark Landsberger",
+    "Maurice Evans",
+    "Rory Sparrow",
+    "Devin Ebanks",
+    "Jim McMillian",
+    "Jay Vincent",
+    "Larry Foust",
+    "Mike Penberthy",
+    "Darius Johnson-Odom",
+    "Jamal Sampson",
+    "Fred Roberts",
+    "Pétur Guðmundsson",
+    "Chuck Share",
+    "Ronnie Lester",
+    "Ronnie Price",
+    "Larry Smith",
+    "Fred Hetzel",
+    "Ira Newble",
+    "Henry Finkel",
+    "Mack Calvin",
+    "Earl Jones",
+    "Jerry Chambers",
+    "Flynn Robinson",
+    "Anthony Miller",
+    "Steve Bucknall",
+    "Don Ford",
+    "Kevin McKenna",
+    "Jabari Brown",
+    "Dwight Buycks",
+    "Michael Frazier II",
+    "Laron Profit",
+    "Cotton Nash",
+    "Tom Hawkins",
+    "Zach Norvell Jr.",
+    "Johnny Neumann",
+    "Adrian Branch",
+    "John Block",
+    "Brad Holland"
+   ],
+   "kingpin": [
+    "Christian Eyenga",
+    "Kenny Carr",
+    "Mike McGee",
+    "Earl Tatum",
+    "Terry Teagle",
+    "Tony Bobbitt",
+    "John Roche",
+    "Jim Krebs",
+    "Jim McDaniels",
+    "Bill McGill",
+    "Travis Wear",
+    "Dave Robisch",
+    "Sam Jacobson",
+    "Antonio Harvey",
+    "Mark McNamara",
+    "Corky Calhoun",
+    "Tom Abernethy",
+    "Elias Harris",
+    "Johnny Egan",
+    "Jeff Lamp",
+    "Walter Dukes",
+    "Larry Spriggs",
+    "Bob Harrison",
+    "Lester Conner",
+    "Tony Smith",
+    "Tony Brown",
+    "John Tresvant",
+    "LeRoy Ellis",
+    "Ray Tolbert",
+    "Mario Bennett",
+    "Jim Price",
+    "Jawann Oldham",
+    "Demetrius Calip",
+    "Dwight Jones",
+    "Dick Garmaker",
+    "Walt Wesley",
+    "Bo Lamar",
+    "Shea Seals",
+    "Travis Grant",
+    "Derek Strong",
+    "Jim Barnes",
+    "Soumaila Samake",
+    "Whitey Skoog",
+    "Reggie Jordan",
+    "John Celestand",
+    "Marty Byrnes",
+    "Jim King",
+    "Mel Gibson",
+    "Tierre Brown",
+    "Frankie King",
+    "Donnie Freeman",
+    "Randolph Keys",
+    "John Q. Trapp",
+    "Arnie Ferrin",
+    "Ron Carter",
+    "Tom Hoover",
+    "Dick Garrett",
+    "Devin Green",
+    "Gene Wiley",
+    "Oliver Mack",
+    "Rick Roberson",
+    "Aric Holman",
+    "Frank Saul",
+    "Alex Blackwell",
+    "Trevor Wilson",
+    "John Wetzel",
+    "Duane Cooper",
+    "Clay Johnson",
+    "Jonathan Holmes",
+    "C. J. Kupec",
+    "Don Sunderlage",
+    "Freddie Crawford",
+    "Ron Williams",
+    "Willie McCarter",
+    "Bill Hewitt",
+    "Maurice Carter",
+    "Bob McNeill",
+    "Calvin Garrett",
+    "Irving Thomas",
+    "Roger Brown",
+    "Cliff Anderson",
+    "Mel McCants",
+    "Nate Hawthorne",
+    "Cliff Meely",
+    "Carlos Terry",
+    "Erwin Mueller",
+    "Dick Schnittker",
+    "John Fairchild",
+    "Mike Higgins",
+    "Cornell Warner",
+    "Mike Lynn",
+    "Wayne Yates",
+    "Art Spoelstra",
+    "Jay Carty",
+    "Bob Burrow",
+    "Dennis Hamilton",
+    "Chuck Mencel",
+    "John Pilch",
+    "Howie Jolliff",
+    "Bill Turner",
+    "Marv Roberts",
+    "Joe Cooper",
+    "George Brown",
+    "Earnie Killum",
+    "Jerry Grote",
+    "Ron Horn",
+    "Ed Kalafat",
+    "Hub Reed",
+    "Jerome Henderson",
+    "Myles Patrick",
+    "Ron Sobieszczyk",
+    "Allen Murphy",
+    "Gary Alcorn",
+    "Joe Hutton",
+    "Bobby Smith",
+    "Alan Hardy",
+    "Gene Stump",
+    "Keith Owens",
+    "Ed Fleming",
+    "Jim Fritsche",
+    "Ron Johnson",
+    "Jack Tingle",
+    "Johnny Horan",
+    "Tony Jackson",
+    "Jack Dwan",
+    "Donnie Forman",
+    "Paul Napolitano",
+    "Don Smith",
+    "Earl Gardner",
+    "Jack Rocker",
+    "Bo Erias",
+    "Bob Sims",
+    "Whitey Kachan",
+    "Corky Devlin"
+   ]
+  },
+  "aliases": {
+   "shaquille o neal": [
+    "o neal",
+    "shaquille rashaun o neal"
+   ],
+   "kobe bryant": [
+    "bryant",
+    "kobe b bryant",
+    "kb24",
+    "kobe",
+    "black mamba"
+   ],
+   "luka doncic": [
+    "doncic"
+   ],
+   "magic johnson": [
+    "johnson",
+    "earvin johnson jr",
+    "earvin magic johnson"
+   ],
+   "dennis rodman": [
+    "rodman"
+   ],
+   "kareem abdul jabbar": [
+    "abdul jabbar",
+    "ferdinand lewis alcindor jr"
+   ],
+   "bronny james": [
+    "lebron raymone james jr",
+    "lebron james jr"
+   ],
+   "walker kessler": [
+    "kessler"
+   ],
+   "wilt chamberlain": [
+    "chamberlain",
+    "wilt the stilt",
+    "record book",
+    "mr 100",
+    "dippy",
+    "dip",
+    "big musty",
+    "george marcus",
+    "big dipper",
+    "load"
+   ],
+   "lonzo ball": [
+    "ball",
+    "zo"
+   ],
+   "lamar odom": [
+    "odom",
+    "l o",
+    "goods",
+    "candy man"
+   ],
+   "russell westbrook": [
+    "westbrook",
+    "russell westbrook jr",
+    "mr triple double"
+   ],
+   "carmelo anthony": [
+    "anthony",
+    "carmelo k anthony",
+    "melo"
+   ],
+   "andre drummond": [
+    "drummond"
+   ],
+   "steve nash": [
+    "nash"
+   ],
+   "dalton knecht": [
+    "knecht"
+   ],
+   "anthony davis": [
+    "davis"
+   ],
+   "karl malone": [
+    "malone",
+    "mailman"
+   ],
+   "nick young": [
+    "young",
+    "swaggy p",
+    "nicholas aaron young"
+   ],
+   "dwight howard": [
+    "howard",
+    "daily double",
+    "d12",
+    "superman"
+   ],
+   "jeremy lin": [
+    "lin"
+   ],
+   "matt barnes": [
+    "barnes",
+    "matthew kelly barnes",
+    "matt kelly barnes"
+   ],
+   "austin reaves": [
+    "reaves",
+    "austin tyler reaves"
+   ],
+   "d angelo russell": [
+    "russell",
+    "d lo russell"
+   ],
+   "rick fox": [
+    "fox"
+   ],
+   "phil jackson": [
+    "jackson",
+    "zen master",
+    "philip douglas jackson",
+    "pj",
+    "action jackson"
+   ],
+   "carlos boozer": [
+    "boozer",
+    "cbooz",
+    "carlos austin boozer jr",
+    "booz cruise",
+    "booz"
+   ],
+   "julius randle": [
+    "randle",
+    "julius deion randle"
+   ],
+   "kyle kuzma": [
+    "kuzma"
+   ],
+   "demarcus cousins": [
+    "cousins",
+    "demarcus amir cousins",
+    "boogie cousins",
+    "boogie"
+   ],
+   "pat riley": [
+    "riles",
+    "patrick james pat riley",
+    "riley",
+    "macgyver"
+   ],
+   "isaiah thomas": [
+    "thomas",
+    "isaiah jamar thomas"
+   ],
+   "kentavious caldwell pope": [
+    "caldwell pope",
+    "kentavious tannell caldwell pope",
+    "kcp"
+   ],
+   "jerry west": [
+    "west",
+    "zeke from cabin creek",
+    "logo",
+    "mr clutch",
+    "jerry alan west",
+    "jerome alan west",
+    "mr outside"
+   ],
+   "mike brown": [
+    "michael burton brown",
+    "michael mike brown",
+    "michael brown"
+   ],
+   "rui hachimura": [
+    "hachimura"
+   ],
+   "brook lopez": [
+    "lopez"
+   ],
+   "dennis schroder": [
+    "schroder"
+   ],
+   "metta sandiford artest": [
+    "sandiford artest",
+    "ron artest",
+    "metta world peace"
+   ],
+   "jordan clarkson": [
+    "clarkson"
+   ],
+   "deandre ayton": [
+    "ayton",
+    "deandre edoneille chidike ayton"
+   ],
+   "gary payton": [
+    "payton",
+    "gary dwayne payton sr",
+    "glove",
+    "gp"
+   ],
+   "robert horry": [
+    "horry",
+    "robert keith horry jr",
+    "robert keith horry",
+    "big shot rob",
+    "big shot bob",
+    "key man"
+   ],
+   "ime udoka": [
+    "udoka",
+    "ime sunday udoka"
+   ],
+   "ron harper": [
+    "harper",
+    "ronald harper sr"
+   ],
+   "brandon ingram": [
+    "brandon xavier ingram"
+   ],
+   "josh hart": [
+    "hart"
+   ],
+   "stan love": [
+    "love"
+   ],
+   "marcus smart": [
+    "smart"
+   ],
+   "michael beasley": [
+    "beasley",
+    "michael paul beasley jr",
+    "michael beasley jr"
+   ],
+   "rajon rondo": [
+    "rondo",
+    "rajon pierre rondo"
+   ],
+   "james worthy": [
+    "worthy",
+    "james ager worthy",
+    "big game james",
+    "j dub",
+    "clever"
+   ],
+   "moritz wagner": [
+    "wagner",
+    "victor moritz wagner",
+    "moe wagner",
+    "mo wagner"
+   ],
+   "spencer haywood": [
+    "haywood"
+   ],
+   "cameron carr": [
+    "carr",
+    "cameron louis christopher carr"
+   ],
+   "don nelson": [
+    "nelson"
+   ],
+   "derek fisher": [
+    "fisher",
+    "derek lamar fisher"
+   ],
+   "javale mcgee": [
+    "mcgee"
+   ],
+   "norm nixon": [
+    "nixon",
+    "norman ellard nixon",
+    "mr may",
+    "norman nixon",
+    "sav",
+    "stormin norman",
+    "savoir faire",
+    "storm",
+    "big"
+   ],
+   "jake laravia": [
+    "laravia",
+    "jacob glen laravia"
+   ],
+   "patrick beverley": [
+    "beverley",
+    "patrick dushaun beverley",
+    "pat beverley"
+   ],
+   "alex caruso": [
+    "caruso",
+    "alex michael caruso"
+   ],
+   "danny green": [
+    "daniel richard green jr",
+    "daniel richard green"
+   ],
+   "george mikan": [
+    "mikan",
+    "george lawrence mikan"
+   ],
+   "lou williams": [
+    "louis tyrone williams",
+    "louis williams"
+   ],
+   "elgin baylor": [
+    "baylor",
+    "elgin gay baylor",
+    "mr inside",
+    "elg",
+    "motormouth",
+    "rabbit"
+   ],
+   "jarred vanderbilt": [
+    "vanderbilt"
+   ],
+   "tyronn lue": [
+    "lue",
+    "tyronn jamar lue"
+   ],
+   "jaxson hayes": [
+    "hayes",
+    "jaxson reed hayes"
+   ],
+   "doug christie": [
+    "douglas dale christie"
+   ],
+   "luke walton": [
+    "walton",
+    "luke theodore walton"
+   ],
+   "bob mcadoo": [
+    "mcadoo",
+    "robert allen mcadoo"
+   ],
+   "john salley": [
+    "salley",
+    "john thomas salley",
+    "john thomas spider salley",
+    "mr may",
+    "spider"
+   ],
+   "cedric ceballos": [
+    "ceballos"
+   ],
+   "kwame brown": [
+    "kwame hasani brown"
+   ],
+   "vlade divac": [
+    "divac"
+   ],
+   "kendrick nunn": [
+    "nunn"
+   ],
+   "horace grant": [
+    "enforcer",
+    "general"
+   ],
+   "andrew bynum": [
+    "bynum",
+    "tower 1"
+   ],
+   "ivica zubac": [
+    "zubac"
+   ],
+   "mychal thompson": [
+    "thompson",
+    "mychal george thompson"
+   ],
+   "kostas antetokounmpo": [
+    "antetokounmpo",
+    "kostas ndubuisi antetokounmpo"
+   ],
+   "caron butler": [
+    "butler"
+   ],
+   "bud grant": [
+    "harry peter grant jr"
+   ],
+   "larry nance jr": [
+    "nance",
+    "larry donnell nance",
+    "larry donnell nance jr",
+    "larry nance"
+   ],
+   "lamarcus aldridge": [
+    "aldridge"
+   ],
+   "quin snyder": [
+    "snyder",
+    "quin price snyder"
+   ],
+   "gabe vincent": [
+    "vincent",
+    "gabriel nnamdi vincent",
+    "gabe nnamdi vincent"
+   ],
+   "sam bowie": [
+    "bowie",
+    "samuel paul bowie"
+   ],
+   "luol deng": [
+    "deng"
+   ],
+   "sviatoslav mykhailiuk": [
+    "mykhailiuk",
+    "sviatoslav svi mykhailiuk",
+    "sviat mykhailiuk",
+    "svi mykhailiuk"
+   ],
+   "rudy tomjanovich": [
+    "tomjanovich",
+    "rudy t",
+    "rudolph tomjanovich sr"
+   ],
+   "sasha vujacic": [
+    "vujacic",
+    "sasa vujacic",
+    "aleksander vujacic"
+   ],
+   "michael cooper": [
+    "cooper",
+    "michael jerome cooper sr",
+    "michael jerome cooper",
+    "coop a loop",
+    "mike cooper",
+    "coop"
+   ],
+   "lance stephenson": [
+    "stephenson",
+    "lance stephenson jr"
+   ],
+   "antawn jamison": [
+    "jamison",
+    "antawn cortez jamison"
+   ],
+   "adrian dantley": [
+    "dantley",
+    "adrian delano dantley",
+    "a d",
+    "teach",
+    "teacher"
+   ],
+   "talen horton tucker": [
+    "horton tucker"
+   ],
+   "trevor ariza": [
+    "ariza",
+    "trevor anthony ariza"
+   ],
+   "byron scott": [
+    "byron anton scott",
+    "byron antom scott"
+   ],
+   "quinn cook": [
+    "cook",
+    "quinn alexander cook"
+   ],
+   "glen rice": [
+    "rice",
+    "glen anthony rice sr"
+   ],
+   "mitch richmond": [
+    "richmond",
+    "mitchell james richmond iii",
+    "mitchell james mitch richmond"
+   ],
+   "markieff morris": [
+    "morris"
+   ],
+   "javaris crittenton": [
+    "crittenton",
+    "javaris cortez crittenton"
+   ],
+   "kurt rambis": [
+    "rambis",
+    "darrell kurt rambis"
+   ],
+   "ed davis": [
+    "edward adam davis",
+    "edward adam ed davis"
+   ],
+   "eddie jones": [
+    "eddie charles jones",
+    "jones"
+   ],
+   "jim jackson": [
+    "james arthur jackson",
+    "jimmy jackson",
+    "james jackson"
+   ],
+   "joe smith": [
+    "joseph leynard smith",
+    "joseph smith"
+   ],
+   "nick van exel": [
+    "exel",
+    "nickey van exel",
+    "nickey maxwell van exel"
+   ],
+   "smush parker": [
+    "parker",
+    "william henry parker"
+   ],
+   "billy ray bates": [
+    "bates"
+   ],
+   "avery bradley": [
+    "bradley",
+    "avery bradley jr",
+    "avery antonio bradley jr"
+   ],
+   "adam morrison": [
+    "morrison",
+    "adam john morrison"
+   ],
+   "darvin ham": [
+    "ham"
+   ],
+   "connie hawkins": [
+    "hawkins",
+    "cornelius l hawkins",
+    "hawk"
+   ],
+   "jordan farmar": [
+    "farmar",
+    "jordan robert farmar"
+   ],
+   "samaki walker": [
+    "walker",
+    "samaki ijuma walker"
+   ],
+   "jamaal wilkes": [
+    "wilkes",
+    "jamaal abdul lateef",
+    "jackson keith wilkes",
+    "keith wilkes",
+    "silk"
+   ],
+   "kermit washington": [
+    "washington",
+    "kermit alan washington"
+   ],
+   "sam perkins": [
+    "perkins",
+    "samuel bruce perkins",
+    "big smooth",
+    "perk",
+    "sleepy sam",
+    "sleepy"
+   ],
+   "a c green": [
+    "a c green jr"
+   ],
+   "isaac bonga": [
+    "bonga",
+    "isaac evolue etue bofenda bonga"
+   ],
+   "theo ratliff": [
+    "ratliff",
+    "theophalus curtis ratliff"
+   ],
+   "chris kaman": [
+    "kaman",
+    "christopher zane kaman"
+   ],
+   "gail goodrich": [
+    "goodrich",
+    "stump",
+    "gail charles goodrich jr",
+    "stumpy"
+   ],
+   "mike smrek": [
+    "smrek",
+    "michael frank smrek",
+    "michael francis smrek"
+   ],
+   "roy hibbert": [
+    "hibbert",
+    "roy denzil hibbert"
+   ],
+   "alex len": [
+    "len",
+    "oleksiy len"
+   ],
+   "isaiah rider": [
+    "rider",
+    "isaiah rider jr",
+    "j r rider"
+   ],
+   "bill sharman": [
+    "sharman",
+    "william walton sharman",
+    "bullseye bill",
+    "batting bill"
+   ],
+   "timofey mozgov": [
+    "mozgov",
+    "timofey pavlovich mozgov"
+   ],
+   "ruben patterson": [
+    "patterson",
+    "ruben nathaniel patterson",
+    "kobe stopper"
+   ],
+   "mark madsen": [
+    "madsen",
+    "mark ellsworth madsen"
+   ],
+   "craig hodges": [
+    "hodges",
+    "craig anthony hodges"
+   ],
+   "derek harper": [
+    "derek ricardo harper",
+    "harp"
+   ],
+   "maurice lucas": [
+    "lucas",
+    "maurice d lucas",
+    "mo",
+    "luke",
+    "enforcer"
+   ],
+   "jared dudley": [
+    "dudley",
+    "jared anthony dudley"
+   ],
+   "brandon bass": [
+    "bass",
+    "brandon samuel bass"
+   ],
+   "stu lantz": [
+    "lantz",
+    "stuart burrell lantz"
+   ],
+   "brian shaw": [
+    "shaw",
+    "b shaw"
+   ],
+   "steve blake": [
+    "blake",
+    "steven hanson blake"
+   ],
+   "jose calderon": [
+    "calderon",
+    "jose manuel calderon borrallo",
+    "jose manuel calderon"
+   ],
+   "bernie bickerstaff": [
+    "bickerstaff",
+    "bernard tyrone bickerstaff",
+    "bernard tyrone bernie bickerstaff"
+   ],
+   "joe kleine": [
+    "kleine",
+    "joseph william kleine"
+   ],
+   "ronny turiaf": [
+    "turiaf"
+   ],
+   "eddie jordan": [
+    "jordan",
+    "steady eddie",
+    "fast eddie",
+    "monty",
+    "ed jordan"
+   ],
+   "elden campbell": [
+    "elden jerome campbell"
+   ],
+   "chuck nevitt": [
+    "nevitt",
+    "human victory cigar",
+    "mr improv",
+    "charles goodrich nevitt",
+    "chuck e cheese"
+   ],
+   "kent bazemore": [
+    "bazemore",
+    "kenneth lamont bazemore jr"
+   ],
+   "jon barry": [
+    "barry",
+    "jon alan barry"
+   ],
+   "j r reid": [
+    "reid",
+    "herman reid jr"
+   ],
+   "jason kapono": [
+    "kapono",
+    "jason alan kapono"
+   ],
+   "lindsey hunter": [
+    "hunter",
+    "lindsey benson hunter jr"
+   ],
+   "mitch kupchak": [
+    "kupchak",
+    "mitchell kupchak"
+   ],
+   "wayne ellington": [
+    "ellington",
+    "wayne robert ellington jr",
+    "wayne robert ellington"
+   ],
+   "marcelinho huertas": [
+    "huertas"
+   ],
+   "sedale threatt": [
+    "threatt",
+    "sedale eugene threatt"
+   ],
+   "ryan kelly": [
+    "kelly",
+    "ryan matthew kelly"
+   ],
+   "vladimir radmanovic": [
+    "radmanovic"
+   ],
+   "orlando woolridge": [
+    "woolridge",
+    "orlando vernada woolridge"
+   ],
+   "sun yue": [
+    "yue"
+   ],
+   "aaron mckie": [
+    "mckie",
+    "aaron fitzgerald mckie"
+   ],
+   "james edwards": [
+    "edwards"
+   ],
+   "sekou doumbouya": [
+    "doumbouya"
+   ],
+   "jerome kersey": [
+    "kersey",
+    "jerome crazy",
+    "mercy mercy",
+    "romeo",
+    "wild thing"
+   ],
+   "bob boozer": [
+    "robert louis boozer",
+    "robert lewis boozer"
+   ],
+   "dick barnett": [
+    "barnett",
+    "richard barnett"
+   ],
+   "anthony brown": [
+    "anthony lejohn brown",
+    "anthony brown basketball"
+   ],
+   "jannero pargo": [
+    "pargo"
+   ],
+   "devean george": [
+    "george",
+    "devean jamar george"
+   ],
+   "jodie meeks": [
+    "meeks",
+    "orestes jodie meeks ii"
+   ],
+   "cazzie russell": [
+    "cazzie lee russell jr",
+    "cazzie lee russell",
+    "instant offense",
+    "jazzy"
+   ],
+   "bryon russell": [
+    "bryon demetrise russell"
+   ],
+   "swen nater": [
+    "nater",
+    "swen langeberg",
+    "swen erick nater"
+   ],
+   "benoit benjamin": [
+    "benjamin",
+    "lenard benoit benjamin",
+    "big ben"
+   ],
+   "chris duhon": [
+    "duhon",
+    "christopher nicholas duhon"
+   ],
+   "brian grant": [
+    "brian wade grant",
+    "b g",
+    "general"
+   ],
+   "jack haley": [
+    "haley",
+    "jack kevin haley"
+   ],
+   "jordan hill": [
+    "hill",
+    "jordan craig hill"
+   ],
+   "kareem rush": [
+    "rush",
+    "kareem lamar rush"
+   ],
+   "shammond williams": [
+    "shammond omar williams"
+   ],
+   "walt hazzard": [
+    "hazzard"
+   ],
+   "don chaney": [
+    "chaney",
+    "donald ray chaney",
+    "donald r chaney"
+   ],
+   "rumeal robinson": [
+    "rumeal junior robinson",
+    "rumeal james robinson"
+   ],
+   "josh powell": [
+    "powell"
+   ],
+   "charlie scott": [
+    "charles thomas scott"
+   ],
+   "milt wagner": [
+    "milton wagner"
+   ],
+   "josh mcroberts": [
+    "mcroberts",
+    "joshua scott mcroberts"
+   ],
+   "butch carter": [
+    "carter",
+    "clarence eugene carter jr"
+   ],
+   "anthony peeler": [
+    "peeler",
+    "anthony eugene peeler"
+   ],
+   "ernie digregorio": [
+    "digregorio",
+    "ernest digregorio"
+   ],
+   "d j mbenga": [
+    "mbenga",
+    "didier mbenga",
+    "didier ilunga mbenga"
+   ],
+   "larry drew": [
+    "drew",
+    "larry donnell drew sr",
+    "larry donnell drew"
+   ],
+   "earl clark": [
+    "earl rashad clark"
+   ],
+   "robert sacre": [
+    "sacre"
+   ],
+   "chucky atkins": [
+    "atkins",
+    "kenneth lavon atkins",
+    "kenneth lavon chucky atkins"
+   ],
+   "vander blue": [
+    "blue",
+    "vander lee blue ii"
+   ],
+   "ramon sessions": [
+    "sessions"
+   ],
+   "danny schayes": [
+    "schayes",
+    "daniel leslie schayes",
+    "dan schayes"
+   ],
+   "brian winters": [
+    "winters",
+    "brian joseph winters",
+    "lurch"
+   ],
+   "kendall marshall": [
+    "marshall"
+   ],
+   "jim brewer": [
+    "brewer",
+    "james turner brewer"
+   ],
+   "lou hudson": [
+    "hudson",
+    "louis clyde hudson"
+   ],
+   "chris mihm": [
+    "mihm",
+    "christopher steven mihm"
+   ],
+   "coby karl": [
+    "karl",
+    "coby joseph karl"
+   ],
+   "butch lee": [
+    "lee",
+    "alfred lee"
+   ],
+   "george lynch": [
+    "lynch",
+    "george dewitt lynch iii"
+   ],
+   "joe crispin": [
+    "crispin",
+    "joseph steven crispin"
+   ],
+   "marshon brooks": [
+    "brooks",
+    "marshon scitif brooks"
+   ],
+   "zelmo beaty": [
+    "beaty",
+    "zelmo beaty jr"
+   ],
+   "troy murphy": [
+    "murphy",
+    "troy brandon murphy"
+   ],
+   "frank selvy": [
+    "selvy",
+    "pops"
+   ],
+   "larry krystkowiak": [
+    "krystkowiak",
+    "larry brett krystkowiak"
+   ],
+   "tracy murray": [
+    "murray",
+    "tracy lamont murray"
+   ],
+   "travis knight": [
+    "knight"
+   ],
+   "hot rod hundley": [
+    "hundley",
+    "rod hundley",
+    "rodney clark hundley"
+   ],
+   "brian cook": [
+    "brian joshua cook"
+   ],
+   "cliff robinson": [
+    "clifford trent robinson"
+   ],
+   "chucky brown": [
+    "clarence brown"
+   ],
+   "von wafer": [
+    "wafer",
+    "vakeaton quamar wafer"
+   ],
+   "ettore messina": [
+    "messina"
+   ],
+   "lucius allen": [
+    "allen",
+    "lucius oliver allen jr"
+   ],
+   "david rivers": [
+    "rivers",
+    "david lee rivers"
+   ],
+   "brad davis": [
+    "bradley ernest davis"
+   ],
+   "greg foster": [
+    "foster",
+    "gregory clinton foster"
+   ],
+   "wes matthews": [
+    "matthews",
+    "wesley joel matthews sr",
+    "wesley matthews"
+   ],
+   "xavier henry": [
+    "henry"
+   ],
+   "bobby leonard": [
+    "leonard"
+   ],
+   "jim pollard": [
+    "pollard",
+    "james clifford pollard"
+   ],
+   "ron boone": [
+    "boone",
+    "ronald bruce boone"
+   ],
+   "frank brickowski": [
+    "brickowski",
+    "francis anthony brickowski"
+   ],
+   "jim cleamons": [
+    "cleamons",
+    "james mitchell cleamons"
+   ],
+   "shawne williams": [
+    "shawne brian williams"
+   ],
+   "slater martin": [
+    "martin"
+   ],
+   "tarik black": [
+    "black",
+    "tarik bernard black"
+   ],
+   "andrew goudelock": [
+    "goudelock",
+    "andrew darius goudelock"
+   ],
+   "happy hairston": [
+    "hairston",
+    "harold hairston"
+   ],
+   "jim chones": [
+    "chones",
+    "james chones",
+    "james bernett chones"
+   ],
+   "slava medvedenko": [
+    "medvedenko",
+    "stanislav medvedenko"
+   ],
+   "mel counts": [
+    "counts",
+    "mel grant counts"
+   ],
+   "steve mix": [
+    "mix",
+    "steven charles mix"
+   ],
+   "darrall imhoff": [
+    "imhoff",
+    "darrall tucker imhoff"
+   ],
+   "corie blount": [
+    "blount",
+    "corie kasoun blount"
+   ],
+   "billy thompson": [
+    "william stansbury thompson"
+   ],
+   "darius morris": [
+    "darius aaron morris"
+   ],
+   "jumaine jones": [
+    "jumaine lanard jones"
+   ],
+   "jelani mccoy": [
+    "mccoy",
+    "jelani marwan mccoy"
+   ],
+   "george mccloud": [
+    "mccloud",
+    "george aaron mccloud"
+   ],
+   "davon reed": [
+    "reed",
+    "davon malcolm reed"
+   ],
+   "ray felix": [
+    "felix",
+    "raymond darlington felix",
+    "baby ray",
+    "count"
+   ],
+   "trey johnson": [
+    "clinton johnson iii",
+    "clinton trey johnson iii"
+   ],
+   "keith erickson": [
+    "erickson",
+    "keith raymond erickson"
+   ],
+   "dave meyers": [
+    "meyers",
+    "david william meyers"
+   ],
+   "sean rooks": [
+    "rooks",
+    "sean lester rooks"
+   ],
+   "bill bridges": [
+    "bridges",
+    "william c bridges"
+   ],
+   "tony campbell": [
+    "anthony tony campbell",
+    "anthony campbell"
+   ],
+   "derrick caracter": [
+    "caracter",
+    "derrick eugene caracter"
+   ],
+   "johnathan williams": [
+    "johnathan lee williams iii"
+   ],
+   "archie clark": [
+    "archie l clark"
+   ],
+   "rudy larusso": [
+    "larusso",
+    "ivy leaguer with muscles",
+    "dandy dago from dartmouth",
+    "rudolph anton larusso",
+    "rudolph a larusso",
+    "roughhouse rudy",
+    "deuce",
+    "musty",
+    "brutus",
+    "honey boy"
+   ],
+   "mark landsberger": [
+    "landsberger",
+    "mark walter landsberger"
+   ],
+   "maurice evans": [
+    "evans",
+    "maurice eugene evans"
+   ],
+   "rory sparrow": [
+    "sparrow",
+    "rory darnell sparrow"
+   ],
+   "devin ebanks": [
+    "ebanks"
+   ],
+   "jim mcmillian": [
+    "mcmillian",
+    "jim macmillian",
+    "james m jim mcmillian",
+    "butterball"
+   ],
+   "jay vincent": [
+    "jay fletcher vincent"
+   ],
+   "larry foust": [
+    "foust",
+    "lawrence michael foust",
+    "laurence michael foust"
+   ],
+   "mike penberthy": [
+    "penberthy",
+    "michael dunkin penberthy"
+   ],
+   "darius johnson odom": [
+    "johnson odom",
+    "darius earvin johnson odom"
+   ],
+   "jamal sampson": [
+    "sampson",
+    "jamal wesley sampson"
+   ],
+   "fred roberts": [
+    "roberts",
+    "frederick clark roberts"
+   ],
+   "petur gu mundsson": [
+    "gudmundsson",
+    "petur gudmundsson",
+    "karl petur gudmundsson"
+   ],
+   "chuck share": [
+    "share",
+    "charles edward share"
+   ],
+   "ronnie lester": [
+    "lester"
+   ],
+   "ronnie price": [
+    "ronald d wayne price"
+   ],
+   "larry smith": [
+    "larry smith sr",
+    "mr mean"
+   ],
+   "fred hetzel": [
+    "hetzel",
+    "fred w hetzel"
+   ],
+   "ira newble": [
+    "newble",
+    "ira reynolds newble ii"
+   ],
+   "henry finkel": [
+    "finkel",
+    "hank finkel",
+    "henry j finkel"
+   ],
+   "mack calvin": [
+    "calvin"
+   ],
+   "earl jones": [
+    "earl amasa jones",
+    "slim"
+   ],
+   "jerry chambers": [
+    "chambers",
+    "jerome purcell chambers"
+   ],
+   "flynn robinson": [
+    "flynn james robinson"
+   ],
+   "anthony miller": [
+    "miller",
+    "pig"
+   ],
+   "steve bucknall": [
+    "bucknall",
+    "steven lee bucknall"
+   ],
+   "don ford": [
+    "ford",
+    "donald j ford"
+   ],
+   "kevin mckenna": [
+    "mckenna",
+    "kevin robert mckenna"
+   ],
+   "jabari brown": [
+    "jabari akil brown"
+   ],
+   "dwight buycks": [
+    "buycks"
+   ],
+   "michael frazier ii": [
+    "frazier",
+    "michael antonio frazier ii",
+    "michael frazier"
+   ],
+   "laron profit": [
+    "profit",
+    "bronta laron profit"
+   ],
+   "tom hawkins": [
+    "thomas jerome hawkins"
+   ],
+   "zach norvell jr": [
+    "norvell"
+   ],
+   "johnny neumann": [
+    "neumann"
+   ],
+   "adrian branch": [
+    "branch",
+    "adrian francis branch"
+   ],
+   "john block": [
+    "block",
+    "john william block jr",
+    "bronco"
+   ],
+   "brad holland": [
+    "holland",
+    "john bradley holland"
+   ],
+   "christian eyenga": [
+    "eyenga",
+    "christian eyenga moenge"
+   ],
+   "kenny carr": [
+    "kenneth alan carr"
+   ],
+   "mike mcgee": [
+    "michael ray mcgee"
+   ],
+   "earl tatum": [
+    "tatum",
+    "william earl tatum"
+   ],
+   "terry teagle": [
+    "teagle"
+   ],
+   "tony bobbitt": [
+    "bobbitt",
+    "tony rachaun bobbitt"
+   ],
+   "john roche": [
+    "roche",
+    "john michael roche"
+   ],
+   "jim krebs": [
+    "krebs",
+    "james krebs",
+    "boomer",
+    "red"
+   ],
+   "jim mcdaniels": [
+    "mcdaniels",
+    "james ronald mcdaniels"
+   ],
+   "bill mcgill": [
+    "mcgill"
+   ],
+   "travis wear": [
+    "wear",
+    "travis james wear"
+   ],
+   "dave robisch": [
+    "robisch",
+    "david george robisch",
+    "robo",
+    "polio"
+   ],
+   "sam jacobson": [
+    "jacobson",
+    "samuel ryan jacobson"
+   ],
+   "antonio harvey": [
+    "harvey"
+   ],
+   "mark mcnamara": [
+    "mcnamara",
+    "snakeman",
+    "mark robert mcnamara",
+    "tank"
+   ],
+   "corky calhoun": [
+    "calhoun",
+    "david l calhoun"
+   ],
+   "tom abernethy": [
+    "abernethy",
+    "thomas craig abernethy"
+   ],
+   "johnny egan": [
+    "egan",
+    "barty"
+   ],
+   "jeff lamp": [
+    "lamp",
+    "jeffrey lamp",
+    "jeffrey alan lamp"
+   ],
+   "walter dukes": [
+    "dukes",
+    "walter f dukes"
+   ],
+   "larry spriggs": [
+    "spriggs",
+    "lawrence michael spriggs"
+   ],
+   "bob harrison": [
+    "harrison"
+   ],
+   "lester conner": [
+    "conner",
+    "lester allen conner"
+   ],
+   "tony smith": [
+    "charles anton smith"
+   ],
+   "tony brown": [
+    "anthony william brown"
+   ],
+   "john tresvant": [
+    "tresvant"
+   ],
+   "leroy ellis": [
+    "ellis"
+   ],
+   "ray tolbert": [
+    "tolbert",
+    "ray lee tolbert"
+   ],
+   "mario bennett": [
+    "bennett",
+    "mario marcell bennett"
+   ],
+   "jawann oldham": [
+    "oldham"
+   ],
+   "demetrius calip": [
+    "calip"
+   ],
+   "dick garmaker": [
+    "garmaker"
+   ],
+   "walt wesley": [
+    "wesley"
+   ],
+   "bo lamar": [
+    "lamar",
+    "dwight lamar"
+   ],
+   "shea seals": [
+    "seals",
+    "shea brandon seals"
+   ],
+   "derek strong": [
+    "strong",
+    "derek lamar strong"
+   ],
+   "jim barnes": [
+    "velvet james barnes",
+    "jim bad news barnes",
+    "bad news"
+   ],
+   "soumaila samake": [
+    "samake"
+   ],
+   "whitey skoog": [
+    "skoog"
+   ],
+   "reggie jordan": [
+    "reginald jordan"
+   ],
+   "john celestand": [
+    "celestand"
+   ],
+   "marty byrnes": [
+    "byrnes",
+    "martin william byrnes"
+   ],
+   "jim king": [
+    "mr hustle",
+    "king james stanton",
+    "james stanton king",
+    "country king",
+    "jimmy king"
+   ],
+   "mel gibson": [
+    "gibson",
+    "melvin lee gibson",
+    "melvin l gibson"
+   ],
+   "donnie freeman": [
+    "freeman",
+    "donald e freeman"
+   ],
+   "randolph keys": [
+    "keys"
+   ],
+   "john q trapp": [
+    "trapp",
+    "john trapp",
+    "john quincy trapp"
+   ],
+   "arnie ferrin": [
+    "ferrin",
+    "c arnold ferrin jr",
+    "arnold ferrin"
+   ],
+   "ron carter": [
+    "ronald carter jr"
+   ],
+   "tom hoover": [
+    "hoover",
+    "thomas lee hoover jr"
+   ],
+   "gene wiley": [
+    "wiley"
+   ],
+   "oliver mack": [
+    "mack",
+    "ollie mack"
+   ],
+   "rick roberson": [
+    "roberson"
+   ],
+   "aric holman": [
+    "holman",
+    "aric jeremiah holman"
+   ],
+   "frank saul": [
+    "saul"
+   ],
+   "alex blackwell": [
+    "blackwell",
+    "robert alexander blackwell"
+   ],
+   "trevor wilson": [
+    "wilson"
+   ],
+   "john wetzel": [
+    "wetzel",
+    "john francis wetzel"
+   ],
+   "duane cooper": [
+    "samuel duane cooper"
+   ],
+   "clay johnson": [
+    "clayton h johnson",
+    "clay johnson lll"
+   ],
+   "jonathan holmes": [
+    "holmes",
+    "jonathan alexander holmes"
+   ],
+   "c j kupec": [
+    "kupec"
+   ],
+   "don sunderlage": [
+    "sunderlage"
+   ],
+   "freddie crawford": [
+    "crawford",
+    "frederick russell crawford jr"
+   ],
+   "ron williams": [
+    "ronald robert williams"
+   ],
+   "willie mccarter": [
+    "mccarter",
+    "willie j mccarter",
+    "worm"
+   ],
+   "bill hewitt": [
+    "hewitt"
+   ],
+   "bob mcneill": [
+    "mcneill",
+    "robert j mcneill"
+   ],
+   "calvin garrett": [
+    "calvin eugene garrett"
+   ],
+   "cliff anderson": [
+    "anderson",
+    "clifford v anderson"
+   ],
+   "mel mccants": [
+    "mccants",
+    "melvin mccants",
+    "melvin lamont mccants"
+   ],
+   "nate hawthorne": [
+    "hawthorne"
+   ],
+   "cliff meely": [
+    "meely"
+   ],
+   "carlos terry": [
+    "terry",
+    "carlos fernando terry"
+   ],
+   "erwin mueller": [
+    "mueller",
+    "erwin louis mueller",
+    "erwin l mueller"
+   ],
+   "dick schnittker": [
+    "schnittker"
+   ],
+   "john fairchild": [
+    "fairchild",
+    "john russell fairchild"
+   ],
+   "mike higgins": [
+    "higgins",
+    "michael s higgins"
+   ],
+   "cornell warner": [
+    "warner"
+   ],
+   "mike lynn": [
+    "lynn",
+    "michael edward lynn"
+   ],
+   "wayne yates": [
+    "yates"
+   ],
+   "art spoelstra": [
+    "spoelstra",
+    "arthur cornelius spoelstra"
+   ],
+   "jay carty": [
+    "carty",
+    "jay j carty jr"
+   ],
+   "bob burrow": [
+    "burrow"
+   ],
+   "dennis hamilton": [
+    "hamilton",
+    "dennis eugene hamilton"
+   ],
+   "chuck mencel": [
+    "mencel",
+    "charles mencel",
+    "charles j mencel"
+   ],
+   "john pilch": [
+    "pilch"
+   ],
+   "howie jolliff": [
+    "jolliff"
+   ],
+   "bill turner": [
+    "turner"
+   ],
+   "marv roberts": [
+    "marvin roberts"
+   ],
+   "joe cooper": [
+    "joseph edward cooper"
+   ],
+   "george brown": [
+    "george raff brown"
+   ],
+   "earnie killum": [
+    "killum",
+    "earnest killum"
+   ],
+   "jerry grote": [
+    "grote",
+    "jerry c grote"
+   ],
+   "ron horn": [
+    "horn"
+   ],
+   "ed kalafat": [
+    "kalafat"
+   ],
+   "jerome henderson": [
+    "henderson",
+    "jerome d henderson"
+   ],
+   "myles patrick": [
+    "patrick"
+   ],
+   "ron sobieszczyk": [
+    "sobieszczyk",
+    "ron sobie"
+   ],
+   "gary alcorn": [
+    "alcorn",
+    "gary r alcorn"
+   ],
+   "joe hutton": [
+    "hutton",
+    "joseph w hutton jr"
+   ],
+   "bobby smith": [
+    "robert joseph smith"
+   ],
+   "alan hardy": [
+    "hardy",
+    "alan timothy hardy"
+   ],
+   "keith owens": [
+    "owens",
+    "keith kensel owens"
+   ],
+   "ed fleming": [
+    "fleming",
+    "edward rufus fleming"
+   ],
+   "jim fritsche": [
+    "fritsche",
+    "james a fritsche"
+   ],
+   "jack tingle": [
+    "tingle"
+   ],
+   "johnny horan": [
+    "horan"
+   ],
+   "tony jackson": [
+    "anthony eugene jackson"
+   ],
+   "jack dwan": [
+    "dwan",
+    "john dwan"
+   ],
+   "donnie forman": [
+    "forman",
+    "donald j forman",
+    "don forman"
+   ],
+   "paul napolitano": [
+    "napolitano",
+    "paul walter napolitano"
+   ],
+   "don smith": [
+    "donald everett smith"
+   ],
+   "earl gardner": [
+    "gardner",
+    "earl baker gardner"
+   ],
+   "jack rocker": [
+    "rocker",
+    "jack leonard rocker"
+   ],
+   "bo erias": [
+    "erias",
+    "baltico s erias"
+   ],
+   "bob sims": [
+    "sims",
+    "bobby sims"
+   ],
+   "whitey kachan": [
+    "kachan"
+   ],
+   "corky devlin": [
+    "devlin",
+    "walter james devlin",
+    "walter james corky devlin",
+    "walter devlin",
+    "walter corky devlin"
+   ]
+  },
+  "wrong": "Tom Brady"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Macaulay Culkin.",
+  "pool": {
+   "rookie": [
+    "Home Alone",
+    "Home Alone 2: Lost in New York",
+    "Jacob's Ladder",
+    "Uncle Buck"
+   ],
+   "specialist": [
+    "My Girl",
+    "The Good Son",
+    "Richie Rich",
+    "The Equalizer",
+    "The Pagemaster",
+    "Party Monster"
+   ],
+   "elite": [
+    "Saved!",
+    "Only the Lonely",
+    "Changeland",
+    "The Nutcracker",
+    "Getting Even with Dad",
+    "Sex and Breakfast",
+    "Adam Green's Aladdin"
+   ],
+   "kingpin": [
+    "Rocket Gibraltar",
+    "See You in the Morning",
+    "Wrestling Isn't Wrestling",
+    "The Movies That Made Us",
+    "The Wrong Ferarri",
+    "Black or White",
+    "Jerusalemski Sindrom"
+   ]
+  },
+  "aliases": {
+   "nutcracker": [
+    "george balanchine s the nutcracker"
+   ],
+   "adam green s aladdin": [
+    "aladdin"
+   ]
+  },
+  "wrong": ""
+ }
+]
