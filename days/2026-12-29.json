@@ -1,0 +1,5324 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a country with over 100 million people.",
+  "pool": {
+   "rookie": [
+    "United States",
+    "India",
+    "China"
+   ],
+   "specialist": [
+    "Russia",
+    "Japan",
+    "Brazil",
+    "Philippines"
+   ],
+   "elite": [
+    "Indonesia",
+    "Mexico",
+    "Bangladesh",
+    "Pakistan",
+    "Egypt"
+   ],
+   "kingpin": [
+    "Vietnam",
+    "Ethiopia",
+    "Nigeria",
+    "Democratic Republic of the Congo"
+   ]
+  },
+  "aliases": {
+   "united states": [
+    "murica",
+    "merica",
+    "usa",
+    "united states of america",
+    "us of america",
+    "us of a",
+    "u s of america",
+    "u s a",
+    "u s",
+    "us"
+   ],
+   "india": [
+    "republic of india",
+    "indostan",
+    "bharat ganarajya",
+    "tenjiku",
+    "bharatvarsh",
+    "al hind",
+    "hindoostan",
+    "tianzhu",
+    "bharata",
+    "hindustan"
+   ],
+   "china": [
+    "people s republic of china",
+    "chinese pr",
+    "chinese people s republic",
+    "mainland china",
+    "communist china",
+    "red china",
+    "cn",
+    "prc",
+    "pr china",
+    "china pr"
+   ],
+   "russia": [
+    "russian federation"
+   ],
+   "japan": [
+    "state of japan",
+    "nippon koku",
+    "nihon koku",
+    "land of rising sun",
+    "iapon",
+    "iapan",
+    "land of the rising sun"
+   ],
+   "brazil": [
+    "federative republic of brazil",
+    "brasil"
+   ],
+   "philippines": [
+    "philippine islands",
+    "republic of the philippines",
+    "rp"
+   ],
+   "indonesia": [
+    "republic of indonesia",
+    "id"
+   ],
+   "mexico": [
+    "united states of mexico",
+    "us of m",
+    "mexican united states",
+    "mexican republic",
+    "mxn",
+    "mx",
+    "united mexican states"
+   ],
+   "bangladesh": [
+    "people s republic of bangladesh",
+    "land of bengal",
+    "country of bengal",
+    "bangla desh",
+    "bd"
+   ],
+   "pakistan": [
+    "tay hoi",
+    "hoi quoc",
+    "republic of pakistan",
+    "islamic republic of pakistan",
+    "pk"
+   ],
+   "egypt": [
+    "rep egypt",
+    "arab republic of egypt",
+    "arab rep egypt",
+    "republic of egypt",
+    "misr"
+   ],
+   "vietnam": [
+    "socialist republic of viet nam",
+    "vie",
+    "srv",
+    "vnm"
+   ],
+   "ethiopia": [
+    "federal democratic republic of ethiopia",
+    "et"
+   ],
+   "nigeria": [
+    "naija",
+    "federal republic of nigeria"
+   ],
+   "democratic republic of the congo": [
+    "congo",
+    "dr congo",
+    "drc",
+    "democratic republic of congo",
+    "dem republic of the congo",
+    "dem republic of congo",
+    "dem rep congo",
+    "congo kinshasa",
+    "cd",
+    "cod",
+    "d r c"
+   ]
+  },
+  "wrong": "United Kingdom"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name an astronaut.",
+  "pool": {
+   "rookie": [
+    "William Shatner",
+    "Mark Kelly",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Michael Strahan",
+    "Yuri Gagarin",
+    "Kalpana Chawla",
+    "Jared Isaacman",
+    "John Glenn",
+    "Jonny Kim",
+    "Sally Ride",
+    "Jim Lovell",
+    "Christina Koch",
+    "José M. Hernández",
+    "Michael Collins",
+    "Christa McAuliffe",
+    "Valentina Tereshkova",
+    "Scott Kelly",
+    "Alan Shepard",
+    "Gus Grissom",
+    "Mae Jemison",
+    "Sunita Williams",
+    "Reid Wiseman",
+    "Jack Swigert",
+    "Joshua Kutryk",
+    "Fred Haise",
+    "Ellen Ochoa",
+    "Vladimir Komarov",
+    "Bill Nelson",
+    "Ronald McNair",
+    "Richard Garriott",
+    "Chris Hadfield",
+    "Jessica Watkins",
+    "Jeremy Hansen",
+    "Ed White",
+    "Lisa Nowak",
+    "Rakesh Sharma",
+    "Anil Menon",
+    "Judith Resnik",
+    "Victor Glover",
+    "Jessica Meir",
+    "Gene Cernan",
+    "Shubhanshu Shukla",
+    "Hamish Harding",
+    "Deke Slayton",
+    "Bruce McCandless II",
+    "John Young",
+    "Harrison Schmitt",
+    "Ken Mattingly",
+    "Charles Duke",
+    "Muhammad Zeeshan Ali",
+    "Alexei Leonov",
+    "Gordon Cooper",
+    "Sophie Adenot",
+    "Mark Shuttleworth",
+    "Namira Salim",
+    "Frank Borman",
+    "David Scott",
+    "Ilan Ramon",
+    "Ellison Onizuka",
+    "Yusaku Maezawa",
+    "Victor Vescovo",
+    "Kathryn D. Sullivan",
+    "Pete Conrad",
+    "Dick Scobee",
+    "Roger B. Chaffee",
+    "Sultan bin Salman Al Saud",
+    "Rick Husband",
+    "Wally Schirra",
+    "Tim Peake",
+    "William Anders",
+    "Sergei Krikalev",
+    "Scott Carpenter",
+    "Deniz Burnham",
+    "Laurel Clark",
+    "Georgy Dobrovolsky",
+    "Francisco Rubio",
+    "Gregory Jarvis",
+    "Thomas P. Stafford",
+    "Randolph Bresnik",
+    "Julie Payette",
+    "Anna Kikina",
+    "Luca Parmitano",
+    "Alan Bean",
+    "Edgar Mitchell",
+    "Helen Sharman",
+    "Michael J. Smith",
+    "William C. McCool",
+    "James Irwin",
+    "Guion Bluford",
+    "Anna Menon",
+    "Lai Ka-ying",
+    "Barbara Morgan",
+    "Andre Douglas",
+    "Story Musgrave",
+    "Michael P. Anderson",
+    "Franklin Chang-Díaz",
+    "Pyotr Dubrov",
+    "David M. Brown",
+    "Sheikh Muszaphar Shukor",
+    "Anousheh Ansari",
+    "Eileen Collins",
+    "Gherman Titov",
+    "Peggy Whitson",
+    "Zhu Yangzhu",
+    "Mike Massimino"
+   ],
+   "specialist": [
+    "Charles Bolden",
+    "John Herrington",
+    "Rusty Schweickart",
+    "Joseph A. Walker",
+    "Barry Wilmore",
+    "Steven Hawley",
+    "Abdul Ahad Momand",
+    "Toyohiro Akiyama",
+    "Michael J. Adams",
+    "Matthew Dominick",
+    "Richard F. Gordon Jr.",
+    "Marc Garneau",
+    "Roberta Bondar",
+    "James McDivitt",
+    "Jack Hathaway",
+    "Yang Liwei",
+    "Donald Pettit",
+    "Elliot See",
+    "Jake Garn",
+    "Samantha Cristoforetti",
+    "Vladislav Volkov",
+    "Dennis Tito",
+    "Sirisha Bandla",
+    "Andrey Fedyaev",
+    "Larry Connor",
+    "Ronald Evans",
+    "Valeri Polyakov",
+    "Raja Chari",
+    "Stephen S. Oswald",
+    "Robert L. Gibson",
+    "Wally Funk",
+    "Kayla Barron",
+    "Anne McClain",
+    "Stuart Roosa",
+    "Prasanth Nair",
+    "Valentin Bondarenko",
+    "Viktor Patsayev",
+    "Albert Scott Crossfield",
+    "Michael Fincke",
+    "Oleg Kononenko",
+    "Jan Davis",
+    "Robert Crippen",
+    "Jenni Gibbons",
+    "Thomas Pesquet",
+    "Zena Cardman",
+    "Sigmund Jähn",
+    "Svetlana Savitskaya",
+    "Scott Altman",
+    "Hayley Arceneaux",
+    "Joe Engle",
+    "Walter Cunningham",
+    "Anna Lee Fisher",
+    "Jack R. Lousma",
+    "Leland D. Melvin",
+    "William Oefelein",
+    "Robert Henry Lawrence Jr.",
+    "Karen Nyberg",
+    "Vance D. Brand",
+    "Catherine Coleman",
+    "Terry Virts",
+    "Donn F. Eisele",
+    "Owen Garriott",
+    "Alfred Worden",
+    "Stephanie Wilson",
+    "Charles Edward Jones",
+    "Nick Hague",
+    "Nicole Aunapu Mann",
+    "Tracy Caldwell Dyson",
+    "Frederick W. Sturckow",
+    "Andriyan Nikolayev",
+    "Charles Bassett",
+    "Arnaldo Tamayo Méndez",
+    "Christopher Cassidy",
+    "Tang Hongbo",
+    "Doug Hurley",
+    "Michael Foale",
+    "Wubbo Ockels",
+    "Hazza Al Mansouri",
+    "Marcos Pontes",
+    "Jasmin Moghbeli",
+    "Shannon Lucid",
+    "Theodore Freeman",
+    "Sonny Carter",
+    "Sarah Gillis",
+    "Donald A. Thomas",
+    "Winston E. Scott",
+    "Clifton Williams",
+    "Christopher Williams",
+    "Wendy B. Lawrence",
+    "Karl Gordon Henize",
+    "Boris Volynov",
+    "Sian Proctor",
+    "Frederick D. Gregory",
+    "Sultan Al Neyadi",
+    "Andy Thomas",
+    "Richard H. Truly",
+    "William Shepherd",
+    "Pavel Popovich",
+    "Garrett Reisman",
+    "Scott E. Parazynski",
+    "Muhammed Faris",
+    "Robert Hines",
+    "Jean-Loup Chrétien",
+    "Pamela Melroy",
+    "Daniel M. Tani",
+    "Pedro Duque",
+    "Kjell N. Lindgren",
+    "Jeanette Epps",
+    "David Saint-Jacques",
+    "Kathleen Rubins",
+    "Nicole Stott",
+    "Oliver Daemen",
+    "Alan G. Poindexter",
+    "Jerry L. Ross",
+    "Sławosz Uznański-Wiśniewski",
+    "Vladimir Dzhanibekov",
+    "Dumitru Prunariu",
+    "Phạm Tuân",
+    "Chun Wang",
+    "Mirosław Hermaszewski",
+    "Rodolfo Neri Vela",
+    "Joseph M. Acaba",
+    "Joseph P. Kerwin",
+    "Rhea Seddon",
+    "Christer Fuglesang",
+    "Daniel T. Barry",
+    "Jeffrey A. Hoffman",
+    "Mark C. Lee",
+    "Pavel Belyayev",
+    "Michael Barratt",
+    "Andrew J. Feustel",
+    "Sandra Magnus",
+    "Andrew R. Morgan",
+    "Naoko Yamazaki",
+    "Ronald J. Garan Jr.",
+    "Koichi Wakata",
+    "Vladimír Remek",
+    "Warren Hoburg",
+    "Clayton Anderson",
+    "John D. Olivas",
+    "Jügderdemidiin Gürragchaa",
+    "Claudie Haigneré",
+    "Ulf Merbold",
+    "Michael López-Alegría",
+    "Robert R. Gilruth",
+    "Bob Behnken",
+    "Mike Mullane",
+    "Robert Thirsk",
+    "Susan Helms",
+    "Yi So-yeon",
+    "Mike Melvill",
+    "Serena Auñón-Chancellor",
+    "Nichole Stilwell",
+    "Richard O. Covey",
+    "Marsha Ivins",
+    "Mike Hopkins",
+    "Christopher Ferguson",
+    "Valery Kubasov",
+    "Alper Gezeravcı",
+    "Valery Bykovsky",
+    "Chiaki Mukai",
+    "Loral O'Hara",
+    "Leroy Chiao",
+    "Edward Gibson",
+    "Nora Al Matrooshi",
+    "Jannicke Mikkelsen",
+    "Joan Higginbotham",
+    "William Pogue",
+    "Rayyanah Barnawi",
+    "Paul Scully-Power",
+    "Paul J. Weitz",
+    "Piers Sellers",
+    "Michael A. Baker",
+    "Robert D. Cabana",
+    "Bonnie J. Dunbar"
+   ],
+   "elite": [
+    "K. Megan McArthur",
+    "Joseph P. Allen",
+    "Alexander Gerst",
+    "Konstantin Feoktistov",
+    "C. Gordon Fullerton",
+    "Eytan Stibbe",
+    "Akihiko Hoshide",
+    "Stephen Robinson",
+    "Kathryn C. Thornton",
+    "Andreas Mogensen",
+    "Carlos I. Noriega",
+    "Rosemary Coogan",
+    "Gregory Chamitoff",
+    "Shannon Walker",
+    "Soichi Noguchi",
+    "Guy Gardner",
+    "Dafydd Williams",
+    "Musa Manarov",
+    "Kevin P. Chilton",
+    "Tibor Kapu",
+    "Dominic A. Antonelli",
+    "Ravish Malhotra",
+    "Steven R. Nagel",
+    "Georgi Ivanov",
+    "Charles O. Hobaugh",
+    "Mark T. Vande Hei",
+    "Wang Yaping",
+    "Norman Thagard",
+    "Jon McBride",
+    "Linda M. Godwin",
+    "John B. McKay",
+    "Michael E. Fossum",
+    "Gennady Padalka",
+    "Dorothy Metcalf-Lindenburger",
+    "Thomas Marshburn",
+    "Bertalan Farkas",
+    "Stephen Bowen",
+    "Heidemarie Stefanyshyn-Piper",
+    "Fyodor Yurchikhin",
+    "Bernard A. Harris Jr.",
+    "Jim Wetherbee",
+    "Karol J. Bobko",
+    "Kimiya Yui",
+    "Claude Nicollier",
+    "George Nelson",
+    "Dale Gardner",
+    "Timothy Kopra",
+    "Yuri Malenchenko",
+    "Jeffrey Williams",
+    "Brian Duffy",
+    "Robert Michael White",
+    "Frederick Hauck",
+    "Taylor Wang",
+    "Douglas H. Wheelock",
+    "Takao Doi",
+    "William G. Gregory",
+    "Matthias Maurer",
+    "Susan Kilrain",
+    "Marcus Wandt",
+    "Dmitry Petelin",
+    "John E. Blaha",
+    "Daniel C. Burbank",
+    "Ed Lu",
+    "James S. Voss",
+    "Michael Foreman",
+    "Robert Satcher",
+    "Henry Hartsfield",
+    "Janice E. Voss",
+    "John M. Fabian",
+    "Daniel Brandenstein",
+    "Konstantin Borisov",
+    "William Frederick Fisher",
+    "Kevin A. Ford",
+    "Salizhan Sharipov",
+    "Robert L. Stewart",
+    "James D. Halsell",
+    "Steven Lindsey",
+    "Gregory H. Johnson",
+    "André Kuipers",
+    "Ken Bowersox",
+    "Dominic L. Pudwill Gorie",
+    "Shane Kimbrough",
+    "Alvin Drew",
+    "Leonid Kadenyuk",
+    "Nancy J. Currie-Gregg",
+    "Robert F. Overmyer",
+    "William H. Dana",
+    "Frank De Winne",
+    "Boris Yegorov",
+    "Frank L. Culbertson Jr.",
+    "Charles D. Walker",
+    "Ellen S. Baker",
+    "Mark L. Polansky",
+    "Curtis Brown",
+    "Jerry M. Linenger",
+    "Tamara E. Jernigan",
+    "Bjarni Tryggvason",
+    "James Buchli",
+    "Georgy Beregovoy",
+    "Stanley G. Love",
+    "David Wolf",
+    "John M. Grunsfeld",
+    "Toktar Aubakirov",
+    "Rex J. Walheim",
+    "Anthony W. England",
+    "Meganne Christian",
+    "Reinhard Furrer",
+    "Steven Smith",
+    "Scott D. Tingle",
+    "Loren Shriver",
+    "James M. Kelly",
+    "Thomas Akers",
+    "James Dutton",
+    "Takuya Onishi",
+    "Magomed Tolboyev",
+    "Brewster H. Shaw",
+    "Michael Coats",
+    "James P. Bagian",
+    "Anatoly Solovyev",
+    "James H. Newman",
+    "Nicholas Patrick",
+    "Gregory Olsen",
+    "David C. Hilmers",
+    "Mamoru Mohri",
+    "Zhai Zhigang",
+    "Duane G. Carey",
+    "Anton Shkaplerov",
+    "Bruce E. Melnick",
+    "Steven Swanson",
+    "Thomas Reiter",
+    "Kevin R. Kregel",
+    "Lee Morin",
+    "Paolo Nespoli",
+    "Steve MacLean",
+    "David M. Walker",
+    "Edward Givens",
+    "Georgy Grechko",
+    "Gerald Carr",
+    "Stephen Frick",
+    "Christopher Sembroski",
+    "Gennady Strekalov",
+    "Oleg Artemyev",
+    "Sergey Volkov",
+    "Loren Acton",
+    "Don Lind",
+    "Janet L. Kavandi",
+    "Joseph R. Tanner",
+    "Aleksey Ovchinin",
+    "Charles J. Precourt",
+    "Kenneth Ham",
+    "Mary L. Cleave",
+    "Yvonne Cagle",
+    "Sergey Ryzhikov",
+    "Talgat Musabayev",
+    "William S. McArthur",
+    "William B. Lenoir",
+    "Richard Mastracchio",
+    "Terry Hart",
+    "Franz Viehböck",
+    "Donald H. Peterson",
+    "Robert Curbeam",
+    "G. David Low",
+    "Nikolai Budarin",
+    "George D. Zamka",
+    "Millie Hughes-Fulford",
+    "Aleksandr Gorbunov",
+    "Thomas David Jones",
+    "Charles E. Brady Jr.",
+    "James F. Reilly",
+    "Eric Boe",
+    "Sara García Alonso",
+    "Patrick Baudry",
+    "Patrick G. Forrester",
+    "Pratiwi Sudarmono",
+    "Liu Yang",
+    "Aleksandr Kaleri",
+    "Nie Haisheng",
+    "Jerome Apt",
+    "Alexey Zubritsky",
+    "John Oliver Creighton",
+    "Roberto Vittori",
+    "William E. Thornton",
+    "Vladimir Solovyov",
+    "Vladimir Shatalov",
+    "Brian O'Leary",
+    "Dirk Frimout",
+    "Robert J. Cenker",
+    "John Casper",
+    "Daniel W. Bursch",
+    "Yuri Romanenko",
+    "Kenneth Cockrell",
+    "Cai Xuzhe",
+    "Ronald M. Sega",
+    "Yozo Hirano",
+    "Richard R. Arnold",
+    "Sergey Prokopyev",
+    "Sidney M. Gutierrez",
+    "Paul Lockhart",
+    "David Leestma",
+    "Patricia Robertson",
+    "Pyotr Klimuk",
+    "Jack D. Fischer",
+    "Andrew M. Allen",
+    "Jeffrey Ashby",
+    "Kent Rominger",
+    "Michael T. Good",
+    "Kirill Peskov",
+    "Mark N. Brown",
+    "Vladimir Titov",
+    "James A. Abrahamson",
+    "Wang Haoze"
+   ],
+   "kingpin": [
+    "Josh A. Cassada",
+    "Sergey Kud-Sverchkov",
+    "Richard N. Richards",
+    "Igor Volk",
+    "Thomas J. Hennen",
+    "Nikolai Chub",
+    "Pierre J. Thuot",
+    "Yuri Gidzenko",
+    "Jing Haipeng",
+    "Terrence W. Wilcutt",
+    "Kathryn P. Hire",
+    "Irina Solovyova",
+    "Richard M. Linnehan",
+    "Kenneth D. Cameron",
+    "Byron K. Lichtenberg",
+    "Jean-François Clervoy",
+    "Robert A. Parker",
+    "Fei Junlong",
+    "James van Hoften",
+    "Duane Graveline",
+    "Gary Payton",
+    "Philip K. Chapman",
+    "Faiz Khaleed",
+    "Michael J. McCulley",
+    "Carl E. Walz",
+    "Aleksei Yeliseyev",
+    "Oleg Novitsky",
+    "John-David F. Bartoe",
+    "Leonid Popov",
+    "Roger K. Crouch",
+    "Yelena Serova",
+    "Alexander Grebenkin",
+    "Richard Hieb",
+    "Yelena Kondakova",
+    "Timothy Creamer",
+    "Gregory J. Harbaugh",
+    "Michael L. Gernhardt",
+    "Roy D. Bridges Jr.",
+    "Terence T. Henricks",
+    "Richard A. Searfoss",
+    "Robert C. Springer",
+    "Yevgeny Khrunov",
+    "Lodewijk van den Berg",
+    "Ali AlQarni",
+    "Bryan D. O'Connor",
+    "Pavel Vinogradov",
+    "John L. Phillips",
+    "Valentina Ponomaryova",
+    "Donald E. Williams",
+    "Satoshi Furukawa",
+    "James C. Adamson",
+    "Léopold Eyharts",
+    "Fernando Caldeiro",
+    "Franco Malerba",
+    "Viktor Gorbatko",
+    "Chen Dong",
+    "Ivan Bella",
+    "S. David Griggs",
+    "Walter Villadei",
+    "Yuri Malyshev",
+    "Ronald J. Grabe",
+    "Michel Tognini",
+    "John M. Lounge",
+    "Joe F. Edwards Jr.",
+    "Tatyana Kuznetsova",
+    "Charles Camarda",
+    "Charles D. Gemar",
+    "Scott J. Horowitz",
+    "Gregory C. Johnson",
+    "Michael J. Bloomfield",
+    "Mikhail Kornienko",
+    "Sherwood C. Spring",
+    "Charles L. Veach",
+    "Mario Runco Jr.",
+    "Vyacheslav Zudov",
+    "Gregory T. Linteris",
+    "Lee Archambault",
+    "Valery Ryumin",
+    "Grigory Nelyubov",
+    "Donald R. McMonagle",
+    "Ye Guangfu",
+    "Ernst Messerschmid",
+    "Gui Haichao",
+    "Eugene H. Trinh",
+    "Hans Schlegel",
+    "Zhang Lu",
+    "Leonid Kizim",
+    "Nadezhda Kuzhelnaya",
+    "Jay C. Buckey",
+    "Peter Wisoff",
+    "Roman Romanenko",
+    "Maryna Vasileuskaya",
+    "Paul W. Richards",
+    "Viktor Savinykh",
+    "Ulrich Walter",
+    "Aidyn Aimbetov",
+    "Norishige Kanai",
+    "Vitaly Sevastyanov",
+    "Oleg Skripochka",
+    "Vasily Lazarev",
+    "Aleksandr Panayotov Aleksandrov",
+    "Aleksei Gubarev",
+    "Oleg Kotov",
+    "Aleksandr Aleksandrovich Volkov",
+    "William F. Readdy",
+    "Umberto Guidoni",
+    "Mikhail Tyurin",
+    "Nikolai Rukavishnikov",
+    "Ivan Vagner",
+    "Michael R. Clifford",
+    "Vladimir Kovalyonok",
+    "Valery Rozhdestvensky",
+    "Brent W. Jett Jr.",
+    "Mary Ellen Weber",
+    "Yury Lonchakov",
+    "Aleksandr Viktorenko",
+    "Reinhold Ewald",
+    "John S. Bull",
+    "Vasily Tsibliyev",
+    "Samuel T. Durrance",
+    "Kenneth S. Reightler Jr.",
+    "Maksim Surayev",
+    "James A. Pawelczyk",
+    "Curt Michel",
+    "Jean-Pierre Haigneré",
+    "Aleksandr Lazutkin",
+    "Alexander Misurkin",
+    "Vladimir Lyakhov",
+    "Carl J. Meade",
+    "Oleg Atkov",
+    "Anatoly Filipchenko",
+    "L. Blaine Hammond",
+    "Maurizio Cheli",
+    "Zhanna Yorkina",
+    "Sergey Avdeev",
+    "Valentin Lebedev",
+    "Vladimir Dezhurov",
+    "Jean-Jacques Favier",
+    "Lawrence J. DeLucas",
+    "Yuri Usachov",
+    "Yuri Baturin",
+    "Aleksandr Pavlovich Aleksandrov",
+    "Aleksandr Serebrov",
+    "Anatoly Artsebarsky",
+    "Klaus-Dietrich Flade",
+    "Aleksandr Skvortsov",
+    "William A. Pailes",
+    "Sergey Korsakov",
+    "Vladimir Aksyonov",
+    "Sergey Ryazansky",
+    "Aleksandr Ivanchenkov",
+    "Vitaly Zholobov",
+    "Dmitri Kondratyev",
+    "Martin J. Fettman",
+    "Anatoly Berezovoy",
+    "Mariam Fardous",
+    "Deng Qingming",
+    "Jiang Xinlin",
+    "Gerhard Thiele",
+    "Albert Sacco",
+    "Eberhard Köllner",
+    "F. Drew Gaffney",
+    "Tang Shengjie",
+    "Liu Wang",
+    "Philippe Perrin",
+    "Ko San",
+    "Li Guangsu",
+    "Viktor Afanasyev",
+    "Aleksandr Samokutyaev",
+    "Valeri Tokarev",
+    "Zhang Xiaoguang",
+    "Zenon Jankowski",
+    "Vladimir Vasyutin",
+    "Georgy Shonin",
+    "Sergei Anokhin",
+    "Ronald Parise",
+    "Frederick W. Leslie",
+    "Oleg Makarov",
+    "Yury Onufriyenko",
+    "Nikolai Tikhonov",
+    "Yuri Glazkov",
+    "Andrey Borisenko",
+    "Valery Korzun",
+    "Boris Morukov",
+    "Marianne Merchez",
+    "Lev Dyomin",
+    "Yuri Artyukhin",
+    "Aleksandr Laveykin",
+    "Miguel Sebastián Gascón",
+    "Liu Boming",
+    "Denis Matveev",
+    "Mary Helen Johnston",
+    "Anatoly Ivanishin",
+    "Oldřich Pelčák",
+    "Maidarjavyn Ganzorig",
+    "Anatoly Levchenko",
+    "Renate Brümmer",
+    "Aleksandr Nikolayevich Balandin",
+    "Konstantin Kozeyev",
+    "Li Cong",
+    "Yuri Shargin",
+    "Sergey Zalyotin",
+    "Aleksandr Poleshchuk",
+    "Andrei Babkin",
+    "Gennady Sarafanov",
+    "Sergey Treshchov",
+    "Sergey Revin",
+    "Boris Andreyev",
+    "Yevgeny Tarelkin",
+    "Gennady Manakov"
+   ]
+  },
+  "aliases": {
+   "william shatner": [
+    "shatner",
+    "bill shatner"
+   ],
+   "mark kelly": [
+    "kelly",
+    "mark edward kelly",
+    "mark e kelly"
+   ],
+   "neil armstrong": [
+    "armstrong"
+   ],
+   "buzz aldrin": [
+    "aldrin",
+    "edwin eugene aldrin jr"
+   ],
+   "michael strahan": [
+    "strahan",
+    "michael anthony strahan"
+   ],
+   "yuri gagarin": [
+    "gagarin",
+    "yury alexeyevich gagarin",
+    "yury alekseyevich gagarin",
+    "yuriy alexeyevich gagarin",
+    "yuriy alekseyevich gagarin",
+    "yuri alexeyevich gagarin",
+    "yuri alekseyevich gagarin",
+    "yury gagarin",
+    "yuriy gagarin"
+   ],
+   "kalpana chawla": [
+    "chawla"
+   ],
+   "jared isaacman": [
+    "isaacman",
+    "jared taylor isaacman",
+    "rook isaacman",
+    "jared rook isaacman",
+    "rook"
+   ],
+   "john glenn": [
+    "glenn",
+    "john herschel glenn jr"
+   ],
+   "jonny kim": [
+    "kim",
+    "jonathan yong kim",
+    "jonathan kim"
+   ],
+   "sally ride": [
+    "ride",
+    "sally ride hawley",
+    "sally k ride",
+    "dr sally kristen ride"
+   ],
+   "jim lovell": [
+    "lovell",
+    "jim arthur lovell jr",
+    "jim a lovell jr",
+    "james lovell jr",
+    "james arthur lovell jr",
+    "james a lovell jr",
+    "james jim arthur lovell jr"
+   ],
+   "christina koch": [
+    "koch"
+   ],
+   "jose m hernandez": [
+    "hernandez",
+    "el frijol espacial"
+   ],
+   "michael collins": [
+    "collins"
+   ],
+   "christa mcauliffe": [
+    "mcauliffe",
+    "sharon christa mcauliffe",
+    "christa corrigan"
+   ],
+   "valentina tereshkova": [
+    "tereshkova",
+    "valentina vladimirovna tereshkova"
+   ],
+   "alan shepard": [
+    "shepard",
+    "alan bartlett shepard jr"
+   ],
+   "gus grissom": [
+    "grissom",
+    "virgil ivan grissom",
+    "virgil ivan gus grissom",
+    "virgil i grissom"
+   ],
+   "mae jemison": [
+    "jemison",
+    "mae el jemison",
+    "mae carol jemison",
+    "mae c jemison"
+   ],
+   "sunita williams": [
+    "williams",
+    "suni williams",
+    "sunita lyn williams",
+    "sunita l williams"
+   ],
+   "reid wiseman": [
+    "wiseman"
+   ],
+   "jack swigert": [
+    "swigert",
+    "john leonard jack swigert jr"
+   ],
+   "joshua kutryk": [
+    "kutryk"
+   ],
+   "fred haise": [
+    "haise",
+    "fred wallace haise jr"
+   ],
+   "ellen ochoa": [
+    "ochoa"
+   ],
+   "vladimir komarov": [
+    "komarov",
+    "vladimir mikhaylovich komarov"
+   ],
+   "bill nelson": [
+    "nelson",
+    "clarence william nelson ii"
+   ],
+   "ronald mcnair": [
+    "mcnair",
+    "ronald erwin mcnair"
+   ],
+   "richard garriott": [
+    "garriott",
+    "richard garriott de cayeux",
+    "richard allen garriott de cayeux",
+    "richard allen garriott",
+    "general british",
+    "lord british"
+   ],
+   "chris hadfield": [
+    "hadfield"
+   ],
+   "jessica watkins": [
+    "watkins",
+    "jessica andrea watkins",
+    "jessica a watkins",
+    "j a watkins",
+    "j watkins"
+   ],
+   "jeremy hansen": [
+    "hansen"
+   ],
+   "ed white": [
+    "white",
+    "edward higgins white ii",
+    "edward h white ii",
+    "edward higgins white",
+    "edward white"
+   ],
+   "lisa nowak": [
+    "nowak",
+    "lisa marie nowak",
+    "lisa caputo"
+   ],
+   "rakesh sharma": [
+    "sharma",
+    "wing commander rakesh sharma",
+    "squadron leader rakesh sharma"
+   ],
+   "judith resnik": [
+    "resnik",
+    "judith arlene resnik"
+   ],
+   "victor glover": [
+    "glover"
+   ],
+   "jessica meir": [
+    "meir"
+   ],
+   "gene cernan": [
+    "cernan",
+    "eugene cernan",
+    "eugene a cernan"
+   ],
+   "shubhanshu shukla": [
+    "shukla"
+   ],
+   "hamish harding": [
+    "harding",
+    "george hamish livingston harding",
+    "capt hamish harding"
+   ],
+   "deke slayton": [
+    "slayton",
+    "donald kent deke slayton",
+    "donald k slayton"
+   ],
+   "bruce mccandless ii": [
+    "mccandless"
+   ],
+   "john young": [
+    "young",
+    "john watts young",
+    "captain john watts young"
+   ],
+   "harrison schmitt": [
+    "schmitt"
+   ],
+   "ken mattingly": [
+    "mattingly",
+    "thomas kenneth mattingly ii"
+   ],
+   "charles duke": [
+    "duke",
+    "charles moss duke jr"
+   ],
+   "muhammad zeeshan ali": [
+    "ali"
+   ],
+   "alexei leonov": [
+    "leonov",
+    "alexey leonov",
+    "alexey arkhipovich leonov",
+    "alexei arkhipovich leonov",
+    "aleksej arhipovic leonov",
+    "aleksei arkhipovich leonov"
+   ],
+   "gordon cooper": [
+    "cooper",
+    "leroy gordon cooper",
+    "leroy gordon gordo cooper jr"
+   ],
+   "sophie adenot": [
+    "adenot"
+   ],
+   "mark shuttleworth": [
+    "shuttleworth",
+    "mark richard shuttleworth"
+   ],
+   "namira salim": [
+    "salim"
+   ],
+   "frank borman": [
+    "borman",
+    "frank frederick borman ii",
+    "frank f borman ii",
+    "frank borman ii"
+   ],
+   "david scott": [
+    "scott",
+    "david randolph scott"
+   ],
+   "ilan ramon": [
+    "ramon",
+    "ilan wolfferman"
+   ],
+   "ellison onizuka": [
+    "onizuka",
+    "ellison shoji onizuka",
+    "ellison s onizuka"
+   ],
+   "yusaku maezawa": [
+    "maezawa",
+    "maezawa yusaku",
+    "mz"
+   ],
+   "victor vescovo": [
+    "vescovo",
+    "victor lance vescovo",
+    "victor l vescovo"
+   ],
+   "kathryn d sullivan": [
+    "sullivan"
+   ],
+   "pete conrad": [
+    "conrad",
+    "charles conrad jr",
+    "charles pete conrad jr"
+   ],
+   "dick scobee": [
+    "scobee",
+    "francis richard scobee"
+   ],
+   "roger b chaffee": [
+    "chaffee",
+    "roger bruce chaffee",
+    "roger chaffee"
+   ],
+   "sultan bin salman al saud": [
+    "saud",
+    "sultan bin salman bin abdulaziz al saud",
+    "sultan bin salman bin abdul aziz al saud",
+    "prince sultan bin salman al saud"
+   ],
+   "rick husband": [
+    "husband",
+    "rick douglas husband",
+    "richard douglas husband"
+   ],
+   "wally schirra": [
+    "schirra",
+    "walter marty schirra jr",
+    "walter wally marty schirra jr"
+   ],
+   "tim peake": [
+    "peake",
+    "timothy peake",
+    "major timothy nigel peake"
+   ],
+   "william anders": [
+    "anders",
+    "bill anders",
+    "bill a anders"
+   ],
+   "sergei krikalev": [
+    "krikalev",
+    "sergej krikalev",
+    "sergei konstantinovich krikalev"
+   ],
+   "scott carpenter": [
+    "carpenter",
+    "malcolm scott carpenter",
+    "malcolm carpenter"
+   ],
+   "deniz burnham": [
+    "burnham",
+    "deniz melissa burnham"
+   ],
+   "laurel clark": [
+    "clark",
+    "laurel blair salton clark",
+    "laurel blair clark"
+   ],
+   "georgy dobrovolsky": [
+    "dobrovolsky",
+    "georgy timofeyevich dobrovolsky"
+   ],
+   "francisco rubio": [
+    "rubio",
+    "frank rubio",
+    "francisco carlos rubio"
+   ],
+   "gregory jarvis": [
+    "jarvis",
+    "gregory bruce jarvis"
+   ],
+   "thomas p stafford": [
+    "stafford",
+    "tom stafford",
+    "thomas patten stafford"
+   ],
+   "randolph bresnik": [
+    "bresnik",
+    "randy bresnik",
+    "randolph james bresnik",
+    "randolph james komrade bresnik",
+    "randolph j bresnik"
+   ],
+   "julie payette": [
+    "payette"
+   ],
+   "anna kikina": [
+    "kikina",
+    "anna yuryevna kikina"
+   ],
+   "luca parmitano": [
+    "parmitano"
+   ],
+   "alan bean": [
+    "bean",
+    "alan lavern bean"
+   ],
+   "edgar mitchell": [
+    "mitchell",
+    "edgar dean mitchell",
+    "edgar d mitchell"
+   ],
+   "helen sharman": [
+    "sharman"
+   ],
+   "michael j smith": [
+    "smith",
+    "michael john smith",
+    "mike smith"
+   ],
+   "william c mccool": [
+    "mccool",
+    "william cameron mccool"
+   ],
+   "james irwin": [
+    "irwin",
+    "jim irwin",
+    "james benson irwin",
+    "james b irwin"
+   ],
+   "guion bluford": [
+    "bluford",
+    "guy bluford",
+    "guion stewart bluford",
+    "guion s bluford jr",
+    "guion bluford jr"
+   ],
+   "anna menon": [
+    "anna wilhelm"
+   ],
+   "lai ka ying": [
+    "ka ying",
+    "li jiaying",
+    "jiaying li"
+   ],
+   "barbara morgan": [
+    "barbara radding morgan"
+   ],
+   "andre douglas": [
+    "douglas"
+   ],
+   "story musgrave": [
+    "musgrave",
+    "franklin story musgrave"
+   ],
+   "michael p anderson": [
+    "michael phillip anderson"
+   ],
+   "franklin chang diaz": [
+    "chang diaz"
+   ],
+   "pyotr dubrov": [
+    "dubrov",
+    "p tr dubrov",
+    "pyotr valeryevich dubrov",
+    "pyotr valerievich dubrov"
+   ],
+   "david m brown": [
+    "brown",
+    "david mcdowell brown"
+   ],
+   "sheikh muszaphar shukor": [
+    "shukor"
+   ],
+   "anousheh ansari": [
+    "ansari",
+    "anousheh raissyan"
+   ],
+   "gherman titov": [
+    "titov",
+    "gherman stepanovich titov",
+    "german stepanovich titov",
+    "german titov"
+   ],
+   "peggy whitson": [
+    "whitson",
+    "peggy annette whitson",
+    "peggy a whitson"
+   ],
+   "zhu yangzhu": [
+    "yangzhu"
+   ],
+   "mike massimino": [
+    "massimino",
+    "michael j massimino",
+    "michael james massimino",
+    "mass"
+   ],
+   "charles bolden": [
+    "bolden",
+    "charlie bolden",
+    "charles frank bolden jr",
+    "charles frank bolden",
+    "charles f bolden jr",
+    "charles f bolden"
+   ],
+   "john herrington": [
+    "herrington",
+    "john bennett herrington"
+   ],
+   "rusty schweickart": [
+    "schweickart",
+    "russell louis rusty schweickart"
+   ],
+   "joseph a walker": [
+    "joseph albert walker",
+    "joseph walker"
+   ],
+   "barry wilmore": [
+    "wilmore",
+    "barry e wilmore",
+    "butch wilmore",
+    "barry eugene wilmore",
+    "butch vilmore"
+   ],
+   "steven hawley": [
+    "hawley",
+    "steven alan hawley"
+   ],
+   "abdul ahad momand": [
+    "momand",
+    "abdul ahad mohmand"
+   ],
+   "toyohiro akiyama": [
+    "akiyama"
+   ],
+   "michael j adams": [
+    "adams",
+    "michael james adams",
+    "michael adams"
+   ],
+   "matthew dominick": [
+    "dominick",
+    "matthew stuart dominick",
+    "matthew s dominick"
+   ],
+   "richard f gordon jr": [
+    "gordon",
+    "richard f gordon",
+    "richard francis gordon jr",
+    "richard gordon",
+    "dick gordon"
+   ],
+   "marc garneau": [
+    "garneau",
+    "joseph jean pierre marc garneau"
+   ],
+   "roberta bondar": [
+    "bondar",
+    "roberta lynn bondar"
+   ],
+   "james mcdivitt": [
+    "mcdivitt",
+    "jim mcdivitt",
+    "james alton mcdivitt",
+    "james a mcdivitt"
+   ],
+   "jack hathaway": [
+    "hathaway"
+   ],
+   "yang liwei": [
+    "liwei"
+   ],
+   "donald pettit": [
+    "pettit",
+    "donald roy pettit",
+    "donald r pettit",
+    "don pettit"
+   ],
+   "elliot see": [
+    "see",
+    "elliot mckay see jr",
+    "elliot mckay see"
+   ],
+   "jake garn": [
+    "garn",
+    "edwin jacob garn",
+    "edwin garn"
+   ],
+   "samantha cristoforetti": [
+    "cristoforetti",
+    "sam cristoforetti",
+    "captain samantha cristoforetti"
+   ],
+   "vladislav volkov": [
+    "volkov",
+    "vladislav nikolayevich volkov"
+   ],
+   "dennis tito": [
+    "tito",
+    "dennis anthony tito"
+   ],
+   "sirisha bandla": [
+    "bandla"
+   ],
+   "andrey fedyaev": [
+    "fedyaev",
+    "andrey fedyayev",
+    "andrey valeryevich fedyayev",
+    "andrey valerievich fediaev",
+    "andrey fediaev"
+   ],
+   "larry connor": [
+    "connor"
+   ],
+   "ronald evans": [
+    "evans",
+    "ronald ellwin evans jr",
+    "ronald ellwin evans"
+   ],
+   "valeri polyakov": [
+    "polyakov",
+    "valery polyakov",
+    "valeri vladimirovich polyakov"
+   ],
+   "raja chari": [
+    "chari",
+    "raja jon vurputoor chari"
+   ],
+   "stephen s oswald": [
+    "oswald",
+    "stephen scot oswald"
+   ],
+   "robert l gibson": [
+    "robert lee gibson",
+    "robert lee hoot gibson",
+    "hoot gibson"
+   ],
+   "wally funk": [
+    "funk",
+    "mary wallace funk"
+   ],
+   "kayla barron": [
+    "barron",
+    "kayla sax",
+    "kayla jane sax",
+    "kayla jane barron"
+   ],
+   "anne mcclain": [
+    "mcclain",
+    "annimal",
+    "anne charlotte mcclain",
+    "anne c mcclain"
+   ],
+   "stuart roosa": [
+    "roosa",
+    "stuart allen roosa stuart a roosa",
+    "stuart allen roosa"
+   ],
+   "prasanth nair": [
+    "nair",
+    "prasanth balakrishnan nair"
+   ],
+   "valentin bondarenko": [
+    "bondarenko",
+    "valentin vasylovych bondarenko",
+    "valentin vasiliyevich bondarenko"
+   ],
+   "viktor patsayev": [
+    "patsayev",
+    "viktor ivanovich patsayev"
+   ],
+   "albert scott crossfield": [
+    "crossfield",
+    "scott crossfield",
+    "albert s crossfield",
+    "albert crossfield"
+   ],
+   "michael fincke": [
+    "fincke",
+    "mike fincke",
+    "edward michael fincke"
+   ],
+   "oleg kononenko": [
+    "kononenko",
+    "oleg dmitriyevich kononenko"
+   ],
+   "jan davis": [
+    "davis",
+    "nancy jan smotherman",
+    "nancy jan davis"
+   ],
+   "robert crippen": [
+    "crippen",
+    "robert laurel crippen",
+    "robert l crippen",
+    "bob crippen"
+   ],
+   "jenni gibbons": [
+    "gibbons",
+    "jennifer sidey gibbons",
+    "jennifer sidey",
+    "jennifer anne mackinnon sidey gibbons",
+    "jennifer anne mackinnon sidey",
+    "jennifer a m sidey gibbons",
+    "jennifer a m sidey",
+    "jenni sidey gibbons",
+    "jenni sidey",
+    "j a m sidey gibbons",
+    "j a m sidey"
+   ],
+   "thomas pesquet": [
+    "pesquet",
+    "thomas gautier pesquet"
+   ],
+   "zena cardman": [
+    "cardman",
+    "zena maria cardman"
+   ],
+   "sigmund jahn": [
+    "jahn",
+    "sigmund werner paul jahn"
+   ],
+   "svetlana savitskaya": [
+    "savitskaya",
+    "svetlana yevgenyevna savitskaya"
+   ],
+   "scott altman": [
+    "altman",
+    "scott douglas scooter altman"
+   ],
+   "hayley arceneaux": [
+    "arceneaux"
+   ],
+   "joe engle": [
+    "engle",
+    "joseph henry engle",
+    "joseph h engle",
+    "joseph engle",
+    "joe henry engle",
+    "joe h engle"
+   ],
+   "walter cunningham": [
+    "cunningham",
+    "walt cunningham",
+    "ronnie walter walt cunningham"
+   ],
+   "anna lee fisher": [
+    "anna tingle",
+    "anna lee tingle fisher",
+    "anna l tingle",
+    "anna l fisher",
+    "anna fisher"
+   ],
+   "jack r lousma": [
+    "lousma",
+    "jack robert lousma"
+   ],
+   "leland d melvin": [
+    "melvin",
+    "leland melvin",
+    "leland devon melvin"
+   ],
+   "william oefelein": [
+    "oefelein",
+    "william anthony bill oefelein"
+   ],
+   "robert henry lawrence jr": [
+    "robert henry lawrence",
+    "robert lawrence"
+   ],
+   "karen nyberg": [
+    "nyberg",
+    "karen l nyberg",
+    "karen lujean nyberg"
+   ],
+   "vance d brand": [
+    "brand",
+    "vance devoe brand"
+   ],
+   "catherine coleman": [
+    "coleman",
+    "catherine grace cady coleman",
+    "cady coleman"
+   ],
+   "terry virts": [
+    "virts",
+    "terry w virts",
+    "terry w virts jr"
+   ],
+   "donn f eisele": [
+    "eisele",
+    "donn fulton eisele",
+    "donn eisele"
+   ],
+   "owen garriott": [
+    "owen k garriott",
+    "owen kay garriott phd"
+   ],
+   "alfred worden": [
+    "worden",
+    "alfred merrill worden",
+    "alfred m worden",
+    "al worden"
+   ],
+   "stephanie wilson": [
+    "wilson",
+    "stephanie diana wilson"
+   ],
+   "charles edward jones": [
+    "charles e jones",
+    "charles jones"
+   ],
+   "nick hague": [
+    "hague",
+    "tyler nicklaus hague",
+    "tyler n hague"
+   ],
+   "nicole aunapu mann": [
+    "mann",
+    "nicole mann",
+    "nicole victoria aunapu",
+    "nicole v aunapu",
+    "nicole a mann"
+   ],
+   "tracy caldwell dyson": [
+    "dyson",
+    "tracy ellen caldwell"
+   ],
+   "frederick w sturckow": [
+    "sturckow",
+    "frederick wilford sturckow",
+    "cj sturckow"
+   ],
+   "andriyan nikolayev": [
+    "nikolayev",
+    "andriyan grigoryevich nikolayev",
+    "andrian grigoriyevich nikolayev"
+   ],
+   "charles bassett": [
+    "bassett",
+    "charles arthur bassett ii",
+    "charles arthur art bassett ii",
+    "charlie bassett"
+   ],
+   "arnaldo tamayo mendez": [
+    "mendez",
+    "arnaldo tamayo"
+   ],
+   "christopher cassidy": [
+    "cassidy",
+    "christopher john cassidy",
+    "christopher j cassidy",
+    "chris cassidy"
+   ],
+   "tang hongbo": [
+    "hongbo",
+    "hongbo tang"
+   ],
+   "doug hurley": [
+    "hurley",
+    "douglas g hurley",
+    "douglas gerald hurley"
+   ],
+   "michael foale": [
+    "foale",
+    "colin michael foale",
+    "c michael foale"
+   ],
+   "wubbo ockels": [
+    "ockels"
+   ],
+   "hazza al mansouri": [
+    "mansouri",
+    "hazza ali abdan khalfan al mansouri",
+    "hazza al mansoori"
+   ],
+   "marcos pontes": [
+    "pontes",
+    "marcos cesar pontes"
+   ],
+   "jasmin moghbeli": [
+    "moghbeli"
+   ],
+   "shannon lucid": [
+    "lucid",
+    "shannon matilda wells lucid"
+   ],
+   "theodore freeman": [
+    "freeman",
+    "theodore cordy freeman"
+   ],
+   "sonny carter": [
+    "carter",
+    "manley lanier carter",
+    "manley carter"
+   ],
+   "sarah gillis": [
+    "gillis",
+    "sarah gilis"
+   ],
+   "donald a thomas": [
+    "donald alan thomas"
+   ],
+   "winston e scott": [
+    "winston elliott scott"
+   ],
+   "clifton williams": [
+    "clifton c c williams"
+   ],
+   "christopher williams": [
+    "christopher williams astronaut",
+    "christopher leigh williams",
+    "christopher l williams"
+   ],
+   "wendy b lawrence": [
+    "wendy barrien lawrence"
+   ],
+   "karl gordon henize": [
+    "henize"
+   ],
+   "boris volynov": [
+    "volynov",
+    "boris valentinovich volynov"
+   ],
+   "sian proctor": [
+    "proctor",
+    "dr sian proctor",
+    "sian leo proctor",
+    "leo proctor",
+    "sian hayley proctor"
+   ],
+   "frederick d gregory": [
+    "frederick drew gregory"
+   ],
+   "sultan al neyadi": [
+    "neyadi",
+    "sultan al niadi",
+    "sultan alneyadi"
+   ],
+   "andy thomas": [
+    "dr andrew andy sydney withiel thomas ao",
+    "andrew sydney thomas",
+    "andrew s w thomas"
+   ],
+   "richard h truly": [
+    "truly",
+    "richard truly",
+    "richard harrison truly"
+   ],
+   "william shepherd": [
+    "shepherd"
+   ],
+   "pavel popovich": [
+    "popovich",
+    "pavel romanovich popovich"
+   ],
+   "garrett reisman": [
+    "reisman",
+    "garrett erin reisman"
+   ],
+   "scott e parazynski": [
+    "parazynski",
+    "scott edward parazynski"
+   ],
+   "muhammed faris": [
+    "faris",
+    "muhammed faris al aqidi",
+    "muhammed ahmed faris"
+   ],
+   "robert hines": [
+    "hines",
+    "robert thomas hines jr",
+    "robert t hines jr",
+    "bob hines"
+   ],
+   "jean loup chretien": [
+    "chretien"
+   ],
+   "pamela melroy": [
+    "melroy",
+    "pamela ann melroy",
+    "pam melroy"
+   ],
+   "daniel m tani": [
+    "tani",
+    "daniel michio tani"
+   ],
+   "pedro duque": [
+    "duque",
+    "pedro duque duque"
+   ],
+   "kjell n lindgren": [
+    "lindgren",
+    "kjell lindgren",
+    "kjell norwood lindgren"
+   ],
+   "jeanette epps": [
+    "epps",
+    "jeanette j epps",
+    "jeanette jo epps"
+   ],
+   "david saint jacques": [
+    "saint jacques"
+   ],
+   "kathleen rubins": [
+    "rubins",
+    "kathleen hallisey rubins",
+    "kathleen hallisey kate rubins",
+    "kate rubins"
+   ],
+   "nicole stott": [
+    "stott",
+    "nicole marie passonno stott",
+    "nicole scott"
+   ],
+   "oliver daemen": [
+    "daemen"
+   ],
+   "alan g poindexter": [
+    "poindexter"
+   ],
+   "jerry l ross": [
+    "ross",
+    "jerry lynn ross"
+   ],
+   "s awosz uznanski wisniewski": [
+    "uznanski wisniewski",
+    "slawosz uznanski wisniewski",
+    "slawosz uznanski"
+   ],
+   "vladimir dzhanibekov": [
+    "dzhanibekov",
+    "vladimir aleksandrovich dzhanibekov"
+   ],
+   "dumitru prunariu": [
+    "prunariu",
+    "dumitru dorin prunariu"
+   ],
+   "pham tuan": [
+    "tuan"
+   ],
+   "miros aw hermaszewski": [
+    "hermaszewski",
+    "miroslaw hermaszewski"
+   ],
+   "rodolfo neri vela": [
+    "vela"
+   ],
+   "joseph m acaba": [
+    "acaba",
+    "joseph michael acaba",
+    "joe acaba"
+   ],
+   "joseph p kerwin": [
+    "kerwin",
+    "joseph peter kerwin"
+   ],
+   "rhea seddon": [
+    "seddon",
+    "margaret rhea seddon",
+    "mr seddon",
+    "margaret seddon",
+    "margaret r seddon",
+    "m r seddon",
+    "m rhea seddon"
+   ],
+   "christer fuglesang": [
+    "fuglesang",
+    "arne christer fuglesang"
+   ],
+   "daniel t barry": [
+    "barry",
+    "daniel thomas barry",
+    "dan barry"
+   ],
+   "jeffrey a hoffman": [
+    "hoffman",
+    "jeffrey hoffman",
+    "jeffrey alan hoffman",
+    "j a hoffman",
+    "jeff hoffman"
+   ],
+   "mark c lee": [
+    "lee",
+    "mark charles lee"
+   ],
+   "pavel belyayev": [
+    "belyayev",
+    "pavel ivanovich belyayev"
+   ],
+   "michael barratt": [
+    "michael reed barratt",
+    "barratt"
+   ],
+   "andrew j feustel": [
+    "feustel"
+   ],
+   "sandra magnus": [
+    "magnus",
+    "sandra hall magnus"
+   ],
+   "andrew r morgan": [
+    "drew morgan",
+    "andrew richard morgan",
+    "andrew richard drew morgan"
+   ],
+   "naoko yamazaki": [
+    "yamazaki",
+    "naoko sumino",
+    "yamazaki naoko"
+   ],
+   "ronald j garan jr": [
+    "garan",
+    "ronald j garan",
+    "ronald john garan jr"
+   ],
+   "koichi wakata": [
+    "wakata"
+   ],
+   "vladimir remek": [
+    "remek"
+   ],
+   "warren hoburg": [
+    "hoburg",
+    "woody hoburg",
+    "warren woodrow hoburg"
+   ],
+   "clayton anderson": [
+    "clayton conrad anderson",
+    "clayton c anderson",
+    "clay anderson"
+   ],
+   "john d olivas": [
+    "olivas",
+    "john danny olivas",
+    "john daniel danny olivas"
+   ],
+   "jugderdemidiin gurragchaa": [
+    "gurragchaa"
+   ],
+   "claudie haignere": [
+    "claudie andre deshays"
+   ],
+   "ulf merbold": [
+    "merbold",
+    "ulf dietrich merbold",
+    "ulf d merbold"
+   ],
+   "michael lopez alegria": [
+    "lopez alegria"
+   ],
+   "robert r gilruth": [
+    "gilruth",
+    "robert rowe gilruth"
+   ],
+   "bob behnken": [
+    "behnken",
+    "robert l behnken",
+    "robert louis behnken",
+    "robert behnken",
+    "r l behnken",
+    "bob l behnken"
+   ],
+   "mike mullane": [
+    "mullane",
+    "richard michael mullane"
+   ],
+   "robert thirsk": [
+    "thirsk"
+   ],
+   "susan helms": [
+    "helms",
+    "susan j helms"
+   ],
+   "yi so yeon": [
+    "so yeon"
+   ],
+   "mike melvill": [
+    "melvill",
+    "michael winston melvill"
+   ],
+   "serena aunon chancellor": [
+    "aunon chancellor",
+    "serena m aunon chancellor",
+    "serena maria aunon chancellor"
+   ],
+   "nichole stilwell": [
+    "stilwell"
+   ],
+   "richard o covey": [
+    "covey",
+    "richard oswalt covey"
+   ],
+   "marsha ivins": [
+    "ivins",
+    "marsha sue ivins"
+   ],
+   "mike hopkins": [
+    "hopkins",
+    "michael scott hopkins",
+    "michael s hopkins"
+   ],
+   "christopher ferguson": [
+    "ferguson",
+    "christopher j ferguson"
+   ],
+   "valery kubasov": [
+    "kubasov",
+    "valeri kubasov",
+    "valery nikolaevich kubasov"
+   ],
+   "alper gezeravc": [
+    "gezeravci",
+    "alper gezeravci"
+   ],
+   "valery bykovsky": [
+    "bykovsky",
+    "valery fyodorovich bykovsky"
+   ],
+   "chiaki mukai": [
+    "mukai",
+    "chiaki naito"
+   ],
+   "loral o hara": [
+    "o hara"
+   ],
+   "leroy chiao": [
+    "chiao"
+   ],
+   "edward gibson": [
+    "edward g gibson",
+    "ed gibson",
+    "edward george gibson"
+   ],
+   "nora al matrooshi": [
+    "matrooshi"
+   ],
+   "jannicke mikkelsen": [
+    "mikkelsen",
+    "jannicke jane mikkelsen"
+   ],
+   "joan higginbotham": [
+    "higginbotham",
+    "joan elizabeth higginbotham",
+    "joan e higginbotham"
+   ],
+   "william pogue": [
+    "pogue",
+    "william r pogue",
+    "william reid pogue",
+    "bill pogue"
+   ],
+   "rayyanah barnawi": [
+    "barnawi"
+   ],
+   "paul scully power": [
+    "scully power",
+    "paul desmond scully power"
+   ],
+   "paul j weitz": [
+    "weitz",
+    "paul weitz"
+   ],
+   "piers sellers": [
+    "sellers",
+    "piers john sellers"
+   ],
+   "michael a baker": [
+    "michael allen baker"
+   ],
+   "robert d cabana": [
+    "cabana",
+    "robert donald cabana",
+    "robert cabana",
+    "bob cabana"
+   ],
+   "bonnie j dunbar": [
+    "dunbar",
+    "bonnie jeanne dunbar",
+    "bonnie jean dunbar",
+    "bonnie dunbar"
+   ],
+   "k megan mcarthur": [
+    "megan mcarthur",
+    "katherine megan mcarthur"
+   ],
+   "joseph p allen": [
+    "joseph percival allen",
+    "joseph p allen iv"
+   ],
+   "alexander gerst": [
+    "gerst"
+   ],
+   "konstantin feoktistov": [
+    "feoktistov",
+    "konstantin petrovich feoktistov"
+   ],
+   "c gordon fullerton": [
+    "fullerton",
+    "gordon fullerton",
+    "charles gordon fullerton"
+   ],
+   "eytan stibbe": [
+    "stibbe",
+    "eytan meir stibbe"
+   ],
+   "akihiko hoshide": [
+    "hoshide"
+   ],
+   "stephen robinson": [
+    "robinson",
+    "stephen kern robinson"
+   ],
+   "kathryn c thornton": [
+    "kathryn thornton",
+    "kathryn ryan cordell thornton",
+    "kathryn ryan cordell",
+    "kathryn r cordell",
+    "k r cordell"
+   ],
+   "andreas mogensen": [
+    "mogensen",
+    "andreas enevold mogensen"
+   ],
+   "carlos i noriega": [
+    "noriega",
+    "carlos ismael noriega",
+    "carlos noriega"
+   ],
+   "rosemary coogan": [
+    "coogan",
+    "rosemary theresa coogan",
+    "r t coogan",
+    "r coogan"
+   ],
+   "gregory chamitoff": [
+    "chamitoff",
+    "gregory errol chamitoff"
+   ],
+   "soichi noguchi": [
+    "noguchi",
+    "souichi noguchi",
+    "noguchi souichi",
+    "noguchi soichi"
+   ],
+   "guy gardner": [
+    "guy spence gardner"
+   ],
+   "dafydd williams": [
+    "dafydd rhys williams",
+    "dave williams",
+    "david williams",
+    "david r williams"
+   ],
+   "musa manarov": [
+    "manarov",
+    "musa khiramanovich manarov"
+   ],
+   "kevin p chilton": [
+    "chilton"
+   ],
+   "tibor kapu": [
+    "kapu"
+   ],
+   "dominic a antonelli": [
+    "antonelli",
+    "dominic anthony tony antonelli"
+   ],
+   "ravish malhotra": [
+    "malhotra"
+   ],
+   "steven r nagel": [
+    "nagel",
+    "steven ray nagel"
+   ],
+   "georgi ivanov": [
+    "ivanov"
+   ],
+   "charles o hobaugh": [
+    "hobaugh",
+    "charles owen hobaugh",
+    "scorch"
+   ],
+   "mark t vande hei": [
+    "hei",
+    "mark vande hei",
+    "mark thomas vande hei"
+   ],
+   "wang yaping": [
+    "yaping"
+   ],
+   "norman thagard": [
+    "thagard",
+    "norman earl thagard"
+   ],
+   "jon mcbride": [
+    "mcbride",
+    "jon andrew mcbride"
+   ],
+   "linda m godwin": [
+    "godwin",
+    "linda maxine godwin"
+   ],
+   "john b mckay": [
+    "mckay",
+    "john barron mckay",
+    "john mckay"
+   ],
+   "michael e fossum": [
+    "fossum",
+    "michael edward fossum"
+   ],
+   "gennady padalka": [
+    "padalka",
+    "gennady ivanovich padalka"
+   ],
+   "dorothy metcalf lindenburger": [
+    "metcalf lindenburger",
+    "dorothy m metcalf lindenburger"
+   ],
+   "thomas marshburn": [
+    "marshburn",
+    "tom marshburn",
+    "thomas henry marshburn"
+   ],
+   "bertalan farkas": [
+    "farkas"
+   ],
+   "stephen bowen": [
+    "bowen"
+   ],
+   "heidemarie stefanyshyn piper": [
+    "stefanyshyn piper",
+    "heidemarie martha stefanyshyn piper",
+    "heidemarie m stefanyshyn piper"
+   ],
+   "fyodor yurchikhin": [
+    "yurchikhin",
+    "fyodor nikolayevich yurchikhin"
+   ],
+   "bernard a harris jr": [
+    "harris",
+    "bernard harris jr",
+    "bernard anthony harris jr",
+    "bernard harris"
+   ],
+   "jim wetherbee": [
+    "wetherbee"
+   ],
+   "karol j bobko": [
+    "bobko",
+    "karol joseph bobko",
+    "karol joseph bo bobko"
+   ],
+   "kimiya yui": [
+    "yui"
+   ],
+   "claude nicollier": [
+    "nicollier"
+   ],
+   "george nelson": [
+    "george driver nelson"
+   ],
+   "timothy kopra": [
+    "kopra",
+    "timothy l kopra"
+   ],
+   "yuri malenchenko": [
+    "malenchenko",
+    "yuri ivanovich malenchenko"
+   ],
+   "jeffrey williams": [
+    "jeffrey nels williams"
+   ],
+   "brian duffy": [
+    "duffy"
+   ],
+   "robert michael white": [
+    "robert m white",
+    "robert white"
+   ],
+   "frederick hauck": [
+    "hauck",
+    "frederick hamilton rick hauck"
+   ],
+   "taylor wang": [
+    "taylor g wang",
+    "taylor gun jin wang"
+   ],
+   "douglas h wheelock": [
+    "wheelock"
+   ],
+   "takao doi": [
+    "doi"
+   ],
+   "matthias maurer": [
+    "maurer",
+    "matthias josef maurer"
+   ],
+   "susan kilrain": [
+    "kilrain",
+    "susan still kilrain"
+   ],
+   "marcus wandt": [
+    "wandt"
+   ],
+   "dmitry petelin": [
+    "petelin",
+    "dmitrij petelin",
+    "dmitriy petelin",
+    "dmitriy aleksandrovich petelin"
+   ],
+   "john e blaha": [
+    "blaha",
+    "john elmer blaha"
+   ],
+   "daniel c burbank": [
+    "burbank"
+   ],
+   "ed lu": [
+    "edward tsang lu",
+    "edward tsang ed lu"
+   ],
+   "james s voss": [
+    "james shelton voss"
+   ],
+   "michael foreman": [
+    "foreman",
+    "michael james foreman",
+    "mike foreman"
+   ],
+   "robert satcher": [
+    "satcher",
+    "robert lee satcher",
+    "robert l satcher"
+   ],
+   "henry hartsfield": [
+    "hartsfield"
+   ],
+   "janice e voss": [
+    "janice elaine voss"
+   ],
+   "john m fabian": [
+    "fabian",
+    "john mccreary fabian",
+    "john fabian"
+   ],
+   "daniel brandenstein": [
+    "brandenstein",
+    "daniel charles brandenstein"
+   ],
+   "konstantin borisov": [
+    "borisov",
+    "konstantin sergeevich borisov"
+   ],
+   "william frederick fisher": [
+    "william f fisher"
+   ],
+   "kevin a ford": [
+    "ford",
+    "kevin anthony ford",
+    "kevin ford"
+   ],
+   "salizhan sharipov": [
+    "sharipov",
+    "salizhan shakirovich sharipov"
+   ],
+   "robert l stewart": [
+    "stewart",
+    "robert lee stewart"
+   ],
+   "james d halsell": [
+    "halsell",
+    "james halsell",
+    "james donald halsell jr"
+   ],
+   "steven lindsey": [
+    "lindsey",
+    "steven wayne lindsey"
+   ],
+   "andre kuipers": [
+    "kuipers"
+   ],
+   "ken bowersox": [
+    "bowersox",
+    "kenneth dwane"
+   ],
+   "dominic l pudwill gorie": [
+    "gorie",
+    "dominic lee pudwill gorie"
+   ],
+   "shane kimbrough": [
+    "kimbrough",
+    "robert shane kimbrough",
+    "robert s kimbrough"
+   ],
+   "alvin drew": [
+    "drew"
+   ],
+   "leonid kadenyuk": [
+    "kadenyuk",
+    "leonid kadeniuk",
+    "leonid kostyantynovych kadenyuk",
+    "leonid konstantinovich kadenyuk"
+   ],
+   "nancy j currie gregg": [
+    "currie gregg",
+    "nancy jane currie gregg",
+    "nancy j currie"
+   ],
+   "robert f overmyer": [
+    "overmyer",
+    "robert franklyn overmyer"
+   ],
+   "william h dana": [
+    "dana",
+    "bill dana",
+    "william harvey dana",
+    "william harvey bill dana",
+    "william dana"
+   ],
+   "frank de winne": [
+    "winne"
+   ],
+   "boris yegorov": [
+    "yegorov",
+    "boris borisovich yegorov"
+   ],
+   "frank l culbertson jr": [
+    "culbertson",
+    "frank l culbertson"
+   ],
+   "charles d walker": [
+    "charlie walker",
+    "charles david walker",
+    "charles walker"
+   ],
+   "ellen s baker": [
+    "ellen louise shulman baker",
+    "ellen baker"
+   ],
+   "mark l polansky": [
+    "polansky",
+    "mark polansky",
+    "mark lewis polansky"
+   ],
+   "curtis brown": [
+    "curtis lee curt brown jr"
+   ],
+   "jerry m linenger": [
+    "linenger",
+    "jerry michael linenger"
+   ],
+   "tamara e jernigan": [
+    "jernigan"
+   ],
+   "bjarni tryggvason": [
+    "tryggvason",
+    "bjarni valdimar tryggvason"
+   ],
+   "james buchli": [
+    "buchli",
+    "jim buchili",
+    "james frederick buchli"
+   ],
+   "georgy beregovoy": [
+    "georgy timofeyevich beregovoy",
+    "beregovoy"
+   ],
+   "stanley g love": [
+    "love",
+    "stanley glen love"
+   ],
+   "david wolf": [
+    "wolf",
+    "david alexander wolf"
+   ],
+   "john m grunsfeld": [
+    "grunsfeld",
+    "john mace grunsfeld"
+   ],
+   "toktar aubakirov": [
+    "aubakirov",
+    "toktar ongarbayuly aubakirov"
+   ],
+   "rex j walheim": [
+    "walheim"
+   ],
+   "anthony w england": [
+    "england",
+    "anthony wayne england"
+   ],
+   "meganne christian": [
+    "christian",
+    "meganne wyatt",
+    "meganne louise wyatt",
+    "meganne louise christian",
+    "meganne l christian"
+   ],
+   "reinhard furrer": [
+    "furrer"
+   ],
+   "steven smith": [
+    "steven lee smith"
+   ],
+   "scott d tingle": [
+    "tingle",
+    "scott david tingle"
+   ],
+   "loren shriver": [
+    "shriver",
+    "loren james shriver"
+   ],
+   "james m kelly": [
+    "vegas kelly",
+    "james mcneal kelly",
+    "jim kelly",
+    "james kelly"
+   ],
+   "thomas akers": [
+    "akers",
+    "thomas dale akers"
+   ],
+   "james dutton": [
+    "dutton"
+   ],
+   "takuya onishi": [
+    "onishi",
+    "onishi takuya"
+   ],
+   "magomed tolboyev": [
+    "tolboyev",
+    "magomed omarovich tolboev"
+   ],
+   "brewster h shaw": [
+    "shaw",
+    "brewster shaw",
+    "brewster hopkinson shaw jr"
+   ],
+   "michael coats": [
+    "coats",
+    "michael lloyd coats"
+   ],
+   "james p bagian": [
+    "bagian",
+    "james philip bagian"
+   ],
+   "anatoly solovyev": [
+    "solovyev",
+    "anatoly yakovlevich solovyev"
+   ],
+   "james h newman": [
+    "newman",
+    "james hansen newman"
+   ],
+   "nicholas patrick": [
+    "patrick",
+    "nicholas james macdonald patrick"
+   ],
+   "gregory olsen": [
+    "olsen",
+    "gregory hammond olsen"
+   ],
+   "david c hilmers": [
+    "hilmers",
+    "david carl hilmers"
+   ],
+   "mamoru mohri": [
+    "mohri",
+    "mouri mamoru",
+    "mori mamoru",
+    "mohri mohri",
+    "mamoru mouri",
+    "mamoru mori"
+   ],
+   "zhai zhigang": [
+    "zhigang"
+   ],
+   "duane g carey": [
+    "carey"
+   ],
+   "anton shkaplerov": [
+    "shkaplerov",
+    "anton nikolaevich shkaplerov"
+   ],
+   "bruce e melnick": [
+    "melnick",
+    "bruce edward melnick"
+   ],
+   "steven swanson": [
+    "swanson",
+    "steven roy swanson"
+   ],
+   "thomas reiter": [
+    "reiter",
+    "thomas arthur reiter"
+   ],
+   "kevin r kregel": [
+    "kregel",
+    "kevin richard kregel"
+   ],
+   "lee morin": [
+    "morin",
+    "lee miller emile morin"
+   ],
+   "paolo nespoli": [
+    "nespoli",
+    "paolo angelo nespoli"
+   ],
+   "steve maclean": [
+    "maclean",
+    "steven glenwood maclean"
+   ],
+   "david m walker": [
+    "david mathieson walker"
+   ],
+   "edward givens": [
+    "givens",
+    "edward galen ed givens jr"
+   ],
+   "georgy grechko": [
+    "grechko",
+    "georgy mikhaylovich grechko"
+   ],
+   "gerald carr": [
+    "carr",
+    "gerald paul carr",
+    "gerald p carr"
+   ],
+   "stephen frick": [
+    "frick",
+    "stephen nathaniel frick"
+   ],
+   "christopher sembroski": [
+    "sembroski",
+    "chris sembroski"
+   ],
+   "gennady strekalov": [
+    "strekalov",
+    "gennadi strekalov",
+    "gennady mikhaylovich strekalov",
+    "gennady mikhailovich strekalov"
+   ],
+   "oleg artemyev": [
+    "artemyev",
+    "oleg germanovich artemyev"
+   ],
+   "sergey volkov": [
+    "sergey alexandrovich volkov",
+    "sergey aleksandrovich volkov",
+    "sergei aleksandrovich volkov"
+   ],
+   "loren acton": [
+    "acton",
+    "loren wilber acton"
+   ],
+   "don lind": [
+    "lind",
+    "don l lind",
+    "don leslie lind"
+   ],
+   "janet l kavandi": [
+    "kavandi",
+    "janet lynn kavandi"
+   ],
+   "joseph r tanner": [
+    "tanner"
+   ],
+   "aleksey ovchinin": [
+    "ovchinin",
+    "aleksey nikolayevich ovchinin"
+   ],
+   "charles j precourt": [
+    "precourt",
+    "charles precourt jr",
+    "charles joseph precourt"
+   ],
+   "kenneth ham": [
+    "ham",
+    "kenneth todd ham",
+    "hock"
+   ],
+   "mary l cleave": [
+    "cleave",
+    "mary louise cleave"
+   ],
+   "yvonne cagle": [
+    "cagle",
+    "yvonne darlene cagle"
+   ],
+   "sergey ryzhikov": [
+    "ryzhikov",
+    "sergey nikolayevich ryzhikov"
+   ],
+   "talgat musabayev": [
+    "musabayev",
+    "talgat amangeldyuly musabayev"
+   ],
+   "william b lenoir": [
+    "lenoir",
+    "william benjamin lenoir",
+    "william benjamin bill lenoir",
+    "bill lenoir",
+    "william lenoir"
+   ],
+   "richard mastracchio": [
+    "mastracchio"
+   ],
+   "terry hart": [
+    "hart",
+    "terry jonathan hart"
+   ],
+   "franz viehbock": [
+    "viehbock",
+    "franz artur viehbock"
+   ],
+   "donald h peterson": [
+    "peterson",
+    "donald herod peterson"
+   ],
+   "robert curbeam": [
+    "curbeam"
+   ],
+   "g david low": [
+    "low",
+    "george david low"
+   ],
+   "nikolai budarin": [
+    "budarin",
+    "nikolay mikhaylovich budarin",
+    "nikolay budarin",
+    "nikolai mikhailovich budarin"
+   ],
+   "george d zamka": [
+    "zamka",
+    "zambo zamka",
+    "george zamka",
+    "george david zamka"
+   ],
+   "millie hughes fulford": [
+    "hughes fulford",
+    "millie elizabeth hughes fulford"
+   ],
+   "aleksandr gorbunov": [
+    "gorbunov",
+    "alexander gorbunov",
+    "aleksandr vladimirovich gorbunov"
+   ],
+   "thomas david jones": [
+    "thomas d jones",
+    "thomas jones"
+   ],
+   "charles e brady jr": [
+    "brady"
+   ],
+   "james f reilly": [
+    "reilly",
+    "james reilly ii",
+    "james francis reilly ii",
+    "james francis reilly",
+    "james f reilly ii",
+    "james reilly"
+   ],
+   "eric boe": [
+    "boe",
+    "eric allen boe"
+   ],
+   "sara garcia alonso": [
+    "alonso"
+   ],
+   "patrick baudry": [
+    "baudry"
+   ],
+   "patrick g forrester": [
+    "forrester",
+    "patrick forrester",
+    "patrick graham forrester"
+   ],
+   "pratiwi sudarmono": [
+    "sudarmono",
+    "pratiwi pujilestari sudarmono"
+   ],
+   "liu yang": [
+    "yang"
+   ],
+   "aleksandr kaleri": [
+    "kaleri",
+    "aleksandr yuryevich kaleri"
+   ],
+   "nie haisheng": [
+    "haisheng"
+   ],
+   "jerome apt": [
+    "apt",
+    "jay apt",
+    "jerome apt iii"
+   ],
+   "alexey zubritsky": [
+    "zubritsky"
+   ],
+   "john oliver creighton": [
+    "creighton"
+   ],
+   "roberto vittori": [
+    "vittori"
+   ],
+   "william e thornton": [
+    "william edgar thornton",
+    "william thornton"
+   ],
+   "vladimir solovyov": [
+    "solovyov",
+    "vladimir alekseyevich solovyov"
+   ],
+   "vladimir shatalov": [
+    "shatalov",
+    "vladimir aleksandrovich shatalov"
+   ],
+   "brian o leary": [
+    "o leary",
+    "brian todd o leary",
+    "brian t o leary"
+   ],
+   "dirk frimout": [
+    "frimout"
+   ],
+   "robert j cenker": [
+    "cenker"
+   ],
+   "john casper": [
+    "casper",
+    "john howard casper"
+   ],
+   "daniel w bursch": [
+    "bursch",
+    "daniel wheeler bursch"
+   ],
+   "yuri romanenko": [
+    "yury romanenko",
+    "yuri viktorovich romanenko"
+   ],
+   "kenneth cockrell": [
+    "cockrell",
+    "taco cockrell",
+    "kenneth dale cockrell",
+    "kenneth d cockrell"
+   ],
+   "cai xuzhe": [
+    "xuzhe"
+   ],
+   "ronald m sega": [
+    "sega",
+    "ronald michael sega",
+    "ron sega"
+   ],
+   "yozo hirano": [
+    "hirano"
+   ],
+   "richard r arnold": [
+    "arnold",
+    "richard r arnold ii"
+   ],
+   "sergey prokopyev": [
+    "prokopyev",
+    "sergey valerievich prokopyev",
+    "sergei valeriyevich prokopyev"
+   ],
+   "sidney m gutierrez": [
+    "gutierrez",
+    "sidney mcneill gutierrez",
+    "sid gutierrez"
+   ],
+   "paul lockhart": [
+    "lockhart"
+   ],
+   "david leestma": [
+    "leestma",
+    "david cornell leestma"
+   ],
+   "patricia robertson": [
+    "robertson",
+    "patricia consolatrix hilliard robertson"
+   ],
+   "pyotr klimuk": [
+    "pyotr ilyich klimuk",
+    "klimuk"
+   ],
+   "jack d fischer": [
+    "fischer",
+    "jack david fischer"
+   ],
+   "andrew m allen": [
+    "andrew michael allen"
+   ],
+   "jeffrey ashby": [
+    "ashby",
+    "jeffrey shears ashby"
+   ],
+   "kent rominger": [
+    "rominger"
+   ],
+   "michael t good": [
+    "good"
+   ],
+   "kirill peskov": [
+    "peskov",
+    "kirill alexandrovich peskov",
+    "kirill a peskov"
+   ],
+   "mark n brown": [
+    "mark neil brown"
+   ],
+   "vladimir titov": [
+    "vladimir georgiyevich titov"
+   ],
+   "james a abrahamson": [
+    "abrahamson",
+    "james alan abrahamson"
+   ],
+   "wang haoze": [
+    "haoze"
+   ],
+   "josh a cassada": [
+    "cassada",
+    "josh aaron cassada"
+   ],
+   "sergey kud sverchkov": [
+    "kud sverchkov",
+    "sergey vladimirovich kud sverchkov",
+    "sergej kud sverckov"
+   ],
+   "igor volk": [
+    "volk",
+    "volk i p",
+    "igor petrovich volk"
+   ],
+   "thomas j hennen": [
+    "hennen"
+   ],
+   "nikolai chub": [
+    "chub",
+    "nikolay chub",
+    "nikolay aleksandrovich chub"
+   ],
+   "pierre j thuot": [
+    "thuot",
+    "pierre joseph thuot"
+   ],
+   "yuri gidzenko": [
+    "gidzenko",
+    "yuri guidzenko"
+   ],
+   "jing haipeng": [
+    "haipeng"
+   ],
+   "terrence w wilcutt": [
+    "wilcutt",
+    "terrence wade wilcutt"
+   ],
+   "kathryn p hire": [
+    "hire",
+    "kay hire",
+    "kathryn patricia kay hire",
+    "kathryn patricia hire"
+   ],
+   "irina solovyova": [
+    "solovyova"
+   ],
+   "richard m linnehan": [
+    "linnehan",
+    "richard michael linnehan"
+   ],
+   "kenneth d cameron": [
+    "cameron",
+    "kenneth donald cameron"
+   ],
+   "byron k lichtenberg": [
+    "lichtenberg",
+    "byron kurt lichtenberg"
+   ],
+   "jean francois clervoy": [
+    "clervoy"
+   ],
+   "robert a parker": [
+    "parker",
+    "robert allan ridley parker",
+    "robert a r parker"
+   ],
+   "fei junlong": [
+    "junlong"
+   ],
+   "james van hoften": [
+    "hoften"
+   ],
+   "duane graveline": [
+    "graveline",
+    "duane edgar graveline"
+   ],
+   "gary payton": [
+    "payton",
+    "gary e payton"
+   ],
+   "philip k chapman": [
+    "chapman",
+    "philip kenyon chapman"
+   ],
+   "faiz khaleed": [
+    "khaleed",
+    "faiz bin khaleed"
+   ],
+   "michael j mcculley": [
+    "mcculley"
+   ],
+   "carl e walz": [
+    "walz",
+    "carl erwin walz"
+   ],
+   "aleksei yeliseyev": [
+    "yeliseyev",
+    "aleksei stanislavovich eliseev"
+   ],
+   "oleg novitsky": [
+    "novitsky",
+    "oleg novitskiy",
+    "oleg viktorovich novitsky",
+    "oleg viktorovich novitskiy"
+   ],
+   "john david f bartoe": [
+    "bartoe"
+   ],
+   "leonid popov": [
+    "popov",
+    "leonid ivanovich popov"
+   ],
+   "roger k crouch": [
+    "crouch",
+    "roger keith crouch"
+   ],
+   "yelena serova": [
+    "serova",
+    "yelena olegovna serova"
+   ],
+   "alexander grebenkin": [
+    "grebenkin"
+   ],
+   "richard hieb": [
+    "hieb",
+    "richard james hieb",
+    "richard j hieb"
+   ],
+   "yelena kondakova": [
+    "kondakova",
+    "yelena vladimirovna kondakova"
+   ],
+   "timothy creamer": [
+    "creamer"
+   ],
+   "gregory j harbaugh": [
+    "harbaugh",
+    "gregory jordan harbaugh"
+   ],
+   "michael l gernhardt": [
+    "gernhardt",
+    "michael landon gernhardt"
+   ],
+   "roy d bridges jr": [
+    "bridges",
+    "roy dubard bridges jr",
+    "roy bridges jr"
+   ],
+   "terence t henricks": [
+    "henricks"
+   ],
+   "richard a searfoss": [
+    "searfoss",
+    "richard alan searfoss"
+   ],
+   "robert c springer": [
+    "springer"
+   ],
+   "yevgeny khrunov": [
+    "khrunov",
+    "evgeniy vasilievich khrunov",
+    "yevgeny vasilyevich khrunov"
+   ],
+   "lodewijk van den berg": [
+    "berg"
+   ],
+   "ali alqarni": [
+    "alqarni",
+    "ali al qarni"
+   ],
+   "bryan d o connor": [
+    "o connor"
+   ],
+   "pavel vinogradov": [
+    "vinogradov",
+    "pavel vladimirovich vinogradov"
+   ],
+   "john l phillips": [
+    "phillips",
+    "john lynch phillips"
+   ],
+   "valentina ponomaryova": [
+    "ponomaryova",
+    "valentina leonidovna ponomaryova"
+   ],
+   "donald e williams": [
+    "donald edward williams"
+   ],
+   "satoshi furukawa": [
+    "furukawa"
+   ],
+   "james c adamson": [
+    "adamson",
+    "james craig adamson"
+   ],
+   "leopold eyharts": [
+    "eyharts"
+   ],
+   "fernando caldeiro": [
+    "caldeiro"
+   ],
+   "franco malerba": [
+    "malerba"
+   ],
+   "viktor gorbatko": [
+    "gorbatko",
+    "viktor vasilyevich gorbatko"
+   ],
+   "chen dong": [
+    "dong"
+   ],
+   "ivan bella": [
+    "bella"
+   ],
+   "s david griggs": [
+    "griggs",
+    "stanley david griggs"
+   ],
+   "walter villadei": [
+    "villadei"
+   ],
+   "yuri malyshev": [
+    "malyshev",
+    "yury vasilyevich malyshev",
+    "yuri vasilyevich malyshev"
+   ],
+   "ronald j grabe": [
+    "grabe",
+    "ronald john grabe"
+   ],
+   "michel tognini": [
+    "tognini",
+    "michel ange charles tognini"
+   ],
+   "john m lounge": [
+    "lounge"
+   ],
+   "joe f edwards jr": [
+    "edwards",
+    "joe f edwards",
+    "joe frank edwards jr"
+   ],
+   "tatyana kuznetsova": [
+    "kuznetsova",
+    "tatyana dmitryevna kuznetsova"
+   ],
+   "charles camarda": [
+    "camarda"
+   ],
+   "charles d gemar": [
+    "gemar"
+   ],
+   "scott j horowitz": [
+    "horowitz",
+    "scott horowitz"
+   ],
+   "michael j bloomfield": [
+    "bloomfield"
+   ],
+   "mikhail kornienko": [
+    "kornienko",
+    "mikhail korniyenko",
+    "mikhail borisovich korniyenko",
+    "mikhail borisovich kornienko"
+   ],
+   "sherwood c spring": [
+    "spring",
+    "sherwood clark spring"
+   ],
+   "charles l veach": [
+    "veach",
+    "charles lacy veach"
+   ],
+   "mario runco jr": [
+    "runco"
+   ],
+   "vyacheslav zudov": [
+    "zudov",
+    "vyacheslav dmitriyevich zudov"
+   ],
+   "gregory t linteris": [
+    "linteris",
+    "gregory thomas linteris"
+   ],
+   "lee archambault": [
+    "archambault"
+   ],
+   "valery ryumin": [
+    "ryumin",
+    "valery victorovich ryumin"
+   ],
+   "grigory nelyubov": [
+    "nelyubov",
+    "grigori nelyubov",
+    "grigory grigoryevich nelyubov"
+   ],
+   "donald r mcmonagle": [
+    "mcmonagle",
+    "donald ray mcmonagle"
+   ],
+   "ye guangfu": [
+    "guangfu"
+   ],
+   "ernst messerschmid": [
+    "messerschmid",
+    "ernst willi messerschmid"
+   ],
+   "gui haichao": [
+    "haichao",
+    "haichao gui"
+   ],
+   "eugene h trinh": [
+    "trinh"
+   ],
+   "hans schlegel": [
+    "schlegel",
+    "hans wilhelm schlegel"
+   ],
+   "zhang lu": [
+    "lu zhang"
+   ],
+   "leonid kizim": [
+    "kizim",
+    "leonid denisovich kizim"
+   ],
+   "nadezhda kuzhelnaya": [
+    "kuzhelnaya",
+    "nadezhda vasilyevna kuzhelnaya"
+   ],
+   "jay c buckey": [
+    "buckey"
+   ],
+   "peter wisoff": [
+    "wisoff",
+    "peter jeffrey kelsay wisoff"
+   ],
+   "roman romanenko": [
+    "roman yuryevich romanenko",
+    "roman yurievich romanenko"
+   ],
+   "maryna vasileuskaya": [
+    "vasileuskaya",
+    "marina vasilevskaya",
+    "maryna vasilieuskaya",
+    "maryna vasilieuskaia"
+   ],
+   "paul w richards": [
+    "paul william richards"
+   ],
+   "viktor savinykh": [
+    "savinykh",
+    "viktor petrovich savinykh"
+   ],
+   "ulrich walter": [
+    "walter",
+    "ulrich hans walter"
+   ],
+   "aidyn aimbetov": [
+    "aimbetov",
+    "aydyn aimbetov",
+    "aidyn akanuly aimbetov"
+   ],
+   "norishige kanai": [
+    "kanai",
+    "kanai norishige"
+   ],
+   "vitaly sevastyanov": [
+    "sevastyanov",
+    "vitaly ivanovich sevastyanov"
+   ],
+   "oleg skripochka": [
+    "skripochka",
+    "oleg ivanovich skripochka"
+   ],
+   "vasily lazarev": [
+    "lazarev",
+    "vasily grigoryevich lazarev"
+   ],
+   "aleksei gubarev": [
+    "gubarev",
+    "aleksei aleksandrovich gubarev"
+   ],
+   "oleg kotov": [
+    "kotov",
+    "oleg valeriyevich kotov"
+   ],
+   "william f readdy": [
+    "readdy",
+    "william readdy",
+    "william francis readdy"
+   ],
+   "umberto guidoni": [
+    "guidoni"
+   ],
+   "mikhail tyurin": [
+    "tyurin",
+    "mikhail vladislavovich tyurin"
+   ],
+   "nikolai rukavishnikov": [
+    "rukavishnikov",
+    "nikolay rukavishnikov",
+    "rukavishnikov nikolay",
+    "nikolai nikolayevich rukavishnikov"
+   ],
+   "ivan vagner": [
+    "vagner",
+    "ivan viktorovich vagner"
+   ],
+   "michael r clifford": [
+    "clifford",
+    "michael richard clifford"
+   ],
+   "vladimir kovalyonok": [
+    "kovalyonok",
+    "vladimir vasiliyevich kovalyonok",
+    "uladzimir vasilyevich kavalyonak",
+    "uladzimir kavalyonak"
+   ],
+   "valery rozhdestvensky": [
+    "rozhdestvensky",
+    "valeri rozhdestvenski",
+    "valery ilyich rozhdestvensky"
+   ],
+   "brent w jett jr": [
+    "jett",
+    "brent w jett"
+   ],
+   "mary ellen weber": [
+    "weber"
+   ],
+   "yury lonchakov": [
+    "lonchakov",
+    "yury valentinovich lonchakov"
+   ],
+   "aleksandr viktorenko": [
+    "viktorenko",
+    "aleksandr stepanovich viktorenko"
+   ],
+   "reinhold ewald": [
+    "ewald"
+   ],
+   "john s bull": [
+    "bull",
+    "john sumter bull"
+   ],
+   "vasily tsibliyev": [
+    "tsibliyev",
+    "vasily vasilyevich tsibliyev",
+    "vasily vasiliyevich tsibliyev"
+   ],
+   "samuel t durrance": [
+    "durrance",
+    "samuel thornton durrance"
+   ],
+   "kenneth s reightler jr": [
+    "reightler"
+   ],
+   "maksim surayev": [
+    "surayev",
+    "maksim viktorovich surayev"
+   ],
+   "james a pawelczyk": [
+    "pawelczyk",
+    "james anthony pawelczyk"
+   ],
+   "curt michel": [
+    "michel",
+    "frank curtis michel",
+    "f curtis michel"
+   ],
+   "aleksandr lazutkin": [
+    "lazutkin",
+    "aleksandr ivanovich lazutkin"
+   ],
+   "alexander misurkin": [
+    "misurkin",
+    "alexander alexanderovich misurkin"
+   ],
+   "vladimir lyakhov": [
+    "lyakhov",
+    "vladimir afanasyevich lyakhov"
+   ],
+   "carl j meade": [
+    "meade",
+    "carl joseph meade"
+   ],
+   "oleg atkov": [
+    "atkov"
+   ],
+   "anatoly filipchenko": [
+    "filipchenko",
+    "anatoly vasilyevich filipchenko"
+   ],
+   "l blaine hammond": [
+    "hammond"
+   ],
+   "maurizio cheli": [
+    "cheli"
+   ],
+   "zhanna yorkina": [
+    "yorkina",
+    "zhanna dmitriyevna yorkina"
+   ],
+   "sergey avdeev": [
+    "avdeev",
+    "sergey avdeyev",
+    "sergei avdeyev"
+   ],
+   "valentin lebedev": [
+    "lebedev",
+    "valentin vitalyevich lebedev"
+   ],
+   "vladimir dezhurov": [
+    "dezhurov",
+    "vladimir nikolayevich dezhurov"
+   ],
+   "jean jacques favier": [
+    "favier"
+   ],
+   "lawrence j delucas": [
+    "delucas",
+    "lawrence delucas"
+   ],
+   "yuri usachov": [
+    "usachov",
+    "yury usachov",
+    "yury vladimirovich usachov"
+   ],
+   "yuri baturin": [
+    "baturin",
+    "yury mikhaylovich baturin",
+    "yuri mikhailovich baturin"
+   ],
+   "aleksandr pavlovich aleksandrov": [
+    "aleksandr aleksandrov"
+   ],
+   "aleksandr serebrov": [
+    "serebrov",
+    "aleksandr aleksandrovich serebrov"
+   ],
+   "anatoly artsebarsky": [
+    "artsebarsky",
+    "anatoly pavlovich artsebarsky",
+    "anatoli artsebarski"
+   ],
+   "klaus dietrich flade": [
+    "flade"
+   ],
+   "aleksandr skvortsov": [
+    "skvortsov",
+    "aleksandr aleksandrovich skvortsov"
+   ],
+   "william a pailes": [
+    "pailes"
+   ],
+   "sergey korsakov": [
+    "korsakov",
+    "sergey vladimirovich korsakov",
+    "sergei korsakov"
+   ],
+   "vladimir aksyonov": [
+    "aksyonov",
+    "vladimir viktorovich aksyonov"
+   ],
+   "sergey ryazansky": [
+    "ryazansky",
+    "sergey nikolayevich ryazansky"
+   ],
+   "aleksandr ivanchenkov": [
+    "ivanchenkov",
+    "aleksandr sergeyevich ivanchenkov"
+   ],
+   "vitaly zholobov": [
+    "zholobov",
+    "vitaly mikhaylovich zholobov"
+   ],
+   "dmitri kondratyev": [
+    "kondratyev",
+    "dmitry yuryevich kondratyev",
+    "dmitri yuryevich kondratyev",
+    "dmitri yur yevich kondrat yev",
+    "dmitry kondratyev"
+   ],
+   "martin j fettman": [
+    "fettman",
+    "mj fettman",
+    "martin joseph fettman",
+    "m j fettman",
+    "m fettman"
+   ],
+   "anatoly berezovoy": [
+    "berezovoy",
+    "anatoly nikolayevich berezovoy"
+   ],
+   "mariam fardous": [
+    "fardous",
+    "maryam hamed firdous",
+    "maryam hamed al firdous",
+    "mariam hamed fardous",
+    "mariam h fardous"
+   ],
+   "deng qingming": [
+    "qingming"
+   ],
+   "jiang xinlin": [
+    "xinlin"
+   ],
+   "gerhard thiele": [
+    "thiele",
+    "gerhard paul julius thiele"
+   ],
+   "albert sacco": [
+    "sacco"
+   ],
+   "eberhard kollner": [
+    "kollner"
+   ],
+   "f drew gaffney": [
+    "gaffney"
+   ],
+   "tang shengjie": [
+    "shengjie"
+   ],
+   "philippe perrin": [
+    "perrin"
+   ],
+   "ko san": [
+    "san"
+   ],
+   "li guangsu": [
+    "guangsu"
+   ],
+   "viktor afanasyev": [
+    "afanasyev",
+    "viktor mikhailovich afanasyev",
+    "viktor mikhaylovich afanasyev"
+   ],
+   "aleksandr samokutyaev": [
+    "samokutyaev",
+    "aleksandr samokutyayev",
+    "aleksandr mikhaylovich samokutyayev",
+    "aleksandr mikhailovich samokutyaev"
+   ],
+   "valeri tokarev": [
+    "tokarev",
+    "valeri ivanovich tokarev"
+   ],
+   "zhang xiaoguang": [
+    "xiaoguang"
+   ],
+   "zenon jankowski": [
+    "jankowski"
+   ],
+   "vladimir vasyutin": [
+    "vasyutin",
+    "vladimir vladimirovich vasyutin"
+   ],
+   "georgy shonin": [
+    "shonin",
+    "shonin g s",
+    "georgy stepanovich shonin"
+   ],
+   "sergei anokhin": [
+    "anokhin",
+    "s n anokhin",
+    "sergey nikolaevich anokhin",
+    "sergei nikolaevich anokhin",
+    "sergey anokhin"
+   ],
+   "ronald parise": [
+    "parise",
+    "ronald a parise",
+    "ronald anthony parise"
+   ],
+   "frederick w leslie": [
+    "leslie",
+    "fred weldon leslie"
+   ],
+   "oleg makarov": [
+    "makarov",
+    "oleg grigoryevich makarov"
+   ],
+   "yury onufriyenko": [
+    "onufriyenko",
+    "yuri onufrienko",
+    "yuri ivanovich onufriyenko"
+   ],
+   "nikolai tikhonov": [
+    "tikhonov",
+    "nikolay vladimirovich tikhonov"
+   ],
+   "yuri glazkov": [
+    "glazkov",
+    "yury glazkov",
+    "yury nikolayevich glazkov"
+   ],
+   "andrey borisenko": [
+    "borisenko",
+    "andrey ivanovich borisenko",
+    "andrei borisenko"
+   ],
+   "valery korzun": [
+    "korzun",
+    "valery grigoryevich korzun"
+   ],
+   "boris morukov": [
+    "morukov",
+    "boris vladimirovich morukov",
+    "boris v morukov"
+   ],
+   "marianne merchez": [
+    "merchez"
+   ],
+   "lev dyomin": [
+    "dyomin",
+    "lev stepanovich dyomin"
+   ],
+   "yuri artyukhin": [
+    "artyukhin",
+    "yury artyukhin",
+    "yuri petrovich artyukhin"
+   ],
+   "aleksandr laveykin": [
+    "laveykin",
+    "aleksandr ivanovich laveykin"
+   ],
+   "miguel sebastian gascon": [
+    "gascon"
+   ],
+   "liu boming": [
+    "boming"
+   ],
+   "denis matveev": [
+    "matveev",
+    "denis vladimirovich matveyev",
+    "denis vladimirovich matveev",
+    "denis matveyev"
+   ],
+   "mary helen johnston": [
+    "johnston",
+    "mary helen mccay"
+   ],
+   "anatoly ivanishin": [
+    "ivanishin",
+    "anatoli ivanishin",
+    "anatoli alekseyevich ivanishin"
+   ],
+   "oldrich pelcak": [
+    "pelcak"
+   ],
+   "maidarjavyn ganzorig": [
+    "ganzorig",
+    "maidarzhavyn ganzorig"
+   ],
+   "anatoly levchenko": [
+    "levchenko",
+    "anatolii levchenko",
+    "anatoly semyonovich levchenko",
+    "anatolii semenovich levchenko",
+    "anatoliy levchenko"
+   ],
+   "renate brummer": [
+    "brummer",
+    "renate luise brummer"
+   ],
+   "aleksandr nikolayevich balandin": [
+    "balandin"
+   ],
+   "konstantin kozeyev": [
+    "kozeyev",
+    "konstantin mirovich kozeyev"
+   ],
+   "li cong": [
+    "cong"
+   ],
+   "yuri shargin": [
+    "shargin",
+    "yury georgiyevich shargin",
+    "yuri georgiyevich shargin"
+   ],
+   "sergey zalyotin": [
+    "zalyotin",
+    "sergei zalyotin",
+    "sergei viktorovich zalyotin"
+   ],
+   "aleksandr poleshchuk": [
+    "poleshchuk",
+    "aleksandr fyodorovich poleshchuk"
+   ],
+   "andrei babkin": [
+    "babkin",
+    "andrey nikolayevich babkin",
+    "andrey babkin",
+    "andrei nikolaevich babkin"
+   ],
+   "gennady sarafanov": [
+    "sarafanov",
+    "gennadi sarafanov",
+    "gennady vasiliyevich sarafanov"
+   ],
+   "sergey treshchov": [
+    "treshchov",
+    "sergei treshchov",
+    "sergey yevgenyevich treshchov"
+   ],
+   "sergey revin": [
+    "revin",
+    "sergey nikolayevich revin",
+    "sergei revin"
+   ],
+   "boris andreyev": [
+    "andreyev",
+    "boris dmitriyevich andreyev"
+   ],
+   "yevgeny tarelkin": [
+    "tarelkin",
+    "evgeny tarelkin",
+    "evgeny igorevich tarelkin"
+   ],
+   "gennady manakov": [
+    "manakov",
+    "gennady mikhailovich manakov",
+    "gennadi manakov"
+   ]
+  },
+  "wrong": "Elon Musk"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a character from The Simpsons.",
+  "pool": {
+   "rookie": [
+    "Apu Nahasapeemapetilon",
+    "Bart Simpson",
+    "Homer Simpson",
+    "Sideshow Bob",
+    "Marge Simpson",
+    "Mr. Burns",
+    "Lisa Simpson",
+    "Edna Krabappel",
+    "Ned Flanders",
+    "Grampa Simpson",
+    "Maggie Simpson",
+    "Troy McClure",
+    "Krusty the Clown",
+    "Moe Szyslak",
+    "Principal Skinner",
+    "Waylon Smithers",
+    "Philip J. Fry",
+    "Comic Book Guy",
+    "Lionel Hutz",
+    "Milhouse Van Houten",
+    "Santa's Little Helper",
+    "Nelson Muntz",
+    "Ralph Wiggum",
+    "Barney Gumble",
+    "Fat Tony",
+    "Groundskeeper Willie",
+    "Dr. Hibbert",
+    "Manjula Nahasapeemapetilon",
+    "Chief Wiggum",
+    "Professor Frink",
+    "Mayor Quimby",
+    "Reverend Lovejoy",
+    "Mona Simpson",
+    "Duffman",
+    "Kent Brockman",
+    "Maude Flanders",
+    "Martin Prince",
+    "Kirk Van Houten",
+    "Sanjay Nahasapeemapetilon",
+    "Jimbo Jones",
+    "Otto Mann",
+    "Carl Carlson",
+    "Fallout Boy",
+    "Sideshow Mel",
+    "Hans Moleman",
+    "Bleeding Gums Murphy",
+    "Dewey Largo",
+    "Dr. Nick",
+    "Lenny Leonard"
+   ],
+   "specialist": [
+    "Patty Bouvier",
+    "Cletus Spuckler",
+    "Clancy Bouvier",
+    "Artie Ziff",
+    "Frank Grimes",
+    "Agnes Skinner",
+    "Selma Bouvier",
+    "Todd Flanders",
+    "Bumblebee Man",
+    "Sarah Wiggum",
+    "Drederick Tatum",
+    "Kearney Zzyzwicz",
+    "Lurleen Lumpkin",
+    "Luann Van Houten",
+    "Helen Lovejoy",
+    "Snake Jailbird",
+    "Kumiko Albertson",
+    "Rod Flanders",
+    "Disco Stu",
+    "Ling Bouvier",
+    "Sophie Krustofsky",
+    "Ruth Powers",
+    "Rainier Wolfcastle",
+    "Dolph Starbeam",
+    "Hank Scorpio",
+    "Bernice Hibbert",
+    "Mrs. Muntz",
+    "Gil Gunderson",
+    "Dr. Marvin Monroe",
+    "Larry Burns",
+    "Rich Texan",
+    "Jasper Beardsley",
+    "Jessica Lovejoy",
+    "Cecil Terwilliger",
+    "Squeaky-Voiced Teen",
+    "Herbert Powell",
+    "Judge Constance Harm",
+    "Lucius Sweet",
+    "Radioactive Man",
+    "Lunchlady Doris",
+    "Jebediah Springfield",
+    "Elizabeth Hoover",
+    "Lindsey Naegle",
+    "Herman Hermann",
+    "Üter",
+    "Cookie Kwan",
+    "Crazy Cat Lady",
+    "Declan Desmond",
+    "Shauna Chalmers",
+    "Poochie",
+    "Janey Powell",
+    "Leon Kompowsky",
+    "Principal Dondelinger",
+    "Database",
+    "Luigi Risotto",
+    "Martha Quimby",
+    "Chester J. Lampwick",
+    "Jacqueline Bouvier",
+    "Gloria Prince",
+    "Plopper",
+    "Hugo Simpson",
+    "Charlie",
+    "Judge Snyder",
+    "Old Jewish Man",
+    "Brandine Spuckler",
+    "Gladys Gurney",
+    "Ms. Albright",
+    "Sea Captain",
+    "Akira",
+    "Baby Gerald",
+    "Blinky",
+    "Amber Simpson",
+    "Scratchy",
+    "Mindy Simmons",
+    "Rabbi Hyman Krustofski",
+    "Yes Guy",
+    "Lyle Lanley",
+    "State Comptroller Atkins",
+    "Mrs. Glick",
+    "Wendell Borton"
+   ],
+   "elite": [
+    "Gary Chalmers",
+    "Lois Pennycandy",
+    "Rex Banner",
+    "Booberella",
+    "Doctor Colossus",
+    "Greta Wolfcastle",
+    "Wendy Sage",
+    "Allison Taylor",
+    "Gina Vendetti",
+    "Laura Powers",
+    "Gareth Prince",
+    "Scott Christian",
+    "Opal",
+    "Gloria",
+    "Gino Terwilliger",
+    "Asa Phelps",
+    "Señor Ding-Dong",
+    "Brad Goodman",
+    "McBain",
+    "Dave Shutton",
+    "Dr. J. Loren Pryor",
+    "Itchy",
+    "Abbie Simpson",
+    "Juliet Hobbes",
+    "Audrey McConnell",
+    "Aristotle Amadopolis",
+    "C. W. McAllister",
+    "Red Barclay",
+    "Alaska Nebraska",
+    "Comic Book Gay",
+    "Dia-Betty",
+    "Lucille Botzcowski",
+    "Mary Spuckler",
+    "Orville Simpson",
+    "Yuma Hickman",
+    "Quilloughby",
+    "Roy",
+    "Arnie Gumble",
+    "Darcy",
+    "Iggy Wiggum",
+    "Larry Dalrymple",
+    "Beatrice Simmons",
+    "Homer Glumplich",
+    "Mimsy Bancroft",
+    "Mr. Bergstrom",
+    "Ray Magini",
+    "Al Coholic",
+    "Al Gumble",
+    "Alex Whitney",
+    "Alvarine Gurney",
+    "Amber Duffman",
+    "Amid bin Laden",
+    "Anger Watkins",
+    "Apu Nahasapeemapetilon Sr.",
+    "Arthur Fortune",
+    "Asa",
+    "Ashley Grant",
+    "Baba Branka",
+    "Benjamin",
+    "Betsy Bidwell",
+    "Bill Simpson",
+    "Candace",
+    "Capital City Goofball",
+    "Carl Carlson Sr.",
+    "Chase/Pyro",
+    "Chazz Busby",
+    "Cheryl Monroe",
+    "Chet Simpson",
+    "Collectible Pants Dude",
+    "Cyrus Simpson",
+    "Daphne Burns",
+    "Devin",
+    "Dieter Wolfcastle",
+    "Diggs",
+    "Doug",
+    "Dr. Simpson",
+    "Dwight Diddlehopper",
+    "Eddie",
+    "Eddie Muntz",
+    "Edwina",
+    "Erin",
+    "Eunice Bouvier",
+    "Eustace Van Houten",
+    "Evelyn",
+    "FBI Profiler",
+    "Frank Grimes, Jr.",
+    "Gaby",
+    "Gary",
+    "Grandma Flanders",
+    "Greg",
+    "Groundskeeper Seamus",
+    "Groundskeeper Wilma",
+    "Guy Incognito",
+    "Hibbert's Father",
+    "Homer Sexual",
+    "Hortense Simpson",
+    "Hubert Wong"
+   ],
+   "kingpin": [
+    "I. P. Freely",
+    "Iris Dalrymple",
+    "Jacques Strap",
+    "Jake the Barber",
+    "Janet Reno",
+    "Jasper's grandson",
+    "Jasper's son",
+    "Jasper's unborn son",
+    "Jay Nahasapeemapetilon",
+    "Jesse Grass",
+    "Jesus Christ",
+    "John",
+    "Johnny Newspaperseed",
+    "Joseph",
+    "Jub Jub",
+    "Judge Julie",
+    "Judge Muntz",
+    "Julio Franco",
+    "Kang",
+    "Kavi Nahasapeemapetilon",
+    "Khlav Kalash Vendor",
+    "Kodos",
+    "L.T. Smash",
+    "Lady Gaga",
+    "Legs",
+    "Leopold",
+    "Leslie Robin Swisher",
+    "Lewis Clark",
+    "Lily Bancroft",
+    "Lou",
+    "Louie",
+    "Luke Perry",
+    "Lyle McCarthy",
+    "Madam Wu",
+    "Maisie MacWeldon",
+    "Marcia Princess",
+    "Mary Bailey",
+    "Mason Fairbanks",
+    "Michael D'Amico",
+    "Mike Rotch",
+    "Mina bin Laden",
+    "Miss Viola",
+    "Mr. McGreg",
+    "Mr. Moleman",
+    "Mr. Monroe",
+    "Mr. Teeny",
+    "Mrs. Gumble",
+    "Mrs. Nahasapeemapetilon",
+    "Mrs. Risotto",
+    "Mrs. Smithers",
+    "Ms. Cantwell",
+    "Ms. York",
+    "Nedward Flanders Sr.",
+    "Nigel",
+    "Nigel Bakerbutcher",
+    "Nigel's wife",
+    "Nookie Kwan",
+    "Norbert Van Houten",
+    "Oliver Klozoff",
+    "Pahusacheta Nahasapeemapetilon",
+    "Persephone Odair",
+    "Princess Kashmir",
+    "Quinn Hopper",
+    "Rachel Krustofsky",
+    "Roger Meyers Jr.",
+    "Rosa Barks",
+    "Rose Quimby",
+    "Royce Lumpkin",
+    "Sam",
+    "Sam Monroe",
+    "Sebastian Cobb",
+    "Seymour Butz",
+    "Señor Spielbergo",
+    "She's the Fastest",
+    "She-Biscuit",
+    "Shelbyville Manhattan",
+    "Simon Woosterfield",
+    "Snowball I",
+    "Snowball II",
+    "Sophia Mussolini",
+    "Stanley Simpson",
+    "Steve Mobbs",
+    "Stewart",
+    "Tab Spangler",
+    "Thad Parkour",
+    "The Puppy Formerly Known As Prince",
+    "Tikku Nahasapeemapetilon",
+    "Tom O'Flanagan",
+    "Tyrone Simpson",
+    "Vidalia",
+    "Walt Warren",
+    "Waylon Smithers Sr.",
+    "Wheels McGrath",
+    "Whitney Spuckler",
+    "Wiseguy",
+    "Wyatt"
+   ]
+  },
+  "aliases": {
+   "apu nahasapeemapetilon": [
+    "nahasapeemapetilon",
+    "apu nahasapeemapetilan"
+   ],
+   "bart simpson": [
+    "bartman",
+    "el barto",
+    "bartholomew jo jo simpson",
+    "bartholomew jo jo bart simpson",
+    "bart simpson fictitious character",
+    "ratboy",
+    "boy"
+   ],
+   "homer simpson": [
+    "jay simpson homer"
+   ],
+   "sideshow bob": [
+    "bob",
+    "robert terwilliger",
+    "robert onderdonk terwilliger jr",
+    "robert onderdonk terwilliger",
+    "robert bob terwilliger",
+    "bob terwilliger jr",
+    "bob terwilliger"
+   ],
+   "marge simpson": [
+    "marjorie bouvier simpson",
+    "marjorie bouvier marge simpson",
+    "marge bouvier",
+    "marjorie bouvier"
+   ],
+   "mr burns": [
+    "burns",
+    "montgomery burns",
+    "charles montgomery burns",
+    "c montgomery burns",
+    "c m burns",
+    "monty burns"
+   ],
+   "lisa simpson": [
+    "lisa marie simpson",
+    "lise"
+   ],
+   "edna krabappel": [
+    "krabappel",
+    "ms krabappel",
+    "mrs krabappel",
+    "edna krabappel flanders"
+   ],
+   "ned flanders": [
+    "nedward flanders jr",
+    "nedward ned flanders",
+    "ned",
+    "flanders"
+   ],
+   "grampa simpson": [
+    "grampa",
+    "abraham simpson",
+    "grandpa simpson",
+    "abraham jebediah simpson ii",
+    "abraham jebediah abe simpson ii",
+    "abraham j simpson",
+    "abraham abe simpson",
+    "abe simpson"
+   ],
+   "maggie simpson": [
+    "margaret lenny simpson",
+    "margaret lenny maggie simpson",
+    "margaret maggie simpson"
+   ],
+   "troy mcclure": [
+    "mcclure"
+   ],
+   "krusty the clown": [
+    "clown",
+    "krusty the klown",
+    "herschel krustofsky"
+   ],
+   "moe szyslak": [
+    "szyslak",
+    "morris szyslak",
+    "morris moe szyslak"
+   ],
+   "principal skinner": [
+    "skinner",
+    "w seymour skinner",
+    "seymour skinner",
+    "principal seymour skinner",
+    "armin tamzarian"
+   ],
+   "waylon smithers": [
+    "waylon smithers jr",
+    "waylon j smithers jr",
+    "waylon j smithers",
+    "mr smithers",
+    "smithers"
+   ],
+   "philip j fry": [
+    "phillip j fry",
+    "philip j fry i",
+    "fry"
+   ],
+   "comic book guy": [
+    "guy",
+    "jeffrey albertson",
+    "jeffrey jeff albertson",
+    "jeff albertson"
+   ],
+   "lionel hutz": [
+    "hutz"
+   ],
+   "milhouse van houten": [
+    "milhouse mussolini van houten"
+   ],
+   "nelson muntz": [
+    "muntz",
+    "nelson mandela muntz"
+   ],
+   "ralph wiggum": [
+    "ralph"
+   ],
+   "barney gumble": [
+    "gumble",
+    "barnard arnold gumble",
+    "barnard arnold barney gumble"
+   ],
+   "fat tony": [
+    "tony",
+    "marion anthony d amico",
+    "marion anthony fat tony d amico",
+    "anthony fat tony d amico"
+   ],
+   "groundskeeper willie": [
+    "willie",
+    "willie macdougal",
+    "william macmoran",
+    "william macdougal",
+    "g k willington esquire",
+    "dr william macdougal"
+   ],
+   "dr hibbert": [
+    "hibbert",
+    "julius m hibbert",
+    "julius hibbert",
+    "dr julius m hibbert",
+    "dr julius hibbert"
+   ],
+   "chief wiggum": [
+    "police chief wiggum",
+    "clancy wiggum",
+    "chief clancy wiggum",
+    "wiggum"
+   ],
+   "professor frink": [
+    "frink",
+    "professor john nerdelbaum frink",
+    "professor john i q nerdelbaum frink jr",
+    "professor john frink",
+    "jonathan frink",
+    "john i q nerdelbaum frink jr"
+   ],
+   "mayor quimby": [
+    "quimby",
+    "joe quimby",
+    "diamond joe"
+   ],
+   "reverend lovejoy": [
+    "lovejoy",
+    "timothy lovejoy jr",
+    "timothy lovejoy",
+    "reverend timothy lovejoy",
+    "rev lovejoy"
+   ],
+   "mona simpson": [
+    "penelope mona simpson",
+    "penelope mona olsen",
+    "mona penelope simpson",
+    "mona penelope olsen"
+   ],
+   "kent brockman": [
+    "brockman",
+    "kenny brockelstein"
+   ],
+   "martin prince": [
+    "prince"
+   ],
+   "jimbo jones": [
+    "jones"
+   ],
+   "otto mann": [
+    "mann"
+   ],
+   "carl carlson": [
+    "carlson",
+    "carl"
+   ],
+   "sideshow mel": [
+    "melvin van horne",
+    "mel"
+   ],
+   "hans moleman": [
+    "moleman",
+    "ralph melish"
+   ],
+   "bleeding gums murphy": [
+    "murphy"
+   ],
+   "dewey largo": [
+    "largo"
+   ],
+   "dr nick": [
+    "nick",
+    "nick riviera",
+    "nicholas riviera",
+    "dr nick riviera",
+    "dr nicholas riviera"
+   ],
+   "lenny leonard": [
+    "leonard"
+   ],
+   "patty bouvier": [
+    "patricia maleficent bouvier",
+    "patricia patty maleficent bouvier"
+   ],
+   "cletus spuckler": [
+    "spuckler",
+    "cletus the slack jawed yokel",
+    "cletus delroy spuckler",
+    "cletus the slack jawed yokel spuckler"
+   ],
+   "artie ziff": [
+    "ziff"
+   ],
+   "frank grimes": [
+    "grimes"
+   ],
+   "agnes skinner": [
+    "agnes tamzarian"
+   ],
+   "todd flanders": [
+    "todd homer flanders",
+    "todd"
+   ],
+   "sarah wiggum": [
+    "sarah kanneke",
+    "sarah kanickee"
+   ],
+   "drederick tatum": [
+    "tatum"
+   ],
+   "kearney zzyzwicz": [
+    "zzyzwicz",
+    "kearney"
+   ],
+   "lurleen lumpkin": [
+    "lumpkin"
+   ],
+   "snake jailbird": [
+    "jailbird"
+   ],
+   "kumiko albertson": [
+    "albertson",
+    "kumiko nakamura"
+   ],
+   "rod flanders": [
+    "rod"
+   ],
+   "disco stu": [
+    "stu"
+   ],
+   "sophie krustofsky": [
+    "krustofsky"
+   ],
+   "ruth powers": [
+    "powers"
+   ],
+   "rainier wolfcastle": [
+    "wolfcastle",
+    "rainier luftwaffe wolfcastle"
+   ],
+   "dolph starbeam": [
+    "starbeam",
+    "dolph",
+    "dolphin starbeam"
+   ],
+   "hank scorpio": [
+    "scorpio"
+   ],
+   "gil gunderson": [
+    "gunderson",
+    "ol gil"
+   ],
+   "dr marvin monroe": [
+    "monroe",
+    "marvin monroe"
+   ],
+   "rich texan": [
+    "texan",
+    "senator shady bird johnson",
+    "richard texan",
+    "richard rich texan"
+   ],
+   "jasper beardsley": [
+    "beardsley",
+    "jasper beardly"
+   ],
+   "cecil terwilliger": [
+    "terwilliger",
+    "cecil underdunk terwilliger"
+   ],
+   "squeaky voiced teen": [
+    "teen",
+    "jeremy freedman",
+    "pimple faced teen"
+   ],
+   "herbert powell": [
+    "herb powell",
+    "herb simpson",
+    "herbert simpson"
+   ],
+   "judge constance harm": [
+    "harm",
+    "constance harm"
+   ],
+   "lucius sweet": [
+    "sweet"
+   ],
+   "lunchlady doris": [
+    "doris",
+    "lunchlady dora",
+    "doris freedman"
+   ],
+   "jebediah springfield": [
+    "springfield",
+    "hans sprungfeld"
+   ],
+   "elizabeth hoover": [
+    "miss hoover"
+   ],
+   "lindsey naegle": [
+    "naegle"
+   ],
+   "herman hermann": [
+    "hermann"
+   ],
+   "uter": [
+    "uter zorker"
+   ],
+   "cookie kwan": [
+    "kwan"
+   ],
+   "crazy cat lady": [
+    "lady",
+    "eleanor abernathy"
+   ],
+   "declan desmond": [
+    "desmond"
+   ],
+   "leon kompowsky": [
+    "kompowsky"
+   ],
+   "principal dondelinger": [
+    "dondelinger",
+    "harlan dondelinger"
+   ],
+   "luigi risotto": [
+    "risotto"
+   ],
+   "chester j lampwick": [
+    "lampwick"
+   ],
+   "jacqueline bouvier": [
+    "jacqueline ingrid bouvier",
+    "jacqueline ingrid jackie bouvier",
+    "jackie bouvier",
+    "grandma bouvier"
+   ],
+   "plopper": [
+    "harry plopper",
+    "spiderpig",
+    "spider pig"
+   ],
+   "hugo simpson": [
+    "hugo simpson ii",
+    "hugo"
+   ],
+   "judge snyder": [
+    "snyder",
+    "roy snyder",
+    "judge roy snyder"
+   ],
+   "old jewish man": [
+    "man"
+   ],
+   "gladys gurney": [
+    "gurney"
+   ],
+   "ms albright": [
+    "albright",
+    "teresa albright"
+   ],
+   "sea captain": [
+    "captain",
+    "captain horatio mccallister"
+   ],
+   "akira": [
+    "akira kurosawa"
+   ],
+   "baby gerald": [
+    "gerald",
+    "gerald samson"
+   ],
+   "amber simpson": [
+    "amber pai gow simpson"
+   ],
+   "mindy simmons": [
+    "simmons"
+   ],
+   "rabbi hyman krustofski": [
+    "krustofski",
+    "rabbi krustofsky",
+    "hyman krustofsky"
+   ],
+   "lyle lanley": [
+    "lanley"
+   ],
+   "state comptroller atkins": [
+    "atkins"
+   ],
+   "mrs glick": [
+    "glick",
+    "alice glick"
+   ],
+   "wendell borton": [
+    "borton"
+   ],
+   "gary chalmers": [
+    "superintendent chalmers",
+    "superintendent gary chalmers",
+    "super nintendo chalmers"
+   ],
+   "lois pennycandy": [
+    "pennycandy"
+   ],
+   "rex banner": [
+    "banner"
+   ],
+   "booberella": [
+    "barbara rellalinsky"
+   ],
+   "doctor colossus": [
+    "colossus"
+   ],
+   "wendy sage": [
+    "sage",
+    "dr wendy sage"
+   ],
+   "allison taylor": [
+    "taylor"
+   ],
+   "gina vendetti": [
+    "vendetti",
+    "gina"
+   ],
+   "scott christian": [
+    "christian"
+   ],
+   "asa phelps": [
+    "phelps"
+   ],
+   "senor ding dong": [
+    "ding dong"
+   ],
+   "brad goodman": [
+    "goodman"
+   ],
+   "dave shutton": [
+    "shutton"
+   ],
+   "dr j loren pryor": [
+    "pryor",
+    "j loren pryor"
+   ],
+   "juliet hobbes": [
+    "hobbes",
+    "juliet"
+   ],
+   "audrey mcconnell": [
+    "mrs mcconnell"
+   ],
+   "aristotle amadopolis": [
+    "amadopolis"
+   ],
+   "c w mcallister": [
+    "mcallister"
+   ],
+   "red barclay": [
+    "barclay"
+   ],
+   "alaska nebraska": [
+    "nebraska"
+   ],
+   "comic book gay": [
+    "gay"
+   ],
+   "lucille botzcowski": [
+    "botzcowski",
+    "ms botz",
+    "babysitter bandit"
+   ],
+   "orville simpson": [
+    "orville j simpson"
+   ],
+   "yuma hickman": [
+    "hickman"
+   ],
+   "beatrice simmons": [
+    "bea simmons"
+   ],
+   "homer glumplich": [
+    "glumplich"
+   ],
+   "mr bergstrom": [
+    "bergstrom"
+   ],
+   "ray magini": [
+    "magini"
+   ],
+   "al coholic": [
+    "coholic"
+   ],
+   "alex whitney": [
+    "whitney"
+   ],
+   "alvarine gurney": [
+    "alvarine bisque"
+   ],
+   "anger watkins": [
+    "watkins"
+   ],
+   "arthur fortune": [
+    "fortune"
+   ],
+   "ashley grant": [
+    "grant"
+   ],
+   "baba branka": [
+    "branka"
+   ],
+   "betsy bidwell": [
+    "bidwell"
+   ],
+   "bill simpson": [
+    "william arnold simpson"
+   ],
+   "chazz busby": [
+    "busby"
+   ],
+   "collectible pants dude": [
+    "dude"
+   ],
+   "daphne burns": [
+    "martha burns",
+    "daphne martha charles"
+   ],
+   "dwight diddlehopper": [
+    "diddlehopper",
+    "dwight david diddlehopper"
+   ],
+   "eddie muntz": [
+    "mr muntz"
+   ],
+   "edwina": [
+    "edwina winston"
+   ],
+   "fbi profiler": [
+    "profiler"
+   ],
+   "frank grimes jr": [
+    "frank grimes junior"
+   ],
+   "groundskeeper seamus": [
+    "seamus"
+   ],
+   "groundskeeper wilma": [
+    "wilma"
+   ],
+   "guy incognito": [
+    "incognito"
+   ],
+   "hibbert s father": [
+    "father"
+   ],
+   "homer sexual": [
+    "sexual"
+   ],
+   "hortense simpson": [
+    "aunt hortense"
+   ],
+   "hubert wong": [
+    "wong"
+   ],
+   "i p freely": [
+    "freely"
+   ],
+   "jacques strap": [
+    "strap"
+   ],
+   "jake the barber": [
+    "barber",
+    "jake"
+   ],
+   "janet reno": [
+    "reno"
+   ],
+   "jasper s grandson": [
+    "grandson"
+   ],
+   "jay nahasapeemapetilon": [
+    "jamshed nahasapeemapetilon"
+   ],
+   "jesse grass": [
+    "grass"
+   ],
+   "jesus christ": [
+    "jesus christ the simpsons",
+    "jesus the simpsons"
+   ],
+   "johnny newspaperseed": [
+    "newspaperseed"
+   ],
+   "judge julie": [
+    "julie"
+   ],
+   "julio franco": [
+    "franco"
+   ],
+   "kang": [
+    "kang johnson"
+   ],
+   "khlav kalash vendor": [
+    "vendor"
+   ],
+   "kodos": [
+    "kodos johnson",
+    "arnold kodos",
+    "adrian kodos"
+   ],
+   "l t smash": [
+    "smash",
+    "lt smash"
+   ],
+   "lady gaga": [
+    "gaga"
+   ],
+   "legs": [
+    "max legman",
+    "max legs legman"
+   ],
+   "leslie robin swisher": [
+    "veronica"
+   ],
+   "lewis clark": [
+    "clark"
+   ],
+   "louie": [
+    "louis walters",
+    "louis louie walters"
+   ],
+   "luke perry": [
+    "perry",
+    "sideshow luke perry"
+   ],
+   "lyle mccarthy": [
+    "mccarthy"
+   ],
+   "maisie macweldon": [
+    "macweldon",
+    "mayisie macwheldon macdougal",
+    "maisie macdougal"
+   ],
+   "marcia princess": [
+    "princess"
+   ],
+   "mason fairbanks": [
+    "fairbanks"
+   ],
+   "michael d amico": [
+    "d amico"
+   ],
+   "mike rotch": [
+    "rotch"
+   ],
+   "miss viola": [
+    "viola"
+   ],
+   "mr mcgreg": [
+    "mcgreg"
+   ],
+   "mr teeny": [
+    "louis mr teeny toot",
+    "joseph teeny",
+    "teeny",
+    "louis toot"
+   ],
+   "mrs nahasapeemapetilon": [
+    "apu s mother"
+   ],
+   "mrs risotto": [
+    "luigi s mother"
+   ],
+   "ms cantwell": [
+    "cantwell"
+   ],
+   "ms york": [
+    "york"
+   ],
+   "nigel bakerbutcher": [
+    "bakerbutcher"
+   ],
+   "nigel s wife": [
+    "wife"
+   ],
+   "oliver klozoff": [
+    "klozoff"
+   ],
+   "persephone odair": [
+    "odair"
+   ],
+   "princess kashmir": [
+    "kashmir"
+   ],
+   "quinn hopper": [
+    "hopper"
+   ],
+   "roger meyers jr": [
+    "meyers"
+   ],
+   "rose quimby": [
+    "daisy quimby"
+   ],
+   "sebastian cobb": [
+    "cobb"
+   ],
+   "seymour butz": [
+    "butz"
+   ],
+   "senor spielbergo": [
+    "spielbergo"
+   ],
+   "shelbyville manhattan": [
+    "manhattan"
+   ],
+   "simon woosterfield": [
+    "woosterfield"
+   ],
+   "snowball i": [
+    "snowball 1"
+   ],
+   "snowball ii": [
+    "snowball 2"
+   ],
+   "sophia mussolini": [
+    "mussolini"
+   ],
+   "steve mobbs": [
+    "mobbs"
+   ],
+   "tab spangler": [
+    "spangler"
+   ],
+   "thad parkour": [
+    "parkour"
+   ],
+   "tom o flanagan": [
+    "o flanagan"
+   ],
+   "tyrone simpson": [
+    "uncle tyrone"
+   ],
+   "walt warren": [
+    "warren"
+   ],
+   "wheels mcgrath": [
+    "mcgrath"
+   ],
+   "wiseguy": [
+    "raphael"
+   ]
+  },
+  "wrong": "Mickey Mouse"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a winner of the Ballon d'Or.",
+  "pool": {
+   "rookie": [
+    "Cristiano Ronaldo",
+    "Harry Kane",
+    "Lionel Messi",
+    "Ronaldinho",
+    "Alexia Putellas",
+    "Ronaldo",
+    "Zinedine Zidane",
+    "Luka Modrić"
+   ],
+   "specialist": [
+    "Michael Owen",
+    "Ousmane Dembélé",
+    "Karim Benzema",
+    "Rodri",
+    "Kaká",
+    "Kevin Keegan",
+    "George Best",
+    "Johan Cruyff",
+    "Aitana Bonmatí",
+    "George Weah",
+    "Luís Figo",
+    "Andriy Shevchenko",
+    "Bobby Charlton"
+   ],
+   "elite": [
+    "Stanley Matthews",
+    "Marco van Basten",
+    "Lev Yashin",
+    "Alfredo Di Stéfano",
+    "Ruud Gullit",
+    "Megan Rapinoe",
+    "Franz Beckenbauer",
+    "Roberto Baggio",
+    "Fabio Cannavaro",
+    "Eusébio",
+    "Rivaldo",
+    "Gerd Müller",
+    "Lothar Matthäus",
+    "Karl-Heinz Rummenigge",
+    "Michel Platini",
+    "Pavel Nedvěd"
+   ],
+   "kingpin": [
+    "Denis Law",
+    "Hristo Stoichkov",
+    "Jean-Pierre Papin",
+    "Matthias Sammer",
+    "Paolo Rossi",
+    "Raymond Kopa",
+    "Oleg Blokhin",
+    "Ada Hegerberg",
+    "Igor Belanov",
+    "Allan Simonsen",
+    "Luis Suárez",
+    "Gianni Rivera",
+    "Omar Sívori",
+    "Josef Masopust",
+    "Flórián Albert"
+   ]
+  },
+  "aliases": {
+   "cristiano ronaldo": [
+    "cristiano ronaldo dos santos aveiro",
+    "cr7"
+   ],
+   "harry kane": [
+    "kane",
+    "harry edward kane"
+   ],
+   "lionel messi": [
+    "messi"
+   ],
+   "ronaldinho": [
+    "ronaldo de assis moreira",
+    "ronaldinho touch of gold",
+    "ronaldinho gaucho"
+   ],
+   "alexia putellas": [
+    "putellas"
+   ],
+   "ronaldo": [
+    "ronaldo nazario",
+    "r9"
+   ],
+   "zinedine zidane": [
+    "zidane",
+    "zinedine yazid zidane"
+   ],
+   "luka modric": [
+    "modric"
+   ],
+   "michael owen": [
+    "owen",
+    "michael james owen"
+   ],
+   "ousmane dembele": [
+    "dembele",
+    "masour ousmane dembele"
+   ],
+   "karim benzema": [
+    "benzema",
+    "karim mostafa benzema"
+   ],
+   "kaka": [
+    "ricardo kaka"
+   ],
+   "kevin keegan": [
+    "keegan",
+    "joseph kevin keegan"
+   ],
+   "george best": [
+    "best",
+    "georgie best"
+   ],
+   "johan cruyff": [
+    "cruyff",
+    "hendrik johannes cruijff"
+   ],
+   "aitana bonmati": [
+    "bonmati",
+    "aitana bonmati guidonet",
+    "aitana bonmati conca"
+   ],
+   "george weah": [
+    "weah",
+    "george manneh oppong weah"
+   ],
+   "luis figo": [
+    "figo"
+   ],
+   "andriy shevchenko": [
+    "shevchenko",
+    "andriy mykolayovych shevchenko"
+   ],
+   "bobby charlton": [
+    "charlton",
+    "sir robert charlton",
+    "sir bobby charlton",
+    "robert charlton"
+   ],
+   "stanley matthews": [
+    "matthews",
+    "sir stanley matthews"
+   ],
+   "marco van basten": [
+    "basten",
+    "marcel van basten"
+   ],
+   "lev yashin": [
+    "yashin",
+    "lev ivanovich yashin"
+   ],
+   "alfredo di stefano": [
+    "stefano",
+    "alfredo stefano di stefano laulhe"
+   ],
+   "ruud gullit": [
+    "gullit",
+    "rudi dil ruud gullit",
+    "ridi dil ruud gullit"
+   ],
+   "megan rapinoe": [
+    "rapinoe",
+    "pinoe",
+    "megan anna rapinoe"
+   ],
+   "franz beckenbauer": [
+    "beckenbauer",
+    "der kaiser"
+   ],
+   "roberto baggio": [
+    "baggio"
+   ],
+   "fabio cannavaro": [
+    "cannavaro"
+   ],
+   "eusebio": [
+    "euseddbio da silva ferreira",
+    "eusebueno"
+   ],
+   "rivaldo": [
+    "rivaldo vitor borba ferreira"
+   ],
+   "gerd muller": [
+    "muller",
+    "gerd mueller",
+    "gerhard muller",
+    "gerhard mueller"
+   ],
+   "lothar matthaus": [
+    "matthaus"
+   ],
+   "karl heinz rummenigge": [
+    "rummenigge"
+   ],
+   "michel platini": [
+    "platini",
+    "michel francois platini"
+   ],
+   "pavel nedved": [
+    "nedved"
+   ],
+   "denis law": [
+    "law"
+   ],
+   "hristo stoichkov": [
+    "stoichkov",
+    "hristo stoichkov stoichkov",
+    "xristo stoickov",
+    "hristo stoitchkov",
+    "christo stoickov"
+   ],
+   "jean pierre papin": [
+    "papin",
+    "jean pierre roger guillaume papin"
+   ],
+   "matthias sammer": [
+    "sammer"
+   ],
+   "paolo rossi": [
+    "rossi"
+   ],
+   "raymond kopa": [
+    "kopa",
+    "raymond kopaszewski"
+   ],
+   "oleg blokhin": [
+    "blokhin",
+    "oleh blokhin"
+   ],
+   "ada hegerberg": [
+    "hegerberg",
+    "ada martine stolsmo hegerberg"
+   ],
+   "igor belanov": [
+    "belanov"
+   ],
+   "allan simonsen": [
+    "simonsen"
+   ],
+   "luis suarez": [
+    "suarez"
+   ],
+   "gianni rivera": [
+    "rivera",
+    "giovanni rivera"
+   ],
+   "omar sivori": [
+    "sivori",
+    "enrique sivori"
+   ],
+   "josef masopust": [
+    "masopust"
+   ],
+   "florian albert": [
+    "albert"
+   ]
+  },
+  "wrong": "Pelé"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring John Lithgow.",
+  "pool": {
+   "rookie": [
+    "Dexter: Resurrection",
+    "Interstellar",
+    "Harry Potter",
+    "The Crown",
+    "How I Met Your Mother",
+    "The Pelican Brief",
+    "The Accountant",
+    "Conclave",
+    "Terms of Endearment",
+    "Rise of the Planet of the Apes",
+    "Twilight Zone: The Movie",
+    "Bombshell",
+    "Cliffhanger"
+   ],
+   "specialist": [
+    "Footloose",
+    "Pet Sematary",
+    "Obsession",
+    "3rd Rock from the Sun",
+    "The Day After",
+    "Dreamgirls",
+    "Blow Out",
+    "2010: The Year We Make Contact",
+    "The Homesman",
+    "All That Jazz",
+    "This Is 40",
+    "Leap Year",
+    "Perry Mason",
+    "The World According to Garp",
+    "Raising Cain",
+    "The Campaign",
+    "The Adventures of Buckaroo Banzai Across the 8th Dimension",
+    "Cabrini",
+    "Santa Claus: The Movie",
+    "Pitch Perfect 3",
+    "New Year's Eve"
+   ],
+   "elite": [
+    "L.A. Story",
+    "Miss Sloane",
+    "Confessions of a Shopaholic",
+    "Harry and the Hendersons",
+    "Memphis Belle",
+    "Orange County",
+    "A Civil Action",
+    "Once Upon a Time in Wonderland",
+    "Ricochet",
+    "Kinsey",
+    "The Life and Death of Peter Sellers",
+    "Sharper",
+    "Jimpa",
+    "Late Night",
+    "Beatriz at Dinner",
+    "The Rule of Jenny Pen",
+    "Princess Caraboo",
+    "Homegrown",
+    "The Manhattan Project",
+    "Silent Fall",
+    "The Tuskegee Airmen",
+    "At Play in the Fields of the Lord",
+    "The Tomorrow Man",
+    "I'm Dancing as Fast as I Can",
+    "Love Is Strange"
+   ],
+   "kingpin": [
+    "Mesmerized",
+    "The Big Fix",
+    "Distant Thunder",
+    "A Good Man in Africa",
+    "Don Quixote",
+    "Casting By",
+    "Johnny Skidmarks",
+    "Prohibition",
+    "Rich Kids",
+    "Resting Place",
+    "Out Cold",
+    "Hollow Point",
+    "Love, Cheat & Steal",
+    "The Glitter Dome",
+    "World War II: When Lions Roared",
+    "The Country Mouse and the City Mouse: A Christmas Tale",
+    "Twenty Good Years",
+    "Legendaddy",
+    "Redwood Curtain",
+    "Traveling Man",
+    "Hopeless",
+    "Ivory Hunters",
+    "The Pulitzer at 100",
+    "C-Scam",
+    "My Brother's Keeper"
+   ]
+  },
+  "aliases": {
+   "harry potter": [
+    "harry potter and the philosopher s stone"
+   ],
+   "how i met your mother": [
+    "himym"
+   ],
+   "3rd rock from the sun": [
+    "3rd rock"
+   ],
+   "2010 the year we make contact": [
+    "2010"
+   ],
+   "adventures of buckaroo banzai across the 8th dimension": [
+    "buckaroo banzai"
+   ],
+   "santa claus the movie": [
+    "santa claus"
+   ],
+   "pitch perfect 3": [
+    "pitch perfect three"
+   ],
+   "orange county": [
+    "orange"
+   ],
+   "a civil action": [
+    "civil action"
+   ],
+   "mesmerized": [
+    "my letter to george",
+    "shocked"
+   ],
+   "world war ii when lions roared": [
+    "then there were giants"
+   ],
+   "ivory hunters": [
+    "last elephant"
+   ]
+  },
+  "wrong": ""
+ }
+]
