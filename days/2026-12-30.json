@@ -1,0 +1,1373 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a city with over 10 million people, suburbs included.",
+  "pool": {
+   "rookie": [
+    "New York City",
+    "Los Angeles",
+    "London",
+    "Paris",
+    "Tokyo",
+    "Mexico City",
+    "Istanbul",
+    "Mumbai"
+   ],
+   "specialist": [
+    "Shanghai",
+    "Shenzhen",
+    "Jakarta",
+    "Moscow",
+    "Beijing",
+    "Guangzhou",
+    "Seoul",
+    "Ho Chi Minh City",
+    "Bangkok",
+    "São Paulo",
+    "Delhi"
+   ],
+   "elite": [
+    "Bengaluru",
+    "Hyderabad",
+    "Rio de Janeiro",
+    "Buenos Aires",
+    "Kolkata",
+    "Chennai",
+    "Cairo",
+    "Lagos",
+    "Johannesburg",
+    "Manila",
+    "Karachi",
+    "Dhaka",
+    "Osaka",
+    "Kinshasa"
+   ],
+   "kingpin": [
+    "Chengdu",
+    "Lahore",
+    "Bogotá",
+    "Tehran",
+    "Xi'an",
+    "Lima",
+    "Hangzhou",
+    "Harbin",
+    "Wuhan",
+    "Tianjin",
+    "Qingdao",
+    "Zhengzhou",
+    "Dongguan",
+    "Chongqing"
+   ]
+  },
+  "aliases": {
+   "new york city": [
+    "new york",
+    "nyc",
+    "new york city ny",
+    "new york city new york united states",
+    "new york city nyc",
+    "new york ny",
+    "n y n y",
+    "city of new york",
+    "capital of the world",
+    "new york city new york",
+    "new york n y",
+    "ny city"
+   ],
+   "los angeles": [
+    "la",
+    "la california",
+    "double dubuque",
+    "city of los angeles",
+    "tinsel town",
+    "los angeles ca",
+    "pink city",
+    "city of angels",
+    "la la land"
+   ],
+   "london": [
+    "trinovantum",
+    "londinium",
+    "ldn",
+    "lunden",
+    "augusta",
+    "big smoke",
+    "lundenwic",
+    "lundenburh",
+    "lundenburgh",
+    "loniniensi"
+   ],
+   "paris": [
+    "city of love",
+    "city of light",
+    "lutetia"
+   ],
+   "tokyo": [
+    "yedo",
+    "tokyo to",
+    "tokyo metropolitan prefecture",
+    "tokyo metropolis",
+    "tokyo japan",
+    "jedo",
+    "tokyo prefecture",
+    "tokei",
+    "edo",
+    "tokio"
+   ],
+   "mexico city": [
+    "mexico d f",
+    "mexico city mexico",
+    "city of mexico",
+    "mexico"
+   ],
+   "mumbai": [
+    "bombay"
+   ],
+   "shanghai": [
+    "shang hai shi",
+    "zanghae",
+    "xanghae",
+    "shanghai municipality",
+    "municipality of shanghai",
+    "shanghai city",
+    "shanghai china",
+    "shang hai",
+    "pearl of the orient",
+    "shanghae"
+   ],
+   "shenzhen": [
+    "sham chun"
+   ],
+   "jakarta": [
+    "jakarta specific region",
+    "specific capital region of jakarta",
+    "specific region of jakarta",
+    "jakarta province",
+    "jakarta indonesia"
+   ],
+   "moscow": [
+    "mosky",
+    "moskvi",
+    "moskve",
+    "moskva russia",
+    "moskva rossiya",
+    "moskva federal city russia",
+    "moskovi",
+    "moscow ussr",
+    "moscow soviet union",
+    "moscow russian sfsr"
+   ],
+   "beijing": [
+    "peking shi",
+    "bei jing shi",
+    "chi cheng",
+    "chi ch eng",
+    "shuntian",
+    "jicheng",
+    "yanjing",
+    "beiping",
+    "zhongdu",
+    "shun t ien"
+   ],
+   "guangzhou": [
+    "kwang",
+    "yang cheng",
+    "yang ch eng",
+    "punyu",
+    "pun yu",
+    "pan yu",
+    "p an yu",
+    "p an",
+    "guang zhou shi",
+    "guangzhou shi"
+   ],
+   "seoul": [
+    "soul t ukpyolsi",
+    "seoul special city",
+    "namgyeong",
+    "keijou",
+    "hanseong",
+    "wiryeseong",
+    "keijo",
+    "gyeongseong",
+    "hanyang"
+   ],
+   "ho chi minh city": [
+    "saigon",
+    "hcm city",
+    "thanh pho ho chi minh",
+    "sai gon",
+    "prey nokor",
+    "hochiminh ville",
+    "ho chi minh",
+    "hcmc",
+    "gia inh"
+   ],
+   "bangkok": [
+    "sia yut hia",
+    "krung thep",
+    "bangkok thailand"
+   ],
+   "sao paulo": [
+    "city of sao paulo",
+    "st paul",
+    "saint paul"
+   ],
+   "delhi": [
+    "new delhi"
+   ],
+   "bengaluru": [
+    "bangalore",
+    "silicon valley of india",
+    "bendakaaluru"
+   ],
+   "hyderabad": [
+    "hyd",
+    "haidarabad",
+    "hyderabad india",
+    "city of pearls"
+   ],
+   "rio de janeiro": [
+    "rio de janeiro city",
+    "city of rio de janeiro"
+   ],
+   "buenos aires": [
+    "ciudad de buenos aires",
+    "ciudad autonoma de buenos aires"
+   ],
+   "kolkata": [
+    "calcutta",
+    "city of processions",
+    "city of palaces",
+    "kol",
+    "cal",
+    "city of joy"
+   ],
+   "chennai": [
+    "madras"
+   ],
+   "cairo": [
+    "qahira",
+    "cairo egypt"
+   ],
+   "lagos": [
+    "lagos city"
+   ],
+   "johannesburg": [
+    "zajnb",
+    "johannesburg gauteng south africa",
+    "johannesburg gauteng",
+    "joburg",
+    "jo burg",
+    "egoli",
+    "johannesburg south africa"
+   ],
+   "manila": [
+    "queen city of the pacific and others",
+    "pearl of the orient",
+    "city of manila"
+   ],
+   "karachi": [
+    "lighting city",
+    "kurrachee",
+    "karatchi",
+    "heart of pakistan",
+    "crotchey"
+   ],
+   "dhaka": [
+    "dhaka city",
+    "dacca"
+   ],
+   "osaka": [
+    "osaka city"
+   ],
+   "kinshasa": [
+    "leopoldstad"
+   ],
+   "chengdu": [
+    "tchingtou",
+    "tchengtou",
+    "sindafu",
+    "sin din fu",
+    "chingtu fu",
+    "chengdou",
+    "cheng tu shih",
+    "cheng tu",
+    "chengdu shi",
+    "chengtu"
+   ],
+   "lahore": [
+    "lhr"
+   ],
+   "bogota": [
+    "santafe de bogota",
+    "bogota d c",
+    "bogota colombia"
+   ],
+   "tehran": [
+    "tihran"
+   ],
+   "xi an": [
+    "xi an china",
+    "xi an city",
+    "xi anfu",
+    "singan fu",
+    "si ngan fu",
+    "quenzanfu",
+    "quenzan",
+    "quen zan fu",
+    "quen zan",
+    "kingchao fu"
+   ],
+   "lima": [
+    "city of the kings"
+   ],
+   "hangzhou": [
+    "hangcheng",
+    "hang ch eng",
+    "yuch",
+    "quinzay",
+    "quinzai",
+    "quinsay",
+    "quinsai",
+    "lin ngan",
+    "kinsay",
+    "kinsai"
+   ],
+   "harbin": [
+    "har bin",
+    "haerbin"
+   ],
+   "wuhan": [
+    "wuhan hubei province",
+    "wu han"
+   ],
+   "tianjin": [
+    "tientsin",
+    "tien tsin",
+    "tianjin municipality",
+    "municipality of tianjin"
+   ],
+   "qingdao": [
+    "tsing tao",
+    "cingtao",
+    "tsingtao"
+   ],
+   "zhengzhou": [
+    "cheng chow"
+   ],
+   "chongqing": [
+    "chunking"
+   ]
+  },
+  "wrong": "Rome"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name someone who has walked on the Moon.",
+  "pool": {
+   "rookie": [
+    "Neil Armstrong",
+    "Buzz Aldrin"
+   ],
+   "specialist": [
+    "Alan Shepard",
+    "Gene Cernan",
+    "John Young"
+   ],
+   "elite": [
+    "Harrison Schmitt",
+    "Charles Duke",
+    "David Scott",
+    "Pete Conrad"
+   ],
+   "kingpin": [
+    "Alan Bean",
+    "Edgar Mitchell",
+    "James Irwin"
+   ]
+  },
+  "aliases": {
+   "neil armstrong": [
+    "armstrong"
+   ],
+   "buzz aldrin": [
+    "aldrin",
+    "edwin eugene aldrin jr"
+   ],
+   "alan shepard": [
+    "shepard",
+    "alan bartlett shepard jr"
+   ],
+   "gene cernan": [
+    "cernan",
+    "eugene cernan",
+    "eugene a cernan"
+   ],
+   "john young": [
+    "young",
+    "john watts young",
+    "captain john watts young"
+   ],
+   "harrison schmitt": [
+    "schmitt"
+   ],
+   "charles duke": [
+    "duke",
+    "charles moss duke jr"
+   ],
+   "david scott": [
+    "scott",
+    "david randolph scott"
+   ],
+   "pete conrad": [
+    "conrad",
+    "charles conrad jr",
+    "charles pete conrad jr"
+   ],
+   "alan bean": [
+    "bean",
+    "alan lavern bean"
+   ],
+   "edgar mitchell": [
+    "mitchell",
+    "edgar dean mitchell",
+    "edgar d mitchell"
+   ],
+   "james irwin": [
+    "irwin",
+    "jim irwin",
+    "james benson irwin",
+    "james b irwin"
+   ]
+  },
+  "wrong": "Yuri Gagarin"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a chemical element.",
+  "pool": {
+   "rookie": [
+    "Gold",
+    "Mercury",
+    "Aluminium",
+    "Hydrogen",
+    "Tungsten",
+    "Copper",
+    "Silver",
+    "Lead",
+    "Oxygen",
+    "Iron",
+    "Sulfur",
+    "Carbon",
+    "Helium",
+    "Uranium",
+    "Oganesson",
+    "Platinum",
+    "Nitrogen",
+    "Sodium"
+   ],
+   "specialist": [
+    "Bismuth",
+    "Silicon",
+    "Tin",
+    "Cobalt",
+    "Potassium",
+    "Lithium",
+    "Antimony",
+    "Titanium",
+    "Arsenic",
+    "Chlorine",
+    "Phosphorus",
+    "Iodine",
+    "Plutonium",
+    "Zinc",
+    "Magnesium",
+    "Tennessine",
+    "Chromium",
+    "Boron",
+    "Argon",
+    "Radium",
+    "Nickel",
+    "Radon",
+    "Iridium",
+    "Manganese",
+    "Osmium",
+    "Palladium",
+    "Bromine",
+    "Selenium",
+    "Xenon",
+    "Neon"
+   ],
+   "elite": [
+    "Molybdenum",
+    "Polonium",
+    "Beryllium",
+    "Tantalum",
+    "Gallium",
+    "Calcium",
+    "Caesium",
+    "Fluorine",
+    "Astatine",
+    "Thallium",
+    "Vanadium",
+    "Cadmium",
+    "Technetium",
+    "Thorium",
+    "Krypton",
+    "Francium",
+    "Niobium",
+    "Yttrium",
+    "Rhodium",
+    "Rhenium",
+    "Germanium",
+    "Zirconium",
+    "Tellurium",
+    "Californium",
+    "Moscovium",
+    "Neodymium",
+    "Strontium",
+    "Barium",
+    "Americium",
+    "Rubidium",
+    "Scandium",
+    "Indium",
+    "Einsteinium",
+    "Gadolinium",
+    "Promethium"
+   ],
+   "kingpin": [
+    "Ruthenium",
+    "Hafnium",
+    "Neptunium",
+    "Lanthanum",
+    "Ytterbium",
+    "Cerium",
+    "Livermorium",
+    "Curium",
+    "Nihonium",
+    "Lutetium",
+    "Samarium",
+    "Praseodymium",
+    "Flerovium",
+    "Actinium",
+    "Copernicium",
+    "Holmium",
+    "Dysprosium",
+    "Roentgenium",
+    "Europium",
+    "Seaborgium",
+    "Darmstadtium",
+    "Lawrencium",
+    "Erbium",
+    "Protactinium",
+    "Fermium",
+    "Thulium",
+    "Berkelium",
+    "Rutherfordium",
+    "Nobelium",
+    "Meitnerium",
+    "Terbium",
+    "Mendelevium",
+    "Hassium",
+    "Dubnium",
+    "Bohrium"
+   ]
+  },
+  "aliases": {
+   "gold": [
+    "element 79"
+   ],
+   "mercury": [
+    "hydrargyrum",
+    "element 80",
+    "quicksilver"
+   ],
+   "aluminium": [
+    "aluminum",
+    "element 13"
+   ],
+   "hydrogen": [
+    "element 1"
+   ],
+   "tungsten": [
+    "wolfram",
+    "element 74"
+   ],
+   "copper": [
+    "tatum t",
+    "paragard t 380a",
+    "element 29",
+    "cu 7",
+    "29cu",
+    "cu"
+   ],
+   "silver": [
+    "element 47"
+   ],
+   "lead": [
+    "element 82",
+    "pb"
+   ],
+   "oxygen": [
+    "element 8",
+    "e948"
+   ],
+   "iron": [
+    "element 26"
+   ],
+   "sulfur": [
+    "sulphur",
+    "element 16",
+    "brimstone"
+   ],
+   "carbon": [
+    "element 6"
+   ],
+   "helium": [
+    "element 2"
+   ],
+   "uranium": [
+    "element 92"
+   ],
+   "oganesson": [
+    "element 118",
+    "eka radon"
+   ],
+   "platinum": [
+    "element 78"
+   ],
+   "nitrogen": [
+    "element 7"
+   ],
+   "sodium": [
+    "element 11"
+   ],
+   "bismuth": [
+    "element 83",
+    "83bi",
+    "bi"
+   ],
+   "silicon": [
+    "element 14"
+   ],
+   "tin": [
+    "element 50"
+   ],
+   "cobalt": [
+    "element 27",
+    "co"
+   ],
+   "potassium": [
+    "element 19"
+   ],
+   "lithium": [
+    "element 3"
+   ],
+   "antimony": [
+    "sb",
+    "element 51",
+    "51sb"
+   ],
+   "titanium": [
+    "element 22"
+   ],
+   "arsenic": [
+    "element 33"
+   ],
+   "chlorine": [
+    "element 17",
+    "cl",
+    "bertholite"
+   ],
+   "phosphorus": [
+    "element 15"
+   ],
+   "iodine": [
+    "element 53"
+   ],
+   "plutonium": [
+    "element 94"
+   ],
+   "zinc": [
+    "element 30"
+   ],
+   "magnesium": [
+    "element 12"
+   ],
+   "tennessine": [
+    "element 117",
+    "eka astatine"
+   ],
+   "chromium": [
+    "element 24"
+   ],
+   "boron": [
+    "element 5",
+    "boracium"
+   ],
+   "argon": [
+    "element 18"
+   ],
+   "radium": [
+    "element 88"
+   ],
+   "nickel": [
+    "nickel metal",
+    "element 28"
+   ],
+   "radon": [
+    "element 86"
+   ],
+   "iridium": [
+    "element 77"
+   ],
+   "manganese": [
+    "element 25"
+   ],
+   "osmium": [
+    "element 76"
+   ],
+   "palladium": [
+    "element 46"
+   ],
+   "bromine": [
+    "element 35",
+    "br"
+   ],
+   "selenium": [
+    "element 34"
+   ],
+   "xenon": [
+    "element 54"
+   ],
+   "neon": [
+    "element 10"
+   ],
+   "molybdenum": [
+    "metallic molybdenum",
+    "elemental molybdenum",
+    "element 42",
+    "molybdenum atom"
+   ],
+   "polonium": [
+    "element 84"
+   ],
+   "beryllium": [
+    "glucineum",
+    "element 4"
+   ],
+   "tantalum": [
+    "element 73"
+   ],
+   "gallium": [
+    "element 31"
+   ],
+   "calcium": [
+    "element 20",
+    "20ca",
+    "ca"
+   ],
+   "caesium": [
+    "cesium",
+    "element 55",
+    "c sium"
+   ],
+   "fluorine": [
+    "element 9"
+   ],
+   "astatine": [
+    "element 85"
+   ],
+   "thallium": [
+    "element 81"
+   ],
+   "vanadium": [
+    "element 23"
+   ],
+   "cadmium": [
+    "element 48"
+   ],
+   "technetium": [
+    "panormium",
+    "masurium",
+    "element 43",
+    "eka manganese"
+   ],
+   "thorium": [
+    "element 90"
+   ],
+   "krypton": [
+    "element 36"
+   ],
+   "francium": [
+    "element 87",
+    "eka cesium",
+    "eka caesium",
+    "catium"
+   ],
+   "niobium": [
+    "columbite",
+    "element 41",
+    "columbium"
+   ],
+   "yttrium": [
+    "element 39"
+   ],
+   "rhodium": [
+    "element 45"
+   ],
+   "rhenium": [
+    "nipponium",
+    "element 75"
+   ],
+   "germanium": [
+    "element 32"
+   ],
+   "zirconium": [
+    "element 40"
+   ],
+   "tellurium": [
+    "element 52"
+   ],
+   "californium": [
+    "element 98"
+   ],
+   "moscovium": [
+    "element 115",
+    "eka bismuth"
+   ],
+   "neodymium": [
+    "element 60"
+   ],
+   "strontium": [
+    "element 38"
+   ],
+   "barium": [
+    "ba",
+    "element 56",
+    "56ba"
+   ],
+   "americium": [
+    "element 95"
+   ],
+   "rubidium": [
+    "element 37"
+   ],
+   "scandium": [
+    "element 21"
+   ],
+   "indium": [
+    "indium metal",
+    "element 49"
+   ],
+   "einsteinium": [
+    "element 99"
+   ],
+   "gadolinium": [
+    "gadolinum",
+    "gadolininum",
+    "element 64",
+    "gad"
+   ],
+   "promethium": [
+    "element 61"
+   ],
+   "ruthenium": [
+    "vestium",
+    "element 44"
+   ],
+   "hafnium": [
+    "celtium",
+    "element 72"
+   ],
+   "neptunium": [
+    "element 93"
+   ],
+   "lanthanum": [
+    "metallic lanthanum",
+    "element 57"
+   ],
+   "ytterbium": [
+    "element 70"
+   ],
+   "cerium": [
+    "element 58"
+   ],
+   "livermorium": [
+    "element 116",
+    "eka polonium"
+   ],
+   "curium": [
+    "element 96"
+   ],
+   "nihonium": [
+    "ununnubium",
+    "element 113",
+    "eka thallium",
+    "dvi indium"
+   ],
+   "lutetium": [
+    "lutecium",
+    "element 71",
+    "cassiopium",
+    "cassiopeium"
+   ],
+   "samarium": [
+    "element 62"
+   ],
+   "praseodymium": [
+    "element 59"
+   ],
+   "flerovium": [
+    "element 114"
+   ],
+   "actinium": [
+    "emanium",
+    "element 89"
+   ],
+   "copernicium": [
+    "ununnunium",
+    "element 112"
+   ],
+   "holmium": [
+    "element 67"
+   ],
+   "dysprosium": [
+    "element 66"
+   ],
+   "roentgenium": [
+    "element 111"
+   ],
+   "europium": [
+    "element 63"
+   ],
+   "seaborgium": [
+    "element 106"
+   ],
+   "darmstadtium": [
+    "element 110"
+   ],
+   "lawrencium": [
+    "element 103"
+   ],
+   "erbium": [
+    "element 68"
+   ],
+   "protactinium": [
+    "protoactinium",
+    "element 91",
+    "brevium"
+   ],
+   "fermium": [
+    "element 100"
+   ],
+   "thulium": [
+    "element 69"
+   ],
+   "berkelium": [
+    "element 97"
+   ],
+   "rutherfordium": [
+    "element 104",
+    "kurchatovium"
+   ],
+   "nobelium": [
+    "element 102"
+   ],
+   "meitnerium": [
+    "element 109"
+   ],
+   "terbium": [
+    "element 65"
+   ],
+   "mendelevium": [
+    "element 101"
+   ],
+   "hassium": [
+    "element 108"
+   ],
+   "dubnium": [
+    "element 105",
+    "hahnium"
+   ],
+   "bohrium": [
+    "element 107"
+   ]
+  },
+  "wrong": "Water"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a Major League Baseball team.",
+  "pool": {
+   "rookie": [
+    "Milwaukee Brewers",
+    "Tampa Bay Rays",
+    "Cleveland Guardians",
+    "New York Yankees",
+    "Los Angeles Dodgers"
+   ],
+   "specialist": [
+    "Chicago White Sox",
+    "Atlanta Braves",
+    "Boston Red Sox",
+    "San Diego Padres",
+    "New York Mets",
+    "Chicago Cubs",
+    "Athletics"
+   ],
+   "elite": [
+    "Seattle Mariners",
+    "Los Angeles Angels",
+    "St. Louis Cardinals",
+    "Philadelphia Phillies",
+    "San Francisco Giants",
+    "Miami Marlins",
+    "Houston Astros",
+    "Toronto Blue Jays",
+    "Baltimore Orioles"
+   ],
+   "kingpin": [
+    "Texas Rangers",
+    "Cincinnati Reds",
+    "Detroit Tigers",
+    "Minnesota Twins",
+    "Pittsburgh Pirates",
+    "Washington Nationals",
+    "Colorado Rockies",
+    "Kansas City Royals",
+    "Arizona Diamondbacks"
+   ]
+  },
+  "aliases": {
+   "milwaukee brewers": [
+    "brew crew",
+    "seattle pilots",
+    "pilots",
+    "brewers",
+    "milwaukee"
+   ],
+   "tampa bay rays": [
+    "tampa rays",
+    "tampa bay devil rays",
+    "devil rays",
+    "rays",
+    "tbr",
+    "tampa bay"
+   ],
+   "cleveland guardians": [
+    "cleveland lakeshores",
+    "cleveland bluebirds",
+    "cleveland naps",
+    "cleveland broncos",
+    "naps",
+    "guardians",
+    "cleveland indians",
+    "cleveland blues",
+    "blues",
+    "indians",
+    "cleveland"
+   ],
+   "new york yankees": [
+    "ny yankees",
+    "new york highlanders",
+    "nyy",
+    "bronx bombers",
+    "bombers",
+    "highlanders",
+    "yankees"
+   ],
+   "los angeles dodgers": [
+    "brooklyn dodgers",
+    "dodgers",
+    "lad",
+    "grays",
+    "robins",
+    "bums",
+    "atlantics",
+    "trolley dodgers",
+    "superbas",
+    "la dodgers"
+   ],
+   "chicago white sox": [
+    "south siders",
+    "chisox",
+    "white sox",
+    "chw",
+    "chicago white"
+   ],
+   "atlanta braves": [
+    "boston rustlers",
+    "boston red stockings",
+    "boston doves",
+    "boston bees",
+    "beaneaters",
+    "boston beaneaters",
+    "rustlers",
+    "milwaukee braves",
+    "braves",
+    "boston braves",
+    "atlanta"
+   ],
+   "boston red sox": [
+    "sox",
+    "redsoxs",
+    "redsox",
+    "red sox",
+    "boston americans",
+    "bosox",
+    "boston red"
+   ],
+   "san diego padres": [
+    "padres",
+    "sdp",
+    "san diego"
+   ],
+   "new york mets": [
+    "metropolitans",
+    "nym",
+    "mets"
+   ],
+   "chicago cubs": [
+    "north siders",
+    "chicago whites",
+    "chicago white stockings",
+    "chicago orphans",
+    "chicago colts",
+    "cubs",
+    "cubbies",
+    "remnants",
+    "colts",
+    "orphans",
+    "chicago"
+   ],
+   "athletics": [
+    "white elephants",
+    "las vegas athletics",
+    "a s"
+   ],
+   "seattle mariners": [
+    "m s",
+    "mariners",
+    "seattle"
+   ],
+   "los angeles angels": [
+    "los angeles angels of anaheim",
+    "la angels",
+    "california angels",
+    "anaheim angels",
+    "laa",
+    "angels"
+   ],
+   "st louis cardinals": [
+    "st louis perfectos",
+    "saint louis cardinals",
+    "perfectos",
+    "brown stockings",
+    "browns",
+    "st louis brown stockings",
+    "cards",
+    "st louis browns",
+    "red birds",
+    "cardinals",
+    "st louis"
+   ],
+   "philadelphia phillies": [
+    "quakers",
+    "phillies",
+    "philadelphia quakers",
+    "phils",
+    "philadelphia"
+   ],
+   "san francisco giants": [
+    "sf giants",
+    "gothams",
+    "new york giants",
+    "sfg",
+    "new york gothams",
+    "giants",
+    "san francisco"
+   ],
+   "miami marlins": [
+    "marlins",
+    "miami"
+   ],
+   "houston astros": [
+    "houston colt 45 s",
+    "colt 45 s",
+    "stros",
+    "astros",
+    "houston"
+   ],
+   "toronto blue jays": [
+    "toronto jays",
+    "toronto bluejays",
+    "tbj",
+    "jays",
+    "blue jays",
+    "bluejays",
+    "toronto blue"
+   ],
+   "baltimore orioles": [
+    "o s",
+    "orioles",
+    "birds",
+    "baltimore"
+   ],
+   "texas rangers": [
+    "washington senators",
+    "rangers",
+    "senators",
+    "texas"
+   ],
+   "cincinnati reds": [
+    "cincinnati redlegs",
+    "red stockings",
+    "redlegs",
+    "cincinnati red stockings",
+    "reds",
+    "cincinnati"
+   ],
+   "detroit tigers": [
+    "tigers",
+    "detroit"
+   ],
+   "minnesota twins": [
+    "twinkies",
+    "washington senators",
+    "twins",
+    "senators",
+    "minnesota"
+   ],
+   "pittsburgh pirates": [
+    "pittsburgh alleghenys",
+    "buccos",
+    "alleghenys",
+    "bucs",
+    "pittsburg pirates",
+    "pirates",
+    "pittsburgh"
+   ],
+   "washington nationals": [
+    "nasty nats",
+    "nats",
+    "nationals",
+    "washington"
+   ],
+   "colorado rockies": [
+    "rockies",
+    "rox",
+    "colorado"
+   ],
+   "kansas city royals": [
+    "kc royals",
+    "kcr",
+    "royals",
+    "kansas city"
+   ],
+   "arizona diamondbacks": [
+    "diamond backs",
+    "d backs",
+    "arizona d backs",
+    "diamondbacks",
+    "arizona"
+   ]
+  },
+  "wrong": "New York Knicks"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Janet McTeer.",
+  "pool": {
+   "rookie": [
+    "Harry Potter",
+    "Mission: Impossible – The Final Reckoning",
+    "Me Before You",
+    "Maleficent",
+    "The Woman in Black",
+    "The Menu",
+    "Sense and Sensibility",
+    "The Divergent Series: Allegiant"
+   ],
+   "specialist": [
+    "The Divergent Series: Insurgent",
+    "The White Queen",
+    "Kaos",
+    "Fathers and Daughters",
+    "Velvet Goldmine",
+    "Sorry for Your Loss",
+    "Albert Nobbs",
+    "The Exception",
+    "Emily Brontë's Wuthering Heights",
+    "Battle Creek",
+    "Tideland",
+    "As You Like It"
+   ],
+   "elite": [
+    "Waking the Dead",
+    "Into the Storm",
+    "Tumbleweeds",
+    "Carrington",
+    "Songcatcher",
+    "Hannah Arendt",
+    "The Black Velvet Gown",
+    "Half Moon Street",
+    "The King Is Alive",
+    "The Amazing Mrs Pritchard",
+    "Paint It Black",
+    "Cat Run",
+    "The Governor",
+    "Portrait of a Marriage",
+    "Daphne"
+   ],
+   "kingpin": [
+    "Saint-Ex",
+    "The Intended",
+    "I Dreamt I Woke Up",
+    "AKA Ain't We Got Fun",
+    "AKA Facetime",
+    "AKA God Help the Hobo",
+    "AKA I Want Your Cray Cray",
+    "AKA Playland",
+    "AKA Pork Chop",
+    "AKA Pray for My Patsy",
+    "AKA Shark in the Bathtub, Monster in the Bed",
+    "AKA Sole Survivor",
+    "AKA The Octopus",
+    "AKA Three Lives and Counting"
+   ]
+  },
+  "aliases": {
+   "harry potter": [
+    "harry potter and the philosopher s stone"
+   ],
+   "mission impossible the final reckoning": [
+    "mission impossible 8"
+   ],
+   "divergent series allegiant": [
+    "divergent series allegiant part 1",
+    "allegiant",
+    "divergent series"
+   ],
+   "divergent series insurgent": [
+    "insurgent"
+   ],
+   "fathers and daughters": [
+    "fathers daughters"
+   ],
+   "emily bronte s wuthering heights": [
+    "wuthering heights"
+   ],
+   "daphne": [
+    "daphne 2007"
+   ]
+  },
+  "wrong": ""
+ }
+]
