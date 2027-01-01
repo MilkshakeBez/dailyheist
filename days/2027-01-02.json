@@ -1,0 +1,2121 @@
+[
+ {
+  "cat": "Geography",
+  "stake": 75000,
+  "prompt": "Name a lake bigger than 5,000 square kilometres.",
+  "pool": {
+   "rookie": [
+    "Lake Baikal",
+    "Caspian Sea",
+    "Lake Superior",
+    "Lake Ontario",
+    "Aral Sea",
+    "Lake Titicaca",
+    "Lake Michigan",
+    "Lake Victoria"
+   ],
+   "specialist": [
+    "Lake Erie",
+    "Lake Tanganyika",
+    "Lake Vostok",
+    "Great Slave Lake",
+    "Lake Chad",
+    "Lake Ladoga",
+    "Lake Huron",
+    "Lake Malawi",
+    "Great Bear Lake",
+    "Lake Turkana",
+    "Issyk-Kul",
+    "Lake Maracaibo"
+   ],
+   "elite": [
+    "Lake Winnipeg",
+    "Lake Nicaragua",
+    "Lake Nasser",
+    "Lake Balkhash",
+    "Lake Michigan–Huron",
+    "Lake Kariba",
+    "Kati Thanda–Lake Eyre",
+    "Lake Urmia",
+    "Lake Volta",
+    "Vänern",
+    "Lake Athabasca",
+    "Lake Onega",
+    "Chott el Djerid",
+    "Lake Albert"
+   ],
+   "kingpin": [
+    "Poyang Lake",
+    "South Aral Sea",
+    "Reindeer Lake",
+    "Nettilling Lake",
+    "Lake Winnipegosis",
+    "Lagoa dos Patos",
+    "Lake Bangweulu",
+    "Lake Rukwa",
+    "Lake Mweru",
+    "Lake Torrens",
+    "Etosha Pan",
+    "Chott Melrhir",
+    "Qarhan Playa",
+    "Mar Chiquita Lake"
+   ]
+  },
+  "aliases": {
+   "lake baikal": [
+    "ozero bajkal",
+    "baikal sea",
+    "bajkal",
+    "baikal",
+    "baykal"
+   ],
+   "caspian sea": [
+    "khazar sea",
+    "caspic sea",
+    "caspian"
+   ],
+   "lake superior": [
+    "superior"
+   ],
+   "lake ontario": [
+    "lake america",
+    "ontario"
+   ],
+   "aral sea": [
+    "sea of aral",
+    "aral"
+   ],
+   "lake titicaca": [
+    "titicaca",
+    "titiqaqa",
+    "lake titiqaqa"
+   ],
+   "lake michigan": [
+    "michigan"
+   ],
+   "lake victoria": [
+    "victoria nyanza",
+    "lake nyanza",
+    "victoria"
+   ],
+   "lake erie": [
+    "erie"
+   ],
+   "lake tanganyika": [
+    "tanganyika"
+   ],
+   "lake vostok": [
+    "vostok lake",
+    "vostok"
+   ],
+   "great slave lake": [
+    "tu nedhe",
+    "t dee",
+    "tinde e",
+    "tucho",
+    "great slave"
+   ],
+   "lake chad": [
+    "tchad lake",
+    "lac tchad",
+    "chad lake",
+    "chad"
+   ],
+   "lake ladoga": [
+    "luadogu",
+    "lake nevo",
+    "ladoga",
+    "laatokka"
+   ],
+   "lake huron": [
+    "huron"
+   ],
+   "lake malawi": [
+    "lake nyassa",
+    "lake nyasa",
+    "lago niassa",
+    "malawi"
+   ],
+   "great bear lake": [
+    "sahtu",
+    "great bear"
+   ],
+   "lake turkana": [
+    "rudolph lake",
+    "rudolf lake",
+    "jade sea",
+    "rudolf bahir",
+    "lake rudolf",
+    "lago rodolfo",
+    "gullopp",
+    "gulanabol",
+    "gallop lake",
+    "galanaboy",
+    "turkana"
+   ],
+   "issyk kul": [
+    "temurtu nor",
+    "temurtu lake",
+    "temu ertu nuo er",
+    "rihai",
+    "ri hai",
+    "issik kol",
+    "ysyk kol",
+    "issyk kol",
+    "issigh kul"
+   ],
+   "lake maracaibo": [
+    "lago de maracaibo",
+    "maracaibo"
+   ],
+   "lake winnipeg": [
+    "winnipeg"
+   ],
+   "lake nicaragua": [
+    "lake cocibolca",
+    "nicaragua"
+   ],
+   "lake nasser": [
+    "lake nubia",
+    "nasser"
+   ],
+   "lake balkhash": [
+    "lake balkash",
+    "balkhash lake",
+    "balkhash",
+    "balkash lake",
+    "balkash"
+   ],
+   "lake michigan huron": [
+    "huron michigan",
+    "lake huron michigan",
+    "michigan huron"
+   ],
+   "lake kariba": [
+    "kariba"
+   ],
+   "kati thanda lake eyre": [
+    "lake eyre",
+    "kati thanda"
+   ],
+   "lake urmia": [
+    "urmia lake",
+    "lake oromeeh",
+    "lake of urimiyeh",
+    "urmia"
+   ],
+   "lake volta": [
+    "volta lake",
+    "volta"
+   ],
+   "vanern": [
+    "lake vanern",
+    "wener",
+    "lake wener"
+   ],
+   "lake athabasca": [
+    "athabasca"
+   ],
+   "lake onega": [
+    "onezhskoye ozero",
+    "onega lake",
+    "lake onego",
+    "onego",
+    "onega"
+   ],
+   "chott el djerid": [
+    "chott jrid"
+   ],
+   "lake albert": [
+    "lake mwitanzige",
+    "lake mobutu sese seko",
+    "albert nyanza",
+    "albert"
+   ],
+   "poyang lake": [
+    "po yang lake",
+    "p o yang lake",
+    "lake po yang",
+    "lake p o yang",
+    "lake poyang",
+    "poyang"
+   ],
+   "south aral sea": [
+    "south aral"
+   ],
+   "reindeer lake": [
+    "reindeer"
+   ],
+   "nettilling lake": [
+    "nettilling"
+   ],
+   "lake winnipegosis": [
+    "winnipegosis"
+   ],
+   "lake bangweulu": [
+    "bangweolo",
+    "bemba",
+    "bangweulu"
+   ],
+   "lake rukwa": [
+    "rukwa lake",
+    "rukwa"
+   ],
+   "lake mweru": [
+    "mweru"
+   ],
+   "lake torrens": [
+    "ngarndamukia",
+    "torrens"
+   ],
+   "qarhan playa": [
+    "qarhan salt plain",
+    "qarhan salt lake",
+    "qarhan salt flat",
+    "qarhan lake",
+    "qarhan",
+    "charhan salt lake",
+    "charhan lake",
+    "charhan",
+    "chaerhan",
+    "cha erhan yanhu"
+   ],
+   "mar chiquita lake": [
+    "mar chiquita"
+   ]
+  },
+  "wrong": "Loch Ness"
+ },
+ {
+  "cat": "History",
+  "stake": 125000,
+  "prompt": "Name a castle in Wales.",
+  "pool": {
+   "rookie": [
+    "Caernarfon Castle",
+    "Cardiff Castle",
+    "Conwy Castle",
+    "Pembroke Castle",
+    "Harlech Castle",
+    "Caerphilly Castle",
+    "Beaumaris Castle",
+    "Gwrych Castle",
+    "Raglan Castle",
+    "Powis Castle",
+    "Chepstow Castle",
+    "Monmouth Castle",
+    "Penrhyn Castle",
+    "St Donat's Castle",
+    "Dinas Emrys",
+    "Castell Dinas Brân",
+    "Dolbadarn Castle",
+    "Chirk Castle",
+    "Margam Castle",
+    "Bodelwyddan Castle",
+    "Carew Castle",
+    "Dolwyddelan Castle",
+    "Flint Castle",
+    "Ruthin Castle",
+    "Carreg Cennen Castle",
+    "Manorbier Castle",
+    "Rhuddlan Castle",
+    "Kidwelly Castle",
+    "Sycharth",
+    "Caer Gybi",
+    "Carmarthen Castle",
+    "Aberystwyth Castle",
+    "Dinefwr Castle"
+   ],
+   "specialist": [
+    "Gwydir Castle",
+    "Caldicot Castle",
+    "Newport Castle",
+    "Criccieth Castle",
+    "Montgomery Castle",
+    "Abergavenny Castle",
+    "Picton Castle",
+    "Cyfarthfa Castle",
+    "Hay Castle",
+    "Ogmore Castle",
+    "Swansea Castle",
+    "Laugharne Castle",
+    "Holt Castle",
+    "Castell y Bere",
+    "Deganwy Castle",
+    "St Fagans Castle",
+    "Brecon Castle",
+    "Llancaiach Fawr",
+    "Grosmont Castle",
+    "Oystermouth Castle",
+    "Denbigh Castle and town walls",
+    "Twmbarlwm",
+    "White Castle, Monmouthshire",
+    "Ruperra Castle",
+    "Hawarden Castle",
+    "Cardigan Castle",
+    "Halkyn Castle",
+    "Tregrug Castle",
+    "Castell Dinas",
+    "Coity Castle",
+    "Usk Castle",
+    "Cefnllys Castle",
+    "Fonmon Castle",
+    "Pennard Castle",
+    "Penrice Castle",
+    "Skenfrith Castle",
+    "Mathrafal",
+    "Ewloe Castle",
+    "Roch Castle",
+    "Kenfig Castle",
+    "Castell Deudraeth",
+    "Llansteffan Castle",
+    "Tretower Court",
+    "Mold Castle",
+    "Dryslwyn Castle",
+    "Llandovery Castle",
+    "Llawhaden Castle",
+    "Haverfordwest Castle",
+    "Cilgerran Castle",
+    "Tenby Castle",
+    "Neath Castle",
+    "Hen Domen",
+    "Tomen y Mur",
+    "Builth Castle",
+    "Candleston Castle"
+   ],
+   "elite": [
+    "Oxwich Castle",
+    "Tretower Castle",
+    "Morgraig Castle",
+    "Dolforwyn Castle",
+    "Pencoed Castle",
+    "Morlais Castle",
+    "Bishop's Palace, Llandaff",
+    "Newcastle Castle, Bridgend",
+    "Penhow Castle",
+    "Wiston Castle",
+    "Old Beaupre Castle",
+    "Caergwrle Castle",
+    "Narberth Castle",
+    "Weobley Castle, Gower",
+    "Castell Bryn Gwyn",
+    "Castell Aberlleiniog",
+    "Bronllys Castle",
+    "Caerau Hillfort",
+    "Barry Castle",
+    "Llantrisant Castle",
+    "Painscastle Castle",
+    "Dale Castle",
+    "Loughor Castle",
+    "Penllyn Castle",
+    "Bryn Bras Castle",
+    "Benton Castle",
+    "St Quintins Castle",
+    "Crickhowell Castle",
+    "Upton Castle",
+    "Llandough Castle",
+    "Buttington",
+    "Castell Arnallt",
+    "Newcastle Emlyn Castle",
+    "Aberedw Castle",
+    "Amroth Castle",
+    "Twmpath Castle",
+    "Llangynwyd Castle",
+    "Twthill, Rhuddlan",
+    "Colwyn Castle",
+    "Blaenllynfi Castle",
+    "Prestatyn Castle",
+    "Aberdyfi Castle",
+    "Carndochan Castle",
+    "Cresswell Castle",
+    "Rhayader Castle",
+    "Ruperra Motte",
+    "Albro Castle",
+    "Castell Du",
+    "Castell Gwallter",
+    "Crug Eryr Castle",
+    "Penlle'r Castell",
+    "Castell Moel",
+    "Tomen y Rhodwydd",
+    "Caer Castell Camp",
+    "East Orchard Castle",
+    "Carreghofa Castle",
+    "Pen y Clawdd Castle",
+    "Dinerth Castle",
+    "Tomen yr Allt",
+    "Tinboeth Castle",
+    "Castell Meredydd",
+    "Lampeter Castle",
+    "Hay Tump Castle",
+    "St Clears Castle",
+    "Castle Nimble"
+   ],
+   "kingpin": [
+    "Bleddfa Castle",
+    "Rudbaxton Rath",
+    "Gaer Penrhôs",
+    "Nantcribba Castle",
+    "Barland Castle",
+    "Ystrad Peithyll",
+    "Aberysgir Castle",
+    "Banc y Betws",
+    "Tredustan Castle",
+    "Domen Fawr, Tafolwern",
+    "St Illtyd's Motte",
+    "Weobley Castle",
+    "Allt y Ferin",
+    "Bishop's Moat Mound & Bailey Castle",
+    "Bron Felin Motte",
+    "Bryn Castell",
+    "Caer Licyn",
+    "Caerleon Castle",
+    "Castell Caer Wedros",
+    "Castell Coch",
+    "Castell Cwmere",
+    "Castell Flemish hillfort",
+    "Castell Glas",
+    "Castell Gronw",
+    "Castell Llanddeiniolen",
+    "Castell Llwyn Bedw",
+    "Castell Meurig",
+    "Castell Moeddyn Fach",
+    "Castell Nant y Garan",
+    "Castell Nonni",
+    "Castell Olwen",
+    "Castell Pencader",
+    "Castell Pistog",
+    "Castell Prin",
+    "Castell Prysor",
+    "Castell y Blaidd",
+    "Cilwhybert Motte",
+    "Crugiau Edryd",
+    "Cymer Castle",
+    "Dixton Motte",
+    "Domen Castell",
+    "Dyserth Castle",
+    "Erddig Castle",
+    "Hen Gastell",
+    "Hendy Castle",
+    "Llangibby Motte",
+    "Llangiwa Castle",
+    "Llys Gwenllian",
+    "Nevern Castle",
+    "Owain Glyndŵr's Mount",
+    "Pen-y-Castell Hillfort",
+    "Penmark Castle",
+    "Plas Baglan",
+    "Tomen Cefn Glaniwrch",
+    "Tomen Llanio",
+    "Tomen y Castell",
+    "Tomen y Cefnlloer",
+    "Tomen y Clawdd",
+    "Tomen y Faerdre",
+    "Trefilan Castle",
+    "Tump Terret Castle",
+    "Twyn Castell",
+    "Twyn Tudur",
+    "Twyn y Gregen",
+    "Ystrad Meurig Castle"
+   ]
+  },
+  "aliases": {
+   "caernarfon castle": [
+    "castell caernarfon",
+    "carnarvon castle",
+    "caernarvon castle",
+    "caernarfon"
+   ],
+   "cardiff castle": [
+    "castell caerdydd",
+    "cardiff"
+   ],
+   "conwy castle": [
+    "conway castle",
+    "conway",
+    "castell conwy",
+    "conwy"
+   ],
+   "pembroke castle": [
+    "pembroke"
+   ],
+   "harlech castle": [
+    "castell harlech",
+    "harlech"
+   ],
+   "caerphilly castle": [
+    "caerphilly"
+   ],
+   "beaumaris castle": [
+    "beaumaris"
+   ],
+   "gwrych castle": [
+    "gwrych"
+   ],
+   "raglan castle": [
+    "raglan"
+   ],
+   "powis castle": [
+    "powys castle",
+    "powis"
+   ],
+   "chepstow castle": [
+    "castell cas gwent",
+    "chepstow"
+   ],
+   "monmouth castle": [
+    "castell trefynwy",
+    "monmouth"
+   ],
+   "penrhyn castle": [
+    "penrhyn"
+   ],
+   "st donat s castle": [
+    "st donats castle",
+    "st donat s"
+   ],
+   "dinas emrys": [
+    "cwm yr ala"
+   ],
+   "castell dinas bran": [
+    "castle dynas bran"
+   ],
+   "dolbadarn castle": [
+    "dolbadarn"
+   ],
+   "chirk castle": [
+    "chirk"
+   ],
+   "margam castle": [
+    "margam"
+   ],
+   "bodelwyddan castle": [
+    "bodelwyddan"
+   ],
+   "carew castle": [
+    "carew"
+   ],
+   "dolwyddelan castle": [
+    "castell dolwyddelan",
+    "dolwyddelan"
+   ],
+   "flint castle": [
+    "castell y fflint",
+    "flint"
+   ],
+   "ruthin castle": [
+    "ruthin"
+   ],
+   "carreg cennen castle": [
+    "castell carreg cennen",
+    "carreg cennen"
+   ],
+   "manorbier castle": [
+    "manorbier"
+   ],
+   "rhuddlan castle": [
+    "castell rhuddlan",
+    "rhuddlan"
+   ],
+   "kidwelly castle": [
+    "castell cydweli",
+    "kidwelly"
+   ],
+   "sycharth": [
+    "sycharth castle",
+    "sycharth mound and bailey castle"
+   ],
+   "caer gybi": [
+    "holyhead roman fort",
+    "caer gybi roman fort",
+    "walls of upper churchyard market square"
+   ],
+   "carmarthen castle": [
+    "carmarthen"
+   ],
+   "aberystwyth castle": [
+    "aberystwyth"
+   ],
+   "dinefwr castle": [
+    "old dynevor castle",
+    "castell dinefwr",
+    "dynevor castle",
+    "dinefwr"
+   ],
+   "gwydir castle": [
+    "gwydir"
+   ],
+   "caldicot castle": [
+    "caldicot castle unoccupied parts",
+    "caldicot"
+   ],
+   "newport castle": [
+    "newport"
+   ],
+   "criccieth castle": [
+    "cricieth castle",
+    "castell cricieth",
+    "criccieth"
+   ],
+   "montgomery castle": [
+    "castell trefaldwyn",
+    "montgomery"
+   ],
+   "abergavenny castle": [
+    "abergavenny"
+   ],
+   "picton castle": [
+    "picton castle woodland gardens",
+    "picton"
+   ],
+   "cyfarthfa castle": [
+    "castell cyfarthfa",
+    "cyfarthfa"
+   ],
+   "ogmore castle": [
+    "castell ogwr",
+    "ogmore"
+   ],
+   "swansea castle": [
+    "swansea"
+   ],
+   "laugharne castle": [
+    "laugharne castle market street",
+    "laugharne"
+   ],
+   "holt castle": [
+    "chastellion",
+    "castrum leonis",
+    "holt"
+   ],
+   "deganwy castle": [
+    "degannwy castle",
+    "deganwy"
+   ],
+   "st fagans castle": [
+    "castell sain ffagan",
+    "st fagans"
+   ],
+   "brecon castle": [
+    "brecon"
+   ],
+   "grosmont castle": [
+    "grosmont castle ruins",
+    "grosmont"
+   ],
+   "oystermouth castle": [
+    "oystermouth"
+   ],
+   "denbigh castle and town walls": [
+    "denbigh castle",
+    "denbigh"
+   ],
+   "twmbarlwm": [
+    "twmbarlwm hillfort and castle",
+    "twm barlwm"
+   ],
+   "white castle monmouthshire": [
+    "white castle",
+    "llantilio castle"
+   ],
+   "ruperra castle": [
+    "rhiwperra castle",
+    "rhiwperra",
+    "ruperra"
+   ],
+   "hawarden castle": [
+    "hawarden old castle",
+    "hawarden"
+   ],
+   "cardigan castle": [
+    "cardigan"
+   ],
+   "halkyn castle": [
+    "halkyn castle and attached stable block",
+    "halkyn"
+   ],
+   "tregrug castle": [
+    "llangibby castle",
+    "llangibby castle castell tregrug",
+    "tregrug"
+   ],
+   "coity castle": [
+    "castell coety",
+    "coity"
+   ],
+   "cefnllys castle": [
+    "cefnllys castles",
+    "castell glan iethon castle bank",
+    "dinieithon",
+    "cefnllys",
+    "castle bank"
+   ],
+   "fonmon castle": [
+    "fonmon"
+   ],
+   "pennard castle": [
+    "pennard castle church",
+    "pennard"
+   ],
+   "penrice castle": [
+    "penrice castle ruins",
+    "penrice"
+   ],
+   "skenfrith castle": [
+    "skenfrith"
+   ],
+   "mathrafal": [
+    "mathrafal castle"
+   ],
+   "ewloe castle": [
+    "castell ewloe",
+    "ewloe"
+   ],
+   "roch castle": [
+    "roch"
+   ],
+   "kenfig castle": [
+    "kenfig castle medieval town",
+    "castell cynffig",
+    "kenfig"
+   ],
+   "castell deudraeth": [
+    "bron eryri"
+   ],
+   "llansteffan castle": [
+    "castell llansteffan",
+    "llanstephan castle",
+    "llansteffan"
+   ],
+   "mold castle": [
+    "bailey hill",
+    "mold the bailey hill",
+    "mold"
+   ],
+   "dryslwyn castle": [
+    "castell dryslwyn",
+    "dryslwyn"
+   ],
+   "llandovery castle": [
+    "llandovery"
+   ],
+   "llawhaden castle": [
+    "llawhaden"
+   ],
+   "haverfordwest castle": [
+    "hwlffordd castle",
+    "haverfordwest"
+   ],
+   "cilgerran castle": [
+    "cilgerran"
+   ],
+   "tenby castle": [
+    "tenby castle remains",
+    "tenby"
+   ],
+   "neath castle": [
+    "neath"
+   ],
+   "hen domen": [
+    "old mound",
+    "old montgomery castle",
+    "muntgumeri",
+    "hen domen mound bailey castle",
+    "baldwins castle"
+   ],
+   "tomen y mur": [
+    "tomen y mur roman fort"
+   ],
+   "builth castle": [
+    "builth wells castle",
+    "builth"
+   ],
+   "candleston castle": [
+    "castell candleston",
+    "candlestone castle",
+    "candleston"
+   ],
+   "oxwich castle": [
+    "castell oxwich",
+    "oxwich"
+   ],
+   "tretower castle": [
+    "tretower"
+   ],
+   "morgraig castle": [
+    "castell morgraig",
+    "morgraig"
+   ],
+   "dolforwyn castle": [
+    "dolforwyn"
+   ],
+   "pencoed castle": [
+    "pencoed"
+   ],
+   "morlais castle": [
+    "castell morlais",
+    "morlais"
+   ],
+   "bishop s palace llandaff": [
+    "bishop s palace",
+    "llys yr esgob"
+   ],
+   "newcastle castle bridgend": [
+    "newcastle castle",
+    "newcastle bridgend castle",
+    "castell newydd"
+   ],
+   "penhow castle": [
+    "penhow"
+   ],
+   "wiston castle": [
+    "wiston"
+   ],
+   "old beaupre castle": [
+    "old beaupre"
+   ],
+   "caergwrle castle": [
+    "castell caergwrle",
+    "queen s hope",
+    "hope castle",
+    "caergwrle"
+   ],
+   "narberth castle": [
+    "narberth"
+   ],
+   "castell bryn gwyn": [
+    "castell bryngwyn prehistoric enclosure"
+   ],
+   "bronllys castle": [
+    "keep at bronllys castle",
+    "castell bronllys",
+    "bronllys"
+   ],
+   "caerau hillfort": [
+    "caerau castle",
+    "caerau camp ely"
+   ],
+   "barry castle": [
+    "barry"
+   ],
+   "llantrisant castle": [
+    "castell llantrisant",
+    "llantrisant"
+   ],
+   "painscastle castle": [
+    "pain s castle",
+    "painscastle"
+   ],
+   "dale castle": [
+    "dale"
+   ],
+   "loughor castle": [
+    "loughor"
+   ],
+   "penllyn castle": [
+    "castell penllyn",
+    "castell pen llin",
+    "penllyn"
+   ],
+   "bryn bras castle": [
+    "bryn bras"
+   ],
+   "benton castle": [
+    "benton"
+   ],
+   "st quintins castle": [
+    "st quintin s castle llanblethian castle",
+    "st quintin s castle",
+    "st quentins castle",
+    "st quentin s castle",
+    "llanblethian castle",
+    "st quintins"
+   ],
+   "crickhowell castle": [
+    "castell crucywel",
+    "alisby s castle",
+    "alisby castle",
+    "crickhowell"
+   ],
+   "upton castle": [
+    "upton"
+   ],
+   "llandough castle": [
+    "llandough castle llanfair",
+    "llandough"
+   ],
+   "buttington": [
+    "tal y bont"
+   ],
+   "castell arnallt": [
+    "castle arnold llangattock nigh usk",
+    "castle arnold"
+   ],
+   "newcastle emlyn castle": [
+    "newcastle emlyn"
+   ],
+   "aberedw castle": [
+    "aberedw"
+   ],
+   "amroth castle": [
+    "amroth"
+   ],
+   "twmpath castle": [
+    "twmpath motte",
+    "twmpath rhiwbina",
+    "twmpath motte rhiwbina",
+    "twmpath"
+   ],
+   "llangynwyd castle": [
+    "llangynwyd"
+   ],
+   "twthill rhuddlan": [
+    "twtil castle motte",
+    "twthill castle",
+    "twthill further and additional areas"
+   ],
+   "colwyn castle": [
+    "colwyn"
+   ],
+   "blaenllynfi castle": [
+    "blaenllyfni castle",
+    "castell blaenllynfi",
+    "castell blaenllyfni",
+    "blaenllynfi"
+   ],
+   "prestatyn castle": [
+    "prestatyn"
+   ],
+   "aberdyfi castle": [
+    "abereinion castle",
+    "domen las",
+    "aberdyfi"
+   ],
+   "carndochan castle": [
+    "carndochan"
+   ],
+   "cresswell castle": [
+    "cresswell castle mansion",
+    "cresswell"
+   ],
+   "rhayader castle": [
+    "rhayader"
+   ],
+   "ruperra motte": [
+    "craig ruperra motte"
+   ],
+   "albro castle": [
+    "albro"
+   ],
+   "castell du": [
+    "sennybridge castle",
+    "castell rhyd y briw"
+   ],
+   "castell gwallter": [
+    "castell gwallter geneu r glyn"
+   ],
+   "crug eryr castle": [
+    "crug eryr mound and bailey castle",
+    "castell crugerydd",
+    "crug eryr"
+   ],
+   "penlle r castell": [
+    "penller castell"
+   ],
+   "castell moel": [
+    "green castle",
+    "green castle ruins"
+   ],
+   "tomen y rhodwydd": [
+    "castell yr adwy",
+    "castell y rhodwydd"
+   ],
+   "caer castell camp": [
+    "caer castell",
+    "caer castell st mellons",
+    "caer castell ring motte"
+   ],
+   "east orchard castle": [
+    "norchete manor",
+    "east orchard"
+   ],
+   "carreghofa castle": [
+    "carreghofa"
+   ],
+   "pen y clawdd castle": [
+    "pen y clawdd castle mound",
+    "pen y clawdd"
+   ],
+   "dinerth castle": [
+    "castell allt craig arth",
+    "dinerth"
+   ],
+   "tomen yr allt": [
+    "tomen yr allt motte",
+    "tomen yr allt castle mound"
+   ],
+   "tinboeth castle": [
+    "castell tinboeth llananno",
+    "castell tinboeth",
+    "castell dinbaud llananno",
+    "tinboeth"
+   ],
+   "castell meredydd": [
+    "castell machen",
+    "machen castle"
+   ],
+   "lampeter castle": [
+    "stephens castle",
+    "lampeter motte",
+    "lampeter castle mound",
+    "lampeter"
+   ],
+   "hay tump castle": [
+    "hay tump",
+    "castle mound near swan hotel"
+   ],
+   "st clears castle": [
+    "st clears mound and bailey castle",
+    "st clears"
+   ],
+   "bleddfa castle": [
+    "mound bailey castle bleddfa",
+    "bledvach castle",
+    "bledeach castle",
+    "bleddfa"
+   ],
+   "gaer penrhos": [
+    "llanrhystud castle",
+    "castell cadwaladr"
+   ],
+   "nantcribba castle": [
+    "nant cribau castle mound",
+    "nantcribba"
+   ],
+   "barland castle": [
+    "barland motte",
+    "bishopston old castle",
+    "barland motte and bailey",
+    "barland"
+   ],
+   "ystrad peithyll": [
+    "rhosgoch motte",
+    "castell gwarcwm rhosgoch",
+    "castell gwarcwm",
+    "castell gwar cwm",
+    "gwar cwm castle"
+   ],
+   "aberysgir castle": [
+    "aberyscir castle",
+    "castell aberysgir",
+    "aberyscir motte",
+    "aberyscir castle mound",
+    "aberysgir"
+   ],
+   "banc y betws": [
+    "castell bach",
+    "banc y bettws"
+   ],
+   "tredustan castle": [
+    "tredustan motte",
+    "tredustan castle mound",
+    "tredustan"
+   ],
+   "domen fawr tafolwern": [
+    "domen fawr",
+    "tafolwern castle"
+   ],
+   "st illtyd s motte": [
+    "twyn motte",
+    "st illtyds castle",
+    "st illtyd castle mound"
+   ],
+   "weobley castle": [
+    "weobley"
+   ],
+   "allt y ferin": [
+    "allt y ferin llanegwad"
+   ],
+   "bishop s moat mound bailey castle": [
+    "bishops moat",
+    "bishop s moat mound bailey"
+   ],
+   "bron felin motte": [
+    "bron felin mound bailey castle"
+   ],
+   "bryn castell": [
+    "castell maelgwn",
+    "bryn castell caerhun"
+   ],
+   "caer licyn": [
+    "caer licyn motte and bailey"
+   ],
+   "caerleon castle": [
+    "caerleon castle mound",
+    "caerleon"
+   ],
+   "castell coch": [
+    "coch",
+    "castle coch",
+    "castell coch ystradfellte"
+   ],
+   "castell cwmere": [
+    "castell cwmere temple bar",
+    "castell cwmere llanfihangel ystrad"
+   ],
+   "castell flemish hillfort": [
+    "castell flemish",
+    "castell fflemish"
+   ],
+   "castell glas": [
+    "castell glas castle mound"
+   ],
+   "castell gronw": [
+    "castell gronw bala",
+    "castell gronw castle mound"
+   ],
+   "castell llwyn bedw": [
+    "castle llwyn bedw"
+   ],
+   "castell meurig": [
+    "castell meurig llangadog",
+    "castell llangadog"
+   ],
+   "castell moeddyn fach": [
+    "castell moeddyn fach llanarth",
+    "castell moeddin fach",
+    "castell moedd yn fach",
+    "castell 270m e of moeddyn fach"
+   ],
+   "castell nant y garan": [
+    "castell nant y garan llandyfroig"
+   ],
+   "castell nonni": [
+    "castell prysg",
+    "castell nonni llanllwni"
+   ],
+   "castell olwen": [
+    "castell olwen lampeter"
+   ],
+   "castell pencader": [
+    "castle pencader",
+    "castell pencader llanfihangel ar arth"
+   ],
+   "castell y blaidd": [
+    "castell y blaidd llanbadarn fynydd",
+    "wolf s castle"
+   ],
+   "cilwhybert motte": [
+    "cilwhybert castle mound"
+   ],
+   "crugiau edryd": [
+    "crugiau edryd round barrows"
+   ],
+   "cymer castle": [
+    "cymmer castle llanelltyd",
+    "cymmer castle",
+    "cymer"
+   ],
+   "dixton motte": [
+    "dixton mound"
+   ],
+   "domen castell": [
+    "domen castell welshpool",
+    "domen castell mound and bailey castle"
+   ],
+   "dyserth castle": [
+    "dyserth"
+   ],
+   "erddig castle": [
+    "erddig mound bailey castle",
+    "erddig motte and bailey castle",
+    "erddig castle wrexham",
+    "erddig"
+   ],
+   "hen gastell": [
+    "hen gastell pen clawdd",
+    "hen gastell llanrhidian higher",
+    "dan y lan camp"
+   ],
+   "hendy castle": [
+    "hendy castle mound",
+    "hendy"
+   ],
+   "llangibby motte": [
+    "llangibby castle mound"
+   ],
+   "llangiwa castle": [
+    "llanquian castle",
+    "llangiwa"
+   ],
+   "llys gwenllian": [
+    "llys gwenllian mound bailey",
+    "llys gwenllian castle"
+   ],
+   "nevern castle": [
+    "castell nanhyfer",
+    "nevern"
+   ],
+   "owain glyndwr s mount": [
+    "owain glyndwrs mount",
+    "owain glyn dwr s mount",
+    "glyn dwr s mount"
+   ],
+   "pen y castell hillfort": [
+    "pen y castell group",
+    "pen y castell llanilar",
+    "pen y castell"
+   ],
+   "penmark castle": [
+    "penmark"
+   ],
+   "tomen llanio": [
+    "tomen llanio llanddewi brefi"
+   ],
+   "tomen y castell": [
+    "tomen castell old dolwyddelan",
+    "tomen castell"
+   ],
+   "tomen y cefnlloer": [
+    "tomen y cefnlloer llanfyllin"
+   ],
+   "tomen y clawdd": [
+    "tomen y clawdd llantwit fardre",
+    "coed y twr motte"
+   ],
+   "tomen y faerdre": [
+    "tomen y faerdre llanarmon yn ial",
+    "tomen y faerdre castle mound"
+   ],
+   "trefilan castle": [
+    "castell trefilan",
+    "trefilan"
+   ],
+   "tump terret castle": [
+    "tump terrett castle mound",
+    "tump terret trellech",
+    "tump terret"
+   ],
+   "twyn castell": [
+    "twyn castell gelligaer"
+   ],
+   "twyn tudur": [
+    "twyn tudur mynyddislwyn",
+    "twyn tudur motte",
+    "twyn tudor"
+   ],
+   "twyn y gregen": [
+    "twyn y gregen llanarth",
+    "twyn y cregen castle mound"
+   ],
+   "ystrad meurig castle": [
+    "ystrad meurig"
+   ]
+  },
+  "wrong": "Alnwick Castle"
+ },
+ {
+  "cat": "Wildcard",
+  "stake": 175000,
+  "prompt": "Name a breed of cat.",
+  "pool": {
+   "rookie": [
+    "Maine Coon",
+    "Ragdoll",
+    "Bengal",
+    "Sphynx",
+    "Siamese",
+    "Siberian",
+    "Persian",
+    "British Shorthair",
+    "Abyssinian",
+    "Bombay",
+    "Savannah",
+    "Manx",
+    "Russian Blue",
+    "Norwegian Forest",
+    "Scottish Fold",
+    "Oriental Shorthair",
+    "Turkish Angora",
+    "Munchkin",
+    "Turkish Van",
+    "Devon Rex",
+    "Egyptian Mau"
+   ],
+   "specialist": [
+    "American Shorthair",
+    "Burmese",
+    "Moggy",
+    "American Wirehair",
+    "Chartreux",
+    "Nebelung",
+    "Birman",
+    "Himalayan",
+    "Lykoi",
+    "Highlander",
+    "Japanese Bobtail",
+    "Snowshoe",
+    "Cornish Rex",
+    "Balinese",
+    "Khao Manee",
+    "Tonkinese",
+    "Selkirk Rex",
+    "Thai",
+    "Exotic Shorthair",
+    "American Bobtail",
+    "Pixie-bob",
+    "Neva Masquerade",
+    "European Shorthair",
+    "Havana Brown",
+    "Ragamuffin",
+    "Ocicat",
+    "Korat",
+    "Peterbald",
+    "Donskoy",
+    "Chausie",
+    "Traditional Persian",
+    "Dragon Li",
+    "Toyger",
+    "Chantilly-Tiffany"
+   ],
+   "elite": [
+    "Aegean",
+    "Singapura",
+    "American Curl",
+    "Domestic short-haired",
+    "Minuet",
+    "Arabian Mau",
+    "Cymric",
+    "Somali",
+    "LaPerm",
+    "Ojos Azules",
+    "Oriental Longhair",
+    "Kurilian Bobtail",
+    "Asian",
+    "Australian Mist",
+    "Javanese",
+    "Colorpoint Shorthair",
+    "Serengeti",
+    "Sokoke",
+    "Minskin",
+    "York Chocolate",
+    "Burmilla",
+    "Ukrainian Levkoy",
+    "Aphrodite's Giant",
+    "Jianzhou",
+    "German Rex",
+    "British Longhair",
+    "Brazilian Shorthair",
+    "Russian White, Black, and Tabby",
+    "Toybob",
+    "Suphalak",
+    "Mekong Bobtail",
+    "Domestic long-haired",
+    "California Spangled",
+    "Squitten",
+    "Bambino",
+    "Rex mutation",
+    "Raas",
+    "Tiffanie",
+    "Foreign White",
+    "Foldex",
+    "Karelian Bobtail"
+   ],
+   "kingpin": [
+    "Oriental bicolour",
+    "Bohemian Rex",
+    "Thai Lilac",
+    "British Semi-longhair",
+    "Suffolk",
+    "Altai",
+    "American Ringtail",
+    "American burmese",
+    "Anatoli",
+    "Antipodean",
+    "Ashera",
+    "California Rex",
+    "Ceylon",
+    "Deutsche Langhaarkatze",
+    "Elf",
+    "European Burmese",
+    "Himalayan Persian",
+    "Kanaani",
+    "Kashmir",
+    "Kinkalow",
+    "Kohana",
+    "Kohona",
+    "Lambkin",
+    "Mandalay",
+    "Modern Siamese",
+    "Oregon Rex",
+    "Owyhee Bob",
+    "Pantherina",
+    "Safari",
+    "Seychellois",
+    "Skookum",
+    "Tennessee Rex",
+    "Transylvanian",
+    "Ural rex",
+    "Ussuri",
+    "chinchilla Persian",
+    "dwelf",
+    "genetta",
+    "golden",
+    "mixed breed"
+   ]
+  },
+  "aliases": {
+   "maine coon": [
+    "maine coon cat",
+    "american longhair"
+   ],
+   "ragdoll": [
+    "ragdoll cat"
+   ],
+   "bengal": [
+    "bengal cat"
+   ],
+   "sphynx": [
+    "hairless",
+    "hairless cat",
+    "sphynx cat",
+    "canadian sphynx",
+    "canadian hairless"
+   ],
+   "siamese": [
+    "siamese cat"
+   ],
+   "siberian": [
+    "siberian cat",
+    "siberian forest cat"
+   ],
+   "persian": [
+    "persian cat"
+   ],
+   "abyssinian": [
+    "abyssinian cat"
+   ],
+   "bombay": [
+    "bombay cat"
+   ],
+   "savannah": [
+    "savannah cat"
+   ],
+   "manx": [
+    "manx cat"
+   ],
+   "russian blue": [
+    "angel ruso"
+   ],
+   "norwegian forest": [
+    "norwegian",
+    "norwegian forest cat",
+    "wegie",
+    "nfc"
+   ],
+   "oriental shorthair": [
+    "orientale"
+   ],
+   "turkish angora": [
+    "turkish angora cats"
+   ],
+   "munchkin": [
+    "munchkin cat",
+    "sausage cat",
+    "kangaroo cat"
+   ],
+   "turkish van": [
+    "turkish vankedisi",
+    "turkish cat",
+    "swimming cat"
+   ],
+   "burmese": [
+    "burmese cat"
+   ],
+   "moggy": [
+    "dmh",
+    "dsh",
+    "dlh",
+    "moggie",
+    "domestic mediumhair",
+    "domestic longhair",
+    "domestic shorthair"
+   ],
+   "birman": [
+    "birman cat",
+    "sacred cat of burma"
+   ],
+   "himalayan": [
+    "himalayan cat"
+   ],
+   "lykoi": [
+    "lykoi cat",
+    "wolf cat",
+    "werewolf cat"
+   ],
+   "highlander": [
+    "highlander cat"
+   ],
+   "snowshoe": [
+    "snowshoe cat"
+   ],
+   "balinese": [
+    "balinese cat"
+   ],
+   "khao manee": [
+    "diamond eye"
+   ],
+   "tonkinese": [
+    "tonkinese cat"
+   ],
+   "thai": [
+    "thai cat",
+    "wichien maat",
+    "wichianmat",
+    "traditional siamese",
+    "old style siamese cat",
+    "old style siamese",
+    "classical siamese",
+    "applehead"
+   ],
+   "neva masquerade": [
+    "neva masquerade cat"
+   ],
+   "european shorthair": [
+    "pelo corto celta",
+    "celtic"
+   ],
+   "havana brown": [
+    "swiss mountain cats"
+   ],
+   "ragamuffin": [
+    "ragamuffin cat"
+   ],
+   "donskoy": [
+    "donskoy cat",
+    "russian hairless",
+    "don sphynx",
+    "don hairless"
+   ],
+   "traditional persian": [
+    "traditional longhair",
+    "original longhair",
+    "old style longhair"
+   ],
+   "dragon li": [
+    "li hua mau",
+    "li hua mao",
+    "chinese li hua",
+    "china li hua",
+    "li hua",
+    "li mao"
+   ],
+   "chantilly tiffany": [
+    "chantilly",
+    "chantilly cat",
+    "foreign longhair"
+   ],
+   "aegean": [
+    "aegean cat"
+   ],
+   "singapura": [
+    "singapura cat"
+   ],
+   "american curl": [
+    "american curl longhair"
+   ],
+   "domestic short haired": [
+    "domestic short haired cat",
+    "housecat",
+    "house cat shorthair",
+    "domestic shorthair",
+    "alley cat",
+    "house cat"
+   ],
+   "minuet": [
+    "minuet cat",
+    "napoleon"
+   ],
+   "cymric": [
+    "cymric cat"
+   ],
+   "somali": [
+    "somali cat"
+   ],
+   "ojos azules": [
+    "ojos azules cat"
+   ],
+   "oriental longhair": [
+    "oriental longhair cat",
+    "javanese cat",
+    "british angora",
+    "olh",
+    "jav",
+    "mandarin"
+   ],
+   "kurilian bobtail": [
+    "kurilian bobtail cat",
+    "kurile island bobtail"
+   ],
+   "asian": [
+    "asian cat",
+    "malayan"
+   ],
+   "australian mist": [
+    "spotted mist",
+    "aussie cat"
+   ],
+   "javanese": [
+    "javanese cat"
+   ],
+   "serengeti": [
+    "serengeti cat"
+   ],
+   "sokoke": [
+    "sokoke forest cat",
+    "african shorthair"
+   ],
+   "aphrodite s giant": [
+    "aphrodite giant",
+    "aphrodite s giant cat",
+    "aphrodite"
+   ],
+   "jianzhou": [
+    "jianzhou cat"
+   ],
+   "british longhair": [
+    "highland straight",
+    "britannica"
+   ],
+   "domestic long haired": [
+    "domestic long haired cat",
+    "house cat longhair",
+    "domestic longhair"
+   ],
+   "california spangled": [
+    "california spangled cat"
+   ],
+   "bambino": [
+    "bambino cat",
+    "meo bambino",
+    "bambino sphynx"
+   ],
+   "raas": [
+    "raas cat",
+    "madura cat",
+    "busok"
+   ],
+   "tiffanie": [
+    "asian semi longhair",
+    "burmilla longhair",
+    "asian longhair"
+   ],
+   "foreign white": [
+    "white siamese"
+   ],
+   "foldex": [
+    "foldex cat"
+   ],
+   "thai lilac": [
+    "thai lilac point",
+    "thai blue point"
+   ],
+   "suffolk": [
+    "suffolk cat",
+    "suffolk cats"
+   ],
+   "altai": [
+    "altai blue eyed",
+    "altai cat",
+    "altay",
+    "abe"
+   ],
+   "anatoli": [
+    "anatolian cat"
+   ],
+   "antipodean": [
+    "new zealand shorthair",
+    "new zealand longhair",
+    "australian shorthair",
+    "australian longhair"
+   ],
+   "elf": [
+    "elf cat"
+   ],
+   "european burmese": [
+    "traditional burmese",
+    "european burmese cat",
+    "english burmese",
+    "british burmese"
+   ],
+   "kanaani": [
+    "kanaani cat"
+   ],
+   "kashmir": [
+    "kashmir cat"
+   ],
+   "owyhee bob": [
+    "owyhee bobs",
+    "owyhee bob cat"
+   ],
+   "pantherina": [
+    "pantherina cat"
+   ],
+   "transylvanian": [
+    "transylvanian cat",
+    "tra"
+   ],
+   "ussuri": [
+    "ussuri cat"
+   ],
+   "chinchilla persian": [
+    "chinchilla persian cat",
+    "silver persian",
+    "persian chinchilla cat",
+    "chinchilla cat",
+    "shaded silver",
+    "chinchilla"
+   ],
+   "golden": [
+    "golden cat",
+    "sunshine cat"
+   ],
+   "mixed breed": [
+    "mixed breed cat"
+   ]
+  },
+  "wrong": "Labrador"
+ },
+ {
+  "cat": "Sports",
+  "stake": 250000,
+  "prompt": "Name a club that has won the European Cup or Champions League.",
+  "pool": {
+   "rookie": [
+    "Manchester United",
+    "Real Madrid",
+    "Barcelona",
+    "Liverpool"
+   ],
+   "specialist": [
+    "Chelsea",
+    "Manchester City",
+    "Aston Villa",
+    "Paris Saint-Germain",
+    "Milan",
+    "Bayern Munich"
+   ],
+   "elite": [
+    "Juventus",
+    "Inter Milan",
+    "Borussia Dortmund",
+    "Nottingham Forest",
+    "Celtic",
+    "Ajax",
+    "PSV Eindhoven"
+   ],
+   "kingpin": [
+    "Porto",
+    "Benfica",
+    "Olympique de Marseille",
+    "Feyenoord",
+    "Red Star Belgrade",
+    "Hamburger SV",
+    "FCSB"
+   ]
+  },
+  "aliases": {
+   "manchester united": [
+    "manchester united f c",
+    "manchester united football club",
+    "manchester united fc",
+    "man utd",
+    "man united",
+    "man u",
+    "mufc",
+    "red devils"
+   ],
+   "real madrid": [
+    "real madrid cf",
+    "real madrid club de futbol",
+    "royal madrid football club",
+    "royal madrid",
+    "real madrid football club",
+    "real madrid club of football",
+    "real football club",
+    "real fc",
+    "madrid football club",
+    "real madrid c f",
+    "madrid"
+   ],
+   "barcelona": [
+    "fc barcelona",
+    "football club of barcelona",
+    "football club barcelona",
+    "fcbarcelona",
+    "fc barcelona football",
+    "f c barcelona",
+    "barcelona football club",
+    "barcelona fc",
+    "f c b",
+    "futbol club barcelona"
+   ],
+   "liverpool": [
+    "liverpool f c",
+    "liverpoolfc",
+    "liverpoolf c",
+    "l f c",
+    "reds",
+    "kop"
+   ],
+   "chelsea": [
+    "chelsea f c",
+    "pensioners",
+    "chelsea football club",
+    "chelsea fc",
+    "blues",
+    "cfc"
+   ],
+   "manchester city": [
+    "manchester city f c",
+    "mcfc",
+    "manchester city football club",
+    "manchester city fc",
+    "manchester city f c soccer",
+    "sky blues",
+    "man city",
+    "citizens",
+    "blues",
+    "city"
+   ],
+   "aston villa": [
+    "aston villa f c",
+    "villans",
+    "avfc",
+    "aston villa football club",
+    "aston villa fc",
+    "villa",
+    "aston"
+   ],
+   "paris saint germain": [
+    "psg",
+    "paris",
+    "paris saint germain fc",
+    "psgfc",
+    "germain",
+    "paris saint"
+   ],
+   "milan": [
+    "ac milan",
+    "associazione calcio milan",
+    "association football milan",
+    "acmilan",
+    "a c milan",
+    "a c m",
+    "acm"
+   ],
+   "bayern munich": [
+    "bayern",
+    "bayern munchen",
+    "fc bayern munich",
+    "fc bavaria munich",
+    "bavaria munich",
+    "fcbm 1900",
+    "fcb munich",
+    "fc hollywood",
+    "fc bayern munchen",
+    "fc bayern muenchen",
+    "f c bayern munich",
+    "die bayernf",
+    "munich"
+   ],
+   "juventus": [
+    "juventus fc",
+    "juventusfootballclub",
+    "juventusfc",
+    "juventusf c",
+    "juventus turin",
+    "juventus of turin",
+    "juventus f c",
+    "j f c"
+   ],
+   "inter milan": [
+    "inter",
+    "internazionale",
+    "inter fc",
+    "inter club",
+    "internazionale milano",
+    "inter soccer club",
+    "inter of milan",
+    "inter milano",
+    "i m",
+    "football club internazionale milano",
+    "football club inter milan",
+    "football club inter"
+   ],
+   "borussia dortmund": [
+    "bvb",
+    "dortmund",
+    "black and yellows",
+    "die schwarzgelben",
+    "die borussen",
+    "ballspielverein borussia 09 e v dortmund",
+    "borussia"
+   ],
+   "nottingham forest": [
+    "nottingham forest f c",
+    "tricky trees",
+    "nottm forest",
+    "nottingham forest football club",
+    "nottingham forest fc",
+    "nffc",
+    "reds",
+    "forest",
+    "nottingham"
+   ],
+   "celtic": [
+    "celtic f c",
+    "celtic football club",
+    "bhoys",
+    "celtic plc",
+    "hoops",
+    "celts",
+    "cfc"
+   ],
+   "ajax": [
+    "afc ajax",
+    "amsterdamsche football club ajax",
+    "ajax amsterdam"
+   ],
+   "psv eindhoven": [
+    "psv",
+    "philips sport vereniging",
+    "eindhoven football club",
+    "eindhoven"
+   ],
+   "porto": [
+    "fc porto",
+    "fcporto",
+    "f c porto",
+    "f c p",
+    "futebol clube do porto",
+    "fcp"
+   ],
+   "benfica": [
+    "s l benfica",
+    "sport lisboa e benfica",
+    "sl benfica",
+    "slb"
+   ],
+   "olympique de marseille": [
+    "marseille",
+    "olympique marseille",
+    "olympic of marseille",
+    "olympic marseille",
+    "o marseille",
+    "om",
+    "olympique de"
+   ],
+   "feyenoord": [
+    "feyenoord rotterdam",
+    "feyenoordrotterdam"
+   ],
+   "red star belgrade": [
+    "red star",
+    "fk crvena zvezda",
+    "red star of belgrade",
+    "fc red star belgrade",
+    "fc red star",
+    "f k crvena zvezda",
+    "f c red star",
+    "crvena zvezda",
+    "belgrade"
+   ],
+   "hamburger sv": [
+    "hamburg",
+    "hamburgersv",
+    "hamburger sport verein",
+    "hamburger s v",
+    "hamburg sv",
+    "hamburg sport club",
+    "h s v",
+    "hsv",
+    "hamburger"
+   ],
+   "fcsb": [
+    "steaua bucharest",
+    "steaua",
+    "fc steaua bucharest",
+    "steaua bucuresti",
+    "fotbal club fcsb"
+   ]
+  },
+  "wrong": "Arsenal"
+ },
+ {
+  "cat": "Trending",
+  "stake": 375000,
+  "prompt": "Trending: name a film or TV show starring Mckenna Grace.",
+  "pool": {
+   "rookie": [
+    "The Hunger Games: Sunrise on the Reaping",
+    "Gifted",
+    "Regretting You",
+    "Captain Marvel"
+   ],
+   "specialist": [
+    "Anniversary",
+    "Ghostbusters: Frozen Empire",
+    "Ready Player One",
+    "Five Nights at Freddy's 2",
+    "Ghostbusters: Afterlife",
+    "Slanted"
+   ],
+   "elite": [
+    "Nimrods",
+    "Mr. Church",
+    "I, Tonya",
+    "The Last Kiss",
+    "Malignant",
+    "Annabelle Comes Home",
+    "The Bad Seed"
+   ],
+   "kingpin": [
+    "The Bad Seed Returns",
+    "What We Hide",
+    "Just Beyond",
+    "Frankenstein",
+    "CSI: Cyber",
+    "Crater",
+    "Marvel's Most Wanted"
+   ]
+  },
+  "aliases": {
+   "ghostbusters frozen empire": [
+    "ghostbusters"
+   ],
+   "five nights at freddy s 2": [
+    "fnaf 2"
+   ],
+   "nimrods": [
+    "new years rev"
+   ],
+   "annabelle comes home": [
+    "annabelle three",
+    "annabelle 3"
+   ],
+   "bad seed returns": [
+    "bad seed 2"
+   ],
+   "what we hide": [
+    "spider jessie"
+   ],
+   "frankenstein": [
+    "frank n5t 1n"
+   ],
+   "marvel s most wanted": [
+    "most wanted"
+   ]
+  },
+  "wrong": ""
+ }
+]
